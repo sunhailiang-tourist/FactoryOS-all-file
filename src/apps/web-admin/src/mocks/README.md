@@ -11,6 +11,8 @@
 | `browser.ts` | dev worker 入口 |
 | `server.ts` | Vitest node 入口 |
 | `handlers/` | 按 module-id 分文件 handlers |
+| `handlers/mvp-city.ts` | **MVP 演示** · 只读 `mvp-city/` 目录 |
+| `mvp-city/` | **业务假数据唯一真源**（租户/系统/卡点/资产/AI/角色/业务链） |
 | `handlers/index.ts` | handlers 聚合 |
 
 ## 门禁

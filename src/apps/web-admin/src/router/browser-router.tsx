@@ -34,7 +34,7 @@ export function createAppRouter(queryClient: QueryClient) {
   return createBrowserRouter(
     createRoutesFromElements(
       <Route element={<RootLayout />} errorElement={<RouteErrorFallback />}>
-        <Route path="/" element={<Navigate to="/studio" replace />} />
+        <Route path="/" element={<Navigate to="/city" replace />} />
         {LAYOUT_REGISTRY.map((layout) => {
           const LayoutComponent = layout.component;
           const routes = getRoutesByLayout(layout.id, actorRole);
@@ -47,23 +47,42 @@ export function createAppRouter(queryClient: QueryClient) {
               loader={layoutLoader}
               errorElement={<RouteErrorFallback />}
             >
-              {routes.map((route) =>
-                route.index ? (
-                  <Route
-                    key={route.name}
-                    index
-                    lazy={route.lazy}
-                    errorElement={<RouteErrorFallback />}
-                  />
-                ) : (
-                  <Route
-                    key={route.name}
-                    path={route.path}
-                    lazy={route.lazy}
-                    errorElement={<RouteErrorFallback />}
-                  />
-                ),
-              )}
+              {routes.flatMap((route) => {
+                // 业务：index + path 并存时双挂（如 /city 与 /city/home）
+                if (route.index && route.path) {
+                  return [
+                    <Route
+                      key={`${route.name}:index`}
+                      index
+                      lazy={route.lazy}
+                      errorElement={<RouteErrorFallback />}
+                    />,
+                    <Route
+                      key={`${route.name}:path`}
+                      path={route.path}
+                      lazy={route.lazy}
+                      errorElement={<RouteErrorFallback />}
+                    />,
+                  ];
+                }
+                return [
+                  route.index ? (
+                    <Route
+                      key={route.name}
+                      index
+                      lazy={route.lazy}
+                      errorElement={<RouteErrorFallback />}
+                    />
+                  ) : (
+                    <Route
+                      key={route.name}
+                      path={route.path}
+                      lazy={route.lazy}
+                      errorElement={<RouteErrorFallback />}
+                    />
+                  ),
+                ];
+              })}
             </Route>
           );
         })}

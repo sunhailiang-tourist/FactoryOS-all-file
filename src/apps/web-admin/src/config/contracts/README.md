@@ -9,6 +9,8 @@ Feature flag 板块：`config/registry.ts`（glob 聚合 `config/modules/{domain
 | domain | config-id | enabled | 说明 |
 |--------|-----------|---------|------|
 | `studio` | studio.wizard | true | Integration Studio 六步向导 |
+| `city` | city.shell | true | MVP 城市/租户演示壳与首页 |
+| `platform` | platform.shell | true | MVP 平台管理端壳 |
 
 运行时查询：`isConfigEnabled(configId)`。
 

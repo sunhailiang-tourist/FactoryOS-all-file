@@ -13,6 +13,12 @@ export const studioKeys = {
   flows: () => [...studioKeys.all, "flows"] as const,
 };
 
+/** MVP 城市演示 catalog（城市首页 / 壳层）。 */
+export const mvpCityKeys = {
+  all: ["mvp-city"] as const,
+  catalog: () => [...mvpCityKeys.all, "catalog"] as const,
+};
+
 /** 按 module-id 命名空间（create:module 默认）。 */
 export const queryKeys = {
   module: (moduleId: string) => ["module", moduleId] as const,

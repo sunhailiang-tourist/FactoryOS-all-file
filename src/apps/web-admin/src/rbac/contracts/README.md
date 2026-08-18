@@ -9,6 +9,12 @@
 | domain | 说明 |
 |--------|------|
 | `studio` | Integration Studio 七步 + 壳 |
+| `city` | city 域权限 |
+| `platform` | platform 域权限 |
+| `platform` | platform 域权限 |
+| `ops` | ops 域权限 |
+| `asset` | asset 域权限 |
+| `asset` | asset 域权限 |
 
 ## 追踪链（全链路）
 

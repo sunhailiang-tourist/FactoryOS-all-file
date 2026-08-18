@@ -9,6 +9,8 @@
 | domain-id | pathPrefix | 组件 |
 |-----------|------------|------|
 | `studio` | /studio | StudioShellLayout |
+| `city` | /city | CityShellLayout |
+| `platform` | /platform | PlatformShellLayout |
 
 ## 变更规则
 

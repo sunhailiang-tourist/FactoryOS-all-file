@@ -8,7 +8,9 @@
 
 | 路径 | 说明 |
 |------|------|
-| `shell.spec.ts` | AppShell · Studio smoke |
+| `shell.spec.ts` | AppShell · Studio smoke · 默认 `/`→`/city`（Step8） |
+| `city-shell.spec.ts` | 城市场景主路径 · 故事线连点（Step8 · W-06） |
+| `step8-city-polish-contracts.spec.ts` | Step8 源码哨兵 |
 | `../playwright.config.ts` | 浏览器与 baseURL |
 
 ## 门禁

@@ -7,8 +7,9 @@
  * 下游：pnpm check
  * 关联：WEB-PROFILE 基座 · 联调前壳层
  */
-import { render, screen } from "@testing-library/react";
-import { describe, expect, it } from "vitest";
+import { cleanup, screen } from "@testing-library/react";
+import { afterEach, describe, expect, it } from "vitest";
+import { renderWithProviders } from "@/test/render";
 
 const STEP_PAGES = [
   { moduleId: "studio-connect", importPath: "./studio-connect/StudioConnectPage.lazy", heading: "Connect · 连通" },
@@ -20,10 +21,14 @@ const STEP_PAGES = [
 ] as const;
 
 describe("studio step lazy pages", () => {
+  afterEach(() => {
+    cleanup();
+  });
+
   it.each(STEP_PAGES)("$moduleId renders shell heading", async ({ importPath, heading }) => {
     const mod = await import(importPath);
     const Page = mod.default;
-    render(<Page />);
-    expect(screen.getByRole("heading", { level: 5, name: heading })).toBeInTheDocument();
+    renderWithProviders(<Page />);
+    expect(await screen.findByRole("heading", { level: 5, name: heading })).toBeInTheDocument();
   });
 });

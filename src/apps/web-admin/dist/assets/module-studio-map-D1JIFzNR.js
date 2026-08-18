@@ -1,1 +1,0 @@
-import{j as t}from"./vendor-react-C4FkM5qn.js";import{T as r}from"./vendor-mui-CMRkKnLR.js";function e(){return t.jsxs(t.Fragment,{children:[t.jsx(r,{variant:"h5",gutterBottom:!0,children:"Map · 映射"}),t.jsx(r,{variant:"body2",color:"text.secondary",children:"route studio.map · 阶段 1 Step 4 实现"})]})}export{e as default};

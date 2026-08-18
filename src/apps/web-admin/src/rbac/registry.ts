@@ -1,27 +1,67 @@
 /**
  * 模块：src/apps/web-admin/src/rbac/registry.ts
- * 作用：rbac 板块 glob 聚合域子表
+ * 作用：rbac 板块聚合各域子表
  * 怎么用：evaluate.ts import；harness 对账
  * 解决：多域权限可扩展
- * 上游：rbac/modules/studio/registry.ts
+ * 上游：rbac/modules 下 studio · city · platform · ops · asset
  * 下游：rbac/core/evaluate.ts
  * 关联：rbac/contracts/README.md
  */
+import {
+  MODULE_PERMISSIONS as STUDIO_MODULE_PERMISSIONS,
+  RBAC_DOMAIN as STUDIO_DOMAIN,
+  ROLE_PERMISSIONS as STUDIO_ROLE_PERMISSIONS,
+} from "@/rbac/modules/studio/registry";
+import {
+  MODULE_PERMISSIONS as CITY_MODULE_PERMISSIONS,
+  RBAC_DOMAIN as CITY_DOMAIN,
+  ROLE_PERMISSIONS as CITY_ROLE_PERMISSIONS,
+} from "@/rbac/modules/city/registry";
+import {
+  MODULE_PERMISSIONS as PLATFORM_MODULE_PERMISSIONS,
+  RBAC_DOMAIN as PLATFORM_DOMAIN,
+  ROLE_PERMISSIONS as PLATFORM_ROLE_PERMISSIONS,
+} from "@/rbac/modules/platform/registry";
+import {
+  MODULE_PERMISSIONS as OPS_MODULE_PERMISSIONS,
+  RBAC_DOMAIN as OPS_DOMAIN,
+  ROLE_PERMISSIONS as OPS_ROLE_PERMISSIONS,
+} from "@/rbac/modules/ops/registry";
+import {
+  MODULE_PERMISSIONS as ASSET_MODULE_PERMISSIONS,
+  RBAC_DOMAIN as ASSET_DOMAIN,
+  ROLE_PERMISSIONS as ASSET_ROLE_PERMISSIONS,
+} from "@/rbac/modules/asset/registry";
 
-    import {
-      MODULE_PERMISSIONS as STUDIO_MODULE_PERMISSIONS,
-      RBAC_DOMAIN as STUDIO_DOMAIN,
-      ROLE_PERMISSIONS as STUDIO_ROLE_PERMISSIONS,
-    } from "@/rbac/modules/studio/registry";
+export const RBAC_DOMAINS = [
+  STUDIO_DOMAIN,
+  CITY_DOMAIN,
+  PLATFORM_DOMAIN,
+  OPS_DOMAIN,
+  ASSET_DOMAIN,
+] as const;
 
-    export const RBAC_DOMAINS = [STUDIO_DOMAIN] as const;
+/** 合并各域 module-id → permission。 */
+export const MODULE_PERMISSIONS: Record<string, string> = {
+  ...STUDIO_MODULE_PERMISSIONS,
+  ...CITY_MODULE_PERMISSIONS,
+  ...PLATFORM_MODULE_PERMISSIONS,
+  ...OPS_MODULE_PERMISSIONS,
+  ...ASSET_MODULE_PERMISSIONS,
+};
 
-    /** 合并各域 module-id → permission（首期仅 studio）。 */
-    export const MODULE_PERMISSIONS: Record<string, string> = {
-      ...STUDIO_MODULE_PERMISSIONS,
-    };
-
-    /** 合并各域 role → permissions（首期仅 studio）。 */
+/**
+ * 功能：按角色合并多域权限列表。
+ * 业务含义：路由/按钮 RBAC 判定真源。
+ * 上游：各域 ROLE_PERMISSIONS。
+ * 下游：can() · canAccessRoute。
+ */
 export function getRolePermissions(role: string): readonly string[] {
-      return STUDIO_ROLE_PERMISSIONS[role] ?? [];
-    }
+  const a = STUDIO_ROLE_PERMISSIONS[role] ?? [];
+  const b = CITY_ROLE_PERMISSIONS[role] ?? [];
+  const c = PLATFORM_ROLE_PERMISSIONS[role] ?? [];
+  const d = OPS_ROLE_PERMISSIONS[role] ?? [];
+  const e = ASSET_ROLE_PERMISSIONS[role] ?? [];
+  if (!a.length && !b.length && !c.length && !d.length && !e.length) return [];
+  return [...new Set([...a, ...b, ...c, ...d, ...e])];
+}

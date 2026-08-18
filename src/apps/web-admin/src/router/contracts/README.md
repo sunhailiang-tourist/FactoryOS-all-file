@@ -15,6 +15,12 @@
 | `studio-map` | studio.map | /studio/map | studio |
 | `studio-prove` | studio.prove | /studio/prove | studio |
 | `studio-shell` | studio.home | /studio | studio |
+| `city-home` | city.home | /city | city |
+| `platform-tenants` | platform.tenants | /platform/tenants | platform |
+| `platform-tenants` | platform.tenants | /platform/tenants | platform |
+| `ops-pulse` | ops.pulse | /city/pulse | city |
+| `asset-hub` | asset.hub | /city/hub | city |
+| `city-workbench` | city.workbench | /city/workbench | city |
 
 页面模块契约真源：`pages/{module-id}/contracts/README.md`（追踪链须与本表一致）。
 

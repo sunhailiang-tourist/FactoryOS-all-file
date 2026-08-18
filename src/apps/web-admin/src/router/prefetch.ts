@@ -13,10 +13,10 @@ import { studioKeys } from "@/api/query/keys";
 import { ROUTE_REGISTRY } from "@/router/registry";
 
 /**
- * 功能：prefetchStudioFlows 导出函数。
- * 业务含义：web-admin 模块对外入口。
- * 上游：同文件文件头。
- * 下游：见调用链。
+ * 功能：预取 Studio flows Query。
+ * 业务含义：侧栏悬停时提前拉六步清单。
+ * 上游：StudioNavLink。
+ * 下游：getStudioFlows。
  */
 export function prefetchStudioFlows(queryClient: QueryClient): void {
   void queryClient.prefetchQuery({
@@ -26,30 +26,24 @@ export function prefetchStudioFlows(queryClient: QueryClient): void {
 }
 
 /**
- * 功能：prefetchRouteChunk 导出函数。
- * 业务含义：web-admin 模块对外入口。
- * 上游：同文件文件头。
- * 下游：见调用链。
+ * 功能：预取路由 lazy chunk。
+ * 业务含义：按 module-id 提前加载页面包。
+ * 上游：prefetchStudioNavigation。
+ * 下游：ROUTE_REGISTRY.lazy。
  */
 export function prefetchRouteChunk(moduleId: string): void {
-  // 业务：prefetchRouteChunk 主体编排（见文件头上下游）
-  const entry = ROUTE_/**
- * 功能：prefetchStudioNavigation 导出函数。
- * 业务含义：web-admin 模块对外入口。
- * 上游：同文件文件头。
- * 下游：见调用链。
- */
-REGISTRY.find((r) => r.moduleId === moduleId);
+  // 业务：按 moduleId 找 lazy 并触发动态 import
+  const entry = ROUTE_REGISTRY.find((r) => r.moduleId === moduleId);
   if (entry) {
     void entry.lazy();
   }
 }
 
 /**
- * 功能：prefetchStudioNavigation 导出函数。
- * 业务含义：见同文件模块文件头。
- * 上游：见文件头上游。
- * 下游：见文件头下游。
+ * 功能：Studio 导航预取组合入口。
+ * 业务含义：flows + 目标页 chunk 一并预热。
+ * 上游：StudioNavLink。
+ * 下游：prefetchStudioFlows · prefetchRouteChunk。
  */
 export function prefetchStudioNavigation(
   queryClient: QueryClient,

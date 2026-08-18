@@ -3,7 +3,7 @@
  * 作用：Playwright 壳层冒烟 — 路由 · layout · lazy（不测 API 正确性）
  * 怎么用：pnpm e2e（page.route mock · 不依赖 MSW worker）
  * 解决：端到端验证 router/layout；避免 SW 与 Playwright 竞态
- * 上游：router/compose · layout/studio
+ * 上游：router/compose · layout/studio · layout/city（Step8 默认 /city）
  * 下游：W-06
  * 关联：playwright.config.ts · ENGINEERING.md §6
  */
@@ -22,6 +22,26 @@ const FLOWS_FIXTURE = {
   ],
 };
 
+/** Step8 默认 /city 壳会拉 catalog；e2e VITE_MSW=0 须 page.route */
+const CITY_CATALOG = {
+  tenants: [
+    {
+      id: "tenant-duo-dingtalk-kingdee",
+      name: "灯塔鞋业（钉钉+金蝶）",
+      systemCount: 2,
+      shadowMode: true,
+      writeApproved: false,
+      pathLabel: "Overlay",
+    },
+  ],
+  systems: [],
+  ops: { blockers: [], notifications: [], outbound: [], alerts: [] },
+  assets: [],
+  aiScripts: [],
+  roles: [{ id: "integrator", label: "实施顾问", surface: "tenant" }],
+  chains: [],
+};
+
 test.describe("app shell", () => {
   test.beforeEach(async ({ page }) => {
     await page.route("**/v1/studio/flows", async (route) => {
@@ -31,11 +51,18 @@ test.describe("app shell", () => {
         body: JSON.stringify(FLOWS_FIXTURE),
       });
     });
+    await page.route("**/v1/mvp-city/catalog", async (route) => {
+      await route.fulfill({
+        status: 200,
+        contentType: "application/json",
+        body: JSON.stringify(CITY_CATALOG),
+      });
+    });
   });
 
-  test("redirects / to /studio", async ({ page }) => {
+  test("redirects / to /city", async ({ page }) => {
     await page.goto("/");
-    await expect(page).toHaveURL(/\/studio\/?$/, { timeout: 10_000 });
+    await expect(page).toHaveURL(/\/city(\/home)?\/?$/, { timeout: 10_000 });
   });
 
   test("studio layout nav and lazy child render", async ({ page }) => {

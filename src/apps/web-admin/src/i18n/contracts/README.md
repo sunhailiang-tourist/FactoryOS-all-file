@@ -16,6 +16,12 @@
 | `studio-prove` | studio-prove | 验证步 |
 | `studio-freeze` | studio-freeze | 冻结步 |
 | `studio-export` | studio-export | 导出步 |
+| `city-home` | city-home | 城市首页 |
+| `platform-tenants` | platform-tenants | 平台租户 |
+| `platform-tenants` | platform-tenants | 平台租户 |
+| `ops-pulse` | ops-pulse | 运营脉搏 |
+| `asset-hub` | asset-hub | 资产中枢 |
+| `city-workbench` | city-workbench | 职能工作台 |
 
 ## 变更规则
 

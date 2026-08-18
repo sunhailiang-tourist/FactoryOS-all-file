@@ -10,7 +10,12 @@
 import { QueryClientProvider } from "@tanstack/react-query";
 import { render, type RenderOptions } from "@testing-library/react";
 import type { ReactElement, ReactNode } from "react";
-import { MemoryRouter } from "react-router-dom";
+import {
+  createMemoryRouter,
+  MemoryRouter,
+  RouterProvider,
+  type RouteObject,
+} from "react-router-dom";
 import { createQueryClient } from "@/api/query/client";
 import "@/i18n/core/i18n";
 import { I18nProvider } from "@/i18n/core/provider";
@@ -41,4 +46,33 @@ export function renderWithProviders(ui: ReactElement, options: Options = {}) {
   }
 
   return render(ui, { wrapper: Wrapper, ...renderOptions });
+}
+
+type MemoryRouterOptions = {
+  routes: RouteObject[];
+  initialEntries?: string[];
+};
+
+/**
+ * 功能：用 createMemoryRouter + RouterProvider 渲染（可测 navigate）。
+ * 业务含义：进入租户等跨 path 跳转 RTL。
+ * 上游：platform-tenants 等页面测试。
+ * 下游：RouterProvider。
+ */
+export function renderWithMemoryRouter(options: MemoryRouterOptions) {
+  // 业务：data router 下 navigate 与 location 探针一致
+  const client = createQueryClient();
+  const router = createMemoryRouter(options.routes, {
+    initialEntries: options.initialEntries ?? ["/"],
+  });
+  return {
+    router,
+    ...render(
+      <QueryClientProvider client={client}>
+        <I18nProvider>
+          <RouterProvider router={router} />
+        </I18nProvider>
+      </QueryClientProvider>,
+    ),
+  };
 }

@@ -34,6 +34,21 @@ def _rel(path: Path) -> str:
     return str(path)
 
 
+def _run_app_script(script_name: str, extra_args: list[str] | None = None) -> int:
+  """经 py.sh 跑 App 脚本。
+
+  功能：子进程不用 sys.executable（conda/Homebrew 常缺 pyyaml）。
+  上游：gate_plan / gate_step / harness-eval / harness-gc。
+  下游：check_boundary_lock.py · check_harness.py · web_check_harness_eval.py。
+  """
+  py_sh = SCRIPTS / "py.sh"
+  sp = SCRIPTS / script_name
+  cmd = ["bash", str(py_sh), str(sp)]
+  if extra_args:
+    cmd.extend(extra_args)
+  return subprocess.run(cmd, cwd=str(APP_ROOT), check=False).returncode
+
+
 def gate_materials(materials: Path | None, *, na: bool, reason: str) -> int:
   wpg.ensure_pipeline_scaffold()
   if na:
@@ -81,12 +96,11 @@ def gate_plan(plan: Path | None, *, with_harness: bool = False) -> int:
   if with_harness:
     scripts_to_run.append("check_harness.py")
   for script in scripts_to_run:
-    sp = SCRIPTS / script
-    if sp.is_file():
-      r = subprocess.run([sys.executable, str(sp)], cwd=str(APP_ROOT), check=False)
-      if r.returncode != 0:
-        print(f"{script} FAILED", file=sys.stderr)
-        return 1
+    if not (SCRIPTS / script).is_file():
+      continue
+    if _run_app_script(script) != 0:
+      print(f"{script} FAILED", file=sys.stderr)
+      return 1
   rel = _rel(plan_path)
   wpg.write_plan_gate_stamp(rel)
   print(f"Wrote plan.ok → {rel}")
@@ -147,29 +161,26 @@ def gate_step(step: int) -> int:
       print(e, file=sys.stderr)
     return 1
   for script in ("check_boundary_lock.py", "check_harness.py"):
-    sp = SCRIPTS / script
-    if sp.is_file():
-      r = subprocess.run([sys.executable, str(sp)], cwd=str(APP_ROOT), check=False)
-      if r.returncode != 0:
-        return 1
+    if not (SCRIPTS / script).is_file():
+      continue
+    if _run_app_script(script) != 0:
+      return 1
   wpg.clear_code_gate_stamp()
   print("Gate step OK（code.ok 已作废 — 下一 Step 须重新 start）")
   return 0
 
 
 def gate_harness_eval(cases: list[str] | None) -> int:
-  cmd = [sys.executable, str(SCRIPTS / "web_check_harness_eval.py")]
+  extra: list[str] = []
   if cases:
     for c in cases:
-      cmd.extend(["--case", c])
-  return subprocess.run(cmd, cwd=str(APP_ROOT), check=False).returncode
+      extra.extend(["--case", c])
+  return _run_app_script("web_check_harness_eval.py", extra or None)
 
 
 def gate_harness_gc(*, strict: bool) -> int:
-  cmd = [sys.executable, str(SCRIPTS / "web_harness_gc.py")]
-  if strict:
-    cmd.append("--strict")
-  return subprocess.run(cmd, cwd=str(APP_ROOT), check=False).returncode
+  extra = ["--strict"] if strict else None
+  return _run_app_script("web_harness_gc.py", extra)
 
 
 def main() -> int:

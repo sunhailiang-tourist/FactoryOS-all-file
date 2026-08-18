@@ -21,6 +21,11 @@
   "studio-prove",
   "studio-freeze",
   "studio-export",
+  "city-home",
+  "platform-tenants",
+  "ops-pulse",
+  "asset-hub",
+  "city-workbench",
 ] as const;
 
     export type I18nNamespace = (typeof I18N_NAMESPACES)[number];

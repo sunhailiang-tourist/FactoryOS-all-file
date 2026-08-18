@@ -284,6 +284,9 @@ def _validate_query_layer_boundary(errors: list[str]) -> None:
   for path in pages_dir.rglob("*"):
     if path.suffix not in SCAN_SUFFIXES:
       continue
+    # 测试/Story 允许 Provider 直引 RQ；业务 lazy 页仍禁止
+    if path.name.endswith((".test.ts", ".test.tsx", ".stories.ts", ".stories.tsx")):
+      continue
     content = path.read_text(encoding="utf-8")
     if QUERY_FN_IMPORT.search(content):
       errors.append(
@@ -313,15 +316,23 @@ def _validate_i18n_modules(errors: list[str], module_ids: set[str]) -> None:
 
 
 def _validate_rbac_studio(errors: list[str], module_ids: set[str]) -> None:
-  """rbac MODULE_PERMISSIONS 与 router module-id 一致。"""
-  reg = SRC / "rbac" / "modules" / "studio" / "registry.ts"
-  if not reg.is_file():
-    errors.append("missing rbac/modules/studio/registry.ts")
+  """rbac MODULE_PERMISSIONS 与 router module-id 一致（多域 registry 合并）。"""
+  rbac_modules = SRC / "rbac" / "modules"
+  if not rbac_modules.is_dir():
+    errors.append("missing rbac/modules/")
     return
-  text = reg.read_text(encoding="utf-8")
+  texts: list[str] = []
+  for reg in sorted(rbac_modules.glob("*/registry.ts")):
+    texts.append(reg.read_text(encoding="utf-8"))
+  if not texts:
+    errors.append("missing rbac/modules/*/registry.ts")
+    return
+  merged = "\n".join(texts)
   for module_id in sorted(module_ids):
-    if f'"{module_id}"' not in text:
-      errors.append(f"rbac/modules/studio/registry.ts missing module-id {module_id!r}")
+    if f'"{module_id}"' not in merged:
+      errors.append(
+        f"rbac/modules/*/registry.ts missing module-id {module_id!r}",
+      )
 
 
 def _validate_codegen_fresh(errors: list[str]) -> None:

@@ -6,7 +6,7 @@
 
 | 位置 | 用途 | import 规则 |
 |------|------|-------------|
-| **`@/components/*`** | 全局共用（PageLoading、主题壳等） | 任意页面/布局可 import |
+| **`@/components/*`** | 全局共用（PageLoading、主题壳、AiCoach、StudioGuideBar 等） | 任意页面/布局可 import |
 | **`pages/{module-id}/components/*`** | 模块私有 | **仅** 同模块页面/私有组件 import |
 | **`layout/modules/*`** | 域壳布局 | 非页面组件；不放业务表单 |
 
