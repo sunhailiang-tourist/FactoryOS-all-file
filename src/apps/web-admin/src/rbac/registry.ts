@@ -3,7 +3,7 @@
  * 作用：rbac 板块聚合各域子表
  * 怎么用：evaluate.ts import；harness 对账
  * 解决：多域权限可扩展
- * 上游：rbac/modules 下 studio · city · platform · ops · asset
+ * 上游：rbac/modules 下 studio · city · platform · ops · asset · auth
  * 下游：rbac/core/evaluate.ts
  * 关联：rbac/contracts/README.md
  */
@@ -12,6 +12,11 @@ import {
   RBAC_DOMAIN as STUDIO_DOMAIN,
   ROLE_PERMISSIONS as STUDIO_ROLE_PERMISSIONS,
 } from "@/rbac/modules/studio/registry";
+import {
+  MODULE_PERMISSIONS as AUTH_MODULE_PERMISSIONS,
+  RBAC_DOMAIN as AUTH_DOMAIN,
+  ROLE_PERMISSIONS as AUTH_ROLE_PERMISSIONS,
+} from "@/rbac/modules/auth/registry";
 import {
   MODULE_PERMISSIONS as CITY_MODULE_PERMISSIONS,
   RBAC_DOMAIN as CITY_DOMAIN,
@@ -39,6 +44,7 @@ export const RBAC_DOMAINS = [
   PLATFORM_DOMAIN,
   OPS_DOMAIN,
   ASSET_DOMAIN,
+  AUTH_DOMAIN,
 ] as const;
 
 /** 合并各域 module-id → permission。 */
@@ -48,6 +54,7 @@ export const MODULE_PERMISSIONS: Record<string, string> = {
   ...PLATFORM_MODULE_PERMISSIONS,
   ...OPS_MODULE_PERMISSIONS,
   ...ASSET_MODULE_PERMISSIONS,
+  ...AUTH_MODULE_PERMISSIONS,
 };
 
 /**
@@ -57,11 +64,15 @@ export const MODULE_PERMISSIONS: Record<string, string> = {
  * 下游：can() · canAccessRoute。
  */
 export function getRolePermissions(role: string): readonly string[] {
-  const a = STUDIO_ROLE_PERMISSIONS[role] ?? [];
-  const b = CITY_ROLE_PERMISSIONS[role] ?? [];
-  const c = PLATFORM_ROLE_PERMISSIONS[role] ?? [];
-  const d = OPS_ROLE_PERMISSIONS[role] ?? [];
-  const e = ASSET_ROLE_PERMISSIONS[role] ?? [];
-  if (!a.length && !b.length && !c.length && !d.length && !e.length) return [];
-  return [...new Set([...a, ...b, ...c, ...d, ...e])];
+  // 业务：合并 studio/city/platform/ops/asset/auth 各域权限，供路由过滤
+  const merged = [
+    ...(STUDIO_ROLE_PERMISSIONS[role] ?? []),
+    ...(CITY_ROLE_PERMISSIONS[role] ?? []),
+    ...(PLATFORM_ROLE_PERMISSIONS[role] ?? []),
+    ...(OPS_ROLE_PERMISSIONS[role] ?? []),
+    ...(ASSET_ROLE_PERMISSIONS[role] ?? []),
+    ...(AUTH_ROLE_PERMISSIONS[role] ?? []),
+  ];
+  if (!merged.length) return [];
+  return [...new Set(merged)];
 }

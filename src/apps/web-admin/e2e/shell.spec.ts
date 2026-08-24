@@ -60,13 +60,14 @@ test.describe("app shell", () => {
     });
   });
 
-  test("redirects / to /city", async ({ page }) => {
+  test("redirects / to /login", async ({ page }) => {
     await page.goto("/");
-    await expect(page).toHaveURL(/\/city(\/home)?\/?$/, { timeout: 10_000 });
+    await expect(page).toHaveURL(/\/login\/?$/, { timeout: 10_000 });
   });
 
   test("studio layout nav and lazy child render", async ({ page }) => {
     await page.goto("/studio/connect");
+    await expect(page.getByRole("navigation", { name: "五域导航" })).toBeVisible();
     await expect(page.getByRole("navigation", { name: "Studio 六步" })).toBeVisible();
     await expect(page.getByText("Integration Studio 六步向导")).toBeVisible({ timeout: 10_000 });
     await expect(page.getByRole("main")).toContainText("Connect · 连通", { timeout: 15_000 });

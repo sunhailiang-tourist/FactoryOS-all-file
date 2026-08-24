@@ -22,6 +22,7 @@
 | `ops-pulse` | ops-pulse | 运营脉搏 |
 | `asset-hub` | asset-hub | 资产中枢 |
 | `city-workbench` | city-workbench | 职能工作台 |
+| `auth-login` | auth-login | 登录 |
 
 ## 变更规则
 

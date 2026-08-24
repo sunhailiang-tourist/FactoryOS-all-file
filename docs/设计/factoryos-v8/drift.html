@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ax OS · 智能中枢系统</title>
+<script src="https://modao.cc/agent-py/static/source/js/tailwindcss.js"></script>
+<script src="https://modao.cc/agent-py/static/source/js/iconify-icon.min.js"></script>
+<style>
+        body { background-color: #0f172a; color: #f8fafc; font-family: 'Inter', sans-serif; }
+        .sidebar-item-active { background-color: #1e293b; border-left: 4px solid #3b82f6; color: #3b82f6; }
+        .glass-card { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(51, 65, 85, 0.5); }
+    </style>
+</head>
+<body class="flex h-screen overflow-hidden">
+<!-- 侧边栏 -->
+<aside class="w-64 glass-card flex flex-col flex-none">
+<div class="p-6 border-b border-slate-700">
+<div class="flex items-center gap-2">
+<iconify-icon class="text-3xl text-blue-500" icon="mdi:robot-industrial"></iconify-icon>
+<span class="text-xl font-bold tracking-tight">Ax OS</span>
+</div>
+<p class="text-[10px] text-slate-500 mt-1 uppercase font-semibold">智能中枢系统</p>
+</div>
+<nav class="flex-1 py-4 overflow-y-auto">
+<a class="flex items-center gap-3 px-6 py-3 text-slate-400 hover:text-white hover:bg-slate-800/50 transition-colors" href="strategy.html">
+<iconify-icon icon="mdi:chart-bar"></iconify-icon>
+<span>制造全景</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-slate-400 hover:text-white hover:bg-slate-800/50 transition-colors" href="integration.html">
+<iconify-icon icon="mdi:link-variant"></iconify-icon>
+<span>产业连接</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-slate-400 hover:text-white hover:bg-slate-800/50 transition-colors" href="business.html">
+<iconify-icon icon="mdi:package-variant-closed"></iconify-icon>
+<span>资产与复制</span>
+</a>
+<a class="sidebar-item-active flex items-center gap-3 px-6 py-3 transition-colors" href="workflow.html">
+<iconify-icon icon="mdi:shield-check-outline"></iconify-icon>
+<span>运营与合规</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-slate-400 hover:text-white hover:bg-slate-800/50 transition-colors" href="tenants.html">
+<iconify-icon icon="mdi:cog-outline"></iconify-icon>
+<span>平台治理</span>
+</a>
+</nav>
+<div class="p-4 border-t border-slate-800">
+<div class="flex items-center gap-3 p-2 rounded-lg bg-slate-800/50">
+<div class="w-8 h-8 rounded bg-blue-600 flex items-center justify-center font-bold">A</div>
+<div class="flex-1 overflow-hidden text-xs">
+<p class="font-medium truncate">Ax OS</p>
+<p class="text-slate-500 truncate">v1.0.0</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- 主内容区 -->
+<main class="flex-1 overflow-y-auto p-8 bg-[#020617]">
+<!-- Header -->
+<header class="flex justify-between items-center mb-10">
+<div>
+<h1 class="text-3xl font-bold text-white">Ax OS · 运营与合规</h1>
+<p class="text-slate-400 mt-1">智能中枢系统 — Drift 对账看板</p>
+</div>
+<div class="flex gap-4">
+<div class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-sm font-medium transition-colors flex items-center gap-2 cursor-pointer">
+<iconify-icon icon="mdi:refresh"></iconify-icon>
+                    立即执行全量对账
+                </div>
+</div>
+</header>
+<!-- KPI 顶部卡片 -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+<div class="glass-card p-6 rounded-xl">
+<div class="text-slate-500 text-xs font-semibold uppercase mb-2">总对账次数</div>
+<div class="text-3xl font-bold text-white">1,284</div>
+<div class="mt-2 text-[10px] text-slate-400">过去30天累计</div>
+</div>
+<div class="glass-card p-6 rounded-xl border-l-4 border-emerald-500">
+<div class="text-slate-500 text-xs font-semibold uppercase mb-2">一致率</div>
+<div class="text-3xl font-bold text-emerald-400">99.2%</div>
+<div class="mt-2 text-[10px] text-slate-400 text-emerald-500/80">高于基准线 (99.0%)</div>
+</div>
+<div class="glass-card p-6 rounded-xl border-l-4 border-amber-500">
+<div class="text-slate-500 text-xs font-semibold uppercase mb-2">今日 Drift</div>
+<div class="text-3xl font-bold text-amber-500">2</div>
+<div class="mt-2 text-[10px] text-slate-400">较昨日增加 1</div>
+</div>
+<div class="glass-card p-6 rounded-xl border-l-4 border-red-500">
+<div class="text-slate-500 text-xs font-semibold uppercase mb-2">未处理 Drift</div>
+<div class="text-3xl font-bold text-red-500">1</div>
+<div class="mt-2 text-[10px] text-slate-400 underline cursor-pointer">立即处理</div>
+</div>
+</div>
+<!-- Drift 告警列表 -->
+<h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+<iconify-icon class="text-amber-500" icon="mdi:alert-outline"></iconify-icon>
+            Drift 告警列表 (Drift Alerts)
+        </h3>
+<div class="glass-card rounded-xl overflow-hidden mb-12">
+<table class="w-full text-left">
+<thead class="bg-slate-800/50 border-b border-slate-700 text-slate-400 text-xs font-semibold uppercase">
+<tr>
+<th class="px-6 py-4">时间</th>
+<th class="px-6 py-4">类型</th>
+<th class="px-6 py-4">工单</th>
+<th class="px-6 py-4">系统记录</th>
+<th class="px-6 py-4">FactoryOS记录</th>
+<th class="px-6 py-4">差异</th>
+<th class="px-6 py-4">状态</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-800 text-sm">
+<tr>
+<td class="px-6 py-4 text-slate-400">07/10 12:00</td>
+<td class="px-6 py-4 text-slate-300 font-medium">数量差</td>
+<td class="px-6 py-4 text-blue-400 font-mono">#WO-2024-00886</td>
+<td class="px-6 py-4 text-slate-300">85件</td>
+<td class="px-6 py-4 text-slate-300">80件</td>
+<td class="px-6 py-4 text-red-400 font-bold">-5件</td>
+<td class="px-6 py-4">
+<span class="px-2 py-1 bg-amber-500/10 text-amber-500 rounded text-[10px] font-bold uppercase">⚠️ 待处理</span>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 text-slate-400">07/09 15:30</td>
+<td class="px-6 py-4 text-slate-300 font-medium">状态差</td>
+<td class="px-6 py-4 text-blue-400 font-mono">#WO-2024-00880</td>
+<td class="px-6 py-4 text-slate-300">已完成</td>
+<td class="px-6 py-4 text-slate-300">待审批</td>
+<td class="px-6 py-4 text-slate-500">—</td>
+<td class="px-6 py-4">
+<span class="px-2 py-1 bg-emerald-500/10 text-emerald-500 rounded text-[10px] font-bold uppercase">✅ 已处理</span>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 text-slate-400">07/08 09:00</td>
+<td class="px-6 py-4 text-slate-300 font-medium">数量差</td>
+<td class="px-6 py-4 text-blue-400 font-mono">#WO-2024-00875</td>
+<td class="px-6 py-4 text-slate-300">200件</td>
+<td class="px-6 py-4 text-slate-300">200件</td>
+<td class="px-6 py-4 text-emerald-400 font-bold">0件</td>
+<td class="px-6 py-4">
+<span class="px-2 py-1 bg-slate-800 text-slate-500 rounded text-[10px] font-bold uppercase">✅ 误报</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Drift 处理流程 -->
+<h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+<iconify-icon class="text-blue-500" icon="mdi:vector-arrange-below"></iconify-icon>
+            Drift 处理流程 (Standard Operating Procedure)
+        </h3>
+<section class="glass-card p-8 rounded-xl border border-slate-800">
+<div class="flex items-center justify-between max-w-5xl mx-auto overflow-x-auto gap-4">
+<div class="flex flex-col items-center gap-3 min-w-[120px]">
+<div class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-xl text-blue-500 border border-slate-700">
+<iconify-icon icon="mdi:radar"></iconify-icon>
+</div>
+<div class="text-xs font-bold text-white text-center uppercase tracking-tighter">Drift 检测</div>
+</div>
+<iconify-icon class="text-slate-600" icon="mdi:arrow-right"></iconify-icon>
+<div class="flex flex-col items-center gap-3 min-w-[160px]">
+<div class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-xl text-blue-500 border border-slate-700">
+<iconify-icon icon="mdi:compare"></iconify-icon>
+</div>
+<div class="text-xs font-bold text-white text-center uppercase tracking-tighter">系统自动比对<br/><span class="text-[10px] text-slate-500 font-normal">Evidence vs Legacy</span></div>
+</div>
+<iconify-icon class="text-slate-600" icon="mdi:arrow-right"></iconify-icon>
+<div class="flex flex-col items-center gap-3 min-w-[120px]">
+<div class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-xl text-amber-500 border border-slate-700">
+<iconify-icon icon="mdi:label-outline"></iconify-icon>
+</div>
+<div class="text-xs font-bold text-white text-center uppercase tracking-tighter">标记差异类型</div>
+</div>
+<iconify-icon class="text-slate-600" icon="mdi:arrow-right"></iconify-icon>
+<div class="flex flex-col items-center gap-3 min-w-[160px]">
+<div class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-xl text-amber-500 border border-slate-700">
+<iconify-icon icon="mdi:account-alert-outline"></iconify-icon>
+</div>
+<div class="text-xs font-bold text-white text-center uppercase tracking-tighter">通知实施顾问<br/><span class="text-[10px] text-slate-500 font-normal">/ 客户 IT</span></div>
+</div>
+<iconify-icon class="text-slate-600" icon="mdi:arrow-right"></iconify-icon>
+<div class="flex flex-col items-center gap-3 min-w-[120px]">
+<div class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-xl text-emerald-500 border border-slate-700">
+<iconify-icon icon="mdi:account-check-outline"></iconify-icon>
+</div>
+<div class="text-xs font-bold text-white text-center uppercase tracking-tighter">人工介入确认</div>
+</div>
+<iconify-icon class="text-slate-600" icon="mdi:arrow-right"></iconify-icon>
+<div class="flex flex-col items-center gap-3 min-w-[120px]">
+<div class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-xl text-emerald-500 border border-slate-700">
+<iconify-icon icon="mdi:check-all"></iconify-icon>
+</div>
+<div class="text-xs font-bold text-white text-center uppercase tracking-tighter">更新记录或回滚</div>
+</div>
+</div>
+</section>
+</main>
+</body>
+</html>

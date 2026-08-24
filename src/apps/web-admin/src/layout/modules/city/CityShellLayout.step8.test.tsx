@@ -1,21 +1,17 @@
 /**
  * 模块：src/apps/web-admin/src/layout/modules/city/CityShellLayout.step8.test.tsx
- * 作用：Step8 · 城市壳导航 + 平台管理落地 RTL
+ * 作用：Step2 · 五域导航可连点 RTL
  * 怎么用：pnpm vitest run src/layout/modules/city/CityShellLayout.step8.test.tsx
- * 解决：M-01/M-02 故事线从壳层可连点
- * 上游：plan Step8 · CityShellLayout（Dev 补导航）
- * 下游：Step8 验收
- * 关联：W-06 · M-01 · M-02
- *
- * 落盘说明：无 code.ok 不可写 src；「可以开始」后复制到
- * src/layout/modules/city/CityShellLayout.step8.test.tsx
+ * 解决：从制造全景进运营/治理
+ * 上游：plan Step2 · CityShellLayout
+ * 下游：Step2 验收
+ * 关联：V-03 · W-06
  */
 import { cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { useLocation } from "react-router-dom";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it } from "vitest";
 import { CityShellLayout } from "@/layout/modules/city/CityShellLayout";
-import { useMvpSessionStore } from "@/store/modules/mvp-session/mvp-session.store";
 import { renderWithMemoryRouter } from "@/test/render";
 
 function LocationProbe() {
@@ -47,30 +43,25 @@ function renderCityShell(initial = "/city") {
   });
 }
 
-describe("CityShellLayout · Step8 故事线", () => {
-  afterEach(() => {
-    cleanup();
-  });
+describe("CityShellLayout · 五域连点", () => {
+  afterEach(() => cleanup());
 
-  beforeEach(() => {
-    useMvpSessionStore.getState().reset();
-  });
-
-  it("T8-01 · 城市导航含首页/脉搏/资产/工作台/接入", async () => {
+  it("T8-01 · 五域含全景/连接/资产/运营/治理，不含工作台", async () => {
     renderCityShell("/city/home");
-    const nav = await screen.findByRole("navigation", { name: /城市导航/ });
-    expect(within(nav).getByRole("link", { name: /首页/ })).toBeInTheDocument();
-    expect(within(nav).getByRole("link", { name: /脉搏/ })).toBeInTheDocument();
-    expect(within(nav).getByRole("link", { name: /资产/ })).toBeInTheDocument();
-    expect(within(nav).getByRole("link", { name: /工作台/ })).toBeInTheDocument();
-    expect(within(nav).getByRole("link", { name: /接入/ })).toBeInTheDocument();
+    const nav = await screen.findByRole("navigation", { name: "五域导航" });
+    expect(within(nav).getByRole("link", { name: "制造全景" })).toBeInTheDocument();
+    expect(within(nav).getByRole("link", { name: "产业连接" })).toBeInTheDocument();
+    expect(within(nav).getByRole("link", { name: "资产与复制" })).toBeInTheDocument();
+    expect(within(nav).getByRole("link", { name: "运营与合规" })).toBeInTheDocument();
+    expect(within(nav).getByRole("link", { name: "平台治理" })).toBeInTheDocument();
+    expect(within(nav).queryByRole("link", { name: /工作台/ })).not.toBeInTheDocument();
   });
 
-  it("T8-02 · 平台管理进入 /platform/tenants", async () => {
+  it("T8-02 · 平台治理进入 /platform/tenants", async () => {
     const user = userEvent.setup();
     renderCityShell("/city/home");
-    await user.click(await screen.findByRole("button", { name: "平台管理" }));
+    const nav = await screen.findByRole("navigation", { name: "五域导航" });
+    await user.click(within(nav).getByRole("link", { name: "平台治理" }));
     expect(screen.getByTestId("loc")).toHaveTextContent("/platform/tenants");
-    expect(useMvpSessionStore.getState().surface).toBe("platform");
   });
 });

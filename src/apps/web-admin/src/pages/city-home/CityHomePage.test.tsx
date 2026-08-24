@@ -29,7 +29,7 @@ describe("CityHomePage · §8.1 · M-08", () => {
     useMvpSessionStore.getState().reset();
   });
 
-  it("T2-01 · 四象限展示接入健康/脉搏/资产且数据来自 mvp-city", async () => {
+  it("T2-01 · KPI/待办/主区数据来自 mvp-city", async () => {
     const tenant = getDemoTenants().find((t) => t.id === TENANT_ID);
     const systems = getSystemsForTenant(TENANT_ID);
     const vendors = systems.map((s) => s.displayName);
@@ -37,7 +37,11 @@ describe("CityHomePage · §8.1 · M-08", () => {
 
     renderWithProviders(<CityHomePage />);
 
-    const health = await screen.findByRole("region", { name: /接入健康/ });
+    const kpi = await screen.findByRole("region", { name: /经营指标/ });
+    expect(kpi).toHaveTextContent(String(systems.length));
+    expect(screen.getByRole("region", { name: /待办事项/ })).toBeInTheDocument();
+
+    const health = screen.getByRole("region", { name: /接入健康/ });
     const pulse = screen.getByRole("region", { name: /运行脉搏/ });
     const assets = screen.getByRole("region", { name: /资产/ });
 

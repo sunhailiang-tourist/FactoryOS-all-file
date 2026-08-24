@@ -26,6 +26,7 @@
   "ops-pulse",
   "asset-hub",
   "city-workbench",
+  "auth-login",
 ] as const;
 
     export type I18nNamespace = (typeof I18N_NAMESPACES)[number];

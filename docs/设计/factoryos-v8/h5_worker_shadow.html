@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ax OS - Shadow Mode 状态</title>
+<script src="https://modao.cc/agent-py/static/source/js/tailwindcss.js"></script>
+<script src="https://modao.cc/agent-py/static/source/js/iconify-icon.min.js"></script>
+<style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+        .custom-scrollbar::-webkit-scrollbar { width: 0; }
+        .shadow-glow { box-shadow: 0 0 20px rgba(16, 185, 129, 0.2); }
+    </style>
+</head>
+<body class="bg-slate-950 flex items-center justify-center min-h-screen p-4">
+<!-- Mobile Wrapper -->
+<div class="w-[375px] h-[812px] bg-slate-900 rounded-[50px] border-[10px] border-slate-800 shadow-2xl overflow-hidden flex flex-col relative">
+<!-- Status Bar -->
+<div class="h-10 flex justify-between items-center px-8 pt-4 flex-none z-20 text-white">
+<span class="text-xs font-bold">14:50</span>
+<div class="flex gap-1.5 items-center text-sm">
+<iconify-icon icon="ion:cellular"></iconify-icon>
+<iconify-icon icon="ion:wifi"></iconify-icon>
+<iconify-icon icon="ion:battery-full"></iconify-icon>
+</div>
+</div>
+<!-- Global Status Bar (P1-12) -->
+<div class="w-full h-6 bg-amber-500/20 flex items-center justify-center text-[10px] text-amber-500 font-bold border-y border-amber-500/20 z-20">
+<iconify-icon class="mr-1 text-[8px]" icon="ph:circle-fill"></iconify-icon>
+<span>🟡 Shadow Mode · simulated 不写 Legacy</span>
+</div>
+<!-- Header -->
+<div class="px-6 py-4 flex items-center justify-between flex-none">
+<a class="flex items-center gap-2 text-slate-400" href="h5_worker_home.html">
+<iconify-icon class="text-xl" icon="solar:alt-arrow-left-linear"></iconify-icon>
+</a>
+<h1 class="text-white font-bold text-base">系统运行状态</h1>
+<div class="w-8"></div>
+</div>
+<!-- Main Content -->
+<div class="flex-1 overflow-y-auto custom-scrollbar px-6 py-4 space-y-6">
+<!-- Shadow Mode Monitor -->
+<div class="bg-slate-800 border-2 border-emerald-500/30 rounded-[32px] p-6 shadow-glow relative overflow-hidden">
+<div class="absolute -top-4 -right-4 w-24 h-24 bg-emerald-500/10 rounded-full blur-2xl"></div>
+<div class="flex items-center justify-between mb-6">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="w-2 h-2 bg-emerald-500 rounded-full animate-ping"></span>
+<h2 class="text-white font-bold">Shadow Mode</h2>
+</div>
+<p class="text-slate-400 text-xs">影子模式实时监控</p>
+</div>
+<span class="bg-emerald-500/20 text-emerald-400 text-[10px] px-2 py-1 rounded-lg font-bold">🟢 运行中</span>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-6">
+<div class="bg-slate-900/50 p-4 rounded-2xl border border-slate-700">
+<p class="text-slate-500 text-[10px] uppercase mb-1">已运行</p>
+<p class="text-white font-mono font-bold text-lg">14<span class="text-xs font-normal text-slate-500 mx-1">/</span>14 <span class="text-[10px] font-normal">天</span></p>
+</div>
+<div class="bg-slate-900/50 p-4 rounded-2xl border border-slate-700">
+<p class="text-slate-500 text-[10px] uppercase mb-1">对账通过率</p>
+<p class="text-emerald-400 font-mono font-bold text-lg">99.8%</p>
+</div>
+</div>
+<div class="bg-slate-900/80 p-4 rounded-2xl border border-slate-700/50 mb-4">
+<div class="flex items-start gap-3">
+<iconify-icon class="text-blue-400 mt-0.5" icon="solar:info-circle-bold"></iconify-icon>
+<p class="text-slate-400 text-[11px] leading-relaxed">
+                            Shadow 期间所有写操作为 <span class="text-blue-400">Simulated</span>。不修改 Legacy ERP 数据。对账通过后方可向实施申请开启 <span class="text-emerald-400 font-bold uppercase">Production Write</span> 权限。
+                        </p>
+</div>
+</div>
+<div class="flex items-center justify-center gap-2 py-2 border-t border-slate-700/50">
+<iconify-icon class="text-slate-500 text-xs" icon="solar:lock-bold"></iconify-icon>
+<span class="text-slate-500 text-[10px] uppercase font-bold tracking-widest">未经 Prove 双签禁止开生产写权限</span>
+</div>
+</div>
+<!-- Recent Drift Report -->
+<div>
+<div class="flex justify-between items-center mb-3 px-1">
+<h3 class="text-white font-bold text-sm">最近对账比对 (Drift)</h3>
+<iconify-icon class="text-slate-500" icon="solar:refresh-linear"></iconify-icon>
+</div>
+<div class="space-y-2">
+<div class="flex items-center gap-4 bg-slate-800/40 p-4 rounded-2xl border border-slate-800">
+<span class="text-slate-500 text-[10px] font-mono">14:00</span>
+<div class="flex-1">
+<p class="text-white text-xs font-bold">工单 #WO-888 比对一致</p>
+<p class="text-slate-500 text-[10px]">OS: 120件 | ERP: 120件</p>
+</div>
+<iconify-icon class="text-emerald-500" icon="solar:check-circle-bold"></iconify-icon>
+</div>
+<div class="flex items-center gap-4 bg-slate-800/40 p-4 rounded-2xl border border-slate-800">
+<span class="text-slate-500 text-[10px] font-mono">13:00</span>
+<div class="flex-1">
+<p class="text-white text-xs font-bold">工单 #WO-887 比对一致</p>
+<p class="text-slate-500 text-[10px]">OS: 50件 | ERP: 50件</p>
+</div>
+<iconify-icon class="text-emerald-500" icon="solar:check-circle-bold"></iconify-icon>
+</div>
+<div class="flex items-center gap-4 bg-amber-500/5 p-4 rounded-2xl border border-amber-500/20">
+<span class="text-slate-500 text-[10px] font-mono font-bold text-amber-500">12:00</span>
+<div class="flex-1">
+<p class="text-amber-500 text-xs font-bold">检测到 Drift 差异</p>
+<p class="text-slate-500 text-[10px]">OS: 85件 | ERP: 80件 (已自动处理)</p>
+</div>
+<iconify-icon class="text-amber-500" icon="solar:danger-bold"></iconify-icon>
+</div>
+</div>
+</div>
+</div>
+<!-- Navigation Bar -->
+<div class="h-20 bg-slate-800/80 backdrop-blur-md border-t border-slate-700 flex justify-around items-center pb-6 flex-none z-20">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="h5_worker_home.html">
+<iconify-icon class="text-2xl" icon="solar:home-2-linear"></iconify-icon>
+<span class="text-[10px]">首页</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="h5_worker_history.html">
+<iconify-icon class="text-2xl" icon="solar:clipboard-list-linear"></iconify-icon>
+<span class="text-[10px]">任务</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-blue-500" href="h5_worker_shadow.html">
+<iconify-icon class="text-2xl" icon="solar:bell-bold"></iconify-icon>
+<span class="text-[10px] font-bold">消息</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 opacity-50" href="#">
+<iconify-icon class="text-2xl" icon="solar:user-linear"></iconify-icon>
+<span class="text-[10px]">我的</span>
+</a>
+</div>
+<!-- Home Indicator -->
+<div class="absolute bottom-1.5 left-1/2 -translate-x-1/2 w-32 h-1 bg-white/20 rounded-full"></div>
+</div>
+</body>
+</html>

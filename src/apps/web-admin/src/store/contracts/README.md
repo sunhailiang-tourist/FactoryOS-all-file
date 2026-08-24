@@ -15,6 +15,7 @@
 | `ops-pulse` | ops/pulse | 运营脉搏局部登记；处理态走页面本地 state |
 | `asset-hub` | asset/hub | 资产中枢局部登记；向导态走页面本地 state |
 | `city-workbench` | city/workbench | 职能工作台局部登记；执行记录走页面本地 state |
+| `auth-login` | auth/login | 登录页局部 UI（最近提交账号）；角色落地走 mvp-session |
 
 跨模块无业务语义状态：`store/common/registry.ts`（**非** modules 子表）。
 

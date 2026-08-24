@@ -21,6 +21,7 @@
 | `ops-pulse` | ops.pulse | /city/pulse | city |
 | `asset-hub` | asset.hub | /city/hub | city |
 | `city-workbench` | city.workbench | /city/workbench | city |
+| `auth-login` | auth.login | /login | auth |
 
 页面模块契约真源：`pages/{module-id}/contracts/README.md`（追踪链须与本表一致）。
 

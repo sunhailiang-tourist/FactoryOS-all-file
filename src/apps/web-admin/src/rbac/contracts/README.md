@@ -15,6 +15,7 @@
 | `ops` | ops 域权限 |
 | `asset` | asset 域权限 |
 | `asset` | asset 域权限 |
+| `auth` | auth 域权限 |
 
 ## 追踪链（全链路）
 

@@ -1,0 +1,18 @@
+{
+  "title": "登录",
+  "brand": "Ax OS",
+  "product": "智能中枢系统",
+  "tagline": "AI 时代 · 全域连接 · 全程可追",
+  "subtitle": "The Axis of Modern Manufacturing",
+  "accountPlaceholder": "企业账号",
+  "passwordPlaceholder": "密码",
+  "tenantPlaceholder": "租户 ID",
+  "submit": "登 录",
+  "termsPrefix": "登录即同意",
+  "terms": "服务条款",
+  "termsMid": "与",
+  "privacy": "隐私政策",
+  "ariaMain": "Ax OS 登录",
+  "showPassword": "显示密码",
+  "hidePassword": "隐藏密码"
+}

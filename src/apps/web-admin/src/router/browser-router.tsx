@@ -34,7 +34,7 @@ export function createAppRouter(queryClient: QueryClient) {
   return createBrowserRouter(
     createRoutesFromElements(
       <Route element={<RootLayout />} errorElement={<RouteErrorFallback />}>
-        <Route path="/" element={<Navigate to="/city" replace />} />
+        <Route path="/" element={<Navigate to="/login" replace />} />
         {LAYOUT_REGISTRY.map((layout) => {
           const LayoutComponent = layout.component;
           const routes = getRoutesByLayout(layout.id, actorRole);

@@ -11,6 +11,9 @@
 | `studio` | /studio | StudioShellLayout |
 | `city` | /city | CityShellLayout |
 | `platform` | /platform | PlatformShellLayout |
+| `auth` | /login | AuthShellLayout（透传，无五域侧栏） |
+
+登录后 city / studio / platform **共用** `components/ax-shell/AxAppShell`（五域侧栏）。Studio 六步只在页内 `StudioShellSidebar`，不进五域。
 
 ## 变更规则
 

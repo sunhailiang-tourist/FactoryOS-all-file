@@ -58,8 +58,8 @@ const CITY_CATALOG = {
 };
 
 const CITY_ROUTES = [
-  { path: "/city", heading: "城市首页" },
-  { path: "/city/home", heading: "城市首页" },
+  { path: "/city", heading: "制造全景" },
+  { path: "/city/home", heading: "制造全景" },
   { path: "/city/pulse", heading: "运营脉搏" },
   { path: "/city/hub", heading: "资产中枢" },
   { path: "/city/workbench", heading: "职能工作台" },
@@ -83,10 +83,10 @@ test.describe("city shell · W-06", () => {
     });
   });
 
-  test("T8-04 · redirects / to /city and shows 城市首页", async ({ page }) => {
-    await page.goto("/");
+  test("T8-04 · /city shows 制造全景", async ({ page }) => {
+    await page.goto("/city");
     await expect(page).toHaveURL(/\/city(\/home)?\/?$/, { timeout: 10_000 });
-    await expect(page.getByRole("heading", { name: /城市首页/ })).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByRole("heading", { name: /制造全景/ })).toBeVisible({ timeout: 15_000 });
   });
 
   for (const { path, heading } of CITY_ROUTES) {
@@ -96,18 +96,18 @@ test.describe("city shell · W-06", () => {
     });
   }
 
-  test("T8-01 · 城市导航可进脉搏", async ({ page }) => {
+  test("T8-01 · 五域导航可进运营与合规", async ({ page }) => {
     await page.goto("/city/home");
-    await expect(page.getByRole("navigation", { name: /城市导航/ })).toBeVisible({ timeout: 15_000 });
-    await page.getByRole("navigation", { name: /城市导航/ }).getByRole("link", { name: /脉搏/ }).click();
+    await expect(page.getByRole("navigation", { name: "五域导航" })).toBeVisible({ timeout: 15_000 });
+    await page.getByRole("navigation", { name: "五域导航" }).getByRole("link", { name: "运营与合规" }).click();
     await expect(page).toHaveURL(/\/city\/pulse/);
     await expect(page.getByRole("heading", { name: /运营脉搏/ })).toBeVisible();
   });
 
-  test("T8-02 · 平台管理进入租户列表", async ({ page }) => {
+  test("T8-02 · 平台治理进入租户列表", async ({ page }) => {
     await page.goto("/city/home");
-    await expect(page.getByRole("button", { name: "平台管理" })).toBeVisible({ timeout: 15_000 });
-    await page.getByRole("button", { name: "平台管理" }).click();
+    await expect(page.getByRole("navigation", { name: "五域导航" })).toBeVisible({ timeout: 15_000 });
+    await page.getByRole("navigation", { name: "五域导航" }).getByRole("link", { name: "平台治理" }).click();
     await expect(page).toHaveURL(/\/platform\/tenants/);
     await expect(page.getByRole("heading", { name: /平台租户/ })).toBeVisible();
   });

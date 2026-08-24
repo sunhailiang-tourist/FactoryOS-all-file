@@ -1,8 +1,8 @@
 /**
  * 模块：src/apps/web-admin/src/layout/modules/studio/StudioShellSidebar.tsx
- * 作用：Studio 侧栏内容（Suspense 内）
- * 怎么用：StudioShellLayout Drawer 内 Suspense child
- * 解决：侧栏与 flows 数据解耦渲染时机
+ * 作用：Studio 页内六步轨（Suspense 内）
+ * 怎么用：StudioShellLayout 主区内 Suspense child
+ * 解决：六步不再当全局抽屉；与 flows 数据解耦渲染时机
  * 上游：useStudioFlowsSuspense
  * 下游：StudioNavLink
  * 关联：layout/modules/studio
@@ -49,13 +49,25 @@ export function StudioShellSidebar() {
 
   return (
     <>
-      <Typography variant="h6" component="div" sx={{ px: 2, pt: 1 }} noWrap>
+      <Typography variant="subtitle2" component="div" sx={{ px: 2, pt: 1.5 }} noWrap>
         {data.title ?? t("studioTitle")}
       </Typography>
-      <Typography variant="body2" color="text.secondary" sx={{ px: 2, pb: 1 }}>
+      <Typography variant="caption" color="text.secondary" sx={{ px: 2, pb: 0.5, display: "block" }}>
         {t("studioSubtitle")}
       </Typography>
-      <List component="nav" aria-label={t("studioNavAria")}>
+      <List
+        component="nav"
+        aria-label={t("studioNavAria")}
+        disablePadding
+        sx={{
+          display: "flex",
+          flexDirection: "row",
+          flexWrap: "nowrap",
+          overflowX: "auto",
+          px: 1,
+          "& .MuiListItemButton-root": { flex: "0 0 auto", minWidth: 132, alignItems: "flex-start" },
+        }}
+      >
         {can(role, "studio.shell.view") ? (
           <StudioNavLink
             to="/studio"

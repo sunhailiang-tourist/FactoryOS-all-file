@@ -16,6 +16,7 @@ HTTP 实体函数板块：`api/registry.ts`（glob 聚合 `api/functions/*/regis
 | `ops-pulse` | —（复用 mvp.city.catalog） | — | GET /v1/mvp-city/catalog |
 | `asset-hub` | —（复用 mvp.city.catalog） | — | GET /v1/mvp-city/catalog |
 | `city-workbench` | —（复用 mvp.city.catalog） | — | GET /v1/mvp-city/catalog |
+| `auth-login` | —（本地映射，无 HTTP） | — | — |
 
 传输层唯一出口：`api/request/client.ts`。  
 Server State 唯一入口：`api/query/hooks/*`（pages 禁直引 `api/functions`）。

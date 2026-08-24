@@ -12,6 +12,7 @@ import { mvpCityHandlers } from "./mvp-city";
 import { opspulseHandlers } from "./ops-pulse";
 import { studioConnectHandlers } from "./studio-connect";
 import { studioShellHandlers } from "./studio-shell";
+import { authloginHandlers } from "./auth-login";
 import { cityworkbenchHandlers } from "./city-workbench";
 import { studioStubHandlers } from "./studio-stubs";
 
@@ -23,4 +24,5 @@ export const handlers = [
   ...assethubHandlers,
   ...cityworkbenchHandlers,
   ...studioStubHandlers,
+  ...authloginHandlers,
 ];
