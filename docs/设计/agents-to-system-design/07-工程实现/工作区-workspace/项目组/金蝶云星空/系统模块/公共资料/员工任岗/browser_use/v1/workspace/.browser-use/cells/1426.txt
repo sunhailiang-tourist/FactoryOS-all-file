@@ -1,0 +1,136 @@
+[ok] click [16548] menuitem "人员详细信息" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhKChVUyIjISJ7IFQiI3sjKCYoeychI1R7JVImIiEnIShUJCcicyEhenMhIWJYU3MhISlzISEmJFBSJFMjUXsnflNQeyNTflB7KCBVJHsgICgmIFMgUiIoIlJzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=
+[5267] file "48e91a0c-7d5b-4eeb-bc06-4759c56b41d1-FPHOTO-EDITOR_file" (hidden)
+[17258] file "ef0e34e8-a53f-45d7-988f-dde9f795e298-FPHOTO-EDITOR_file" (hidden)
+[18476] file "4388e876-a29e-42ec-ad4c-ccb85225a246-FPHOTO-EDITOR_file" (hidden)
+[1058] link "上海光梭未来"
+[1060] link "孙海亮"
+[1063] link "在线客服"
+[1065] link "帮助"
+[1067] link "消息"
+[1036] textbox
+[1037] textbox
+[1038] textbox
+[1073] tab
+[1074] tab
+[4440] tab "员工任岗 - 新增"
+[12985] tab "员工任岗信息列表"
+[16408] tab "员工任岗信息 - 修改" selected
+[16680] menuitem
+[16473] menuitem "新增 "
+[16485] menuitem "保存"
+[16497] menuitem "提交 "
+[16509] menuitem "审核 "
+[16521] menuitem
+[16524] menuitem "业务操作 "
+[16545] menuitem
+[16548] menuitem "人员详细信息"
+[16582] menuitem "列表"
+[16586] menuitem "选项 "
+[16606] menuitem "退出"
+[17027] tab "关键信息" selected
+[17037] tab "员工信息"
+关键信息 业务员类型
+[17195] listbox disabled
+[17251] generic "支持ctrl+v粘贴截图"
+创建组织
+[17281] textbox = "100" disabled
+上海光梭未来 *
+[17291] checkbox "✓ 是否主岗位" checked disabled
+所属部门
+[17307] textbox = "BM000012" disabled
+业务部 * 使用组织
+[17322] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[17338] textbox = "GW000093" disabled
+销售员 * 员工任岗编码
+[17346] textbox "保存时自动生成" = "0001_GW000093_1" disabled
+任岗开始日期
+[17349] combobox = "2024/12/31" collapsed disabled
+[17354] button "select"
+* 员工
+[17370] textbox = "肖启波" disabled
+肖启波 * 员工信息 性别
+[17588] textbox disabled
+移动电话
+[17613] textbox disabled
+固定电话
+[17616] textbox disabled
+电子邮箱
+[17619] textbox disabled
+联系地址
+[17626] textbox disabled
+描述
+[17635] button "CN"
+[17640] textbox disabled
+[1039] textbox
+[1040] textbox
+[1041] textbox
+*[17961] generic "人员详细信息(公共) - 查看 Close 姓名 CN 肖启波 肖启波 * 编码 0001 性别 婚姻状况 曾用名 CN 支持ctrl+v粘贴截图 出生日期   select 参加工作日期   select 年龄" focused
+*[17967] button "Close"
+*[18167] menuitem
+*[18028] menuitem "修改"
+*[18032] menuitem "保存"
+*[18071] menuitem
+*[18104] menuitem "列表"
+*[18108] menuitem "退出"
+*[18409] button "CN"
+*[18412] textbox = "肖启波" disabled
+*[18418] textbox = "0001" disabled
+*[18429] textbox disabled
+*[18446] textbox disabled
+*[18460] button "CN"
+*[18463] textbox disabled
+*[18469] generic "支持ctrl+v粘贴截图"
+*[18492] combobox collapsed disabled
+*[18497] button "select"
+*[18504] combobox collapsed disabled
+*[18509] button "select"
+*[18524] textbox = "0" disabled
+*[18555] tab "人员详细信息" selected
+*[19061] tab "任岗信息"
+基本信息 民族
+*[18695] textbox disabled
+固定电话
+*[18700] textbox disabled
+证件信息 电子邮箱
+*[18707] textbox disabled
+最高学历
+*[18718] textbox disabled
+籍贯
+*[18730] button "CN"
+... 3 lines cut here (bu.state(max=30000) or js(...))
+移动电话
+*[18752] textbox disabled
+血型
+*[18763] textbox disabled
+联系地址
+*[18774] button "CN"
+*[18779] textbox disabled
+身高(厘米)
+*[18793] textbox = "0" disabled
+出生地
+*[18805] button "CN"
+*[18808] textbox disabled
+*[18838] link "新增行"
+*[18846] link "删除行"
+*[19893] link "设置"
+*[19808] link "序号 "
+*[19898] link "设置"
+是否有效
+*[19903] link "设置"
+*[19812] link "国家地区 *"
+*[19908] link "设置"
+*[19817] link "证件类型 *"
+*[19913] link "设置"
+*[19822] link "证件号码 *"
+*[19918] link "设置"
+是否主证件
+*[19923] link "设置"
+*[19827] link "生效日期"
+*[19928] link "设置"
+*[19831] link "失效日期"
+*[19933] link "设置"
+*[19835] link "描述"
+很抱歉，暂时没有相关数据~
+[/state]

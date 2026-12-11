@@ -1,0 +1,3 @@
+clicked at 0,0 size 0x0
+金蝶云星空
+http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnnept

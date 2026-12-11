@@ -1,0 +1,441 @@
+{
+  "formId": "HR_ORG_HRPOST",
+  "endpoint": "/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+  "fieldKeys": "FNumber,FName",
+  "rows": [
+    {
+      "raw": [
+        "GW000093",
+        "销售员"
+      ],
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "GW000094",
+        "工程师"
+      ],
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "GW000095",
+        "仓管员"
+      ],
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "GW000096",
+        "采购员"
+      ],
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "GW000097",
+        "财务经理"
+      ],
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "GW000098",
+        "财务总监"
+      ],
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "GW000099",
+        "成本会计"
+      ],
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "GW000100",
+        "总账会计"
+      ],
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "GW000101",
+        "会计"
+      ],
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "GW000122",
+        "生产"
+      ],
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "GW000123",
+        "生产"
+      ],
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+        "pageId": "57f77461-26da-4353-bb14-82433cf0c70b",
+        "billTitle": "常用功能卡片",
+        "serviceName": "service100",
+        "formid": "BAS_HTML5SMARTCOMMFUNCARD",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "638272612071027547",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BAS_HTML5SMARTCOMMFUNCARD&paramtype=url&paramdata=%5bnull%2c%27427e1858-76a5-4112-af75-f3f4d7cd35a2%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=638272612071027547",
+        "xtype": "kdform",
+        "width": 430,
+        "height": 240,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_3",
+          "CacheId": "57f77461-26da-4353-bb14-82433cf0c70b",
+          "FromPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+        "pageId": "c9d0cdc6-a814-4149-9cdd-8f9ec5efdf3b",
+        "billTitle": "卡片基类",
+        "serviceName": "service100",
+        "formid": "BAS_H5SMARTDATAVIEWCARD",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "638289255014779011",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BAS_H5SMARTDATAVIEWCARD&paramtype=url&paramdata=%5bnull%2c%27427e1858-76a5-4112-af75-f3f4d7cd35a2%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=638289255014779011",
+        "xtype": "kdform",
+        "width": 430,
+        "height": 240,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_2",
+          "CacheId": "c9d0cdc6-a814-4149-9cdd-8f9ec5efdf3b",
+          "FromPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+        "pageId": "93baefb9-d1af-4063-9e5e-c50783e7bd1d",
+        "billTitle": "待办消息卡片",
+        "serviceName": "service100",
+        "formid": "BOS_Html5SmartAgencyTaskCard",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "638271747120492876",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BOS_Html5SmartAgencyTaskCard&paramtype=url&paramdata=%5bnull%2c%27427e1858-76a5-4112-af75-f3f4d7cd35a2%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=638271747120492876",
+        "xtype": "kdform",
+        "width": 430,
+        "height": 240,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_20",
+          "CacheId": "93baefb9-d1af-4063-9e5e-c50783e7bd1d",
+          "FromPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+        "pageId": "105a379b-de37-4d5a-b9b3-aa1cdccdb22d",
+        "billTitle": "Html5智能监控消息卡片（新）",
+        "serviceName": "service100",
+        "formid": "BOS_Html5SmartWarnMessageCard",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "638271746408102240",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BOS_Html5SmartWarnMessageCard&paramtype=url&paramdata=%5bnull%2c%27427e1858-76a5-4112-af75-f3f4d7cd35a2%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=638271746408102240",
+        "xtype": "kdform",
+        "width": 430,
+        "height": 240,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_5",
+          "CacheId": "105a379b-de37-4d5a-b9b3-aa1cdccdb22d",
+          "FromPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+        "pageId": "5e512a30-abe9-4c8a-91c3-652daffe092b",
+        "billTitle": "企业新闻卡片",
+        "serviceName": "service100",
+        "formid": "BOS_Html5SmartNewsCard",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "638290254074756731",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BOS_Html5SmartNewsCard&paramtype=url&paramdata=%5bnull%2c%27427e1858-76a5-4112-af75-f3f4d7cd35a2%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=638290254074756731",
+        "xtype": "kdform",
+        "width": 430,
+        "height": 240,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_6",
+          "CacheId": "5e512a30-abe9-4c8a-91c3-652daffe092b",
+          "FromPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+        "pageId": "9b1843b6-61c0-48ec-8f63-d6888a106659",
+        "billTitle": "热门活动卡片",
+        "serviceName": "service100",
+        "formid": "BOS_H5SmartKDCloudCommunityAct",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "637908513107677538",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BOS_H5SmartKDCloudCommunityAct&paramtype=url&paramdata=%5bnull%2c%27427e1858-76a5-4112-af75-f3f4d7cd35a2%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=637908513107677538",
+        "xtype": "kdform",
+        "width": 430,
+        "height": 270,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_1",
+          "CacheId": "9b1843b6-61c0-48ec-8f63-d6888a106659",
+          "FromPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+        "pageId": "7761a54d-cd1b-47ce-9827-2d3b356bcecc",
+        "billTitle": "Html5外部链接卡片",
+        "serviceName": "service100",
+        "formid": "BOS_Html5ExtandLinkCard",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "638291867528985041",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BOS_Html5ExtandLinkCard&paramtype=url&paramdata=%5bnull%2c%27427e1858-76a5-4112-af75-f3f4d7cd35a2%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=638291867528985041",
+        "xtype": "kdform",
+        "width": 437,
+        "height": 240,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_4",
+          "CacheId": "7761a54d-cd1b-47ce-9827-2d3b356bcecc",
+          "FromPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+        "pageId": "e4716055-8448-4741-80bd-d05050b5e78a",
+        "billTitle": "我的成长",
+        "serviceName": "service100",
+        "formid": "BOS_Html5SmartCloudCommunityElite",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "637775830823825535",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BOS_Html5SmartCloudCommunityElite&paramtype=url&paramdata=%5bnull%2c%27427e1858-76a5-4112-af75-f3f4d7cd35a2%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=637775830823825535",
+        "xtype": "kdform",
+        "width": 430,
+        "height": 270,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_7",
+          "CacheId": "e4716055-8448-4741-80bd-d05050b5e78a",
+          "FromPageId": "427e1858-76a5-4112-af75-f3f4d7cd35a2",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "store": [
+          "5",
+          "10",
+          "15",
+          "20"
+        ]
+      },
+      "source": "har_response",
+      "formId": "HR_ORG_HRPOST",
+      "fieldKeys": "FNumber,FName"
+    }
+  ],
+  "source": "auto_from_har_response",
+  "har": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/05-证据与试金石/REA主粮/har/HR_ORG_HRPOST-HR_ORG_HRPOST.har"
+}

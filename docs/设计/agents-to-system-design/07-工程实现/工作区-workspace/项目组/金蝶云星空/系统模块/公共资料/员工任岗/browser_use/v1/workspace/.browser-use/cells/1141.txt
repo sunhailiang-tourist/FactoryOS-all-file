@@ -1,0 +1,24 @@
+keys seen (file -> key):
+  agents-to-system-design -> SQL_SERVER_DB_URL
+  agents-to-system-design -> SQL_SERVER_DB_USER
+  agents-to-system-design -> SQL_SERVER_DB_PWD
+  agents-to-system-design -> SQL_SERVER_DB_NAME
+  agents-to-system-design -> web_url
+  agents-to-system-design -> web_user
+  agents-to-system-design -> web_password
+  07-工程实现-规划 -> SQL_SERVER_DB_URL
+  07-工程实现-规划 -> SQL_SERVER_DB_USER
+  07-工程实现-规划 -> SQL_SERVER_DB_PWD
+  07-工程实现-规划 -> web_url
+  07-工程实现-规划 -> web_user
+  07-工程实现-规划 -> web_password
+  爬虫 -> BASE_URL
+  爬虫 -> ACCT_ID
+  爬虫 -> USERNAME
+  爬虫 -> APP_ID
+  爬虫 -> APP_SECRET
+  爬虫 -> PASSWORD
+  爬虫 -> LCID
+  爬虫 -> LOGIN_PATHS
+  爬虫 -> DOC_FETCH
+password found: False from (none)

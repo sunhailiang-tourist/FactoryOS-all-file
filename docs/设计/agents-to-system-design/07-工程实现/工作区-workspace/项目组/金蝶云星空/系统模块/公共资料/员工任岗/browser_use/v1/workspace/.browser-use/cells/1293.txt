@@ -1,0 +1,157 @@
+unblock: 0
+[ok] click [5621] button "select" -> page changed
+click 所属部门 F7: ok
+  row: BM000013仓储部否否已审核否仓储部
+  返回数据
+form inputs: ['on', 'BM000013', '2026/11/17', '肖启波', '编码', '名称', '1', '200']
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhUShVIlRQISF7IScnIXsjI1Une1AnUiJ7UVFRUVJRIichI1UncyEhenMhIWJYU3MhISlzISFTVVVUJyAnIXskJ1MleyNTIiR7J1MoIHsoVFUmfn4mUyYiVFBzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=
+[5575] file "abe5e5a9-7de1-45da-b081-e17e7c27b0dc-FPHOTO-EDITOR_file" (hidden)
+[539] link "上海光梭未来"
+[545] link "孙海亮"
+[546] link "在线客服"
+[547] link "帮助"
+[548] link "消息"
+[530] textbox
+[531] textbox
+[532] textbox
+[553] tab
+[1085] tab
+[4748] tab "员工任岗 - 新增" selected
+[13685] tab "员工任岗信息列表"
+[4996] menuitem
+[4789] menuitem "新增 "
+[4801] menuitem "保存"
+[4813] menuitem "提交 "
+[4825] menuitem "审核 "
+[4837] menuitem
+[4840] menuitem "业务操作 "
+[4861] menuitem
+[4864] menuitem "人员详细信息"
+[4898] menuitem "列表"
+[4902] menuitem "选项 "
+[4922] menuitem "退出"
+[5344] tab "关键信息" selected
+[5354] tab "员工信息" selected
+关键信息 业务员类型
+[5512] listbox
+[5568] generic "支持ctrl+v粘贴截图"
+创建组织
+[5598] textbox = "100" disabled
+上海光梭未来 *
+[5608] checkbox "是否主岗位" unchecked
+所属部门
+[5621] button "select"
+[5624] textbox = "BM000013"
+仓储部 * 使用组织
+[5639] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[5652] button "select"
+[5655] textbox
+* 员工任岗编码
+[5663] textbox "保存时自动生成" disabled
+任岗开始日期
+[5666] combobox = "2026/11/17" collapsed
+[5671] button "select"
+* 员工
+[5684] button "select"
+[5687] textbox = "肖启波"
+肖启波 * 员工信息 性别
+[5905] textbox disabled
+移动电话
+[5930] textbox disabled
+固定电话
+[5933] textbox disabled
+电子邮箱
+[5936] textbox disabled
+联系地址
+[5943] textbox disabled
+描述
+[5952] button "CN"
+[5957] textbox
+[533] textbox
+[534] textbox
+[535] textbox
+*[45817] button "Close"
+*[10360] menuitem
+*[10057] menuitem "返回数据 "
+*[10087] menuitem "过滤"
+*[10091] menuitem "刷新"
+*[10095] menuitem
+*[10098] menuitem "新增 "
+*[10110] menuitem "修改"
+*[10282] menuitem "退出"
+*[11428] combobox "编码" = "编码" collapsed
+*[11429] button "select"
+*[11526] listbox
+*[11563] textbox "请输入关键字后回车查询"
+*[11614] combobox "名称" = "名称" collapsed
+*[11615] button "select"
+*[11717] listbox
+*[11754] textbox "请输入关键字后回车查询"
+*[10713] link
+保存
+*[10807] textbox
+*[10818] listbox
+*[10834] link "查询"
+*[10852] link "新增分组"
+*[10862] link "编辑分组"
+*[10871] link "删除分组"
+*[10880] link "刷新"
+*[12499] treeitem "全部" selected
+*[11110] separator = "50"
+*[12918] link "设置"
+*[12585] link "编码"
+*[12923] link "设置"
+*[12589] link "助记码"
+*[12928] link "设置"
+*[12593] link "名称"
+*[12933] link "设置"
+*[12597] link "上级部门"
+*[12938] link "设置"
+*[12601] link "HR部门"
+*[12943] link "设置"
+*[12605] link "来源于s-HR"
+*[12948] link "设置"
+*[12609] link "数据状态"
+*[12953] link "设置"
+*[12613] link "禁用状态"
+*[12958] link "设置"
+*[12617] link "部门全称"
+*[12649] textbox "过滤条件"
+*[12674] textbox "过滤条件"
+*[12699] textbox "过滤条件"
+*[12724] textbox "过滤条件"
+... 4 lines cut here (bu.state(max=30000) or js(...))
+*[12849] textbox "过滤条件"
+*[13243] link "BM000012"
+否 否 否
+*[13261] gridcell "BM000013" focused
+*[13263] link "BM000013"
+仓储部 否 否 否 仓储部
+*[13283] link "BM000014"
+否 否 否
+*[13303] link "BM000015"
+否 否 否
+*[13323] link "BM000016"
+否 否 否
+*[13343] link "BM000026"
+否 否 否
+*[13363] link "BM000031"
+否 否 否
+*[13383] link "BM000032"
+否 否 否
+*[13403] link "BM000033"
+否 否 否
+*[13423] link "BM000034"
+否 否 否
+*[13443] link "BM000035"
+否 否 否
+*[13463] link "BM000036"
+否 否 否
+*[13483] link "BM000037"
+否 否 否
+*[45889] textbox = "BM000013"
+*[10952] textbox = "1"
+*[10966] combobox = "200" collapsed
+*[10967] button "select"
+[/state]

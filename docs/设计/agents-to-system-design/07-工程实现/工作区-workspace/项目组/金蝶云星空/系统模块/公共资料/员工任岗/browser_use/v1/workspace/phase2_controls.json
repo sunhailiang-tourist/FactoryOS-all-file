@@ -1,0 +1,764 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗 (BD_NEWSTAFF) 新增表单 + 信息列表",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+ "controls_found": [
+  {
+   "name": "新增",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar",
+    "backendNodeId": 4815,
+    "submenu": [
+     "复制"
+    ]
+   }
+  },
+  {
+   "name": "保存",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar",
+    "backendNodeId": 4827,
+    "submenu": [
+     "暂存"
+    ]
+   }
+  },
+  {
+   "name": "暂存",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar_submenu",
+    "parent": "保存",
+    "visibility": "hidden_in_new_state",
+    "parentHiddenSubs": true
+   }
+  },
+  {
+   "name": "复制",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar_submenu",
+    "parent": "新增"
+   }
+  },
+  {
+   "name": "提交",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar",
+    "backendNodeId": 4839,
+    "submenu": [
+     "撤销"
+    ]
+   }
+  },
+  {
+   "name": "撤销",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar_submenu",
+    "parent": "提交"
+   }
+  },
+  {
+   "name": "审核",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar",
+    "backendNodeId": 4851,
+    "submenu": [
+     "反审核"
+    ]
+   }
+  },
+  {
+   "name": "反审核",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar_submenu",
+    "parent": "审核"
+   }
+  },
+  {
+   "name": "业务操作",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar",
+    "backendNodeId": 4866,
+    "submenu": [
+     "禁用",
+     "反禁用",
+     "分配",
+     "取消分配",
+     "文本翻译"
+    ]
+   }
+  },
+  {
+   "name": "取消分配",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar_submenu",
+    "parent": "业务操作",
+    "visibility": "hidden_in_new_state"
+   },
+   "note": "★本轮重点：位于 业务操作 下；新增未保存态不可见/不可用，需对已保存且已分配的单据操作"
+  },
+  {
+   "name": "分配",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar_submenu",
+    "parent": "业务操作",
+    "visibility": "hidden_in_new_state"
+   }
+  },
+  {
+   "name": "禁用",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar_submenu",
+    "parent": "业务操作"
+   }
+  },
+  {
+   "name": "反禁用",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar_submenu",
+    "parent": "业务操作"
+   }
+  },
+  {
+   "name": "文本翻译",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar_submenu",
+    "parent": "业务操作",
+    "visibility": "hidden_in_new_state"
+   }
+  },
+  {
+   "name": "人员详细信息",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar",
+    "backendNodeId": 4890
+   }
+  },
+  {
+   "name": "业务查询",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar",
+    "submenu": [
+     "前一/首张",
+     "后一/末张"
+    ],
+    "visibility": "hidden_in_new_state"
+   }
+  },
+  {
+   "name": "列表",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar",
+    "backendNodeId": 4924
+   },
+   "note": "切换到员工任岗信息列表"
+  },
+  {
+   "name": "选项",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar",
+    "backendNodeId": 4928,
+    "submenu": [
+     "打印",
+     "附件",
+     "流式配置"
+    ]
+   }
+  },
+  {
+   "name": "退出",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "area": "toolbar",
+    "backendNodeId": 4948
+   }
+  },
+  {
+   "name": "关键信息",
+   "role": "tab",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5370,
+    "selected": true
+   }
+  },
+  {
+   "name": "员工信息",
+   "role": "tab",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5380
+   }
+  },
+  {
+   "name": "任岗信息",
+   "role": "tab",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "note": "点击新增后出现的第三个页签"
+   }
+  },
+  {
+   "name": "业务员类型",
+   "role": "listbox",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5538
+   }
+  },
+  {
+   "name": "创建组织",
+   "role": "textbox",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5624,
+    "disabled": true,
+    "value": "上海光梭未来(100)",
+    "required": true
+   }
+  },
+  {
+   "name": "使用组织",
+   "role": "textbox",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5665,
+    "disabled": true,
+    "value": "上海光梭未来(100)",
+    "required": true
+   }
+  },
+  {
+   "name": "员工",
+   "role": "button",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5710,
+    "kind": "F7",
+    "paired_textbox": 5713,
+    "required": true
+   }
+  },
+  {
+   "name": "所属部门",
+   "role": "button",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5647,
+    "kind": "F7",
+    "paired_textbox": 5650,
+    "required": true
+   }
+  },
+  {
+   "name": "就任岗位",
+   "role": "button",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5678,
+    "kind": "F7",
+    "paired_textbox": 5681,
+    "required": true
+   }
+  },
+  {
+   "name": "员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5689,
+    "disabled": true,
+    "placeholder": "保存时自动生成"
+   }
+  },
+  {
+   "name": "是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5634,
+    "checked": false
+   }
+  },
+  {
+   "name": "任岗开始日期",
+   "role": "combobox",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5692,
+    "value": "2026/11/17",
+    "select_button": 5697,
+    "required": true
+   }
+  },
+  {
+   "name": "性别",
+   "role": "textbox",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5931,
+    "disabled": true,
+    "section": "员工信息"
+   }
+  },
+  {
+   "name": "移动电话/固定电话/电子邮箱/联系地址",
+   "role": "textbox",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeIds": [
+     5956,
+     5959,
+     5962,
+     5969
+    ],
+    "disabled": true,
+    "section": "员工信息"
+   }
+  },
+  {
+   "name": "描述",
+   "role": "button",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5978,
+    "text": "CN",
+    "multilang_for": 5983
+   }
+  },
+  {
+   "name": "照片上传",
+   "role": "file",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5601,
+    "hidden": true,
+    "name_attr": "FPHOTO-EDITOR_file"
+   }
+  },
+  {
+   "name": "过滤",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "area": "toolbar",
+    "backendNodeId": 6741
+   }
+  },
+  {
+   "name": "刷新",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "area": "toolbar",
+    "backendNodeId": 6745
+   }
+  },
+  {
+   "name": "新增(列表)",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "area": "toolbar",
+    "backendNodeId": 6752,
+    "submenu": [
+     "新增",
+     "复制"
+    ]
+   }
+  },
+  {
+   "name": "删除",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "area": "toolbar",
+    "backendNodeId": 6768
+   },
+   "note": "列表页顶级菜单项，需选中行后可用"
+  },
+  {
+   "name": "提交(列表)",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "area": "toolbar",
+    "backendNodeId": 6772,
+    "submenu": [
+     "提交"
+    ]
+   }
+  },
+  {
+   "name": "审核(列表)",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "area": "toolbar",
+    "backendNodeId": 6781,
+    "submenu": [
+     "审核",
+     "反审核"
+    ]
+   }
+  },
+  {
+   "name": "业务操作(列表)",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "area": "toolbar",
+    "backendNodeId": 6796,
+    "submenu": [
+     "禁用",
+     "反禁用",
+     "分配",
+     "取消分配",
+     "分配日志查询",
+     "同步",
+     "批改",
+     "文本翻译"
+    ]
+   }
+  },
+  {
+   "name": "取消分配(列表)",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "area": "toolbar_submenu",
+    "parent": "业务操作",
+    "visibility": "hidden_until_row_selected"
+   },
+   "note": "★本轮重点能力入口：列表页 业务操作 → 取消分配；未选中行时 hidden；旁边还有 分配日志查询 可追踪分配/取消分配记录"
+  },
+  {
+   "name": "分配日志查询",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "area": "toolbar_submenu",
+    "parent": "业务操作",
+    "visibility": "hidden_until_row_selected"
+   }
+  },
+  {
+   "name": "同步",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "area": "toolbar_submenu",
+    "parent": "业务操作",
+    "visibility": "hidden_until_row_selected"
+   }
+  },
+  {
+   "name": "批改",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "area": "toolbar_submenu",
+    "parent": "业务操作",
+    "visibility": "hidden_until_row_selected"
+   }
+  },
+  {
+   "name": "反禁用(列表)",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "area": "toolbar_submenu",
+    "parent": "业务操作"
+   }
+  },
+  {
+   "name": "选项(列表)",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "area": "toolbar",
+    "backendNodeId": 6841,
+    "submenu": [
+     "选项",
+     "打印所选单据",
+     "预览所选单据",
+     "引入",
+     "引入模板设置",
+     "按引入模板引出数据",
+     "引出格式设置",
+     "按列表引出数据",
+     "按引出模板引出数据",
+     "附件",
+     "流式配置"
+    ]
+   }
+  },
+  {
+   "name": "退出(列表)",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "area": "toolbar",
+    "backendNodeId": 6912
+   }
+  },
+  {
+   "name": "员工任岗列表页签",
+   "role": "tab",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 6681,
+    "title": "员工任岗信息列表",
+    "selected": true
+   }
+  },
+  {
+   "name": "快捷过滤-员工任岗编码",
+   "role": "combobox",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 7904,
+    "operator": "包含",
+    "input": 8029,
+    "placeholder": "请输入关键字后回车查询"
+   }
+  },
+  {
+   "name": "快捷过滤-员工名称",
+   "role": "combobox",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 8080,
+    "operator": "包含",
+    "input": 8210
+   }
+  },
+  {
+   "name": "查询",
+   "role": "link",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 7394
+   }
+  },
+  {
+   "name": "方案-保存/重置/分组查询",
+   "role": "link",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 7273,
+    "texts": [
+     "保存",
+     "重置",
+     "分组查询"
+    ]
+   }
+  },
+  {
+   "name": "分组维度",
+   "role": "listbox",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 7378,
+    "value": "组织部门"
+   }
+  },
+  {
+   "name": "组织树-全部",
+   "role": "treeitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 8286,
+    "selected": true,
+    "expanded": true
+   }
+  },
+  {
+   "name": "组织树-上海光梭未来",
+   "role": "treeitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 8294,
+    "selected": true
+   }
+  },
+  {
+   "name": "全选复选框",
+   "role": "checkbox",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 7614,
+    "checked": false
+   },
+   "note": "已选0行"
+  },
+  {
+   "name": "列设置",
+   "role": "link",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 7642,
+    "text": "设置"
+   }
+  },
+  {
+   "name": "分页-页码",
+   "role": "textbox",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 7512,
+    "value": "1"
+   },
+   "note": "1页/0页，共0行"
+  },
+  {
+   "name": "分页-每页显示",
+   "role": "combobox",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 7526,
+    "value": "50"
+   }
+  },
+  {
+   "name": "网格列头",
+   "role": "columnheader",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "columns": [
+     "员工编码",
+     "员工",
+     "来源于s-HR",
+     "员工任岗编码",
+     "所属部门",
+     "就任岗位",
+     "HR职员任职",
+     "禁用状态",
+     "数据状态",
+     "负责人岗位"
+    ]
+   }
+  }
+ ],
+ "steps": [
+  {
+   "step_id": "E1",
+   "phase": "explore",
+   "action": "verify_state",
+   "intent": "确认会话仍有效、当前仍在目标功能页（员工任岗-新增）",
+   "locator": {
+    "method": "bu.state",
+    "page": "bd_newstaff_new"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "登录态保持，页签「员工任岗 - 新增」仍在，工具栏/表单控件可枚举"
+  },
+  {
+   "step_id": "E2",
+   "phase": "explore",
+   "action": "click",
+   "intent": "点击查看类按钮「新增」，触发表单刷新并暴露完整菜单栏结构（含隐藏下拉项）",
+   "locator": {
+    "role": "menuitem",
+    "name": "新增",
+    "backendNodeId": 4815,
+    "page": "bd_newstaff_new"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "页签变为「员工任岗信息 - 新增」，新增第三个页签「任岗信息」；菜单栏完整暴露：新增(复制)/保存(暂存)/提交(撤销)/审核(反审核)/业务操作(禁用|反禁用|分配|取消分配|文本翻译)/人员详细信息/业务查询(前一|首张|后一|末张)/列表/选项(打印|附件|流式配置)/退出"
+  },
+  {
+   "step_id": "E3",
+   "phase": "explore",
+   "action": "read_dom",
+   "intent": "用 js 提取表单页 kendo 菜单栏树（含每项 hidden/disabled 状态）",
+   "locator": {
+    "method": "js",
+    "css": "ul.k-menu.k-menu-horizontal",
+    "page": "bd_newstaff_new"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "重点：业务操作 子项含 取消分配（当前 hidden/不可用，新增未保存态）；分配、文本翻译同样 hidden；禁用/反禁用 可见"
+  },
+  {
+   "step_id": "E4",
+   "phase": "explore",
+   "action": "click",
+   "intent": "点击查看类按钮「列表」打开员工任岗信息列表页",
+   "locator": {
+    "role": "menuitem",
+    "name": "列表",
+    "backendNodeId": 4924,
+    "page": "bd_newstaff_new"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "新页签「员工任岗信息列表」选中，列表初始为空（共0行，已选0行，第1页/0页，每页50行）"
+  },
+  {
+   "step_id": "E5",
+   "phase": "explore",
+   "action": "read_dom",
+   "intent": "用 js 提取列表页两条菜单栏（过滤/刷新工具栏 + 功能菜单）全部下拉子项及可见性",
+   "locator": {
+    "method": "js",
+    "css": "ul.k-menu.k-menu-horizontal",
+    "page": "bd_newstaff_list"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "列表页 业务操作 子项：禁用/反禁用/分配/取消分配/分配日志查询/同步/批改/文本翻译（后6项当前 hidden，未选行）；新增→新增|复制；删除为顶级菜单项；审核→审核|反审核；选项→选项|打印(打印所选单据)|预览(预览所选单据)|引入(引入|引入模板设置|按引入模板引出数据)|引出(引出格式设置|按列表引出数据|按引出模板引出数据)|附件|流式配置"
+  },
+  {
+   "step_id": "E6",
+   "phase": "explore",
+   "action": "read_dom",
+   "intent": "提取列表网格列头与快捷过滤/查询区控件明细",
+   "locator": {
+    "method": "js",
+    "page": "bd_newstaff_list"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "网格列：员工编码/员工/来源于s-HR/员工任岗编码/所属部门/就任岗位/HR职员任职/禁用状态/数据状态/负责人岗位；快捷过滤：员工任岗编码(包含)+员工名称(包含)；左树：全部/上海光梭未来；分组维度=组织部门"
+  }
+ ]
+}

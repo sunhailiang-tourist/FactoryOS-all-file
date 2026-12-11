@@ -1,0 +1,15 @@
+--- stage1_login.json 2117
+  page_title = 金蝶云星空
+  page_url = http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmd
+  steps = [{'step_id': 'S1', 'phase': 'navigate', 'action': 'navigate', 'intent': '打开系统入口 http://58.210.201.106:8090/k3cloud', 'ok': True, 'url_after': 'http://58.210.201.106:8090/k3cloud', 'note': '登录页加载，含用户名/密码输入框'}, {'step_id': 'S2', 'phase': 'login', 'action': 'fill', 'intent': '填入用户名「孙海亮」与环境变量密码（明文未输出）',
+  controls_found = [{'name': '用户名输入框', 'locator': {'backendNodeId': 5, 'css': '#user', 'role': 'textbox'}, 'value': '孙海亮'}, {'name': '密码输入框', 'locator': {'backendNodeId': 6, 'css': '#password', 'role': 'textbox', 'type': 'password'}, 'value': '•••••••••'}, {'name': '登录按钮', 'locator': {'backendNodeId': 21, 'css': '#btn
+--- phase1_navigation.json 7293
+  page_title = 金蝶云星空 - 员工任岗信息列表 (BD_NEWSTAFF)
+  page_url = http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>
+  steps = [{'step_id': 's1', 'phase': 'navigate', 'action': 'navigate', 'intent': '打开系统入口 http://58.210.201.106:8090/k3cloud', 'locator': {'url': 'http://58.210.201.106:8090/k3cloud', 'method': 'new_tab/goto'}, 'ok': True, 'url_after': 'http://58.210.201.106:8090/k3cloud', 'note': '渲染金蝶云星空登录页：用户名/密码/登录/语言(中文简
+  controls_found = [{'name': '用户名', 'role': 'textbox', 'locator': {'selector': 'input[placeholder=用户名]', 'value_observed': '孙海亮', 'page': '登录页'}}, {'name': '密码', 'role': 'textbox', 'locator': {'selector': 'input[type=password]', 'page': '登录页'}}, {'name': '登录', 'role': 'button', 'locator': {'page': '登录页', 'backendNodeI
+--- stage1_entry_checkpoint.json 8447
+  page_title = 金蝶云星空 - 员工任岗信息列表（BD_NEWSTAFF，公共资料/员工任岗）
+  page_url = http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>
+  controls_found = [{'name': '用户名', 'role': 'textbox', 'locator': {'backendNodeId': 5, 'placeholder': '用户名', 'page': 'login', 'value_seen': '孙海亮(预填)'}}, {'name': '密码', 'role': 'textbox', 'locator': {'backendNodeId': 6, 'placeholder': '密码', 'page': 'login', 'value_seen': '已填入(脱敏)'}}, {'name': '登录', 'role': 'button', 'l
+  steps = [{'step_id': 'S1', 'phase': 'navigate', 'action': 'navigate', 'intent': '打开系统入口 http://58.210.201.106:8090/k3cloud', 'locator': {'url': 'http://58.210.201.106:8090/k3cloud', 'method': 'new_tab/goto'}, 'ok': True, 'url_after': 'http://58.210.201.106:8090/k3cloud', 'note': '金蝶云星空登录页：用户名/密码/登录/身份(命名用户身

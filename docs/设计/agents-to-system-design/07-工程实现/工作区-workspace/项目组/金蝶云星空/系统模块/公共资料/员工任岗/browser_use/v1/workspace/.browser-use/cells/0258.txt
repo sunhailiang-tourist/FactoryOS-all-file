@@ -1,0 +1,37 @@
+[ok] click [4017] menuitem "列表" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=
+[4694] file "c96af0e5-639c-494f-a07b-7d1f4fb32077-FPHOTO-EDITOR_file" (hidden)
+[552] link "上海光梭未来"
+[554] link "孙海亮"
+[557] link "在线客服"
+[559] link "帮助"
+[561] link "消息"
+[528] textbox
+[529] textbox
+[530] textbox
+[567] tab
+[568] tab
+[3857] tab "员工任岗 - 新增"
+*[13134] tab "员工任岗信息列表" selected
+[531] textbox
+[532] textbox
+[533] textbox
+[/state]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=
+[4694] file "c96af0e5-639c-494f-a07b-7d1f4fb32077-FPHOTO-EDITOR_file" (hidden)
+[552] link "上海光梭未来"
+[554] link "孙海亮"
+[557] link "在线客服"
+[559] link "帮助"
+[561] link "消息"
+[528] textbox
+[529] textbox
+[530] textbox
+[567] tab
+[568] tab
+[3857] tab "员工任岗 - 新增"
+*[13134] tab "员工任岗信息列表" selected
+[531] textbox
+[532] textbox
+[533] textbox
+[/state]

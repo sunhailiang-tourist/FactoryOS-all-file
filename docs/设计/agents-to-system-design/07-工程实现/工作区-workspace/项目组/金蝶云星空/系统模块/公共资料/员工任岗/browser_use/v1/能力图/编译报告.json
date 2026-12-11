@@ -1,0 +1,26 @@
+{
+  "schema_version": "arw.cfm.compile_report.v1",
+  "sources_present": {
+    "corroboration_pack": true,
+    "resource_map_pack": true,
+    "gap_ledger": true,
+    "business_flow": false,
+    "business_flow_reference": false
+  },
+  "missing_sources": [],
+  "field_allowlist_count": 57,
+  "channel_status": {
+    "sql": "miss",
+    "rules": "miss",
+    "openapi": "exact",
+    "resource_map_coverage": "S1",
+    "sql_match": "miss"
+  },
+  "node_count": 24,
+  "leaf_business_count": 24,
+  "compile_status": "full",
+  "notes": [
+    "R1_business_flow_absent_ok"
+  ],
+  "generated_at": "2026-11-17T07:50:11.167177+00:00"
+}

@@ -1,0 +1,1 @@
+[{'cls': 'kd-mouseover-el kdfullsearchExtend', 'x': 952, 'y': 12, 'w': 20, 'h': 24}, {'cls': 'kd-fullsearch-searchicon', 'x': 952, 'y': 16, 'w': 20, 'h': 20}, {'cls': 'kd-btn-filterQuick-search', 'x': 588, 'y': 186, 'w': 34, 'h': 28}]

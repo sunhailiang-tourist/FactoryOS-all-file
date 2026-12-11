@@ -1,0 +1,94 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=fC86fCoqbWx8KioyfCoqMFpeL1oxKlslLC1aLCUsXSksJTEpLColLVwsXi0oLV0qLzAofCoqJHwqKmthXHwqKjJ8KiouWTEpKl5bWSVbLi0oJSwuWTAlWlkwKiVcWV1eLl4uKS4xXVp8KiokfCoqY11xfCoqMnwqKmRlXlpqaV9xYihcK3JjbG5oYWUoZWAoX3wqKiR8KipkW2h8KioyfC86fCoqPjtgYz9NQUdkXEVZYWY7Z2ZrZF18KioyXllka10kfCoqPjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPkFrPGFrWVpkXVw%2FamFcSmdvO2docXwqKjJeWWRrXSR8Kio%2BQWs8YWtZWmRdXDtdZGRLXVtsYWdmfCoqMl5ZZGtdJHwqKj4%2BYV1kXDxha1laZF1cS2BnbzpnalxdanwqKjJeWWRrXSR8Kio%2BRGFrbEltYVtjPmFkbF1qOllbY0dkXHwqKjJeWWRrXSR8Kio%2BQWVfPmFkXTtnZWhqXWtrfCoqMl5ZZGtdJHwqKj5LcWtsXWVMYWhrSm1kXXwqKjJ8Kip8KiokfCoqPk1mOWRkZ29MWVpkXTtnZG1lZjltbGdAYVxcXWZ8KioyXllka10kfCoqPjtgY0xnZ2Q6WWo%2BZ2ZsRFlqX11FZ1xdfCoqMl5ZZGtdJHwqKj5NZjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPjtkZ2tdREpMYWhrfCoqMl5ZZGtdfC88fC88&custparam=
+[449] link "上海光梭未来"
+[451] link "孙海亮"
+[454] link "在线客服"
+[456] link "帮助"
+[458] link "消息"
+[427] textbox
+[428] textbox
+[429] textbox
+[464] tab
+[465] tab
+[15415] tab "员工任岗信息列表" selected
+[37619] tab "员工任岗信息列表"
+*[15427] generic "我的方案 默认方案 快捷过滤   员工任岗编码 select JM01_GW000096_1   员工名称 select 请输入关键字后回车查询 保存 重置 50 没有选择任何数据，请先选择数据！ 确定" focused
+[15705] menuitem
+[15465] menuitem "过滤"
+[15469] menuitem "刷新"
+[15473] menuitem
+[15476] menuitem "新增 "
+[15492] menuitem "删除"
+[15496] menuitem "提交 "
+[15505] menuitem "审核 "
+[15517] menuitem
+[15520] menuitem "业务操作 "
+[15562] menuitem
+[15565] menuitem "选项 "
+[15636] menuitem "退出"
+[16711] combobox "员工任岗编码" = "员工任岗编码" collapsed
+[16712] button "select"
+[16799] listbox
+包含
+*[44108] textbox "请输入关键字后回车查询" = "JM01_GW000096_1"
+*[44159] combobox "员工名称" = "员工名称" collapsed
+*[44160] button "select"
+*[44252] listbox
+包含
+*[44289] textbox "请输入关键字后回车查询"
+[15997] link
+分组查询
+[16091] textbox
+分组维度
+[16102] listbox
+组织部门
+[16118] link "查询"
+[17530] treeitem "全部" expanded selected
+[17538] treeitem "上海光梭未来" expanded selected
+[17547] treeitem "业务部（BM000012）" selected
+[17552] treeitem "仓储部（BM000013）" selected
+[17557] treeitem "采购部（BM000014）" selected
+[17562] treeitem "财务部（BM000016）" selected
+[17567] treeitem "太仓制造部（BM000031）" selected
+[17572] treeitem "钣金生产部（BM000032）" selected
+[16394] separator = "50"
+*[44528] link "设置"
+*[44414] link
+*[44389] checkbox unchecked
+*[44533] link "设置"
+*[44418] link "员工编码"
+*[44538] link "设置"
+*[44422] link "员工"
+*[44543] link "设置"
+*[44426] link "来源于s-HR"
+*[44548] link "设置"
+*[44430] link "员工任岗编码"
+*[44553] link "设置"
+*[44434] link "所属部门"
+*[44558] link "设置"
+*[44438] link "就任岗位"
+*[44563] link "设置"
+*[44442] link "HR职员任职"
+*[44568] link "设置"
+*[44446] link "禁用状态"
+*[44573] link "设置"
+*[44450] link "数据状态"
+*[44578] link "设置"
+*[44454] link "负责人岗位"
+已选 行
+第
+[16236] textbox = "1"
+页 / 页
+每页显示
+[16250] combobox = "15" collapsed
+[16251] button "select"
+行/
+共1行
+*[44712] button "确定"
+[430] textbox
+[431] textbox
+[432] textbox
+[/state]
+*[15427] generic "我的方案 默认方案 快捷过滤   员工任岗编码 select JM01_GW000096_1   员工名称 select 请输入关键字后回车查询 保存 重置 50 没有选择任何数据，请先选择数据！ 确定" focused
+*[44108] textbox "请输入关键字后回车查询" = "JM01_GW000096_1"
+已选 行
+共1行

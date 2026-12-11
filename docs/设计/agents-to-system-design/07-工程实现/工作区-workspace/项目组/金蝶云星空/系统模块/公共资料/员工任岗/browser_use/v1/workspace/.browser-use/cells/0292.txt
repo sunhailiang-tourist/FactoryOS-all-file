@@ -1,0 +1,1 @@
+[{'id': '', 'title': '岗位信息列表', 'loading': False, 'tbl': 0, 'txt': '岗位信息列表'}]

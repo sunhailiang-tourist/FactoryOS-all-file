@@ -1,0 +1,141 @@
+rows after 重置: 共13行
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkVFRWKChWVCR%2BKCIjKn4mKylVfismJiR%2BUyoiVClUKyMnUysrdiQkfXYkJGVbVnYkJCx2JCQmKSUnVSYqIn4pKSgnfiYnKiJ%2BUyVUWH4jVVUqJCknVSInIlR2JCR9diQkXVdrdiQkLHYkJGUkYGhaV14lYmNgV1dWWydqZ2Fqal9jY3YkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=
+[4586] file "e55f49a8-a5c4-4b69-84f4-af3f3f1aabe9-FPHOTO-EDITOR_file" (hidden)
+[22247] file "4ea232dd-cadc-4cc7-aeb3-74c91a936681-FPHOTO-EDITOR_file" (hidden)
+[23943] file "0a1cbe07-26c3-40fe-8c92-33a5ee1b028a-FPHOTO-EDITOR_file" (hidden)
+[441] link "上海光梭未来"
+[443] link "孙海亮"
+[446] link "在线客服"
+[448] link "帮助"
+[450] link "消息"
+[417] textbox
+[418] textbox
+[419] textbox
+[456] tab
+[457] tab
+[3759] tab "员工任岗 - 新增"
+[5465] tab "员工任岗信息列表" selected
+[21401] tab "员工任岗信息 - 修改"
+[23097] tab "员工任岗信息 - 修改"
+*[5477] generic "我的方案 默认方案 快捷过滤   员工任岗编码 select 请输入关键字后回车查询   员工名称 select 请输入关键字后回车查询 保存 重置 50" focused
+[5755] menuitem
+[5515] menuitem "过滤"
+[5519] menuitem "刷新"
+[5523] menuitem
+[5526] menuitem "新增 "
+[5542] menuitem "删除"
+[5546] menuitem "提交 "
+[5555] menuitem "审核 "
+[5567] menuitem
+[5570] menuitem "业务操作 "
+[5612] menuitem
+[5615] menuitem "选项 "
+[5686] menuitem "退出"
+[6761] combobox "员工任岗编码" = "员工任岗编码" collapsed
+[6762] button "select"
+[6849] listbox
+包含
+*[32742] textbox "请输入关键字后回车查询"
+*[32793] combobox "员工名称" = "员工名称" collapsed
+*[32794] button "select"
+*[32886] listbox
+包含
+*[32923] textbox "请输入关键字后回车查询"
+[6047] link
+分组查询
+[6141] textbox
+分组维度
+[6152] listbox
+组织部门
+[6168] link "查询"
+[28721] treeitem "全部" expanded selected
+[28736] treeitem "上海光梭未来" selected
+[6444] separator = "50"
+[31705] link "设置"
+[31591] link
+[31566] checkbox unchecked
+[31710] link "设置"
+[31595] link "员工编码"
+[31715] link "设置"
+[31599] link "员工"
+[31720] link "设置"
+[31603] link "来源于s-HR"
+[31725] link "设置"
+[31607] link "员工任岗编码"
+[31730] link "设置"
+[31611] link "所属部门"
+[31735] link "设置"
+[31615] link "就任岗位"
+[31740] link "设置"
+[31619] link "HR职员任职"
+[31745] link "设置"
+[31623] link "禁用状态"
+[31750] link "设置"
+[31627] link "数据状态"
+[31755] link "设置"
+[31631] link "负责人岗位"
+[32123] checkbox unchecked
+0001 肖启波 否
+[32133] link "0001_GW000093_1"
+业务部 销售员 否 否 已审核 否
+[32149] checkbox unchecked
+220 刘站业 否
+[32159] link "220_GW000123_1"
+钣金生产部 生产 否 否 已审核 否
+[32175] checkbox unchecked
+HB001 杜成萍 否
+[32185] link "HB001_GW000101_1"
+财务部 会计 否 否 已审核 否
+[32201] checkbox unchecked
+LX207 沈宗富 否
+[32211] link "LX207_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+[32227] checkbox unchecked
+LX208 张森 否
+[32237] link "LX208_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+[32253] checkbox unchecked
+LX209 罗禹科 否
+[32263] link "LX209_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+[32279] checkbox unchecked
+LX210 朱恩迪 否
+[32289] link "LX210_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+[32305] checkbox unchecked
+LX211 黎光松 否
+... 2 lines cut here (bu.state(max=30000) or js(...))
+[32331] checkbox unchecked
+LX212 苏杉 否
+[32341] link "LX212_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+[32357] checkbox unchecked
+LX213 商林豪 否
+[32367] link "LX213_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+[32383] checkbox unchecked
+LX214 刘子章 否
+[32393] link "LX214_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+[32409] checkbox unchecked
+LX215 周兵 否
+[32419] link "LX215_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+[32435] checkbox unchecked
+LX216 施发荣 否
+[32445] link "LX216_GW000123_1"
+钣金生产部 生产 否 否 已审核 否
+已选 行
+第
+[6286] textbox = "1"
+1 页 / 1 页
+每页显示
+[6300] combobox = "15" collapsed
+[6301] button "select"
+行/
+共13行
+[420] textbox
+[421] textbox
+[422] textbox
+[/state]
+['*[5477] generic "我的方案 默认方案 快捷过滤 \xa0 员工任岗编码 select 请输入关键字后回车查询 \xa0 员工名称 select 请输入关键字后回车查询 保存 重置 50" focused', '*[32742] textbox "请输入关键字后回车查询"']

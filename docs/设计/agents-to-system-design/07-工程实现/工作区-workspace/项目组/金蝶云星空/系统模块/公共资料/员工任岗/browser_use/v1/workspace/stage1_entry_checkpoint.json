@@ -1,0 +1,544 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗信息列表（BD_NEWSTAFF，公共资料/员工任岗）",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+ "controls_found": [
+  {
+   "name": "用户名",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5,
+    "placeholder": "用户名",
+    "page": "login",
+    "value_seen": "孙海亮(预填)"
+   }
+  },
+  {
+   "name": "密码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 6,
+    "placeholder": "密码",
+    "page": "login",
+    "value_seen": "已填入(脱敏)"
+   }
+  },
+  {
+   "name": "登录",
+   "role": "button",
+   "locator": {
+    "text": "登录",
+    "page": "login"
+   }
+  },
+  {
+   "name": "数据中心",
+   "role": "listbox",
+   "locator": {
+    "text": "上海光梭未来",
+    "page": "login"
+   }
+  },
+  {
+   "name": "全局搜索",
+   "role": "searchbox",
+   "locator": {
+    "css": "input.kd-appplat-searchinput",
+    "page": "home",
+    "placeholder": "请输入内容进行搜索"
+   }
+  },
+  {
+   "name": "员工任岗-新增-工具栏-新增(新增/复制)",
+   "role": "menuitem",
+   "locator": {
+    "page": "form_new",
+    "split": [
+     "新增",
+     "复制"
+    ]
+   }
+  },
+  {
+   "name": "员工任岗-新增-工具栏-保存",
+   "role": "menuitem",
+   "locator": {
+    "page": "form_new",
+    "text": "保存"
+   }
+  },
+  {
+   "name": "员工任岗-新增-工具栏-提交(提交/撤销)",
+   "role": "menuitem",
+   "locator": {
+    "page": "form_new",
+    "split": [
+     "提交",
+     "撤销"
+    ]
+   }
+  },
+  {
+   "name": "员工任岗-新增-工具栏-审核(审核/反审核)",
+   "role": "menuitem",
+   "locator": {
+    "page": "form_new",
+    "split": [
+     "审核",
+     "反审核"
+    ]
+   }
+  },
+  {
+   "name": "员工任岗-新增-工具栏-业务操作(禁用/反禁用)",
+   "role": "menuitem",
+   "locator": {
+    "page": "form_new",
+    "split": [
+     "禁用",
+     "反禁用"
+    ]
+   }
+  },
+  {
+   "name": "员工任岗-新增-工具栏-人员详细信息",
+   "role": "menuitem",
+   "locator": {
+    "page": "form_new",
+    "text": "人员详细信息"
+   }
+  },
+  {
+   "name": "员工任岗-新增-工具栏-列表",
+   "role": "menuitem",
+   "locator": {
+    "page": "form_new",
+    "backendNodeId": 2305
+   }
+  },
+  {
+   "name": "员工任岗-新增-工具栏-选项(选项/附件/流式配置)",
+   "role": "menuitem",
+   "locator": {
+    "page": "form_new",
+    "split": [
+     "选项",
+     "附件",
+     "流式配置"
+    ]
+   }
+  },
+  {
+   "name": "员工任岗-新增-工具栏-退出",
+   "role": "menuitem",
+   "locator": {
+    "page": "form_new",
+    "text": "退出"
+   }
+  },
+  {
+   "name": "员工任岗-新增-右上溢出菜单",
+   "role": "menuitem",
+   "locator": {
+    "page": "form_new",
+    "x": 1156,
+    "items": [
+     "新增",
+     "复制",
+     "保存",
+     "提交",
+     "撤销",
+     "审核",
+     "反审核",
+     "业务操作",
+     "人员详细信息",
+     "前一",
+     "首张",
+     "后一",
+     "末张",
+     "列表",
+     "选项",
+     "附件",
+     "流式配置",
+     "退出"
+    ]
+   }
+  },
+  {
+   "name": "员工任岗-表单页签-关键信息/员工信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": [
+     2751,
+     2761
+    ],
+    "page": "form_new"
+   }
+  },
+  {
+   "name": "创建组织/使用组织",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": [
+     3005,
+     3046
+    ],
+    "page": "form_new",
+    "value": "100 上海光梭未来(禁用)"
+   }
+  },
+  {
+   "name": "是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 3015,
+    "page": "form_new",
+    "state": "unchecked"
+   }
+  },
+  {
+   "name": "所属部门",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 3028,
+    "page": "form_new",
+    "text": "select(F7)"
+   }
+  },
+  {
+   "name": "就任岗位",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 3059,
+    "page": "form_new",
+    "text": "select(F7)"
+   }
+  },
+  {
+   "name": "员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 3070,
+    "page": "form_new",
+    "placeholder": "保存时自动生成"
+   }
+  },
+  {
+   "name": "任岗开始日期",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 3073,
+    "page": "form_new",
+    "value": "2026/11/16"
+   }
+  },
+  {
+   "name": "员工(F7)",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 3091,
+    "page": "form_new",
+    "text": "select"
+   }
+  },
+  {
+   "name": "列表-过滤",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3901,
+    "page": "list"
+   }
+  },
+  {
+   "name": "列表-刷新",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3905,
+    "page": "list"
+   }
+  },
+  {
+   "name": "列表-新增(新增/复制)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3912,
+    "page": "list",
+    "split": [
+     "新增",
+     "复制"
+    ]
+   }
+  },
+  {
+   "name": "列表-删除",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3928,
+    "page": "list"
+   }
+  },
+  {
+   "name": "列表-提交",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3932,
+    "page": "list"
+   }
+  },
+  {
+   "name": "列表-审核(审核/反审核)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3941,
+    "page": "list",
+    "split": [
+     "审核",
+     "反审核"
+    ]
+   }
+  },
+  {
+   "name": "列表-业务操作(可见:禁用/反禁用)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3956,
+    "page": "list",
+    "visible": [
+     "禁用",
+     "反禁用"
+    ],
+    "hidden": [
+     "分配",
+     "取消分配",
+     "分配日志查询"
+    ]
+   }
+  },
+  {
+   "name": "列表-业务操作-分配(隐藏)",
+   "role": "menuitem",
+   "locator": {
+    "page": "list",
+    "text": "分配",
+    "display": "none",
+    "note": "DOM存在但当前条件不可见；已选中1行已审核记录仍隐藏；与stage2/stage3记录一致(分配/取消分配/分配日志查询)"
+   }
+  },
+  {
+   "name": "列表-业务操作-取消分配(隐藏)",
+   "role": "menuitem",
+   "locator": {
+    "page": "list",
+    "text": "取消分配",
+    "display": "none"
+   }
+  },
+  {
+   "name": "列表-业务操作-分配日志查询(隐藏)",
+   "role": "menuitem",
+   "locator": {
+    "page": "list",
+    "text": "分配日志查询",
+    "display": "none"
+   }
+  },
+  {
+   "name": "列表-选项",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4001,
+    "page": "list"
+   }
+  },
+  {
+   "name": "列表-退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4072,
+    "page": "list"
+   }
+  },
+  {
+   "name": "列表-快捷过滤(员工任岗编码/员工名称)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": [
+     5215,
+     5396
+    ],
+    "page": "list",
+    "placeholder": "请输入关键字后回车查询"
+   }
+  },
+  {
+   "name": "列表-组织树",
+   "role": "tree",
+   "locator": {
+    "backendNodeId": [
+     5956,
+     5964
+    ],
+    "page": "list",
+    "items": [
+     "上海光梭未来",
+     "业务部(BM000012)",
+     "仓储部(BM000013)",
+     "采购部(BM000014)",
+     "工程部(BM000015)",
+     "财务部(BM000016)",
+     "太仓制造部(BM000031)",
+     "钣金生产部(BM000032)"
+    ]
+   }
+  },
+  {
+   "name": "列表-数据列",
+   "role": "columnheader",
+   "locator": {
+    "page": "list",
+    "items": [
+     "员工编码",
+     "员工",
+     "来源于s-HR",
+     "员工任岗编码",
+     "所属部门",
+     "就任岗位",
+     "HR职员任职",
+     "禁用状态",
+     "数据状态",
+     "负责人岗位"
+    ]
+   }
+  },
+  {
+   "name": "列表-行选择checkbox",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 6742,
+    "page": "list",
+    "note": "行勾选后显示 已选 N 行"
+   }
+  },
+  {
+   "name": "列表-分页",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4672,
+    "page": "list",
+    "value": "1",
+    "note": "每页15行"
+   }
+  },
+  {
+   "name": "员工任岗信息-查看页签",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 16610,
+    "page": "form_view",
+    "note": "点击已有记录打开查看视图,字段全部disabled"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "step_id": "S1",
+   "phase": "navigate",
+   "action": "navigate",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "locator": {
+    "url": "http://58.210.201.106:8090/k3cloud",
+    "method": "new_tab/goto"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "金蝶云星空登录页：用户名/密码/登录/身份(命名用户身份)/语言(中文简体)/数据中心(上海光梭未来)；用户名已预填「孙海亮」"
+  },
+  {
+   "step_id": "S2",
+   "phase": "login",
+   "action": "fill",
+   "intent": "密码框填入 .env 提供的密码(读取为 os.environ['JINDIE_PASSWORD']，输出已脱敏)",
+   "locator": {
+    "username": "textbox[placeholder=用户名] 值=孙海亮(预填)",
+    "password": "textbox[placeholder=密码] 密码注入(9位,不回显)"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "密码来自项目 .env 的 web_password 键；未在结果中输出明文"
+  },
+  {
+   "step_id": "S3",
+   "phase": "login",
+   "action": "click",
+   "intent": "点击「登录」提交凭证",
+   "locator": {
+    "button": "登录 button"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "弹窗「该帐号已登录在线，确认让对方下线」→ 点「确认」"
+  },
+  {
+   "step_id": "S4",
+   "phase": "login",
+   "action": "click",
+   "intent": "确认顶替在线会话完成登录",
+   "locator": {
+    "dialog": "警告提示 该帐号已登录在线",
+    "confirm": "确认 link (backendNodeId=471)"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "进入新版主页控制台，右上角显示「孙海亮」，登录态有效"
+  },
+  {
+   "step_id": "S5",
+   "phase": "navigate",
+   "action": "open_global_search",
+   "intent": "展开主页全局搜索并输入「员工任岗」",
+   "locator": {
+    "search_icon": ".kd-fullsearch-searchicon ≈(962,26)",
+    "search_input": "input.kd-appplat-searchinput placeholder=请输入内容进行搜索"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "下拉命中「YGRG员工任岗 | 基础管理>基础资料>公共资料」"
+  },
+  {
+   "step_id": "S6",
+   "phase": "enter",
+   "action": "click",
+   "intent": "点击搜索结果进入目标功能 员工任岗(BD_NEWSTAFF)",
+   "locator": {
+    "result_item": "fullsearch 结果项 YGRG员工岗(基础管理>基础资料>公共资料) ≈(830,107)"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "打开页签「员工任岗 - 新增」(BD_NEWSTAFF 新增表单)：工具栏 新增(split)/保存/提交(split)/审核(split)/业务操作(split)/人员详细信息/列表/选项(split)/退出 + 右上溢出菜单(新增/复制/保存/提交/撤销/审核/反审核/业务操作/人员详细信息/前一/首张/后一/末张/列表/选项/附件/流式配置/退出)"
+  },
+  {
+   "step_id": "S7",
+   "phase": "enter",
+   "action": "click",
+   "intent": "切换到「员工任岗信息列表」确认列表级能力(本轮重点:分配)",
+   "locator": {
+    "menu": "菜单「列表」(backendNodeId=2305)"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "列表页签「员工任岗信息列表」：过滤/刷新/新增(split)/删除/提交(split)/审核(split:审核|反审核)/业务操作(可见仅禁用|反禁用)/选项/退出；行勾选后「已选1行」"
+  },
+  {
+   "step_id": "S8",
+   "phase": "verify",
+   "action": "inspect",
+   "intent": "本轮重点验证「分配」入口：展开列表/表单各菜单与右上溢出菜单，并用 js 检查隐藏 DOM",
+   "locator": {
+    "list_submenu": "业务操作→(禁用|反禁用 可见)",
+    "hidden_dom": "display:none 菜单项: 分配/取消分配/分配日志查询"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "分配/取消分配/分配日志查询 菜单项存在于 DOM 但 display:none（当前条件不可见，即使已选中1行已审核记录）；全局搜索亦无独立「基础资料分配」功能入口；与历史 stage2/stage3 记录一致"
+  }
+ ]
+}

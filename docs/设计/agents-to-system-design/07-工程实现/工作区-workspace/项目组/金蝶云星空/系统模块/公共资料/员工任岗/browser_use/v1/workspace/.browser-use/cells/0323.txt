@@ -1,0 +1,6 @@
+{'tag': 'DIV', 'cls': 'kd-ui-viewlocker', 'txt': ''}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el kd-kdgrid-base', 'txt': '设置编码设置助记码设置名称设置上级部门设'}
+{'tag': 'DIV', 'cls': '', 'txt': '设置编码设置助记码设置名称设置上级部门设'}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el', 'txt': '设置编码设置助记码设置名称设置上级部门设'}
+{'tag': 'DIV', 'cls': 'k-pane', 'txt': '设置编码设置助记码设置名称设置上级部门设'}
+{'tag': 'DIV', 'cls': 'k-ui-noborder k-widget k-splitter', 'txt': '分组查询   !分组维度  部门分组 !'}

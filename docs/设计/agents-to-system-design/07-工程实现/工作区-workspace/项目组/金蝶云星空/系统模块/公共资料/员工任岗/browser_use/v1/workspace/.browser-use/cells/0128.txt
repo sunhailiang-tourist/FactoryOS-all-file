@@ -1,0 +1,10 @@
+[{'cls': 'kd-imgbtn-span-container', 't': 1092, 'l': 12, 'w': 24},
+ {'cls': 'kd-imgbtntextspan kd-mainconsole-usernametext', 't': 1120, 'l': 10, 'w': 42},
+ {'cls': 'kd-mouseover-el HeadMenuSplitButtonStyle kd-consoleheader-btnring', 't': 1056, 'l': 4, 'w': 20},
+ {'cls': 'HeadMenuSplitButtonStyle', 't': 1056, 'l': 14, 'w': 20},
+ {'cls': 'kd-mouseover-el HeadMenuSplitButtonStyle kd-consoleheader-btnhelp', 't': 1020, 'l': 9, 'w': 20},
+ {'cls': 'HeadMenuSplitButtonStyle', 't': 1020, 'l': 14, 'w': 20},
+ {'cls': 'kd-mouseover-el HeadMenuSplitButtonStyle kd-consoleheader-btnring', 't': 984, 'l': 4, 'w': 20},
+ {'cls': 'HeadMenuSplitButtonStyle', 't': 984, 'l': 14, 'w': 20},
+ {'cls': 'kd-mouseover-el kdfullsearchExtend', 't': 952, 'l': 12, 'w': 20},
+ {'cls': 'kd-fullsearch-searchicon', 't': 952, 'l': 16, 'w': 20}]

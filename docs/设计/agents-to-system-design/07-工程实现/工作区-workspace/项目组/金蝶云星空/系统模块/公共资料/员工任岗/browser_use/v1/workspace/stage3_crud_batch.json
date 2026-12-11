@@ -1,0 +1,350 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗信息列表 (BD_NEWSTAFF) 增删改查实操",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+ "steps": [
+  {
+   "step_id": "S16",
+   "phase": "read",
+   "action": "quick_filter_search",
+   "intent": "读：快捷过滤「员工任岗编码 包含 0001」回车查询",
+   "ok": true,
+   "url_after": "(SPA同页) 员工任岗信息列表",
+   "locator": {
+    "backendNodeId": 26213,
+    "op": "包含",
+    "keyword": "0001"
+   },
+   "note": "列表过滤为共14行（编码均含0001子串），查询功能验证通过"
+  },
+  {
+   "step_id": "S17",
+   "phase": "create",
+   "action": "open_new_form",
+   "intent": "写：点工具栏「新增」打开员工任岗新增表单",
+   "ok": true,
+   "url_after": "(SPA同页) tab[员工任岗信息 - 新增]",
+   "locator": {
+    "新增_menuitem": 24857
+   },
+   "note": "新表单含必填：所属部门/就任岗位/员工；员工任岗编码提示保存时自动生成"
+  },
+  {
+   "step_id": "S18",
+   "phase": "create",
+   "action": "save_empty_validation",
+   "intent": "写尝试：空表单直接点「保存」，验证必填校验",
+   "ok": true,
+   "url_after": "(SPA同页)",
+   "locator": {
+    "保存_menuitem": 32259
+   },
+   "note": "被拦截：弹出『字段必录提示』面板（Close按钮），所属部门/就任岗位/员工标记为!（必录未填），保存未执行——校验行为记录"
+  },
+  {
+   "step_id": "S19",
+   "phase": "create",
+   "action": "fill_f7_fields",
+   "intent": "写：F7选择器填齐必填字段",
+   "ok": true,
+   "url_after": "(SPA同页)",
+   "locator": {
+    "所属部门_icon_xy": [
+     610,
+     240
+    ],
+    "就任岗位_icon_xy": [
+     610,
+     265
+    ],
+    "员工_icon_xy": [
+     295,
+     242
+    ]
+   },
+   "note": "部门列表弹窗双击业务部(BM000012)；岗位信息列表弹窗（按部门过滤仅GW000093销售员）双击带回；员工列表弹窗（共35行）双击甘伟元(021，无主任岗)；选择员工后『是否主岗位』自动勾选并弹出员工详情预览窗（已关闭）"
+  },
+  {
+   "step_id": "S20",
+   "phase": "create",
+   "action": "save_record",
+   "intent": "写：保存第1条记录",
+   "ok": true,
+   "url_after": "(SPA同页) tab 标题变为[员工任岗信息 - 修改]",
+   "locator": {
+    "保存_menuitem": 32259
+   },
+   "note": "保存成功：编码自动生成 021_GW000093_1，员工字段锁定为甘伟元，记录数据状态=创建"
+  },
+  {
+   "step_id": "S21",
+   "phase": "read",
+   "action": "verify_created",
+   "intent": "读：列表过滤 021_GW 验证新记录",
+   "ok": true,
+   "url_after": "(SPA同页)",
+   "locator": {
+    "quick_filter": "021_GW"
+   },
+   "note": "共1行：021_GW000093_1 | 甘伟元 | 业务部 | 销售员 | 数据状态=创建 ✓"
+  },
+  {
+   "step_id": "S22",
+   "phase": "create",
+   "action": "create_second_record",
+   "intent": "写：再新增第2条（苏杉022）用于批量删除验证",
+   "ok": true,
+   "url_after": "(SPA同页)",
+   "locator": {
+    "新增_menuitem": 24857,
+    "保存_menuitem": 52118
+   },
+   "note": "F7填齐 业务部/销售员/苏杉022 → 点保存 → 系统提示『员工任岗编码为“022_GW000093_1”员工名称为“苏杉”的员工任岗信息，保存成功！』，编码自动生成"
+  },
+  {
+   "step_id": "S23",
+   "phase": "delete",
+   "action": "batch_delete",
+   "intent": "写/批量：勾选两条自建记录(021+022)一次点删除（批量删除）",
+   "ok": true,
+   "url_after": "(SPA同页) 操作结果面板",
+   "locator": {
+    "checkbox_021": 66704,
+    "checkbox_022": 66730,
+    "删除_menuitem": 62065,
+    "row_checkbox_note": "复选框input隐藏，需以可视坐标点击"
+   },
+   "note": "已选2行→删除。系统返回批量结果面板：021_GW000093_1 甘伟元 删除成功！；022_GW000093_1 苏杉 失败——『孙海亮使用业务单据[员工任岗信息-022_GW000093_1-修改]冲突，请稍候再使用』（022的修改tab仍打开所致）。一次请求含2条删除，验证了批量通道与冲突保护"
+  },
+  {
+   "step_id": "S24",
+   "phase": "delete",
+   "action": "close_tab_and_retry",
+   "intent": "写：关闭022修改tab解除单据锁，重删022",
+   "ok": true,
+   "url_after": "(SPA同页)",
+   "locator": {
+    "022_tab": 52048,
+    "退出_menuitem": 52239,
+    "022_checkbox": 71584,
+    "删除_menuitem": 24873
+   },
+   "note": "关闭tab后过滤022_GW（共1行）→勾选→删除→系统提示『员工任岗编码为“022_GW000093_1”员工名称为“苏杉”的员工任岗信息，删除成功！』"
+  },
+  {
+   "step_id": "S25",
+   "phase": "read",
+   "action": "verify_rollback",
+   "intent": "读：验证回滚完成",
+   "ok": true,
+   "url_after": "(SPA同页)",
+   "locator": {
+    "quick_filter": "021_GW / 022_GW"
+   },
+   "note": "两过滤均共0行；列表无 021_GW000093_1 / 022_GW000093_1 残留——测试数据全部清理，系统恢复原状。备注：过滤文本框遗留 '022_GW' 未清空（selectAll快捷键对自定义组件无效），仅影响视图不影响数据"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "快捷过滤-员工任岗编码输入框",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 26213,
+    "op_listbox": 26176,
+    "op": "包含",
+    "verified": "回车即触发查询"
+   }
+  },
+  {
+   "name": "工具栏-新增(split)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 24857,
+    "click": "主按钮打开新增表单; 下拉含复制"
+   }
+  },
+  {
+   "name": "工具栏-删除",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 24873,
+    "center_xy": [
+     234,
+     97
+    ],
+    "verified": "批量删除通道(多选行后一次执行)"
+   }
+  },
+  {
+   "name": "工具栏-刷新",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 24850
+   }
+  },
+  {
+   "name": "新增表单-所属部门",
+   "role": "F7选择器",
+   "locator": {
+    "icon_xy": [
+     610,
+     240
+    ],
+    "textbox": 33081,
+    "dialog": "部门列表(共13行)",
+    "filled": "BM000012 业务部"
+   }
+  },
+  {
+   "name": "新增表单-就任岗位",
+   "role": "F7选择器",
+   "locator": {
+    "icon_xy": [
+     610,
+     265
+    ],
+    "textbox": 33112,
+    "dialog": "岗位信息列表(按部门过滤)",
+    "filled": "GW000093 销售员"
+   }
+  },
+  {
+   "name": "新增表单-员工",
+   "role": "F7选择器",
+   "locator": {
+    "icon_xy": [
+     295,
+     242
+    ],
+    "textbox": 33144,
+    "dialog": "员工列表(共35行,列:员工姓名/编号/主任岗岗位/主任岗开始日期/来源于s-HR)",
+    "filled": "甘伟元021 / 苏杉022"
+   }
+  },
+  {
+   "name": "新增表单-是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 33065,
+    "behavior": "选员工后自动勾选"
+   }
+  },
+  {
+   "name": "新增表单-员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 33120,
+    "state": "disabled",
+    "behavior": "保存成功后自动生成(021_GW000093_1 / 022_GW000093_1)"
+   }
+  },
+  {
+   "name": "新增表单-保存",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 32259,
+    "center_xy": [
+     147,
+     105
+    ]
+   }
+  },
+  {
+   "name": "必填校验提示",
+   "role": "dialog",
+   "locator": {
+    "panel": "字段必录提示(Collapsebtn/Close)",
+    "rule": "所属部门/就任岗位/员工任一未填即拦截保存,字段标!"
+   }
+  },
+  {
+   "name": "保存成功提示",
+   "role": "dialog",
+   "locator": {
+    "sample": "员工任岗编码为“022_GW000093_1”员工名称为“苏杉”的员工任岗信息，保存成功！",
+    "button": "确定(可能自动消失)"
+   }
+  },
+  {
+   "name": "批量删除结果面板",
+   "role": "dialog",
+   "locator": {
+    "buttons": [
+     "查看",
+     "引出全部记录",
+     "引出失败记录",
+     "退出"
+    ],
+    "columns": [
+     "序号",
+     "关键字",
+     "状态",
+     "信息",
+     "信息类型"
+    ],
+    "results": [
+     "021成功",
+     "022冲突失败(单据被打开锁定)"
+    ]
+   }
+  },
+  {
+   "name": "删除成功提示",
+   "role": "dialog",
+   "locator": {
+    "sample": "员工任岗编码为“022_GW000093_1”员工名称为“苏杉”的员工任岗信息，删除成功！",
+    "button": "确定"
+   }
+  },
+  {
+   "name": "单据冲突保护",
+   "role": "behavior",
+   "locator": {
+    "message": "『孙海亮』使用业务单据：员工任岗信息 业务操作-[员工任岗信息-022_GW000093_1-修改]冲突，请稍候再使用",
+    "resolution": "关闭该单据修改tab后重删成功"
+   }
+  },
+  {
+   "name": "员工详情预览窗",
+   "role": "dialog",
+   "locator": {
+    "title": "员工 – 修改",
+    "tabs": [
+     "基本信息",
+     "员工任岗信息",
+     "财务信息"
+    ],
+    "close_xy": [
+     1019,
+     43
+    ],
+    "note": "选择员工后自动弹出"
+   }
+  },
+  {
+   "name": "tab页签",
+   "role": "tab",
+   "locator": {
+    "samples": [
+     "员工任岗信息 - 新增",
+     "员工任岗信息 - 修改",
+     "员工任岗信息列表"
+    ],
+    "behavior": "保存后新增tab自动转为修改tab；tab未关闭时列表删除同单据冲突"
+   }
+  },
+  {
+   "name": "数据状态取值",
+   "role": "text",
+   "locator": {
+    "observed": [
+     "创建",
+     "暂存",
+     "已审核",
+     "审核中",
+     "重新审核"
+    ],
+    "new_records": "创建"
+   }
+  }
+ ]
+}

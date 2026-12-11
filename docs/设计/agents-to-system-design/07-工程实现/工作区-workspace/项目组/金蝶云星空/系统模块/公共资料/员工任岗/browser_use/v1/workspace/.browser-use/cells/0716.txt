@@ -1,0 +1,2 @@
+[]
+[{"txt": "", "title": "", "cls": " k-i-close mainTabCloseButton"}, {"txt": "", "title": "", "cls": " k-i-close mainTabCloseButton"}, {"txt": "", "title": "", "cls": "k-icon k-i-close"}, {"txt": "", "title": "", "cls": "k-icon k-i-close"}]

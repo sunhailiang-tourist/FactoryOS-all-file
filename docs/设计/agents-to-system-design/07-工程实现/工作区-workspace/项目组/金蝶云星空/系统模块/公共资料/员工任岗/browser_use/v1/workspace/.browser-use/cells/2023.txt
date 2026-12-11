@@ -1,0 +1,2 @@
+{"x":325,"y":276}
+{"cbChecked":true,"cls":"k-state-selected kd-state-selected","picked":"已选 1 行"}

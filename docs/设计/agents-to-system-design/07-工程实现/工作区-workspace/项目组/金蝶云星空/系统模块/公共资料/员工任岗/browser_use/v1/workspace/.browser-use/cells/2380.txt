@@ -1,0 +1,1 @@
+[{"x": 325, "y": 280, "tag": "LABEL", "cls": "k-checkbox-label"}, {"x": 325, "y": 288, "tag": "LABEL", "cls": "k-checkbox-label"}]

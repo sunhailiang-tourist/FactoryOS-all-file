@@ -1,0 +1,3 @@
+sel: 已选 1 行
+dialog: [{'t': '确定', 'x': 81, 'y': 182}]
+after: {"msg":[],"rowsLeft":0}

@@ -1,0 +1,735 @@
+{
+  "ok": true,
+  "engine": "arw_github",
+  "provider": "github",
+  "source_url": "https://github.com/julyser/gdzcpd",
+  "resolved_url": "https://github.com/julyser/gdzcpd",
+  "owner": "julyser",
+  "repo": "gdzcpd",
+  "default_branch": "main",
+  "eligible_full_bundle": true,
+  "bundle_mode": "full",
+  "skip_reason": null,
+  "cache_rel_path": "library/GitHub/julyser__gdzcpd",
+  "library_rel_path": "library/GitHub/julyser__gdzcpd",
+  "commit_sha": "dcbf5b2392de29ae5903959391cd2b01746484fa",
+  "tree": {
+    "version": 1,
+    "root": [
+      {
+        "name": "frontend",
+        "path": "frontend",
+        "type": "dir",
+        "size": 0,
+        "sha": "",
+        "previewable": true,
+        "language": "",
+        "children": [
+          {
+            "name": "public",
+            "path": "frontend/public",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "vite.svg",
+                "path": "frontend/public/vite.svg",
+                "type": "file",
+                "size": 1497,
+                "sha": "e7b8dfb1b2a60bd50538bec9f876511b9cac21e3",
+                "previewable": true,
+                "language": "text"
+              }
+            ]
+          },
+          {
+            "name": "src",
+            "path": "frontend/src",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "api",
+                "path": "frontend/src/api",
+                "type": "dir",
+                "size": 0,
+                "sha": "",
+                "previewable": true,
+                "language": "",
+                "children": [
+                  {
+                    "name": "index.js",
+                    "path": "frontend/src/api/index.js",
+                    "type": "file",
+                    "size": 2532,
+                    "sha": "75bb6f09fb9a5bbea5fa28077f5cc9f712081d25",
+                    "previewable": true,
+                    "language": "javascript"
+                  }
+                ]
+              },
+              {
+                "name": "assets",
+                "path": "frontend/src/assets",
+                "type": "dir",
+                "size": 0,
+                "sha": "",
+                "previewable": true,
+                "language": "",
+                "children": [
+                  {
+                    "name": "vue.svg",
+                    "path": "frontend/src/assets/vue.svg",
+                    "type": "file",
+                    "size": 496,
+                    "sha": "770e9d333ee70e75fe7c0bad7fb13e4f6ed4627a",
+                    "previewable": true,
+                    "language": "text"
+                  }
+                ]
+              },
+              {
+                "name": "components",
+                "path": "frontend/src/components",
+                "type": "dir",
+                "size": 0,
+                "sha": "",
+                "previewable": true,
+                "language": "",
+                "children": [
+                  {
+                    "name": "HelloWorld.vue",
+                    "path": "frontend/src/components/HelloWorld.vue",
+                    "type": "file",
+                    "size": 847,
+                    "sha": "546ebbc624b0e3baf58efc6a8dd149ac5e6074e6",
+                    "previewable": true,
+                    "language": "text"
+                  }
+                ]
+              },
+              {
+                "name": "router",
+                "path": "frontend/src/router",
+                "type": "dir",
+                "size": 0,
+                "sha": "",
+                "previewable": true,
+                "language": "",
+                "children": [
+                  {
+                    "name": "index.js",
+                    "path": "frontend/src/router/index.js",
+                    "type": "file",
+                    "size": 1179,
+                    "sha": "36d23d0d552f5b4c770f10e8f15ebd3dda87d299",
+                    "previewable": true,
+                    "language": "javascript"
+                  }
+                ]
+              },
+              {
+                "name": "views",
+                "path": "frontend/src/views",
+                "type": "dir",
+                "size": 0,
+                "sha": "",
+                "previewable": true,
+                "language": "",
+                "children": [
+                  {
+                    "name": "AssetCards.vue",
+                    "path": "frontend/src/views/AssetCards.vue",
+                    "type": "file",
+                    "size": 12690,
+                    "sha": "5ba7ae6bf4618cea5489bee8a298fc9e84b939ee",
+                    "previewable": true,
+                    "language": "text"
+                  },
+                  {
+                    "name": "AssetCategories.vue",
+                    "path": "frontend/src/views/AssetCategories.vue",
+                    "type": "file",
+                    "size": 6689,
+                    "sha": "be5dd730c7f4acff2790958e14dc46ea074816d7",
+                    "previewable": true,
+                    "language": "text"
+                  },
+                  {
+                    "name": "AssetInventory.vue",
+                    "path": "frontend/src/views/AssetInventory.vue",
+                    "type": "file",
+                    "size": 8892,
+                    "sha": "1e6cd83c6abe8288faea4f52de54c1769fac5497",
+                    "previewable": true,
+                    "language": "text"
+                  },
+                  {
+                    "name": "AssetMaintenance.vue",
+                    "path": "frontend/src/views/AssetMaintenance.vue",
+                    "type": "file",
+                    "size": 11998,
+                    "sha": "a2c0fdf813f77765ef756a8372212e95c17284da",
+                    "previewable": true,
+                    "language": "text"
+                  },
+                  {
+                    "name": "AssetScan.vue",
+                    "path": "frontend/src/views/AssetScan.vue",
+                    "type": "file",
+                    "size": 10905,
+                    "sha": "d36454a68f8dfd8ad772b5d863b379937ec4d3fa",
+                    "previewable": true,
+                    "language": "text"
+                  },
+                  {
+                    "name": "AssetScrap.vue",
+                    "path": "frontend/src/views/AssetScrap.vue",
+                    "type": "file",
+                    "size": 7996,
+                    "sha": "0ccb41dba7626400ecf85575015c485b0b212904",
+                    "previewable": true,
+                    "language": "text"
+                  },
+                  {
+                    "name": "AssetTransfer.vue",
+                    "path": "frontend/src/views/AssetTransfer.vue",
+                    "type": "file",
+                    "size": 8832,
+                    "sha": "cd11ad520186538128cc16fb046965f4bd3d9929",
+                    "previewable": true,
+                    "language": "text"
+                  },
+                  {
+                    "name": "AssetUse.vue",
+                    "path": "frontend/src/views/AssetUse.vue",
+                    "type": "file",
+                    "size": 11447,
+                    "sha": "fdb435322568690eed5ee9874e1edc5e7e0934f4",
+                    "previewable": true,
+                    "language": "text"
+                  },
+                  {
+                    "name": "Home.vue",
+                    "path": "frontend/src/views/Home.vue",
+                    "type": "file",
+                    "size": 6759,
+                    "sha": "256b9fd18c106f67806aac2a6b2f87411e37ec94",
+                    "previewable": true,
+                    "language": "text"
+                  }
+                ]
+              },
+              {
+                "name": "App.vue",
+                "path": "frontend/src/App.vue",
+                "type": "file",
+                "size": 3890,
+                "sha": "979e882a0083fa8b18405b8ccfbf73ba4dcaed57",
+                "previewable": true,
+                "language": "text"
+              },
+              {
+                "name": "main.js",
+                "path": "frontend/src/main.js",
+                "type": "file",
+                "size": 249,
+                "sha": "11411ee24a76599d614c7168872a5677073bd112",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "style.css",
+                "path": "frontend/src/style.css",
+                "type": "file",
+                "size": 1269,
+                "sha": "f6913154345dbceb3a705e2583ed9afb3857924e",
+                "previewable": true,
+                "language": "css"
+              }
+            ]
+          },
+          {
+            "name": ".gitignore",
+            "path": "frontend/.gitignore",
+            "type": "file",
+            "size": 253,
+            "sha": "a547bf36d8d11a4f89c59c144f24795749086dd1",
+            "previewable": true,
+            "language": "text"
+          },
+          {
+            "name": "index.html",
+            "path": "frontend/index.html",
+            "type": "file",
+            "size": 355,
+            "sha": "7d082ee41f36016c79b37d258e884c4f940b13d7",
+            "previewable": true,
+            "language": "html"
+          },
+          {
+            "name": "package-lock.json",
+            "path": "frontend/package-lock.json",
+            "type": "file",
+            "size": 81384,
+            "sha": "f3e19ec5d2c1e6f9bb54d598dde92ed4ddf59711",
+            "previewable": true,
+            "language": "json"
+          },
+          {
+            "name": "package.json",
+            "path": "frontend/package.json",
+            "type": "file",
+            "size": 396,
+            "sha": "a072375178a3c4b9e629e276a48b8f0a600b072c",
+            "previewable": true,
+            "language": "json"
+          },
+          {
+            "name": "README.md",
+            "path": "frontend/README.md",
+            "type": "file",
+            "size": 385,
+            "sha": "1511959c22b74118c06679739cf9abe2ceeea48c",
+            "previewable": true,
+            "language": "markdown"
+          },
+          {
+            "name": "vite.config.js",
+            "path": "frontend/vite.config.js",
+            "type": "file",
+            "size": 155,
+            "sha": "bbcf80cca93e72ac5583c66d220957216a001f94",
+            "previewable": true,
+            "language": "javascript"
+          }
+        ]
+      },
+      {
+        "name": "src",
+        "path": "src",
+        "type": "dir",
+        "size": 0,
+        "sha": "",
+        "previewable": true,
+        "language": "",
+        "children": [
+          {
+            "name": "config",
+            "path": "src/config",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "database.js",
+                "path": "src/config/database.js",
+                "type": "file",
+                "size": 268,
+                "sha": "b0dfe6cfa32203a1a57781d8b7d5b4e22371af93",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "kingdee.js",
+                "path": "src/config/kingdee.js",
+                "type": "file",
+                "size": 345,
+                "sha": "341180e61855822e46ac7cf7e75f631ebbabfd2f",
+                "previewable": true,
+                "language": "javascript"
+              }
+            ]
+          },
+          {
+            "name": "controllers",
+            "path": "src/controllers",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "assetCardController.js",
+                "path": "src/controllers/assetCardController.js",
+                "type": "file",
+                "size": 2651,
+                "sha": "eb9228a88fdbd0a2a673ffb0ea41039aa5b64fe2",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "assetCategoryController.js",
+                "path": "src/controllers/assetCategoryController.js",
+                "type": "file",
+                "size": 2137,
+                "sha": "ac7204850a368d0e1182870198dc7dcb40073f1a",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "assetInventoryController.js",
+                "path": "src/controllers/assetInventoryController.js",
+                "type": "file",
+                "size": 4016,
+                "sha": "4d1ef9aac7f2ddfde355f4d2fc4db9300dee35db",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "assetMaintenanceController.js",
+                "path": "src/controllers/assetMaintenanceController.js",
+                "type": "file",
+                "size": 3955,
+                "sha": "f1d2e02d0c1130ff4804774ecca5f33673af849f",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "assetScrapController.js",
+                "path": "src/controllers/assetScrapController.js",
+                "type": "file",
+                "size": 2847,
+                "sha": "e993b3c9d5cd6d449034dfe898880b1eb1b58f02",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "assetTransferController.js",
+                "path": "src/controllers/assetTransferController.js",
+                "type": "file",
+                "size": 2855,
+                "sha": "8af9666ad9352bff3c8c84880f3a5c93eb5d3c83",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "assetUseController.js",
+                "path": "src/controllers/assetUseController.js",
+                "type": "file",
+                "size": 4020,
+                "sha": "8a7baceea924448e6bb11ec0e96d0f343cf2db0b",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "kingdeeController.js",
+                "path": "src/controllers/kingdeeController.js",
+                "type": "file",
+                "size": 4410,
+                "sha": "87ea7096d37172213aee6547f907d152da346ff3",
+                "previewable": true,
+                "language": "javascript"
+              }
+            ]
+          },
+          {
+            "name": "models",
+            "path": "src/models",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "AssetCard.js",
+                "path": "src/models/AssetCard.js",
+                "type": "file",
+                "size": 1565,
+                "sha": "0c12c7631a0a78fdd33ad3989b5dc1f0df6fc0a4",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "AssetCategory.js",
+                "path": "src/models/AssetCategory.js",
+                "type": "file",
+                "size": 688,
+                "sha": "34e6ac6bfb31ceb39d283b2a178930876105a134",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "AssetInventoryRecord.js",
+                "path": "src/models/AssetInventoryRecord.js",
+                "type": "file",
+                "size": 1100,
+                "sha": "58f3ff19e12f10fafbecf00d1c68983e5ded9dfc",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "AssetMaintenanceRecord.js",
+                "path": "src/models/AssetMaintenanceRecord.js",
+                "type": "file",
+                "size": 1285,
+                "sha": "a25a80934771a53059b26ab9c1419502115698df",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "AssetScrapRecord.js",
+                "path": "src/models/AssetScrapRecord.js",
+                "type": "file",
+                "size": 1033,
+                "sha": "0a431c4a691eb6b484324e4878bfd9c368051540",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "AssetTransferRecord.js",
+                "path": "src/models/AssetTransferRecord.js",
+                "type": "file",
+                "size": 1228,
+                "sha": "930f99849a3da31df160be80c19b64569770fe67",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "AssetUseRecord.js",
+                "path": "src/models/AssetUseRecord.js",
+                "type": "file",
+                "size": 1217,
+                "sha": "b17651be0447bd8776195c969c6598e98bf71eb4",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "index.js",
+                "path": "src/models/index.js",
+                "type": "file",
+                "size": 556,
+                "sha": "1403db4dbc740c8570c3962be4f9ffb121d82e07",
+                "previewable": true,
+                "language": "javascript"
+              }
+            ]
+          },
+          {
+            "name": "routes",
+            "path": "src/routes",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "assetCardRoutes.js",
+                "path": "src/routes/assetCardRoutes.js",
+                "type": "file",
+                "size": 504,
+                "sha": "e8f6b97c99a42619f8ce2eed494ef815908f004d",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "assetCategoryRoutes.js",
+                "path": "src/routes/assetCategoryRoutes.js",
+                "type": "file",
+                "size": 465,
+                "sha": "1f4c061cef4e4092929d2d7f510f9aa6a0b84d24",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "assetInventoryRoutes.js",
+                "path": "src/routes/assetInventoryRoutes.js",
+                "type": "file",
+                "size": 536,
+                "sha": "2d1776847f5dc4efd61eed6211c70997c222992c",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "assetMaintenanceRoutes.js",
+                "path": "src/routes/assetMaintenanceRoutes.js",
+                "type": "file",
+                "size": 558,
+                "sha": "f90b6515191a053c998ee2d6019072c38e413ecb",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "assetScrapRoutes.js",
+                "path": "src/routes/assetScrapRoutes.js",
+                "type": "file",
+                "size": 450,
+                "sha": "de658ae7bf9a4a47b8159c7e70b59fe63f0039b1",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "assetTransferRoutes.js",
+                "path": "src/routes/assetTransferRoutes.js",
+                "type": "file",
+                "size": 471,
+                "sha": "6362baf795181d8638af80973b350c1a85c94a20",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "assetUseRoutes.js",
+                "path": "src/routes/assetUseRoutes.js",
+                "type": "file",
+                "size": 495,
+                "sha": "f2e284b387018eb539755aca066f353c68d995be",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "index.js",
+                "path": "src/routes/index.js",
+                "type": "file",
+                "size": 959,
+                "sha": "26240d578fdd5ea78f81738be2d0b22a3d9cbb22",
+                "previewable": true,
+                "language": "javascript"
+              },
+              {
+                "name": "kingdeeRoutes.js",
+                "path": "src/routes/kingdeeRoutes.js",
+                "type": "file",
+                "size": 599,
+                "sha": "1f4e6e448182caa04cdaceca7a1144b877a607f3",
+                "previewable": true,
+                "language": "javascript"
+              }
+            ]
+          },
+          {
+            "name": "services",
+            "path": "src/services",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "kingdeeService.js",
+                "path": "src/services/kingdeeService.js",
+                "type": "file",
+                "size": 5698,
+                "sha": "c39ef963db15df9ff10677c69b7f0d7464045699",
+                "previewable": true,
+                "language": "javascript"
+              }
+            ]
+          },
+          {
+            "name": "utils",
+            "path": "src/utils",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "dbInit.js",
+                "path": "src/utils/dbInit.js",
+                "type": "file",
+                "size": 1017,
+                "sha": "89ef34eb275d249608d4f5a8c837a61fd075a9ee",
+                "previewable": true,
+                "language": "javascript"
+              }
+            ]
+          },
+          {
+            "name": "app.js",
+            "path": "src/app.js",
+            "type": "file",
+            "size": 800,
+            "sha": "2235585dfe44430e8273793c1438526d0a4ee5b9",
+            "previewable": true,
+            "language": "javascript"
+          }
+        ]
+      },
+      {
+        "name": ".env.example",
+        "path": ".env.example",
+        "type": "file",
+        "size": 369,
+        "sha": "ff400030541e76d78bf9eeb3cb69946f8416148f",
+        "previewable": true,
+        "language": "text"
+      },
+      {
+        "name": ".gitignore",
+        "path": ".gitignore",
+        "type": "file",
+        "size": 485,
+        "sha": "2b57b9f45ee365a44900672395db2e9f4ef8198a",
+        "previewable": true,
+        "language": "text"
+      },
+      {
+        "name": "package-lock.json",
+        "path": "package-lock.json",
+        "type": "file",
+        "size": 106911,
+        "sha": "537f87970d7150a5b5837506cb18fc74cf143c81",
+        "previewable": true,
+        "language": "json"
+      },
+      {
+        "name": "package.json",
+        "path": "package.json",
+        "type": "file",
+        "size": 726,
+        "sha": "40fca922fc9a3e2c229a3f1cf14d20cd41ee49f1",
+        "previewable": true,
+        "language": "json"
+      },
+      {
+        "name": "README.md",
+        "path": "README.md",
+        "type": "file",
+        "size": 6696,
+        "sha": "07250b119cca3f7ee97aa82e7409f3b574e79fad",
+        "previewable": true,
+        "language": "markdown"
+      }
+    ],
+    "file_count": 58,
+    "truncated": false
+  },
+  "files_materialized": [
+    {
+      "path": "README.md",
+      "bytes": 6696,
+      "sha256": "82e3789d6baaba7e00a0eb63354c289ee97f01274ff417acff0f38b6fffccf3d"
+    },
+    {
+      "path": "frontend/README.md",
+      "bytes": 385,
+      "sha256": "309627dbb136135f84b9e5d12c06b4261b9b1f8cb169f8cdb8023f867b7a4165"
+    }
+  ],
+  "zipball": {
+    "present": true,
+    "rel_path": "library/GitHub/julyser__gdzcpd/_repo.zip",
+    "bytes": 112400,
+    "content_type": "application/zip"
+  },
+  "markdown_summary": "# julyser/gdzcpd\n\n- branch: `main`\n- commit: `dcbf5b2392de`\n- files(in tree): 58\n- zip_bytes: 112400\n- description: 固定资产盘点\n\n## README\n\n# 固定资产管理系统\n\n## 项目简介\n\n固定资产管理系统是一个完整的资产管理解决方案，支持资产类别管理、资产卡片管理、资产领用、资产归还、资产维修、资产报废、资产盘点、资产调拨等功能。系统支持通过H5和PDA进行资产扫描盘点，并对接金蝶云星空ERP系统。\n\n## 功能特性\n\n- **资产类别管理**：支持资产类别的增删改查\n- **资产卡片管理**：支持资产卡片的完整信息管理，包括基本信息、状态、位置等\n- **资产领用归还**：支持资产的领用和归还操作\n- **资产维修管理**：支持资产的维修申请和维修完成操作\n- **资产报废管理**：支持资产的报废申请和记录管理\n- **资产盘点**：支持通过H5扫描和PDA操作进行资产盘点\n- **资产调拨**：支持资产在不同部门之间的调拨\n- **金蝶云星空集成**：支持与金蝶云星空ERP系统的数据同步\n\n## 技术栈\n\n- **后端**：Node.js、Express、MySQL、Sequelize\n- **前端**：Vue 3、Element Plus、Vue Router、Axios\n- **其他**：JWT认证、RESTful API\n\n## 系统要求\n\n- Node.js 14.0+ \n- MySQL 5.7+ \n- npm 6.0+ \n\n## 安装配置\n\n### 1. 克隆项目\n\n```bash\ngit clone <项目地址>\ncd gdzcpd\n```\n\n### 2. 安装后端依赖\n\n```bash\nnpm install\n```\n\n### 3. 安装前端依赖\n\n```bash\ncd frontend\nnpm install\ncd ..\n```\n\n### 4. 配置环境变量\n\n复制 `.env.example` 文件为 `.env`，并根据实际情况修改配置：\n\n```env\n# 数据库配置\nDB_HOST=localhost\nDB_PORT=3306\nDB_NAME=gdzcpd\nDB_USER=root\nDB_PASSWORD=your_mysql_password\n\n# 服务器配置\nPORT=3000\n\n# 金蝶云星空配置\nKINGDEE_APP_ID=your_kingdee_app_id\nKINGDEE_APP_SECRET=your_kingdee_app_secret\nKINGDEE_TENANT_ID=your_kingdee_tenant_id\nKINGDEE_ACCOUNT_ID=your_kingdee_account_id\nKINGDEE_BASE_URL=https://openapi.kingdee.com\n```\n\n### 5. 初始化数据库\n\n首先确保MySQL服务已经启动，并且已经创建了名为 `gdzcpd` 的数据库。然后运行：\n\n```bash\nnpm run init-db\n```\n\n这将创建数据库表结构并初始化基础数据。\n\n## 启动系统\n\n### 启动后端服务\n\n```bash\nnpm start\n# 或使用开发模式（支持热重载）\nnpm run dev\n```\n\n后端服务将在 `http://localhost:3000` 启动。\n\n### 启动前端服务\n\n```bash\ncd frontend\nnpm run dev\n```\n\n前端服务将在 `http://localhost:5173` 启动。\n\n## API接口\n\n### 资产类别管理\n\n- `GET /api/categories` - 获取所有资产类别\n- `GET /api/categories/:id` - 获取单个资产类别\n- `POST /api/categories` - 创建资产类别\n- `PUT /api/categories/:id` - 更新资产类别\n- `DELETE /api/categories/:id` - 删除资产类别\n\n### 资产卡片管理\n\n- `GET /api/cards` - 获取所有资产卡片\n- `GET /api/cards/:id` - 获取单个资产卡片\n- `GET /api/cards/barcode/:barcode` - 通过条码获取资产卡片\n- `POST /api/cards` - 创建资产卡片\n- `PUT /api/cards/:id` - 更新资产卡片\n- `DELETE /api/cards/:id` - 删除资产卡片\n\n### 资产领用管理\n\n- `GET /api/use` - 获取所有领用记录\n- `GET /api/use/:id` - 获取单个领用记录\n- `POST /api/use` - 创建领用记录（资产领用）\n- `PUT /api/use/:id` - 更新领用记录\n- `DELETE /api/use/:id` - 删除领用记录\n- `PUT /api/use/:id/return` - 资产归还\n\n### 资产维修管理\n\n- `GET /api/maintenance` - 获取所有维修记录\n- `GET /api/maintenance/:id` - 获取单个维修记录\n- `POST /api/maintenance` - 创建维修记录（维修申请）\n- `PUT /api/maintenance/:id` - 更新维修记录\n- `DELETE /api/maintenance/:id` - 删除维修记录\n- `PUT /api/maintenance/:id/complete` - 完成维修\n\n### 资产报废管理\n\n- `GET /api/scrap` - 获取所有报废记录\n- `GET /api/scrap/:id` - 获取单个报废记录\n- `POST /api/scrap` - 创建报废记录（报废申请）\n- `PUT /api/scrap/:id` - 更新报废记录\n- `DELETE /api/scrap/:id` - 删除报废记录\n\n### 资产盘点管理\n\n- `GET /api/inventory` - 获取所有盘点记录\n- `GET /api/inventory/:id` - 获取单个盘点记录\n- `POST /api/inventory` - 创建盘点记录\n- `PUT /api/inventory/:id` - 更新盘点记录\n- `DELETE /api/inventory/:id` - 删除盘点记录\n- `POST /api/inventory/scan` - 扫描资产（用于H5和PDA）\n\n### 资产调拨管理\n\n- `GET /api/transfer` - 获取所有调拨记录\n- `GET /api/transfer/:id` - 获取单个调拨记录\n- `POST /api/transfer` - 创建调拨记录\n- `PUT /api/transfer/:id` - 更新调拨记录\n- `DELETE /api/transfer/:id` - 删除调拨记录\n\n### 金蝶云星空同步\n\n- `POST /api/kingdee/init` - 初始化金蝶云星空连接\n- `POST /api/kingdee/sync/asset/:assetId` - 同步单个资产到金蝶云星空\n- `POST /api/kingdee/sync/asset` - 从金蝶云星空同步资产\n- `POST /api/kingdee/sync/category/:categoryId` - 同步单个资产类别到金蝶云星空\n- `POST /api/kingdee/sync/category` - 从金蝶云星空同步资产类别\n- `POST /api/kingdee/sync/full` - 全量同步\n\n## 项目结构\n\n```\n├── src/                  # 后端源代码\n│   ├── config/           # 配置文件\n│   ├── controllers/      # 控制器\n│   ├── models/           # 数据模型\n│   ├── routes/           # 路由\n│   ├── services/         # 服务\n│   ├── utils/            # 工具函数\n│   └── app.js            # 应用入口\n├── frontend/             # 前端源代码\n│   ├── public/           # 静态资源\n│   ├── src/              # 前端源代码\n│   │   ├── assets/       # 资产文件\n│   │   ├── components/   # 组件\n│   │   ├── views/        # 页面\n│   │   ├── api/          # API请求\n│   │   ├── router/       # 路由\n│   │   ├── utils/        # 工具函数\n│   │   ├── App.vue       # 应用组件\n│   │   └── main.js        # 前端入口\n│   ├── index.html        # HTML模板\n│   ├── package.json      # 前端依赖\n│   └── vite.config.js    # Vite配置\n├── .env                  # 环境变量\n├── package.json          # 后端依赖\n└── README.md             # 项目说明\n```\n\n## 注意事项\n\n1. **数据库配置**：请确保MySQL服务已经启动，并且已经创建了名为 `gdzcpd` 的数据库。\n2. **金蝶云星空配置**：需要在金蝶云星空开发者平台注册应用，获取AppId和AppSecret。\n3. **资产扫描**：H5扫描功能需要在HTTPS环境下使用，或者在浏览器中开启摄像头权限。\n4. **PDA操作**：PDA设备需要支持Web浏览器，并且能够访问系统的扫描接口。\n\n## 许可证\n\nMIT\n",
+  "error": null,
+  "detail": null,
+  "from_cache": true,
+  "cache_pack_missing": false,
+  "doc_id": "doc_gh_0e6164a8f340",
+  "committed_at": "2026-11-04T11:21:54+00:00"
+}

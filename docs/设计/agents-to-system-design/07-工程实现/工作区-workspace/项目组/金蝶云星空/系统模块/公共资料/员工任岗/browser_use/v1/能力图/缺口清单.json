@@ -1,0 +1,347 @@
+{
+  "schema_version": "arw.cfm.gap_set.v1",
+  "gaps": [
+    {
+      "gap_id": "gap:Delete",
+      "capability_id": "Delete",
+      "display": "删除",
+      "origin": "from_prior",
+      "priority": "required",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:Save",
+      "capability_id": "Save",
+      "display": "保存",
+      "origin": "from_prior",
+      "priority": "required",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:Audit",
+      "capability_id": "Audit",
+      "display": "审核",
+      "origin": "from_prior",
+      "priority": "required",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:UnAudit",
+      "capability_id": "UnAudit",
+      "display": "反审核",
+      "origin": "from_prior",
+      "priority": "required",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:DoNothing",
+      "capability_id": "DoNothing",
+      "display": "同步",
+      "origin": "from_prior",
+      "priority": "required",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:ShowDetails",
+      "capability_id": "ShowDetails",
+      "display": "人员详细信息",
+      "origin": "from_prior",
+      "priority": "required",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:lookup",
+      "capability_id": "lookup",
+      "display": "只读查询(BD_NEWSTAFF)",
+      "origin": "from_prior",
+      "priority": "required",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:main_chain",
+      "capability_id": "main_chain",
+      "display": "单据主链",
+      "origin": "from_prior",
+      "priority": "required",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "blocked",
+      "last_job_id": "13d9abaf-2900-4e69-b6de-c05cefbe9006",
+      "last_result": "still_open",
+      "round": 2
+    },
+    {
+      "gap_id": "gap:Draft",
+      "capability_id": "Draft",
+      "display": "暂存",
+      "origin": "from_prior",
+      "priority": "optional",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:Forbid",
+      "capability_id": "Forbid",
+      "display": "禁用",
+      "origin": "from_prior",
+      "priority": "optional",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:Enable",
+      "capability_id": "Enable",
+      "display": "反禁用",
+      "origin": "from_prior",
+      "priority": "optional",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:Allocate",
+      "capability_id": "Allocate",
+      "display": "分配",
+      "origin": "from_prior",
+      "priority": "optional",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:CancelAllocate",
+      "capability_id": "CancelAllocate",
+      "display": "取消分配",
+      "origin": "from_prior",
+      "priority": "optional",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:CancelAssign",
+      "capability_id": "CancelAssign",
+      "display": "撤销",
+      "origin": "from_prior",
+      "priority": "optional",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:None",
+      "capability_id": "None",
+      "display": "None",
+      "origin": "from_prior",
+      "priority": "optional",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:BatchSave",
+      "capability_id": "BatchSave",
+      "display": "批量保存",
+      "origin": "from_prior",
+      "priority": "optional",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:ExecuteBillQuery",
+      "capability_id": "ExecuteBillQuery",
+      "display": "单据查询",
+      "origin": "from_prior",
+      "priority": "optional",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:BillQuery",
+      "capability_id": "BillQuery",
+      "display": "单据查询(json)",
+      "origin": "from_prior",
+      "priority": "optional",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:QueryBusinessInfo",
+      "capability_id": "QueryBusinessInfo",
+      "display": "元数据查询",
+      "origin": "from_prior",
+      "priority": "optional",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:WorkflowAudit",
+      "capability_id": "WorkflowAudit",
+      "display": "工作流审批",
+      "origin": "from_prior",
+      "priority": "optional",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    },
+    {
+      "gap_id": "gap:SwitchOrg",
+      "capability_id": "SwitchOrg",
+      "display": "切换组织",
+      "origin": "from_prior",
+      "priority": "optional",
+      "align_result": "prior_only",
+      "budget": {
+        "max_steps": 40
+      },
+      "stop_on": [
+        "verified_ok",
+        "verified_fail"
+      ],
+      "schedule_state": "open"
+    }
+  ],
+  "round": 1,
+  "generated_at": "2026-11-17T07:37:46.280732+00:00",
+  "updated_at": "2026-11-17T07:37:46.289952+00:00"
+}

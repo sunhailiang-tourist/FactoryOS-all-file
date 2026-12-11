@@ -1,0 +1,2 @@
+row center: {'x': 750, 'y': 305}
+form values after dblclick: {'c96af0e5-639c-494f-a07b-7d1f4fb32077-FSTARTDATE-EDITOR_c': '2026/11/16'}

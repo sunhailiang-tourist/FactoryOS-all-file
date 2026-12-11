@@ -1,0 +1,15 @@
+{
+  "schema_version": "arw.cfm.prior_map.v1",
+  "leaf_ref": {
+    "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+    "node_id": "38686379-1050-4065-93bd-7e507500714e",
+    "project_name": "金蝶云星空",
+    "module_name": "公共资料",
+    "function_name": "岗位信息",
+    "artifact_root": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/岗位信息"
+  },
+  "compile_status": "empty",
+  "capabilities": [],
+  "edges": [],
+  "generated_at": "2026-11-16T05:53:19.853393+00:00"
+}

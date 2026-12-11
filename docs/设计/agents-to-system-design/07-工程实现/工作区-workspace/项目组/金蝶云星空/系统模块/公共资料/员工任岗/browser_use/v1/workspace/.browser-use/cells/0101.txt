@@ -1,0 +1,90 @@
+重置 positions: [{"tag":"DIV","x":700,"y":205}]
+[ok] click [6168] link "查询" -> page changed
+rows: 共0行
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkVFRWKChWVCR%2BKCIjKn4mKylVfismJiR%2BUyoiVClUKyMnUysrdiQkfXYkJGVbVnYkJCx2JCQmKSUnVSYqIn4pKSgnfiYnKiJ%2BUyVUWH4jVVUqJCknVSInIlR2JCR9diQkXVdrdiQkLHYkJGUkYGhaV14lYmNgV1dWWydqZ2Fqal9jY3YkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=
+[22247] file "4ea232dd-cadc-4cc7-aeb3-74c91a936681-FPHOTO-EDITOR_file" (hidden)
+[23943] file "0a1cbe07-26c3-40fe-8c92-33a5ee1b028a-FPHOTO-EDITOR_file" (hidden)
+[441] link "上海光梭未来"
+[443] link "孙海亮"
+[446] link "在线客服"
+[448] link "帮助"
+[450] link "消息"
+[417] textbox
+[418] textbox
+[419] textbox
+[456] tab
+[457] tab
+[5465] tab "员工任岗信息列表" selected
+[21401] tab "员工任岗信息 - 修改"
+[23097] tab "员工任岗信息 - 修改"
+[5755] menuitem
+[5515] menuitem "过滤"
+[5519] menuitem "刷新"
+[5523] menuitem
+[5526] menuitem "新增 "
+[5542] menuitem "删除"
+[5546] menuitem "提交 "
+[5555] menuitem "审核 "
+[5567] menuitem
+[5570] menuitem "业务操作 "
+[5612] menuitem
+[5615] menuitem "选项 "
+[5686] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[6761] combobox "员工任岗编码" = "员工任岗编码" collapsed
+[6762] button "select"
+[6849] listbox
+包含
+*[49870] textbox "请输入关键字后回车查询"
+*[49921] combobox "员工名称" = "员工名称" collapsed
+*[49922] button "select"
+*[50014] listbox
+包含
+*[50051] textbox "请输入关键字后回车查询"
+[6047] link
+保存 重置 分组查询
+[6141] textbox
+分组维度
+[6152] listbox
+组织部门
+[6168] link "查询" focused
+*[50204] treeitem "全部" expanded selected
+*[50219] treeitem "上海光梭未来" selected
+[6444] separator = "50"
+[49085] link "设置"
+[48971] link
+[48946] checkbox unchecked
+[49090] link "设置"
+[48975] link "员工编码"
+[49095] link "设置"
+[48979] link "员工"
+[49100] link "设置"
+[48983] link "来源于s-HR"
+[49105] link "设置"
+[48987] link "员工任岗编码"
+[49110] link "设置"
+[48991] link "所属部门"
+[49115] link "设置"
+[48995] link "就任岗位"
+[49120] link "设置"
+[48999] link "HR职员任职"
+[49125] link "设置"
+[49003] link "禁用状态"
+[49130] link "设置"
+[49007] link "数据状态"
+[49135] link "设置"
+[49011] link "负责人岗位"
+很抱歉，暂时没有相关数据~
+已选 0 行
+第
+[6286] textbox = "0"
+0 页 / 0 页
+每页显示
+[6300] combobox = "15" collapsed
+[6301] button "select"
+行/
+共0行
+[420] textbox
+[421] textbox
+[422] textbox
+[/state]

@@ -1,0 +1,28 @@
+# 密钥与本地连接（绝对禁止提交）
+.env
+.env.*
+!.env.example
+.venv/
+07-工程实现/后端-api/.venv/
+07-工程实现/前端-web/node_modules/
+07-工程实现/前端-web/dist/
+07-工程实现/前端-web/test-results/
+07-工程实现/前端-web/playwright-report/
+07-工程实现/后端-api/.coverage
+07-工程实现/后端-api/htmlcov/
+07-工程实现/后端-api/.pytest_cache/
+07-工程实现/工作区-workspace/meta/*.sqlite3
+
+# 本地缓存 / 导出可能含业务数据
+05-证据与试金石/结构证据/raw/
+05-证据与试金石/验收样例/
+05-证据与试金石/REA主粮/har/**
+!05-证据与试金石/REA主粮/har/.gitkeep
+05-证据与试金石/REA主粮/js_app/**
+!05-证据与试金石/REA主粮/js_app/.gitkeep
+*.har
+*.saz
+*.pem
+*.key
+credentials.json
+

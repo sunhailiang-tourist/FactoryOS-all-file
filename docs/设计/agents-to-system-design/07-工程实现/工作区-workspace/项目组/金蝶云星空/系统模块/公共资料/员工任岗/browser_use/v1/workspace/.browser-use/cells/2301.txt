@@ -1,0 +1,118 @@
+{
+ "home": [
+  {
+   "tag": "DIV",
+   "id": "4ee8-a22b-68d55fc5a88b-FPANEL1",
+   "cls": "kd-mouseover-el",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "b-68d55fc5a88b-FPANELCONTAINER",
+   "cls": "kd-mouseover-el kd-mainconsole-operateContainer-external-panel",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "-a22b-68d55fc5a88b-FFLOWLAYOUT",
+   "cls": "kd-mouseover-el kd-flowlayout kd-flow-bizblock kd-mainconsole-operateC",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "2b-68d55fc5a88b-BILLCONTROLS_c",
+   "cls": "",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "a22b-68d55fc5a88b-BILLCONTROLS",
+   "cls": "kd-mouseover-el kd-flowlayout kd_bill_RootPanel",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "ui-form wform kdform",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "48ae-8671-fc6c43b36e27-FMAIN_c",
+   "cls": "",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "7-48ae-8671-fc6c43b36e27-FMAIN",
+   "cls": "kd-mouseover-el kd-flowlayout",
+   "title": "",
+   "tip": ""
+  }
+ ],
+ "grid": [
+  {
+   "tag": "DIV",
+   "id": "4ee8-a22b-68d55fc5a88b-FPANEL1",
+   "cls": "kd-mouseover-el",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "b-68d55fc5a88b-FPANELCONTAINER",
+   "cls": "kd-mouseover-el kd-mainconsole-operateContainer-external-panel",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "-a22b-68d55fc5a88b-FFLOWLAYOUT",
+   "cls": "kd-mouseover-el kd-flowlayout kd-flow-bizblock kd-mainconsole-operateC",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "2b-68d55fc5a88b-BILLCONTROLS_c",
+   "cls": "",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "a22b-68d55fc5a88b-BILLCONTROLS",
+   "cls": "kd-mouseover-el kd-flowlayout kd_bill_RootPanel",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "ui-form wform kdform",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "48ae-8671-fc6c43b36e27-FMAIN_c",
+   "cls": "",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "7-48ae-8671-fc6c43b36e27-FMAIN",
+   "cls": "kd-mouseover-el kd-flowlayout",
+   "title": "",
+   "tip": ""
+  }
+ ]
+}

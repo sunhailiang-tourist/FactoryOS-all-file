@@ -1,0 +1,86 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WGp1WGVlSUhYZWVtWGVlajhrNWY3ajVgZWdnZWBnaGQ5YDVsazVgajU6aTVmbGg6ZGU6WGVlX1hlZUc9OFhlZW1YZWVkaGlsZWljZWBpY2xrYGdlNjhgNmk6ZGBqNjhra2M3aTZqaGVYZWVfWGVlPzlNWGVlbVhlZTo2O0Y8NkNLP2VOQU1CRTc4RjxDPk44N1hlZV9YZWVAN0RYZWVtWGp1WGVleXY8P3opfCNAOCE1PUJ2Q0JHQDlYZWVtOjVARzlfWGVleXY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXxHdz1HNTZAOTh6Rj04JkNLdkNETVhlZW06NUBHOV9YZWV5fEd3PUc1NkA5OHY5QEAnOTdIPUNCWGVlbTo1QEc5X1hlZXl5PTlAOHc9RzU2QDk4JzxDS3VDRjg5RlhlZW06NUBHOV9YZWV5ID1HSCVJPTc%2FeT1ASDlGdTU3PyNAOFhlZW06NUBHOV9YZWV5fEE7eT1AOXZDQURGOUdHWGVlbTo1QEc5X1hlZXknTUdIOUEoPURHJklAOVhlZW1YZWVYZWVfWGVleSlCdEBAQ0soNTZAOXZDQElBQnRJSEN7PTg4OUJYZWVtOjVARzlfWGVleXY8PyhDQ0B1NUZ5Q0JIIDVGOzkhQzg5WGVlbTo1QEc5X1hlZXkpQnY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXZAQ0c5ICYoPURHWGVlbTo1QEc5WGp3WGp3&custparam=
+[4965] file "194bbb61-295e-44bd-a166-f87c082d0e09-FPHOTO-EDITOR_file" (hidden)
+[822] link "上海光梭未来"
+[824] link "孙海亮"
+[826] link "在线客服"
+[828] link "帮助"
+[830] link "消息"
+[811] textbox
+[812] textbox
+[813] textbox
+[836] tab
+[837] tab
+[4137] tab "员工任岗 - 新增"
+[5839] tab "员工任岗信息列表" selected
+[6139] menuitem
+[5899] menuitem "过滤"
+[5903] menuitem "刷新"
+[5907] menuitem
+[5910] menuitem "新增 "
+[5926] menuitem "删除"
+[5930] menuitem "提交 "
+[5939] menuitem "审核 "
+[5951] menuitem
+[5954] menuitem "业务操作 "
+[5996] menuitem
+[5999] menuitem "选项 "
+[6070] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[7062] combobox "员工任岗编码" = "员工任岗编码" collapsed
+[7063] button "select"
+[7150] listbox
+包含
+[11361] textbox "请输入关键字后回车查询"
+[11412] combobox "员工名称" = "员工名称" collapsed
+[11413] button "select"
+[11505] listbox
+包含
+[11542] textbox "请输入关键字后回车查询"
+[6431] link
+保存 重置 分组查询
+[6525] textbox
+分组维度
+[6536] listbox
+组织部门
+[6552] link "查询"
+[9261] treeitem "全部" expanded selected
+[9276] treeitem "上海光梭未来" selected
+[6828] separator = "50"
+*[11883] link "设置"
+*[11769] link
+*[11744] checkbox unchecked
+*[11888] link "设置"
+*[11773] link "员工编码"
+*[11893] link "设置"
+*[11777] link "员工"
+*[11898] link "设置"
+*[11781] link "来源于s-HR"
+*[11903] link "设置"
+*[11785] link "员工任岗编码"
+*[11908] link "设置"
+*[11789] link "所属部门"
+*[11913] link "设置"
+*[11793] link "就任岗位"
+*[11918] link "设置"
+*[11797] link "HR职员任职"
+*[11923] link "设置"
+*[11801] link "禁用状态"
+*[11928] link "设置"
+*[11805] link "数据状态"
+*[11933] link "设置"
+*[11809] link "负责人岗位"
+已选 1 行
+第
+[6670] textbox = "1"
+1 页 / * 页
+每页显示
+[6684] combobox = "15" collapsed
+[6685] button "select"
+行/
+共*行
+[814] textbox
+[815] textbox
+[816] textbox
+[/state]
+['已选 1 行', '共*行']
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/.browser-use/screenshots/0113.jpg

@@ -1,0 +1,436 @@
+{
+  "ok": true,
+  "engine": "arw_github",
+  "provider": "github",
+  "source_url": "https://github.com/Taki0327/Secondary-Development-of-Kindgee-k3cloud",
+  "resolved_url": "https://github.com/Taki0327/Secondary-Development-of-Kindgee-k3cloud",
+  "owner": "Taki0327",
+  "repo": "Secondary-Development-of-Kindgee-k3cloud",
+  "default_branch": "main",
+  "eligible_full_bundle": true,
+  "bundle_mode": "full",
+  "skip_reason": null,
+  "cache_rel_path": "library/GitHub/Taki0327__Secondary-Development-of-Kindgee-k3cloud",
+  "library_rel_path": "library/GitHub/Taki0327__Secondary-Development-of-Kindgee-k3cloud",
+  "commit_sha": "ecf5f361abb82bcee0e38df8d23652cf2924a577",
+  "tree": {
+    "version": 1,
+    "root": [
+      {
+        "name": "开发文档",
+        "path": "开发文档",
+        "type": "dir",
+        "size": 0,
+        "sha": "",
+        "previewable": true,
+        "language": "",
+        "children": [
+          {
+            "name": "金蝶云星空二次开发.assets",
+            "path": "开发文档/金蝶云星空二次开发.assets",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "JSON含义.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/JSON含义.png",
+                "type": "file",
+                "size": 35073,
+                "sha": "99e1c959789dc3fda1571d6929d2ca9bdb995e97",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "云星空二次开发思维导图.svg",
+                "path": "开发文档/金蝶云星空二次开发.assets/云星空二次开发思维导图.svg",
+                "type": "file",
+                "size": 34858,
+                "sha": "300f8333e877cb844f5c7696f472cdbf330318fa",
+                "previewable": true,
+                "language": "text"
+              },
+              {
+                "name": "修改单据.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/修改单据.png",
+                "type": "file",
+                "size": 99065,
+                "sha": "8da7f7dbcc953fa6cb05226260f853033796529e",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "单据.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/单据.png",
+                "type": "file",
+                "size": 168298,
+                "sha": "add3945dbb2e7355e8a6d1e708ce58a8c2e78727",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "单据_2.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/单据_2.png",
+                "type": "file",
+                "size": 33989,
+                "sha": "34c47e5450171bce63934677f40fc16a589c0966",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "单据_3.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/单据_3.png",
+                "type": "file",
+                "size": 170971,
+                "sha": "82daaded259119fd48dea70d031fb24c84cd6c28",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "参数设置.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/参数设置.png",
+                "type": "file",
+                "size": 69561,
+                "sha": "17344d2c2e692435fa934e1b9d710a0da9bf14e9",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "发布大屏主控台.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/发布大屏主控台.png",
+                "type": "file",
+                "size": 271651,
+                "sha": "a8f6d3223789cd55c6cc513201c7f2b80c8fd420",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "发布页面.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/发布页面.png",
+                "type": "file",
+                "size": 175783,
+                "sha": "c9c65666c5bd32b729529bf04dc1256031255302",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "执行计划.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/执行计划.png",
+                "type": "file",
+                "size": 46615,
+                "sha": "4b853ebdc9cb6981736f727dd2f575b916dbe7bb",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "授权.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/授权.png",
+                "type": "file",
+                "size": 153236,
+                "sha": "353d6d30c292f8cda357eadb73e0db68b7d512f4",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "控件.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/控件.png",
+                "type": "file",
+                "size": 246757,
+                "sha": "09f2594e37d221800718153945703cc42015cf40",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "插件配置.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/插件配置.png",
+                "type": "file",
+                "size": 62011,
+                "sha": "51616e3aaf821d129a55270328a5b42cfefe5302",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "操作权限控制.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/操作权限控制.png",
+                "type": "file",
+                "size": 25252,
+                "sha": "5e768f75fa685de028a0fc3a0010ff97f3d83427",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "操作选择.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/操作选择.png",
+                "type": "file",
+                "size": 78816,
+                "sha": "db53714fbd7fce74a78ebfcce3b459e74c992dda",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "新增单据.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/新增单据.png",
+                "type": "file",
+                "size": 248182,
+                "sha": "35762b1c43210bd08c0876ad51c807eeaaf90759",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "权限对象.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/权限对象.png",
+                "type": "file",
+                "size": 235425,
+                "sha": "0adca9cdee874ced33525a5a5992adef4811ab94",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "权限控制.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/权限控制.png",
+                "type": "file",
+                "size": 123102,
+                "sha": "92fe8834e8756cc5d4c569fcf7f7385743edba27",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "虚拟账户.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/虚拟账户.png",
+                "type": "file",
+                "size": 107078,
+                "sha": "391a3d0c3d2e0cbe47a2e743a96d830b87370119",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "调试.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/调试.png",
+                "type": "file",
+                "size": 46506,
+                "sha": "f9b0dfb0f786f53124de788cb80bedfefd9c556b",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "调试_2.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/调试_2.png",
+                "type": "file",
+                "size": 17064,
+                "sha": "f28e6b009acac6832e9d492a924d3233e7ea99d9",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "附加插件.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/附加插件.png",
+                "type": "file",
+                "size": 40918,
+                "sha": "780832defa51628f0c2a240f6b0e3848dd0d6b3d",
+                "previewable": false,
+                "language": "text"
+              },
+              {
+                "name": "隐藏列.png",
+                "path": "开发文档/金蝶云星空二次开发.assets/隐藏列.png",
+                "type": "file",
+                "size": 24475,
+                "sha": "6aed83a43d5b906edeed7daf4c1a9f6440d9f30b",
+                "previewable": false,
+                "language": "text"
+              }
+            ]
+          },
+          {
+            "name": "金蝶云星空二次开发.md",
+            "path": "开发文档/金蝶云星空二次开发.md",
+            "type": "file",
+            "size": 90148,
+            "sha": "8c638fd63afc2d9ef267a86cf4cfa51ce4989463",
+            "previewable": true,
+            "language": "markdown"
+          }
+        ]
+      },
+      {
+        "name": "操作说明书.assets",
+        "path": "操作说明书.assets",
+        "type": "dir",
+        "size": 0,
+        "sha": "",
+        "previewable": true,
+        "language": "",
+        "children": [
+          {
+            "name": "image-20230105100536855.png",
+            "path": "操作说明书.assets/image-20230105100536855.png",
+            "type": "file",
+            "size": 1472,
+            "sha": "a87b3ff25496e5fd4d0c54f02bf587646d88e7f7",
+            "previewable": false,
+            "language": "text"
+          },
+          {
+            "name": "image-20230105101354610.png",
+            "path": "操作说明书.assets/image-20230105101354610.png",
+            "type": "file",
+            "size": 121570,
+            "sha": "44c5efd09f36dd14c1cd98c6c57d667bf322432c",
+            "previewable": false,
+            "language": "text"
+          },
+          {
+            "name": "包构建.png",
+            "path": "操作说明书.assets/包构建.png",
+            "type": "file",
+            "size": 129012,
+            "sha": "833918f3117c6c10f997b0cd95ce4828a68aa01d",
+            "previewable": false,
+            "language": "text"
+          },
+          {
+            "name": "包构建_2.png",
+            "path": "操作说明书.assets/包构建_2.png",
+            "type": "file",
+            "size": 107200,
+            "sha": "ef5509e02ceaae968050e25d0f4a83893e1b02f2",
+            "previewable": false,
+            "language": "text"
+          },
+          {
+            "name": "发布_1.png",
+            "path": "操作说明书.assets/发布_1.png",
+            "type": "file",
+            "size": 84526,
+            "sha": "e55e82db559c9a6802949b8efc8a6a4cec0fea18",
+            "previewable": false,
+            "language": "text"
+          },
+          {
+            "name": "发布_2.png",
+            "path": "操作说明书.assets/发布_2.png",
+            "type": "file",
+            "size": 188278,
+            "sha": "a1f205c85f968cbf107cf6d1712df6941d506671",
+            "previewable": false,
+            "language": "text"
+          },
+          {
+            "name": "安装补丁包_2.png",
+            "path": "操作说明书.assets/安装补丁包_2.png",
+            "type": "file",
+            "size": 60606,
+            "sha": "4e4600967a9bec83c0654c35f57d6752e79af24c",
+            "previewable": false,
+            "language": "text"
+          },
+          {
+            "name": "打包.png",
+            "path": "操作说明书.assets/打包.png",
+            "type": "file",
+            "size": 189774,
+            "sha": "e5b7740965aa7d4efa172a303176aaf339183999",
+            "previewable": false,
+            "language": "text"
+          },
+          {
+            "name": "搭建开发平台.png",
+            "path": "操作说明书.assets/搭建开发平台.png",
+            "type": "file",
+            "size": 307640,
+            "sha": "85f81da6b5e402a3cf17e42d81e363beec4fb8af",
+            "previewable": false,
+            "language": "text"
+          },
+          {
+            "name": "搭建开发平台_2.png",
+            "path": "操作说明书.assets/搭建开发平台_2.png",
+            "type": "file",
+            "size": 65278,
+            "sha": "b32012246d4429347fd07c1f892d3f486de7da36",
+            "previewable": false,
+            "language": "text"
+          },
+          {
+            "name": "搭建开发平台_3.png",
+            "path": "操作说明书.assets/搭建开发平台_3.png",
+            "type": "file",
+            "size": 109807,
+            "sha": "2ab89ad84be5d084ecd8cd8d0e8b52750daf455f",
+            "previewable": false,
+            "language": "text"
+          },
+          {
+            "name": "数据中心_1.png",
+            "path": "操作说明书.assets/数据中心_1.png",
+            "type": "file",
+            "size": 78298,
+            "sha": "3523ce053d9a1110733433b000986e2d0b2edaf4",
+            "previewable": false,
+            "language": "text"
+          },
+          {
+            "name": "数据中心_2.png",
+            "path": "操作说明书.assets/数据中心_2.png",
+            "type": "file",
+            "size": 61390,
+            "sha": "7862307a54d42610653f679d1953ee095e203c0d",
+            "previewable": false,
+            "language": "text"
+          }
+        ]
+      },
+      {
+        "name": "README.md",
+        "path": "README.md",
+        "type": "file",
+        "size": 639,
+        "sha": "ba09706e070d0e5a03700e48af1e503d14524399",
+        "previewable": true,
+        "language": "markdown"
+      },
+      {
+        "name": "操作说明书.md",
+        "path": "操作说明书.md",
+        "type": "file",
+        "size": 6869,
+        "sha": "c39de16882ba28e0ce2e8f5f282eb28d424b049a",
+        "previewable": true,
+        "language": "markdown"
+      }
+    ],
+    "file_count": 39,
+    "truncated": false
+  },
+  "files_materialized": [
+    {
+      "path": "README.md",
+      "bytes": 639,
+      "sha256": "09c4afd70cb219fa95b66ed72eed4d3eca84c9436f4f5c56ed124e12f2dab779"
+    },
+    {
+      "path": "开发文档/金蝶云星空二次开发.md",
+      "bytes": 90148,
+      "sha256": "5d1a9b756976c3308f71caa24eb0ee811cf589c4938e1ec99af4bb6b63725dd2"
+    },
+    {
+      "path": "操作说明书.md",
+      "bytes": 6869,
+      "sha256": "57ab8152d7789eb471fac91f5e972ad0c4f53267981cbb98a4202b0239489e87"
+    }
+  ],
+  "zipball": {
+    "present": true,
+    "rel_path": "library/GitHub/Taki0327__Secondary-Development-of-Kindgee-k3cloud/_repo.zip",
+    "bytes": 3866316,
+    "content_type": "application/zip"
+  },
+  "markdown_summary": "# Taki0327/Secondary-Development-of-Kindgee-k3cloud\n\n- branch: `main`\n- commit: `ecf5f361abb8`\n- files(in tree): 39\n- zip_bytes: 3866316\n- description: 金蝶云星空二次开发踩坑记录（C#开发文档） 包含插件与WebAPI相关示例\n\n## README\n\n# 金蝶云星空二次开发踩坑记录（C#开发文档） 包含插件与WebAPI相关示例\n\n[![Security Status](https://www.murphysec.com/platform3/v31/badge/1680830740123697152.svg)](https://www.murphysec.com/console/report/1680830738982846464/1680830740123697152)\n\n\n整理了一个开发文档，包含部分示例代码，便于快速入门。\n\n\n\nMarkdown格式文档，下载至本地同一目录后即可查看。\n\n\n\n其他相关：\n\n[定时服务插件/数据同步示例代码](https://github.com/Taki0327/Kindgee-k3cloud-DataSynchronization)\n\n[自定义WebAPI示例代码](https://github.com/Taki0327/Kindgee-k3cloud-WebAPI)\n\n",
+  "error": null,
+  "detail": null,
+  "cache_pack_missing": false,
+  "doc_id": "doc_gh_a546855edd84",
+  "committed_at": "2026-11-04T11:21:54+00:00"
+}

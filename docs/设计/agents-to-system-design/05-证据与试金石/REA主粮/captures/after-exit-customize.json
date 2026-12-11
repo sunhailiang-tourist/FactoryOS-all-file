@@ -1,0 +1,26 @@
+{
+  "item": {
+    "ok": true,
+    "x": 1702.5,
+    "y": 769.5,
+    "w": 175,
+    "h": 29,
+    "text": "最新价格查询"
+  },
+  "item2": {
+    "ok": true,
+    "x": 1527.5,
+    "y": 769.5,
+    "w": 175,
+    "h": 29
+  },
+  "state": {
+    "customizeVisible": false,
+    "tabs": [],
+    "titles": [
+      "主控台菜单"
+    ],
+    "bodyHasQuery": true
+  },
+  "n": 1
+}

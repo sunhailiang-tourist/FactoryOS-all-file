@@ -1,0 +1,15 @@
+env candidates: []
+grep hits in workspace: /Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/stage1_entry_result.json
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/phase1_navigation.json
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/stage1_enter_target.json
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/stage2_enter_bd_newstaff.json
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/stage1_entry_result_v2.json
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/stage1_entry_checkpoint.json
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/.browser-use/cells/0005.txt
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/.browser-use/cells/0405.txt
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/.browser-use/cells/0411.txt
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/.browser-use/cells/0001.txt
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/.browser-use/cells/0517.txt
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/.browser-use/cells/0513.txt
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/.browser-use/cells/0520.txt
+ 

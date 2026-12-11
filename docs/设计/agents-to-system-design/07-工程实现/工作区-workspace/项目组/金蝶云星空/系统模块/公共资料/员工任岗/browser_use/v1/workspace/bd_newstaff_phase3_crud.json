@@ -1,0 +1,472 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗 BD_NEWSTAFF（增删改查真实尝试）",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam=（tab：员工任岗信息列表 + 记录查看/修改页签；全程用 孙海亮 会话）",
+ "controls_found": [
+  {
+   "name": "快捷过滤-员工任岗编码 关键字输入框",
+   "role": "textbox",
+   "locator": {
+    "css": "input[placeholder*=关键字]",
+    "css_xy_observed": [
+     437,
+     201
+    ],
+    "page": "BD_NEWSTAFF list"
+   },
+   "note": "输入+回车即查询；实测 0001→2行、LX218→0/1/2 行，删除后→0 行"
+  },
+  {
+   "name": "快捷过滤-员工名称 关键字输入框",
+   "role": "textbox",
+   "locator": {
+    "css_xy_observed": [
+     437,
+     233
+    ],
+    "page": "BD_NEWSTAFF list"
+   }
+  },
+  {
+   "name": "刷新按钮",
+   "role": "menuitem",
+   "locator": {
+    "text": "刷新",
+    "css_xy_observed": [
+     156,
+     97
+    ],
+    "page": "BD_NEWSTAFF list"
+   }
+  },
+  {
+   "name": "行选择 checkbox / 首单元格点击",
+   "role": "checkbox+row",
+   "locator": {
+    "pattern": "行内首格点击即可选中，底部显示 已选 N 行"
+   }
+  },
+  {
+   "name": "删除按钮（列表工具栏）",
+   "role": "menuitem",
+   "locator": {
+    "text": "删除",
+    "css_xy_observed": [
+     234,
+     97
+    ]
+   },
+   "note": "需先选行；未选行时弹「没有选择任何数据，请先选择数据！」"
+  },
+  {
+   "name": "新增按钮（列表工具栏，打开新增表单）",
+   "role": "menuitem",
+   "locator": {
+    "text": "新增",
+    "css_xy_observed": [
+     169,
+     97
+    ]
+   }
+  },
+  {
+   "name": "员工 F8 查找按钮",
+   "role": "button",
+   "locator": {
+    "backendNodeId_bu_examples": [
+     6717,
+     37144,
+     56809
+    ],
+    "css_hint": "span.k-select",
+    "page": "BD_NEWSTAFF form"
+   },
+   "note": "打开「员工列表」弹窗"
+  },
+  {
+   "name": "员工列表弹窗-关键字过滤/行选中/返回数据",
+   "role": "dialog controls",
+   "locator": {
+    "返回数据_css_xy_observed": [
+     251,
+     94
+    ],
+    "keyword_css_xy_observed": [
+     437,
+     201
+    ],
+    "row_select": "点行(避开链接)选中→k-state-selected→点返回数据带回"
+   },
+   "note": "注意：点行内链接会打开「员工-修改」详情浮层而非选中"
+  },
+  {
+   "name": "就任岗位 F8 查找按钮",
+   "role": "button",
+   "locator": {
+    "backendNodeId_bu_examples": [
+     6685,
+     37112,
+     56777
+    ],
+    "page": "BD_NEWSTAFF form"
+   },
+   "note": "打开「岗位信息列表」弹窗，同样 行选中+返回数据"
+  },
+  {
+   "name": "所属部门",
+   "role": "textbox(auto)",
+   "locator": {
+    "backendNodeId_bu_examples": [
+     6657,
+     37084,
+     56749
+    ],
+    "note": "选岗位后自动带出，如 BM000012 业务部 / BM000015 工程部 / BM000013 仓储部"
+   }
+  },
+  {
+   "name": "是否主岗位 checkbox",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId_bu_examples": [
+     6641,
+     37068,
+     56733
+    ],
+    "note": "选员工后自动勾选 ✓"
+   }
+  },
+  {
+   "name": "任岗开始日期 datepicker",
+   "role": "combobox",
+   "locator": {
+    "css": "input[id*=FSTARTDATE-EDITOR_c]",
+    "backendNodeId_bu_examples": [
+     6699,
+     37126,
+     56791
+    ],
+    "default_observed": "2026/11/17",
+    "edited_to": "2026/11/18"
+   }
+  },
+  {
+   "name": "保存按钮（表单工具栏主键=保存；split 子项=保存/暂存）",
+   "role": "menuitem+submenu",
+   "locator": {
+    "css_xy_observed": [
+     203,
+     170
+    ],
+    "submenu_items_dom": [
+     "保存",
+     "暂存"
+    ]
+   },
+   "note": "点击主键执行保存成功；暂存子项三次尝试（li/a 事件派发、箭头点击、悬停）均未触发成功"
+  },
+  {
+   "name": "提交按钮(split: 提交/撤销)",
+   "role": "menuitem+submenu",
+   "locator": {
+    "css_xy_observed": [
+     320,
+     170
+    ],
+    "submenu_items_dom": [
+     "提交",
+     "撤销"
+    ]
+   },
+   "note": "提交成功×2；撤销在未提交状态单据上报错「请先提交数据」"
+  },
+  {
+   "name": "审核按钮(split: 审核/反审核)",
+   "role": "menuitem+submenu",
+   "locator": {
+    "css_xy_observed": [
+     424,
+     170
+    ],
+    "submenu_items_dom": [
+     "审核",
+     "反审核"
+    ],
+    "submenu_dispatch_verified": [
+     "审核",
+     "反审核"
+    ]
+   },
+   "note": "审核成功×2、反审核成功×1（子菜单项经事件派发触发）"
+  },
+  {
+   "name": "业务操作按钮(split: 禁用/反禁用/分配/取消分配/文本翻译)",
+   "role": "menuitem+submenu",
+   "locator": {
+    "css_xy_observed": [
+     589,
+     170
+    ],
+    "submenu_items_dom": [
+     "禁用",
+     "反禁用",
+     "分配",
+     "取消分配",
+     "文本翻译"
+    ],
+    "submenu_dispatch_verified": [
+     "禁用",
+     "反禁用"
+    ]
+   },
+   "note": "禁用成功、反禁用成功各1次"
+  },
+  {
+   "name": "业务单据锁定提示弹窗-确定",
+   "role": "button",
+   "locator": {
+    "text_pattern": "“孙海亮”使用业务单据：“员工任岗信息”业务操作-“[…-修改]”冲突，请稍候再使用。",
+    "css_xy_observed": [
+     81,
+     182
+    ]
+   },
+   "note": "记录在其它页签打开时删除被拦截；关闭对应页签后可删除"
+  },
+  {
+   "name": "操作结果确认弹窗-确定（保存/提交/审核/反审核/禁用/反禁用/删除 成功提示）",
+   "role": "button",
+   "locator": {
+    "css_xy_observed": [
+     81,
+     182
+    ],
+    "messages_observed": [
+     "…保存成功！",
+     "…提交成功！",
+     "…审核成功！",
+     "…反审核成功！",
+     "…禁用成功！",
+     "…反禁用成功！",
+     "删除成功！",
+     "…请先提交数据(撤销报错)"
+    ]
+   }
+  },
+  {
+   "name": "页签关闭按钮（k-i-close mainTabCloseButton）",
+   "role": "button",
+   "locator": {
+    "css": ".contentHeadEL .k-i-close",
+    "css_xy_observed_examples": [
+     246,
+     578
+    ],
+    "y_observed": 63
+   },
+   "note": "删除前必须关闭持有该记录的页签，否则报冲突"
+  },
+  {
+   "name": "列表行链接（员工任岗编码）",
+   "role": "row link",
+   "locator": {
+    "css": "td a",
+    "pattern": "0001_GW000093_1 等",
+    "note": "点击=查看记录（P2已验证）"
+   }
+  },
+  {
+   "name": "员工详情浮层（误点行链接时弹出）",
+   "role": "dialog",
+   "locator": {
+    "css": ".k-window.kd-dynamicform-active .k-i-close",
+    "css_xy_observed": [
+     1031,
+     41
+    ],
+    "title_observed": "员工 - 修改"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "step_id": "P3-S1",
+   "phase": "read",
+   "action": "filter_query",
+   "intent": "查询：员工任岗编码 快捷过滤 0001 回车",
+   "locator": {
+    "input_xy": [
+     437,
+     201
+    ],
+    "keyword": "0001"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam=",
+   "note": "结果由 ~13 行收窄为 2 行：0001_GW000093_1、0001_GW000095_1 — 查询能力实测有效"
+  },
+  {
+   "step_id": "P3-S2",
+   "phase": "write",
+   "action": "create_fill_form",
+   "intent": "新增：列表工具栏新增→员工F8(选中行+返回数据=汪永福LX218)→岗位F8(GW000093销售员)",
+   "locator": {
+    "新增_xy": [
+     169,
+     97
+    ],
+    "员工F8_backendNodeId": 6717,
+    "岗位F8_backendNodeId": 6685
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam= (tab: 员工任岗-新增)",
+   "note": "选员工后是否主岗位自动✓；选岗位后所属部门自动=BM000012 业务部；踩坑：F8弹窗内点行链接会打开详情浮层，需点非链接单元格选中"
+  },
+  {
+   "step_id": "P3-S3",
+   "phase": "write",
+   "action": "save",
+   "intent": "保存（create）",
+   "locator": {
+    "backendNodeId_bu": 5834
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam= (tab: 员工任岗信息 - 修改)",
+   "note": "提示「员工任岗编码为“LX218_GW000093_1”员工名称为“汪永福”…保存成功！」，编码自动生成"
+  },
+  {
+   "step_id": "P3-S4",
+   "phase": "write",
+   "action": "submit",
+   "intent": "提交",
+   "locator": {
+    "backendNodeId_bu": 5846
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam=",
+   "note": "提交成功！字段全部转只读（审核中）"
+  },
+  {
+   "step_id": "P3-S5",
+   "phase": "write",
+   "action": "audit",
+   "intent": "审核",
+   "locator": {
+    "backendNodeId_bu": 5858
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam=",
+   "note": "审核成功！数据状态=已审核"
+  },
+  {
+   "step_id": "P3-S6",
+   "phase": "write",
+   "action": "unaudit",
+   "intent": "反审核（审核split子菜单）",
+   "locator": {
+    "submenu_item_backendNodeId": 5866,
+    "method": "子菜单项事件派发"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam=",
+   "note": "反审核成功！列表中该行数据状态显示「重新审核」"
+  },
+  {
+   "step_id": "P3-S7",
+   "phase": "write",
+   "action": "disable_then_undisable",
+   "intent": "禁用/反禁用（业务操作split子菜单，JS事件派发）",
+   "locator": {
+    "host_css": "li.kdmenuitem-splitbutton[文本=业务操作]",
+    "submenu_items": [
+     "禁用",
+     "反禁用"
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam=",
+   "note": "禁用成功！→ 反禁用成功！（在另一条测试记录 LX218_GW000094_1 上同样验证通过）"
+  },
+  {
+   "step_id": "P3-S8",
+   "phase": "write",
+   "action": "unsubmit_attempt",
+   "intent": "撤销提交（提交split→撤销）",
+   "locator": {
+    "method": "split箭头点击/子菜单派发"
+   },
+   "ok": false,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam=",
+   "note": "返回错误提示「…请先提交数据」（单据经反审核后已不在已提交态，撤销不适用）——如实记录为失败尝试"
+  },
+  {
+   "step_id": "P3-S9",
+   "phase": "write",
+   "action": "edit_and_save",
+   "intent": "编辑(update)：任岗开始日期 2026/11/17→2026/11/18 后保存",
+   "locator": {
+    "date_backendNodeId": 37126,
+    "save_backendNodeId": 36262
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam=",
+   "note": "日期已改为 2026/11/18 且「保存成功！」— 更新能力实测有效"
+  },
+  {
+   "step_id": "P3-S10",
+   "phase": "write",
+   "action": "delete",
+   "intent": "删除：列表勾选行→删除→确定",
+   "locator": {
+    "删除_xy": [
+     234,
+     97
+    ],
+    "confirm_xy": [
+     81,
+     182
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam=",
+   "note": "第一次被业务锁拦截（记录在修改页签打开）→关闭页签后重试「删除成功！」；三条测试记录 LX218_GW000093_1 / LX218_GW000094_1 / LX218_GW000095_1 全部删除并经查询验证为0行，列表恢复13行基线"
+  },
+  {
+   "step_id": "P3-S11",
+   "phase": "write",
+   "action": "temp_save_attempt",
+   "intent": "暂存（保存split→暂存）",
+   "locator": {
+    "submenu_items_dom": [
+     "保存",
+     "暂存"
+    ],
+    "attempts": [
+     "li事件派发",
+     "a.k-link事件派发",
+     "箭头真实点击",
+     "纯悬停展开"
+    ]
+   },
+   "ok": false,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam=",
+   "note": "暂存子项存在于DOM且非禁用，但4种方式均未触发动作（下拉从未展开/无响应）；箭头点击落点执行了主键保存（产生 LX218_GW000095_1，已删除清理）。暂存能力本轮未能实测成功，如实记录"
+  },
+  {
+   "step_id": "P3-S12",
+   "phase": "read",
+   "action": "verify_cleanup",
+   "intent": "复核：查询 LX218 相关记录应为0行，清空过滤恢复全量列表",
+   "locator": {
+    "keyword": "LX218"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam=",
+   "note": "LX218_GW0000* 0行；清空过滤后13行（与初始基线一致，原始业务数据未被破坏）"
+  }
+ ],
+ "extra_notes": [
+  "坐标体系：页面截图为2x缩放，CDP Input 与 DOM bbox 均为 CSS 像素（截图坐标≈CSS×2）；多页签并存时 bu backendNodeId 可能解析到隐藏页签的元素，导致 bbox 漂移误点（曾把保存箭头点成提交）——关键写操作尽量用 bu.click(id) 或先 bu.state() 刷新 id。",
+  "权限：账号 孙海亮 具备 员工任岗 的 保存/提交/审核/反审核/禁用/反禁用/删除/查询 全链路操作权限（均实际成功）。",
+  "唯一未成功实测的能力：暂存（保存下拉子项），界面交互无法触发，已如实标注。"
+ ]
+}

@@ -1,0 +1,1 @@
+{'bd_newstaff_found': True, 'ctx': ': auto; width: 1160px; margin: 0px 9px 0px 19px; padding: 0px; position: relative; min-height: inherit;" data-kdformid="BD_NEWSTAFF" data-sync="false" data-attdata="{&quot;id&quot;:&quot;3b474056-66ab-48d1-99e2-5c4af61e839f&quot;,&quot;xtype&quot;:&quot;kdform', 'title': '员工任岗 - 新增'}

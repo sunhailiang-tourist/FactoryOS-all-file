@@ -1,0 +1,15 @@
+Webid=BD_CUSTCONTACTION classname=WebForm caption=客户地点 - 新增 Level=
+controlid=FNAME classname=textfield  caption=地点名称 page=0
+controlid=FNUMBER classname=textfield  caption=地点编码 page=0
+controlid=FADDRESS classname=textfield  caption=详细地址 page=0
+controlid=FTEL classname=textfield  caption=联系电话 page=0
+controlid=FEMAIL classname=textfield  caption=电子邮箱 page=0
+controlid=FTAXREGISTERCODE classname=textfield  caption=纳税登记号 page=0
+controlid=FSALDEPTID classname=bosf7field  caption=销售部门 page=0
+controlid=FSALGROUPID classname=bosf7field  caption=销售组 page=0
+controlid=FSELLER classname=bosf7field  caption=销售员 page=0
+controlid=FTRANSLEADTIME classname=numberfield  caption=运输提前期 page=0
+controlid=FRECCONDITIONID classname=bosf7field  caption=收款条件 page=0
+controlid=FMINORDERQTY classname=numberfield  caption=最小订货量 page=0
+controlid=FCONTACT classname=bosf7field  caption=联系人 page=0
+controlid=FLOCATIONSTATUS classname=kdcombo  caption=地址禁用状态 page=0

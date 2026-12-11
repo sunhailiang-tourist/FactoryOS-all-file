@@ -1,0 +1,15 @@
+过滤 {'bid': 5515, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-co', 'x': 47, 'y': 97}
+刷新 {'bid': 5519, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-co', 'x': 103, 'y': 97}
+列表新增 {'bid': 5526, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton ken', 'x': 169, 'y': 97}
+删除 {'bid': 5542, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-co', 'x': 234, 'y': 97}
+提交 {'bid': 5546, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton ken', 'x': 298, 'y': 97}
+审核 {'bid': 5555, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton ken', 'x': 370, 'y': 97}
+业务操作 {'bid': 5570, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton k-s', 'x': 459, 'y': 97}
+选项 {'bid': 5615, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton ken', 'x': 548, 'y': 97}
+退出 {'bid': 5686, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-last k', 'x': 612, 'y': 97}
+过滤-员工任岗编码 {'bid': 6761, 'tag': 'INPUT', 'cls': 'k-input defaultQuikerRowEmptyShow kd-defaultQuikerRow-partFi', 'x': 125, 'y': 202}
+过滤关键字1 {'bid': 6886, 'tag': 'INPUT', 'cls': 'k-textbox', 'x': 437, 'y': 201}
+查询 {'bid': 6168, 'tag': 'A', 'cls': 'kd-link k-button btn-gray btn KDButton kd-button-letterspaci', 'x': 261, 'y': 264}
+行链接0001_GW000093_1 {'bid': 8372, 'tag': 'A', 'cls': 'type-link kd-text-ellipsis type-link-kd-text-ellipsis-theme', 'x': 688, 'y': 355}
+页码 {'bid': 6286, 'tag': 'INPUT', 'cls': 'k-input kd-editor-input-bound', 'x': 789, 'y': 701}
+url: http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formT ...len 902

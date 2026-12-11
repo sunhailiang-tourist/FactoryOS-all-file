@@ -1,0 +1,8 @@
+{
+  "adapter": "schemacrawler",
+  "engine": "information_schema",
+  "reason": "schemacrawler CLI 未安装，使用只读 INFORMATION_SCHEMA 真查",
+  "table_count": 500,
+  "artifact": "information_schema_tables.json",
+  "bytes": 54872
+}

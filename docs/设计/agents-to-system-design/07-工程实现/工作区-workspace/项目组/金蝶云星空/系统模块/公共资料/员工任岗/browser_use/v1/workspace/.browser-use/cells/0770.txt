@@ -1,0 +1,25 @@
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace
+ - stage1_entry_result.json
+ - stage2_controls.json
+ - stage2_controls_result.json
+ - phase1_navigation.json
+ - phase2_controls.json
+ - stage3_crud_result.json
+ - stage2_controls_checkpoint.json
+ - stage1_enter_target.json
+ - stage4_crud.json
+ - stage2_enter_bd_newstaff.json
+ - stage1_entry_result_v2.json
+ - stage3_crud_checkpoint.json
+ - stage2_controls_result_v2.json
+ - stage2_controls_enum_result.json
+ - stage3_crud_chain.json
+ - stage_entry_login_result.json
+ - stage1_entry_checkpoint.json
+ - stage3_controls.json
+ - stage3_crud_result_v2.json
+ - downloads
+ - .browser-use
+ - stage1_login.json
+ - phase3_crud.json
+env candidates: []

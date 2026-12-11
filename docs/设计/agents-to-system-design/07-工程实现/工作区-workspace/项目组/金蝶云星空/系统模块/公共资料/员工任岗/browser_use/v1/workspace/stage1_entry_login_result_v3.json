@@ -1,0 +1,379 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗信息列表（BD_NEWSTAFF，公共资料/员工任岗）",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WGp1WGVlSUhYZWVtWGVlajhrNWY3ajVgZWdnZWBnaGQ5YDVsazVgajU6aTVmbGg6ZGU6WGVlX1hlZUc9OFhlZW1YZWVkaGlsZWljZWBpY2xrYGdlNjhgNmk6ZGBqNjhra2M3aTZqaGVYZWVfWGVlPzlNWGVlbVhlZTo2O0Y8NkNLP2VOQU1CRTc4RjxDPk44N1hlZV9YZWVAN0RYZWVtWGp1WGVleXY8P3opfCNAOCE1PUJ2Q0JHQDlYZWVtOjVARzlfWGVleXY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXxHdz1HNTZAOTh6Rj04JkNLdkNETVhlZW06NUBHOV9YZWV5fEd3PUc1NkA5OHY5QEAnOTdIPUNCWGVlbTo1QEc5X1hlZXl5PTlAOHc9RzU2QDk4JzxDS3VDRjg5RlhlZW06NUBHOV9YZWV5ID1HSCVJPTc%2FeT1ASDlGdTU3PyNAOFhlZW06NUBHOV9YZWV5fEE7eT1AOXZDQURGOUdHWGVlbTo1QEc5X1hlZXknTUdIOUEoPURHJklAOVhlZW1YZWVYZWVfWGVleSlCdEBAQ0soNTZAOXZDQElBQnRJSEN7PTg4OUJYZWVtOjVARzlfWGVleXY8PyhDQ0B1NUZ5Q0JIIDVGOzkhQzg5WGVlbTo1QEc5X1hlZXkpQnY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXZAQ0c5ICYoPURHWGVlbTo1QEc5WGp3WGp3&custparam=",
+ "steps": [
+  {
+   "step_id": "S1",
+   "phase": "navigate",
+   "action": "navigate",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "登录页加载完成：用户名(预填孙海亮)/密码/登录按钮/数据中心=上海光梭未来/语言=中文(简体)"
+  },
+  {
+   "step_id": "S2",
+   "phase": "login",
+   "action": "fill",
+   "intent": "确认用户名「孙海亮」并从 .env(adapters/browser_use/.env JIEDIEUSERS→JINDIE_PASSWORD) 读取密码填入密码框",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "#user 值=孙海亮；#password 通过页面代码写入 9 位密码（明文未输出，页面显示掩码•×9）；os.environ 初值为空，从 .env 解析后注入"
+  },
+  {
+   "step_id": "S3",
+   "phase": "login",
+   "action": "click",
+   "intent": "点击「登录」按钮提交登录",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "点击后弹出对话框「该帐号已登录在线，确认让对方下线,」(确认/取消)"
+  },
+  {
+   "step_id": "S4",
+   "phase": "login",
+   "action": "confirm_dialog",
+   "intent": "点击对话框「确认」踢掉旧会话完成登录",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WGp1WGVlSUhYZWVtWGVlajhrNWY3ajVgZWdnZWBnaGQ5YDVsazVgajU6aTVmbGg6ZGU6WGVlX1hlZUc9OFhlZW1YZWVkaGlsZWljZWBpY2xrYGdlNjhgNmk6ZGBqNjhra2M3aTZqaGVYZWVfWGVlPzlNWGVlbVhlZTo2O0Y8NkNLP2VOQU1CRTc4RjxDPk44N1hlZV9YZWVAN0RYZWVtWGp1WGVleXY8P3opfCNAOCE1PUJ2Q0JHQDlYZWVtOjVARzlfWGVleXY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXxHdz1HNTZAOTh6Rj04JkNLdkNETVhlZW06NUBHOV9YZWV5fEd3PUc1NkA5OHY5QEAnOTdIPUNCWGVlbTo1QEc5X1hlZXl5PTlAOHc9RzU2QDk4JzxDS3VDRjg5RlhlZW06NUBHOV9YZWV5ID1HSCVJPTc%2FeT1ASDlGdTU3PyNAOFhlZW06NUBHOV9YZWV5fEE7eT1AOXZDQURGOUdHWGVlbTo1QEc5X1hlZXknTUdIOUEoPURHJklAOVhlZW1YZWVYZWVfWGVleSlCdEBAQ0soNTZAOXZDQElBQnRJSEN7PTg4OUJYZWVtOjVARzlfWGVleXY8PyhDQ0B1NUZ5Q0JIIDVGOzkhQzg5WGVlbTo1QEc5X1hlZXkpQnY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXZAQ0c5ICYoPURHWGVlbTo1QEc5WGp3WGp3&custparam=",
+   "note": "登录成功，跳转 html5 主控台主页（新版主页），右上角显示 孙海亮/上海光梭未来"
+  },
+  {
+   "step_id": "S5",
+   "phase": "enter",
+   "action": "click",
+   "intent": "点击主控台菜单按钮打开业务导航菜单",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WGp1WGVlSUhYZWVtWGVlajhrNWY3ajVgZWdnZWBnaGQ5YDVsazVgajU6aTVmbGg6ZGU6WGVlX1hlZUc9OFhlZW1YZWVkaGlsZWljZWBpY2xrYGdlNjhgNmk6ZGBqNjhra2M3aTZqaGVYZWVfWGVlPzlNWGVlbVhlZTo2O0Y8NkNLP2VOQU1CRTc4RjxDPk44N1hlZV9YZWVAN0RYZWVtWGp1WGVleXY8P3opfCNAOCE1PUJ2Q0JHQDlYZWVtOjVARzlfWGVleXY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXxHdz1HNTZAOTh6Rj04JkNLdkNETVhlZW06NUBHOV9YZWV5fEd3PUc1NkA5OHY5QEAnOTdIPUNCWGVlbTo1QEc5X1hlZXl5PTlAOHc9RzU2QDk4JzxDS3VDRjg5RlhlZW06NUBHOV9YZWV5ID1HSCVJPTc%2FeT1ASDlGdTU3PyNAOFhlZW06NUBHOV9YZWV5fEE7eT1AOXZDQURGOUdHWGVlbTo1QEc5X1hlZXknTUdIOUEoPURHJklAOVhlZW1YZWVYZWVfWGVleSlCdEBAQ0soNTZAOXZDQElBQnRJSEN7PTg4OUJYZWVtOjVARzlfWGVleXY8PyhDQ0B1NUZ5Q0JIIDVGOzkhQzg5WGVlbTo1QEc5X1hlZXkpQnY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXZAQ0c5ICYoPURHWGVlbTo1QEc5WGp3WGp3&custparam=",
+   "note": "locator=span.kd_SystemMenu(title=主控台菜单) @ (66,61)；菜单展开出现 基础资料/公共设置/消息平台… 分组及 公共资料 子树"
+  },
+  {
+   "step_id": "S6",
+   "phase": "enter",
+   "action": "click",
+   "intent": "在菜单 公共资料 分组点击「员工任岗」进入目标功能",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WGp1WGVlSUhYZWVtWGVlajhrNWY3ajVgZWdnZWBnaGQ5YDVsazVgajU6aTVmbGg6ZGU6WGVlX1hlZUc9OFhlZW1YZWVkaGlsZWljZWBpY2xrYGdlNjhgNmk6ZGBqNjhra2M3aTZqaGVYZWVfWGVlPzlNWGVlbVhlZTo2O0Y8NkNLP2VOQU1CRTc4RjxDPk44N1hlZV9YZWVAN0RYZWVtWGp1WGVleXY8P3opfCNAOCE1PUJ2Q0JHQDlYZWVtOjVARzlfWGVleXY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXxHdz1HNTZAOTh6Rj04JkNLdkNETVhlZW06NUBHOV9YZWV5fEd3PUc1NkA5OHY5QEAnOTdIPUNCWGVlbTo1QEc5X1hlZXl5PTlAOHc9RzU2QDk4JzxDS3VDRjg5RlhlZW06NUBHOV9YZWV5ID1HSCVJPTc%2FeT1ASDlGdTU3PyNAOFhlZW06NUBHOV9YZWV5fEE7eT1AOXZDQURGOUdHWGVlbTo1QEc5X1hlZXknTUdIOUEoPURHJklAOVhlZW1YZWVYZWVfWGVleSlCdEBAQ0soNTZAOXZDQElBQnRJSEN7PTg4OUJYZWVtOjVARzlfWGVleXY8PyhDQ0B1NUZ5Q0JIIDVGOzkhQzg5WGVlbTo1QEc5X1hlZXkpQnY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXZAQ0c5ICYoPURHWGVlbTo1QEc5WGp3WGp3&custparam=",
+   "note": "打开页签「员工任岗 - 新增」(BD_NEWSTAFF 单据新增页，含 新增/保存/提交/审核 菜单与 关键信息/员工信息 页签)"
+  },
+  {
+   "step_id": "S7",
+   "phase": "enter",
+   "action": "click",
+   "intent": "点击工具栏「列表」切换到单据列表（单据查询入口）",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WGp1WGVlSUhYZWVtWGVlajhrNWY3ajVgZWdnZWBnaGQ5YDVsazVgajU6aTVmbGg6ZGU6WGVlX1hlZUc9OFhlZW1YZWVkaGlsZWljZWBpY2xrYGdlNjhgNmk6ZGBqNjhra2M3aTZqaGVYZWVfWGVlPzlNWGVlbVhlZTo2O0Y8NkNLP2VOQU1CRTc4RjxDPk44N1hlZV9YZWVAN0RYZWVtWGp1WGVleXY8P3opfCNAOCE1PUJ2Q0JHQDlYZWVtOjVARzlfWGVleXY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXxHdz1HNTZAOTh6Rj04JkNLdkNETVhlZW06NUBHOV9YZWV5fEd3PUc1NkA5OHY5QEAnOTdIPUNCWGVlbTo1QEc5X1hlZXl5PTlAOHc9RzU2QDk4JzxDS3VDRjg5RlhlZW06NUBHOV9YZWV5ID1HSCVJPTc%2FeT1ASDlGdTU3PyNAOFhlZW06NUBHOV9YZWV5fEE7eT1AOXZDQURGOUdHWGVlbTo1QEc5X1hlZXknTUdIOUEoPURHJklAOVhlZW1YZWVYZWVfWGVleSlCdEBAQ0soNTZAOXZDQElBQnRJSEN7PTg4OUJYZWVtOjVARzlfWGVleXY8PyhDQ0B1NUZ5Q0JIIDVGOzkhQzg5WGVlbTo1QEc5X1hlZXkpQnY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXZAQ0c5ICYoPURHWGVlbTo1QEc5WGp3WGp3&custparam=",
+   "note": "打开页签「员工任岗信息列表」：工具栏 过滤/刷新/新增/删除/提交/审核/业务操作/选项/退出 + 快捷过滤(员工任岗编码/员工名称)+查询按钮+组织树"
+  },
+  {
+   "step_id": "S8",
+   "phase": "verify",
+   "action": "click",
+   "intent": "点击「查询」执行单据查询，确认目标业务页可用",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WGp1WGVlSUhYZWVtWGVlajhrNWY3ajVgZWdnZWBnaGQ5YDVsazVgajU6aTVmbGg6ZGU6WGVlX1hlZUc9OFhlZW1YZWVkaGlsZWljZWBpY2xrYGdlNjhgNmk6ZGBqNjhra2M3aTZqaGVYZWVfWGVlPzlNWGVlbVhlZTo2O0Y8NkNLP2VOQU1CRTc4RjxDPk44N1hlZV9YZWVAN0RYZWVtWGp1WGVleXY8P3opfCNAOCE1PUJ2Q0JHQDlYZWVtOjVARzlfWGVleXY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXxHdz1HNTZAOTh6Rj04JkNLdkNETVhlZW06NUBHOV9YZWV5fEd3PUc1NkA5OHY5QEAnOTdIPUNCWGVlbTo1QEc5X1hlZXl5PTlAOHc9RzU2QDk4JzxDS3VDRjg5RlhlZW06NUBHOV9YZWV5ID1HSCVJPTc%2FeT1ASDlGdTU3PyNAOFhlZW06NUBHOV9YZWV5fEE7eT1AOXZDQURGOUdHWGVlbTo1QEc5X1hlZXknTUdIOUEoPURHJklAOVhlZW1YZWVYZWVfWGVleSlCdEBAQ0soNTZAOXZDQElBQnRJSEN7PTg4OUJYZWVtOjVARzlfWGVleXY8PyhDQ0B1NUZ5Q0JIIDVGOzkhQzg5WGVlbTo1QEc5X1hlZXkpQnY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXZAQ0c5ICYoPURHWGVlbTo1QEc5WGp3WGp3&custparam=",
+   "note": "查询返回多行数据（列：员工编码/员工/来源于s-HR/员工任岗编码/所属部门/就任岗位/HR职员任职/禁用状态/数据状态/负责人岗位；含 0001_GW000093_1 业务部/销售员 已审核 等）"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "用户名输入框",
+   "role": "textbox",
+   "locator": {
+    "page": "login",
+    "dom_id": "user",
+    "backendNodeId": 291,
+    "value": "孙海亮"
+   },
+   "note": "登录页，进入时已预填孙海亮"
+  },
+  {
+   "name": "密码输入框",
+   "role": "textbox",
+   "locator": {
+    "page": "login",
+    "dom_id": "password",
+    "input_type": "password",
+    "backendNodeId": 301,
+    "value_masked": "•••••••••"
+   },
+   "note": "值来源 adapters/browser_use/.env，明文未输出"
+  },
+  {
+   "name": "登录按钮",
+   "role": "button",
+   "locator": {
+    "page": "login",
+    "text": "登录",
+    "backendNodeId": 320
+   }
+  },
+  {
+   "name": "数据中心/账套选择",
+   "role": "listbox",
+   "locator": {
+    "page": "login",
+    "backendNodeId": 443,
+    "value": "上海光梭未来"
+   },
+   "note": "标签「金蝶云星空账号」"
+  },
+  {
+   "name": "语言选择",
+   "role": "listbox",
+   "locator": {
+    "page": "login",
+    "backendNodeId": 367,
+    "value": "中文(简体)"
+   },
+   "note": "标签「命名用户身份」"
+  },
+  {
+   "name": "在线会话冲突-确认",
+   "role": "link",
+   "locator": {
+    "page": "login-dialog",
+    "text": "确认",
+    "backendNodeId": 748
+   },
+   "note": "对话框「该帐号已登录在线，确认让对方下线,」；另有取消(742)、Close(712)"
+  },
+  {
+   "name": "主控台菜单按钮",
+   "role": "button",
+   "locator": {
+    "page": "console",
+    "css": "span.kd_SystemMenu",
+    "title": "主控台菜单",
+    "click_xy": [
+     66,
+     61
+    ]
+   },
+   "note": "旧会话被踢后重新登录"
+  },
+  {
+   "name": "公共资料 > 员工任岗",
+   "role": "link",
+   "locator": {
+    "page": "console-menu",
+    "text": "员工任岗",
+    "group": "基础资料/公共资料",
+    "backendNodeId": 3428
+   },
+   "note": "同组还有 岗位信息/岗位汇报关系/员工任岗明细 等"
+  },
+  {
+   "name": "员工任岗-新增 页签",
+   "role": "tab",
+   "locator": {
+    "page": "bd_newstaff",
+    "text": "员工任岗 - 新增",
+    "backendNodeId": 4137
+   },
+   "note": "BD_NEWSTAFF 新增单据页，菜单含 新增/保存/提交/审核/业务操作/人员详细信息/列表/选项/退出"
+  },
+  {
+   "name": "员工任岗信息列表 页签",
+   "role": "tab",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "text": "员工任岗信息列表",
+    "backendNodeId": 5839
+   },
+   "note": "本轮重点：单据查询页"
+  },
+  {
+   "name": "工具栏-过滤",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "text": "过滤",
+    "backendNodeId": 5899,
+    "click_xy": [
+     47,
+     97
+    ]
+   }
+  },
+  {
+   "name": "工具栏-刷新",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "text": "刷新",
+    "backendNodeId": 5903,
+    "click_xy": [
+     103,
+     97
+    ]
+   }
+  },
+  {
+   "name": "工具栏-新增",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "text": "新增",
+    "backendNodeId": 5910,
+    "click_xy": [
+     169,
+     97
+    ]
+   }
+  },
+  {
+   "name": "工具栏-删除",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "text": "删除",
+    "backendNodeId": 5926,
+    "click_xy": [
+     234,
+     97
+    ]
+   },
+   "note": "参考能力:删除 入口"
+  },
+  {
+   "name": "工具栏-提交",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "text": "提交",
+    "backendNodeId": 5930,
+    "click_xy": [
+     298,
+     97
+    ]
+   }
+  },
+  {
+   "name": "工具栏-审核",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "text": "审核",
+    "backendNodeId": 5939,
+    "click_xy": [
+     370,
+     97
+    ]
+   },
+   "note": "下拉含审核/反审核（参考能力）"
+  },
+  {
+   "name": "工具栏-业务操作",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "text": "业务操作",
+    "backendNodeId": 5954
+   },
+   "note": "禁用等参考能力入口"
+  },
+  {
+   "name": "工具栏-选项",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "text": "选项",
+    "backendNodeId": 5999
+   }
+  },
+  {
+   "name": "工具栏-退出",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "text": "退出",
+    "backendNodeId": 6070
+   }
+  },
+  {
+   "name": "查询按钮",
+   "role": "link",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "text": "查询",
+    "dom_id": "154d1a82-a9cc-4927-8013-27266d27fc94-FGROUPQUERY",
+    "click_xy": [
+     261,
+     265
+    ]
+   },
+   "note": "已点击并返回数据（本轮验证 ok）"
+  },
+  {
+   "name": "快捷过滤-员工任岗编码",
+   "role": "combobox",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 7062,
+    "value": "员工任岗编码",
+    "op": "包含",
+    "keyword_input": 7187
+   }
+  },
+  {
+   "name": "快捷过滤-员工名称",
+   "role": "combobox",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 7238,
+    "value": "员工名称",
+    "op": "包含",
+    "keyword_input": 7368
+   }
+  },
+  {
+   "name": "组织树-全部/上海光梭未来",
+   "role": "treeitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 9261,
+    "children": [
+     "上海光梭未来(9276)"
+    ]
+   }
+  },
+  {
+   "name": "列表表头",
+   "role": "link",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "columns": [
+     "员工编码",
+     "员工",
+     "来源于s-HR",
+     "员工任岗编码",
+     "所属部门",
+     "就任岗位",
+     "HR职员任职",
+     "禁用状态",
+     "数据状态",
+     "负责人岗位"
+    ],
+    "backendNodeId_sample": 8096
+   }
+  },
+  {
+   "name": "列表行(样例)",
+   "role": "row",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "sample": "0001 肖启波 0001_GW000093_1 业务部 销售员 已审核"
+   },
+   "note": "查询返回多行，分页显示 每页15行"
+  }
+ ],
+ "meta": {
+  "login_user": "孙海亮",
+  "password_source": "adapters/browser_use/.env（JIEDIEUSERS JSON 中的 孙海亮 记录；明文未输出/未打印）",
+  "entry": "http://58.210.201.106:8090/k3cloud",
+  "object_key": "BD_NEWSTAFF",
+  "focus": "单据查询（列表页查询已验证返回数据）",
+  "notes": "本阶段仅完成 打开入口/登录/进入目标业务页/执行一次查询，未做数据增删改"
+ }
+}

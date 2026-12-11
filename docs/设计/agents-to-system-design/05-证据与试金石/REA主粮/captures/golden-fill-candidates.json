@@ -1,0 +1,35 @@
+{
+  "purpose": "SAL_QueryLatestPrice 自动填过滤用",
+  "candidates": [
+    {
+      "material_number": "101-100027",
+      "material_name": "立式加工中心",
+      "customer_number": "CSR0273",
+      "customer_name": "无锡叄陆拾科技有限公司",
+      "expect_price": 194690.265487,
+      "expect_tax_price": 220000.0,
+      "order_date": "2026-09-12T00:00:00",
+      "bill_no": "KSLX1260914002"
+    },
+    {
+      "material_number": "101-100001",
+      "material_name": "立式加工中心",
+      "customer_number": "CSR0332",
+      "customer_name": "杭州奕戈赛轲机械有限公司",
+      "expect_price": 113274.336283,
+      "expect_tax_price": 128000.0,
+      "order_date": "2026-09-11T00:00:00",
+      "bill_no": "KSLX1260914001"
+    },
+    {
+      "material_number": "101-100003",
+      "material_name": "立式加工中心",
+      "customer_number": "CSR0097",
+      "customer_name": "上海台劲自动化科技有限公司",
+      "expect_price": 200000.0,
+      "expect_tax_price": 226000.0,
+      "order_date": "2026-09-11T00:00:00",
+      "bill_no": "KSLX1260911019"
+    }
+  ]
+}

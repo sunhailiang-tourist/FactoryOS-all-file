@@ -1,0 +1,7 @@
+agents-to-system-design -> ['SQL_SERVER_DB_URL', 'SQL_SERVER_DB_USER', 'SQL_SERVER_DB_PWD', 'SQL_SERVER_DB_NAME', 'web_url', 'web_user', 'web_password']
+browser_use -> ['LLM_MODEL', 'BASE_URL', 'API_KEY', 'BAK_API_KEY', 'BAK_API_KEY_2', 'JINDIE_URL', 'JINDIE_USERNAME', 'JINDIE_PASSWORD', 'ARW_BROWSER_EXPLORE_MAX_STEPS', 'ARW_BROWSER_EXPLORE_TIMEOUT_SEC']
+爬虫 -> ['BASE_URL', 'ACCT_ID', 'USERNAME', 'APP_ID', 'APP_SECRET', 'PASSWORD', 'LCID', 'LOGIN_PATHS', 'DOC_FETCH']
+07-工程实现-规划 -> ['SQL_SERVER_DB_URL', 'SQL_SERVER_DB_USER', 'SQL_SERVER_DB_PWD', 'web_url', 'web_user', 'web_password']
+loaded password key from: /Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/后端-api/adapters/browser_use/.env
+JINDIE_PASSWORD present: True
+ARW_WEB_PASSWORD present: False

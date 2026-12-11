@@ -1,0 +1,4 @@
+agents-to-system-design/.env keys: ['SQL_SERVER_DB_URL', 'SQL_SERVER_DB_USER', 'SQL_SERVER_DB_PWD', 'SQL_SERVER_DB_NAME', 'web_url', 'web_user', 'web_password']
+爬虫/.env keys: ['BASE_URL', 'ACCT_ID', 'USERNAME', 'APP_ID', 'APP_SECRET', 'PASSWORD', 'LCID', 'LOGIN_PATHS', 'DOC_FETCH']
+07-工程实现-规划/.env keys: ['SQL_SERVER_DB_URL', 'SQL_SERVER_DB_USER', 'SQL_SERVER_DB_PWD', 'web_url', 'web_user', 'web_password']
+sql-to-system-design/.env keys: ['SQL_SERVER_DB_URL', 'SQL_SERVER_DB_USER', 'SQL_SERVER_DB_PWD']

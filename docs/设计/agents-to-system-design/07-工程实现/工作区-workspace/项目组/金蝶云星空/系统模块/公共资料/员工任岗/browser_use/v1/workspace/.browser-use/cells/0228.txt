@@ -1,0 +1,2 @@
+{'tag': 'DIV', 'cls': 'kd-mouseover-el kendo-color kd-consolemain-solutionname', 'title': '', 'x': 163, 'y': 94, 'w': 57, 'h': 20}
+{'tag': 'SPAN', 'cls': '', 'title': '新版主页', 'x': 163, 'y': 94, 'w': 57, 'h': 20}

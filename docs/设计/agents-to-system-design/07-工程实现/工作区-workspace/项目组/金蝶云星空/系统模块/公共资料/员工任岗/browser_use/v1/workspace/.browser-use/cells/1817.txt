@@ -1,0 +1,10 @@
+{
+ "blockers": 0,
+ "del": {
+  "x": 206,
+  "y": 74,
+  "w": 54,
+  "h": 46
+ },
+ "hitAtCenter": "DIV.kd-ui-viewlocker"
+}

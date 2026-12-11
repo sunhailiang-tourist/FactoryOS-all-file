@@ -1,0 +1,17 @@
+S7 click | 在「公共资料」分组点击「员工任岗」进入目标业务页 | ok= True | loc= {}
+---controls---
+{"name": "用户名输入框", "role": "textbox", "locator": {"backendNodeId": 5, "css": "#user", "value": "孙海亮"}}
+{"name": "密码输入框", "role": "textbox", "locator": {"backendNodeId": 6, "css": "#password", "type": "password", "value": "•••••••••"}}
+{"name": "登录按钮", "role": "button", "locator": {"backendNodeId": 21}}
+{"name": "在线会话冲突确认「确认」", "role": "link", "locator": {"backendNodeId": 465}, "note": "该帐号已登录在线，确认让对方下线"}
+{"name": "应用九宫格菜单图标", "role": "button", "locator": {"xy": [65, 62]}}
+{"name": "工具栏-新增(带下拉)", "role": "menuitem", "locator": {"backendNodeId": 3908, "css": "#c96af0e5-639c-494f-a07b-7d1f4fb32077-BILLMENU_TOOLBAR-tbSplitNew"}}
+{"name": "工具栏-保存", "role": "menuitem", "locator": {"backendNodeId": 3920, "css": "#...-BILLMENU_TOOLBAR-tbSplitSave"}}
+{"name": "工具栏-提交(带下拉，含暂存)", "role": "menuitem", "locator": {"backendNodeId": 3932, "css": "#...-BILLMENU_TOOLBAR-tbSplitSubmit"}, "note": "下拉 DOM 中存在暂存项(kd-customiseli-hide)"}
+{"name": "工具栏-审核(带下拉，含反审核)", "role": "menuitem", "locator": {"backendNodeId": 3944, "css": "#...-BILLMENU_TOOLBAR-tbSplitAudit"}, "note": "新单状态置灰"}
+{"name": "工具栏-业务操作(带下拉，含禁用等)", "role": "menuitem", "locator": {"backendNodeId": 3959, "css": "#...-BILLMENU_TOOLBAR-tbSplitBussinessOpt"}}
+{"name": "工具栏-人员详细信息", "role": "menuitem", "locator": {"backendNodeId": 3983, "css": "#...-BILLMENU_TOOLBAR-tbDetails"}, "note": "本轮重点验证入口"}
+{"name": "工具栏-列表", "role": "menuitem", "locator": {"backendNodeId": 4017, "css": "#...-BILLMENU_TOOLBAR-tbCallList"}}
+{"name": "工具栏-选项", "role": "menuitem", "locator": {"backendNodeId": 4021, "css": "#...-BILLMENU_TOOLBAR-tbSplitPara"}}
+{"name": "工具栏-退出", "role": "menuitem", "locator": {"backendNodeId": 4041, "css": "#...-BILLMENU_TOOLBAR-tbClose"}}
+{"name": "页签-关键信息", "role": "tab", "locator": {"backendNodeId": 4463}, "note": "selected"}

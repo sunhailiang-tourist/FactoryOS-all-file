@@ -1,0 +1,1 @@
+{"hasMainPage": false, "hasMenu": false, "user": false}

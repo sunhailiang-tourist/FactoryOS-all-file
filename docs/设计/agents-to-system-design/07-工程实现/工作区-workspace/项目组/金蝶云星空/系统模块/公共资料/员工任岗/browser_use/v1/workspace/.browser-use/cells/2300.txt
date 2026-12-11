@@ -1,0 +1,93 @@
+[
+ {
+  "d": 0,
+  "tag": "DIV",
+  "id": "22b-68d55fc5a88b-FPANEL1",
+  "cls": "kd-mouseover-el",
+  "x": 40,
+  "y": 76,
+  "w": 1004,
+  "h": 40,
+  "title": "",
+  "tip": "",
+  "txt": "新版主页\n编辑方案"
+ },
+ {
+  "d": 1,
+  "tag": "DIV",
+  "id": "",
+  "cls": "",
+  "x": 160,
+  "y": 76,
+  "w": 884,
+  "h": 40,
+  "title": "",
+  "tip": "",
+  "txt": "新版主页\n编辑方案"
+ },
+ {
+  "d": 2,
+  "tag": "DIV",
+  "id": "8d55fc5a88b-FFLOWLAYOUT2",
+  "cls": "kd-mouseover-el kd-flowlayout",
+  "x": 160,
+  "y": 76,
+  "w": 884,
+  "h": 40,
+  "title": "",
+  "tip": "",
+  "txt": "新版主页\n编辑方案"
+ },
+ {
+  "d": 3,
+  "tag": "DIV",
+  "id": "55fc5a88b-FFLOWLAYOUT2_c",
+  "cls": "",
+  "x": 160,
+  "y": 76,
+  "w": 884,
+  "h": 40,
+  "title": "",
+  "tip": "",
+  "txt": "新版主页\n编辑方案"
+ },
+ {
+  "d": 1,
+  "tag": "DIV",
+  "id": "",
+  "cls": "",
+  "x": 160,
+  "y": 116,
+  "w": 884,
+  "h": 0,
+  "title": "",
+  "tip": "",
+  "txt": ""
+ },
+ {
+  "d": 1,
+  "tag": "DIV",
+  "id": "",
+  "cls": "kd-ui-masklayerDiv",
+  "x": 0,
+  "y": 0,
+  "w": 0,
+  "h": 0,
+  "title": "",
+  "tip": "",
+  "txt": ""
+ },
+ {
+  "d": 0,
+  "tag": "DIV",
+  "id": "",
+  "cls": "kd-ui-masklayerDiv",
+  "x": 0,
+  "y": 0,
+  "w": 0,
+  "h": 0,
+  "title": "",
+  "tip": "",
+  "txt": ""
+ }
+]

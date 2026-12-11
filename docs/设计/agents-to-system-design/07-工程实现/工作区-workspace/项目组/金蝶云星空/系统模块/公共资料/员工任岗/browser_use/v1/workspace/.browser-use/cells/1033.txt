@@ -1,0 +1,51 @@
+{'tag': 'A', 'cls': 'k-window-action k-link', 'txt': '', 'val': '', 'x': 1036, 'y': 85, 'w': 20, 'h': 20}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el', 'txt': '保存另存复制重置修改删除发布', 'val': '', 'x': 144, 'y': 109, 'w': 278, 'h': 29}
+{'tag': 'DIV', 'cls': 'k-overflow-anchor k-button', 'txt': '', 'val': '', 'x': 398, 'y': 109, 'w': 24, 'h': 28}
+{'tag': 'A', 'cls': 'kdmenuitem kdmenuitem-button kd-tool', 'txt': '保存', 'val': '', 'x': 147, 'y': 109, 'w': 43, 'h': 28}
+{'tag': 'A', 'cls': 'kdmenuitem kdmenuitem-button kd-tool', 'txt': '另存', 'val': '', 'x': 196, 'y': 109, 'w': 43, 'h': 28}
+{'tag': 'A', 'cls': 'kdmenuitem kdmenuitem-button kd-tool', 'txt': '复制', 'val': '', 'x': 244, 'y': 109, 'w': 43, 'h': 28}
+{'tag': 'A', 'cls': 'kdmenuitem kdmenuitem-button kd-tool', 'txt': '重置', 'val': '', 'x': 293, 'y': 109, 'w': 43, 'h': 28}
+{'tag': 'A', 'cls': 'kdmenuitem kdmenuitem-button kd-tool', 'txt': '修改', 'val': '', 'x': 342, 'y': 109, 'w': 43, 'h': 28}
+{'tag': 'LI', 'cls': 'k-item k-first k-last kd-treenode-ic', 'txt': '默认方案', 'val': '0', 'x': 145, 'y': 138, 'w': 277, 'h': 32}
+{'tag': 'SPAN', 'cls': 'k-in kd-treenode-textcnt k-state-sel', 'txt': '默认方案', 'val': '', 'x': 145, 'y': 138, 'w': 277, 'h': 32}
+{'tag': 'SPAN', 'cls': ' kd-treenode-text', 'txt': '默认方案', 'val': '', 'x': 163, 'y': 146, 'w': 259, 'h': 16}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el', 'txt': 'label:  下次以此方案', 'val': '', 'x': 144, 'y': 580, 'w': 278, 'h': 29}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el kd-div-checkbox-setp', 'txt': '下次以此方案自动进入', 'val': '', 'x': 164, 'y': 584, 'w': 146, 'h': 21}
+{'tag': 'DIV', 'cls': '', 'txt': '下次以此方案自动进入', 'val': '', 'x': 164, 'y': 584, 'w': 146, 'h': 16}
+{'tag': 'INPUT', 'cls': 'k-checkbox', 'txt': '', 'val': 'on', 'x': 164, 'y': 584, 'w': 1, 'h': 15}
+{'tag': 'LABEL', 'cls': 'k-checkbox-label', 'txt': '下次以此方案自动进入', 'val': '', 'x': 164, 'y': 584, 'w': 141, 'h': 16}
+{'tag': 'SPAN', 'cls': 'k-link', 'txt': '条件', 'val': '', 'x': 434, 'y': 111, 'w': 54, 'h': 32}
+{'tag': 'SPAN', 'cls': 'k-link', 'txt': '高级', 'val': '', 'x': 490, 'y': 111, 'w': 54, 'h': 32}
+{'tag': 'SPAN', 'cls': 'k-link', 'txt': '排序', 'val': '', 'x': 546, 'y': 111, 'w': 54, 'h': 32}
+{'tag': 'SPAN', 'cls': 'k-link', 'txt': '显示隐藏列', 'val': '', 'x': 602, 'y': 111, 'w': 96, 'h': 32}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el', 'txt': '', 'val': '', 'x': 434, 'y': 140, 'w': 620, 'h': 10}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el', 'txt': '', 'val': '', 'x': 434, 'y': 150, 'w': 10, 'h': 45}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el', 'txt': '员工信息任职信息其他信息', 'val': '', 'x': 444, 'y': 150, 'w': 609, 'h': 45}
+{'tag': 'LABEL', 'cls': 'k-checkbox-label', 'txt': '员工信息', 'val': '', 'x': 447, 'y': 152, 'w': 66, 'h': 16}
+{'tag': 'LABEL', 'cls': 'k-checkbox-label', 'txt': '任职信息', 'val': '', 'x': 519, 'y': 152, 'w': 66, 'h': 16}
+{'tag': 'LABEL', 'cls': 'k-checkbox-label', 'txt': '其他信息', 'val': '', 'x': 591, 'y': 152, 'w': 66, 'h': 16}
+{'tag': 'LI', 'cls': 'k-link kdFilterAdd', 'txt': '新增行', 'val': '0', 'x': 444, 'y': 201, 'w': 36, 'h': 17}
+{'tag': 'LI', 'cls': 'k-link kdFilterDelete', 'txt': '删除行', 'val': '0', 'x': 490, 'y': 201, 'w': 36, 'h': 17}
+{'tag': 'LI', 'cls': 'k-link kdFilterDeleteAll', 'txt': '全部删除', 'val': '0', 'x': 536, 'y': 201, 'w': 48, 'h': 17}
+{'tag': 'LI', 'cls': 'k-link kdFilterInsert', 'txt': '插入行', 'val': '0', 'x': 594, 'y': 201, 'w': 36, 'h': 17}
+{'tag': 'LI', 'cls': 'k-link kdFilterCopy', 'txt': '复制行', 'val': '0', 'x': 640, 'y': 201, 'w': 36, 'h': 17}
+{'tag': 'DIV', 'cls': 'kd-Filterquicker-filtercontent-filte', 'txt': '', 'val': '', 'x': 435, 'y': 233, 'w': 616, 'h': 20}
+{'tag': 'DIV', 'cls': 'kd-filterquicker-emptyshow', 'txt': '暂无新增条件数据', 'val': '', 'x': 435, 'y': 253, 'w': 616, 'h': 168}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el', 'txt': '', 'val': '', 'x': 553, 'y': 528, 'w': 228, 'h': 21}
+{'tag': 'SPAN', 'cls': 'k-widget k-dropdown k-header', 'txt': '', 'val': '', 'x': 553, 'y': 528, 'w': 228, 'h': 19}
+{'tag': 'SPAN', 'cls': 'k-input', 'txt': '', 'val': '', 'x': 553, 'y': 528, 'w': 205, 'h': 19}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el', 'txt': '数据状态  全部 !禁用状态', 'val': '', 'x': 434, 'y': 521, 'w': 620, 'h': 63}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el', 'txt': '全部', 'val': '', 'x': 535, 'y': 530, 'w': 138, 'h': 21}
+{'tag': 'SPAN', 'cls': 'k-widget k-dropdown k-header', 'txt': '全部', 'val': '', 'x': 535, 'y': 530, 'w': 138, 'h': 19}
+{'tag': 'SPAN', 'cls': 'k-input', 'txt': '全部', 'val': '', 'x': 535, 'y': 530, 'w': 115, 'h': 19}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el', 'txt': '全部', 'val': '', 'x': 775, 'y': 530, 'w': 128, 'h': 21}
+{'tag': 'SPAN', 'cls': 'k-widget k-dropdown k-header', 'txt': '全部', 'val': '', 'x': 775, 'y': 530, 'w': 128, 'h': 19}
+{'tag': 'SPAN', 'cls': 'k-input', 'txt': '全部', 'val': '', 'x': 775, 'y': 530, 'w': 105, 'h': 19}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el', 'txt': '全部', 'val': '', 'x': 535, 'y': 554, 'w': 138, 'h': 21}
+{'tag': 'SPAN', 'cls': 'k-widget k-dropdown k-header', 'txt': '全部', 'val': '', 'x': 535, 'y': 554, 'w': 138, 'h': 19}
+{'tag': 'SPAN', 'cls': 'k-input', 'txt': '全部', 'val': '', 'x': 535, 'y': 554, 'w': 115, 'h': 19}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el', 'txt': '取消确定', 'val': '', 'x': 809, 'y': 609, 'w': 246, 'h': 30}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el', 'txt': '取消', 'val': '', 'x': 953, 'y': 612, 'w': 90, 'h': 23}
+{'tag': 'A', 'cls': 'kd-link k-button btn-gray btn KDButt', 'txt': '取消', 'val': '', 'x': 953, 'y': 612, 'w': 90, 'h': 23}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el', 'txt': '确定', 'val': '', 'x': 857, 'y': 612, 'w': 90, 'h': 23}
+{'tag': 'A', 'cls': 'kd-link k-button btn-gray btn KDButt', 'txt': '确定', 'val': '', 'x': 857, 'y': 612, 'w': 90, 'h': 23}

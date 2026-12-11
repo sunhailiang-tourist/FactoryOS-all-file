@@ -1,0 +1,221 @@
+[ok] click [6598] button "select" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=JjhDJjMzdnUmMzM7JjMzOTVkNTI0ZzkuMmUxMS41NWc4LjpjYmMuN2Q5OGNmNzliOjVkJjMzLSYzM3RqZSYzMzsmMzNjODQ6ODlkNy5mMmNiLjVlMTouOmYxNi4yZzk1YmViOGY6OTQmMzMtJjMzbGZ6JjMzOyYzM3s1Mntpc2UyaG4xbHZoNXJ2cmZjcDJrMiYzMy0mMzNtZHEmMzM7JjhDJjMzR0RpbEhWSlBtZU5iam9EcG90bWYmMzM7Z2JtdGYtJjMzR0RpbEZvYmNtZmVUZnJTZnImMzM7Z2JtdGYtJjMzR0p0RWp0YmNtZmVIc2plU3B4RHBxeiYzMztnYm10Zi0mMzNHSnRFanRiY21mZURmbW1UZmR1anBvJjMzO2dibXRmLSYzM0dHamZtZUVqdGJjbWZlVGlweENwc2VmcyYzMztnYm10Zi0mMzNHTWp0dVJ2amRsR2ptdWZzQ2JkbFBtZSYzMztnYm10Zi0mMzNHSm5oR2ptZkRwbnFzZnR0JjMzO2dibXRmLSYzM0dUenR1Zm5VanF0U3ZtZiYzMzsmMzMmMzMtJjMzR1ZvQm1tcHhVYmNtZkRwbXZub0J2dXBJamVlZm8mMzM7Z2JtdGYtJjMzR0RpbFVwcG1DYnNHcG91TWJzaGZOcGVmJjMzO2dibXRmLSYzM0dWb0RpbEZvYmNtZmVUZnJTZnImMzM7Z2JtdGYtJjMzR0RtcHRmTVNVanF0JjMzO2dibXRmJjhFJjhF&custparam=
+[6552] file "51be8d26-4fb5-46ea-94bb-709005101346-FPHOTO-EDITOR_file" (hidden)
+[558] link "上海光梭未来"
+[560] link "孙海亮"
+[563] link "在线客服"
+[565] link "帮助"
+[567] link "消息"
+[534] textbox
+[535] textbox
+[536] textbox
+[573] tab
+[574] tab
+[5726] tab "员工任岗 - 新增" selected
+[7433] tab "员工任岗信息列表"
+[5974] menuitem
+[5767] menuitem "新增 "
+[5779] menuitem "保存"
+[5791] menuitem "提交 "
+[5803] menuitem "审核 "
+[5815] menuitem
+[5818] menuitem "业务操作 "
+[5839] menuitem
+[5842] menuitem "人员详细信息"
+[5876] menuitem "列表"
+[5880] menuitem "选项 "
+[5900] menuitem "退出"
+[6321] tab "关键信息" selected
+[6331] tab "员工信息"
+关键信息 业务员类型
+[6489] listbox
+[6545] generic "支持ctrl+v粘贴截图"
+创建组织
+[6575] textbox = "100" disabled
+上海光梭未来 *
+[6585] checkbox "✓ 是否主岗位" checked
+所属部门
+[6598] button "select"
+[6601] textbox
+* 使用组织
+[6616] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[6629] button "select"
+[6632] textbox
+* 员工任岗编码
+[6640] textbox "保存时自动生成" disabled
+任岗开始日期
+[6643] combobox = "2026/11/16" collapsed
+[6648] button "select"
+* 员工
+[6661] button "select"
+[6664] textbox = "汪永福"
+汪永福 * 员工信息 性别
+[6882] textbox disabled
+移动电话
+[6907] textbox disabled
+固定电话
+[6910] textbox disabled
+电子邮箱
+[6913] textbox disabled
+联系地址
+[6920] textbox disabled
+描述
+[6929] button "CN"
+[6934] textbox
+[537] textbox
+[538] textbox
+[539] textbox
+部门列表
+*[22776] button "Close"
+*[23124] menuitem
+*[22821] menuitem "返回数据 "
+*[22851] menuitem "过滤"
+*[22855] menuitem "刷新"
+*[22859] menuitem
+*[22862] menuitem "新增 "
+*[22874] menuitem "修改"
+*[22988] menuitem
+*[23046] menuitem "退出"
+我的方案 默认方案 部门宽表默认方案 快捷过滤
+*[24099] combobox "编码" = "编码" collapsed
+*[24100] button "select"
+*[24197] listbox
+包含
+*[24234] textbox "请输入关键字后回车查询" focused
+*[24288] combobox "名称" = "名称" collapsed
+*[24289] button "select"
+*[24388] listbox
+包含
+*[24425] textbox "请输入关键字后回车查询"
+*[23477] link
+保存 重置 分组查询
+*[23571] textbox
+分组维度
+*[23582] listbox
+部门分组
+*[23598] link "查询"
+*[23616] link "新增分组"
+*[23626] link "编辑分组"
+*[23635] link "删除分组"
+*[23644] link "刷新"
+*[24729] treeitem "全部" selected
+*[23874] separator = "50"
+*[25635] link "设置"
+*[25302] link "编码"
+*[25640] link "设置"
+*[25306] link "助记码"
+*[25645] link "设置"
+*[25310] link "名称"
+*[25650] link "设置"
+*[25314] link "上级部门"
+*[25655] link "设置"
+*[25349] link ""
+*[25318] link "HR部门"
+*[25660] link "设置"
+*[25322] link "来源于s-HR"
+*[25665] link "设置"
+*[25326] link "数据状态"
+*[25670] link "设置"
+*[25330] link "禁用状态"
+*[25675] link "设置"
+*[25334] link "部门全称"
+*[25366] textbox "过滤条件"
+... 14 lines cut here (bu.state(max=30000) or js(...))
+*[26020] link "BM000015"
+工程部 否 否 已审核 否 工程部
+*[26040] link "BM000016"
+财务部 否 否 已审核 否 财务部
+*[26060] link "BM000026"
+制造部 否 否 已审核 否 制造部
+*[26080] link "BM000031"
+太仓制造部 否 否 已审核 否 太仓制造部
+*[26100] link "BM000032"
+钣金生产部 否 否 已审核 否 钣金生产部
+*[26120] link "BM000033"
+管理部 否 否 已审核 否 管理部
+*[26140] link "BM000034"
+财务一部 财务部 否 否 已审核 否 财务部/财务一部
+*[26160] link "BM000035"
+财务二部 财务部 否 否 已审核 否 财务部/财务二部
+*[26180] link "BM000036"
+总经办 管理部 否 否 已审核 否 管理部/总经办
+*[26200] link "BM000037"
+秘书处 管理部 否 否 已审核 否 管理部/秘书处
+第
+*[23716] textbox = "1"
+1 页 / 1 页
+每页显示
+*[23730] combobox = "200" collapsed
+*[23731] button "select"
+行/
+共13行
+[/state]
+[6934] textbox
+[537] textbox
+[538] textbox
+[539] textbox
+部门列表
+*[22776] button "Close"
+*[23124] menuitem
+*[22821] menuitem "返回数据 "
+*[22851] menuitem "过滤"
+*[22855] menuitem "刷新"
+*[22859] menuitem
+*[22862] menuitem "新增 "
+*[22874] menuitem "修改"
+*[22988] menuitem
+*[23046] menuitem "退出"
+我的方案 默认方案 部门宽表默认方案 快捷过滤
+*[24099] combobox "编码" = "编码" collapsed
+*[24100] button "select"
+*[24197] listbox
+包含
+*[24234] textbox "请输入关键字后回车查询" focused
+*[24288] combobox "名称" = "名称" collapsed
+*[24289] button "select"
+*[24388] listbox
+包含
+*[24425] textbox "请输入关键字后回车查询"
+*[23477] link
+保存 重置 分组查询
+*[23571] textbox
+分组维度
+*[23582] listbox
+部门分组
+*[23598] link "查询"
+*[23616] link "新增分组"
+*[23626] link "编辑分组"
+*[23635] link "删除分组"
+*[23644] link "刷新"
+*[24729] treeitem "全部" selected
+*[23874] separator = "50"
+*[25635] link "设置"
+*[25302] link "编码"
+*[25640] link "设置"
+*[25306] link "助记码"
+*[25645] link "设置"
+*[25310] link "名称"
+*[25650] link "设置"
+*[25314] link "上级部门"
+*[25655] link "设置"
+*[25349] link ""
+*[25318] link "HR部门"
+*[25660] link "设置"
+*[25322] link "来源于s-HR"
+*[25665] link "设置"
+*[25326] link "数据状态"
+*[25670] link "设置"
+*[25330] link "禁用状态"
+*[25675] link "设置"
+*[25334] link "部门全称"
+*[25366] textbox "过滤条件"
+... 14 lines cut here (bu.state(max=30000) or js(...))
+*[26020] link "BM000015"
+工程部 否 否 已审核 否 工程部
+*[26040] link "BM000016"
+财务部 否 否 已审核 否 财务部
+*[26060] link "BM000026"
+制造部 否 否 已审核 否 制造部
+*[26080] link "BM000031"
+太仓制造部 

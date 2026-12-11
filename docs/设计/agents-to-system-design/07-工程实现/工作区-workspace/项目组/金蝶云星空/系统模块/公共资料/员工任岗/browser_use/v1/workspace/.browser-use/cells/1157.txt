@@ -1,0 +1,2 @@
+password available: True len: 9
+JINDIE_USERNAME set: True

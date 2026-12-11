@@ -1,0 +1,92 @@
+{
+  "formId": "SAL_QueryLatestPrice",
+  "service": "Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+  "action": "ButtonClick",
+  "button": "FBUTTONSEARCH",
+  "buttonLabel": "查找",
+  "detailEntity": "FSALEPRICEDETAILENTITY",
+  "page": {
+    "pagerows": 200,
+    "pageindex": 1,
+    "rowcount": 0
+  },
+  "resultFieldKeys": [
+    "FAUXPROPID",
+    "FBOMID",
+    "FCURRENCYID",
+    "FDEFASSISTANTO",
+    "FDEFASSISTANTT",
+    "FDEFBASEDATAO",
+    "FDEFBASEDATAT",
+    "FDEFTEXTO",
+    "FDEFTEXTT",
+    "FDOWNPRICE",
+    "FENTRYEFFECTIVEDATE",
+    "FENTRYEXPIRYDATE",
+    "FENTRYFORBIDSTATUS",
+    "FFORBIDDATE",
+    "FFORBIDERID",
+    "FFROMQTY",
+    "FISINCLUDEDTAX",
+    "FLOT",
+    "FMAPID",
+    "FMAPNAME",
+    "FMATERIALID",
+    "FMATERIALMODEL",
+    "FMATERIALNAME",
+    "FMATERIALTYPEID",
+    "FPRICE",
+    "FPRICEBASE",
+    "FPRICELISTNAME",
+    "FPRICELISTNUMBER",
+    "FPRICEUNITID",
+    "FROWAUDITSTATUS",
+    "FSALEPRICEDETAILENTITY",
+    "FTOQTY",
+    "FUNITID"
+  ],
+  "filters_ui": [
+    "价格使用组织",
+    "客户",
+    "客户类别",
+    "物料",
+    "币别"
+  ],
+  "grid_ui": [
+    "价目表编号",
+    "价目表名称",
+    "币别",
+    "物料编码",
+    "物料名称",
+    "价格系数",
+    "计价单位",
+    "单价",
+    "最低限价",
+    "物料携带计价单位",
+    "生效日期",
+    "失效日期",
+    "业务失效日期"
+  ],
+  "request_ap3": "H4sIAAAAAAAAA1WOwQrCMBBEvyZHD0ZKz2maarBGSePBUyl1K8FgsakE/97E1ICwLMzMG3ZRViCMq+Ks1FE0jEi68xph6ndvdH9flMfyQLZbmA9gbXeDNkQbMk8vQHkZoC9RNaRmJ8kpK5kivGZCcXWJbCQGDea6h/fihQo809VpdDFYraNhwcjR2UQnUltqNDxmAU7+SkNnLKT3U/jf9t/6ycJ8AGtjQ3YAAQAA",
+  "har": "har/成交价回查.har",
+  "note": "无过滤条件查找返回空行；字段契约与 ButtonClick 载荷已齐。",
+  "forminfo_scope": "SAL_QueryLatestPrice",
+  "ap3": [
+    "FBUTTONSEARCH",
+    "click",
+    [
+      {
+        "_GetMessage_": true
+      },
+      {
+        "FSALEPRICEDETAILENTITY": {
+          "fieldKey": "FSeq",
+          "row": -1,
+          "selRows": "",
+          "isClientNewRow": false,
+          "clientNewRows": ""
+        }
+      }
+    ]
+  ]
+}

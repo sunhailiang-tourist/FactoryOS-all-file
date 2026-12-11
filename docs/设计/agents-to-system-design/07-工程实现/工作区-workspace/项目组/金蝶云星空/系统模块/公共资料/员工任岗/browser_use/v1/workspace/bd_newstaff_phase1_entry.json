@@ -1,0 +1,497 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗（BD_NEWSTAFF）",
+ "page_url": "http://58.210.201.106:8090/k3cloud  （主控台 tab: /k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId；业务页为页面内 tab：员工任岗-新增 / 员工任岗信息列表，页面 HTML 中确认含 object_key BD_NEWSTAFF）",
+ "controls_found": [
+  {
+   "name": "用户名",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId_bu": 1924,
+    "observed_label": "用户名",
+    "value_observed": "孙海亮",
+    "page": "login"
+   },
+   "note": "打开入口时已预填「孙海亮」"
+  },
+  {
+   "name": "密码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId_bu": 1925,
+    "observed_label": "密码",
+    "page": "login"
+   },
+   "note": "值来源：环境变量缺失，改读项目 .env 的 web_password 键（agents-to-system-design/.env），已填入，明文未输出"
+  },
+  {
+   "name": "登录",
+   "role": "button",
+   "locator": {
+    "backendNodeId_bu": 1938,
+    "text": "登录",
+    "page": "login"
+   }
+  },
+  {
+   "name": "继续登录确认-确认（该帐号已登录在线，确认让对方下线）",
+   "role": "link/button",
+   "locator": {
+    "backendNodeId_bu": [
+     473,
+     2387
+    ],
+    "text": "确认",
+    "page": "login dialog"
+   },
+   "note": "每次登录均弹出同名帐号在线冲突警告，点确认挤下线"
+  },
+  {
+   "name": "系统菜单（九宫格）",
+   "role": "button",
+   "locator": {
+    "css": "span.kd_SystemMenu",
+    "viewport_xy_observed": [
+     65,
+     61
+    ],
+    "page": "console home"
+   }
+  },
+  {
+   "name": "功能入口：基础管理→公共资料→员工任岗",
+   "role": "link",
+   "locator": {
+    "backendNodeId_bu": 5072,
+    "text": "员工任岗",
+    "section": "公共资料",
+    "page": "console menu"
+   }
+  },
+  {
+   "name": "工具栏-新增",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 5822,
+    "css_hint": "li.kdmenuitem-splitbutton",
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "工具栏-保存",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 5834,
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "工具栏-提交",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 5846,
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "工具栏-审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 5858,
+    "page": "BD_NEWSTAFF form"
+   },
+   "note": "splitbutton，含下拉（推测含反审核）"
+  },
+  {
+   "name": "工具栏-业务操作",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 5873,
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "工具栏-人员详细信息",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 5897,
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "工具栏-列表",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 5931,
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "工具栏-选项",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 5935,
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "工具栏-退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 5955,
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "创建组织",
+   "role": "textbox",
+   "locator": {
+    "disabled": true,
+    "value_observed": "100 上海光梭未来",
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "css": "#8acb2c99-3e7f-4d20-be34-8d43ff306ce7_checkbox",
+    "backendNodeId_bu": 6641,
+    "checked_observed": false,
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "所属部门（F8选择）",
+   "role": "select-button+textbox",
+   "locator": {
+    "backendNodeId_bu": [
+     6654,
+     6657
+    ],
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "使用组织",
+   "role": "textbox",
+   "locator": {
+    "disabled": true,
+    "value_observed": "100 上海光梭未来",
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "就任岗位（F8选择）",
+   "role": "select-button+textbox",
+   "locator": {
+    "backendNodeId_bu": [
+     6685,
+     6688
+    ],
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "css": "#87343e05-e53c-4829-955d-dd74f83d155f-FSTAFFNUMBER-EDITOR_c",
+    "disabled": true,
+    "value_observed": "保存时自动生成",
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "任岗开始日期",
+   "role": "combobox(datepicker)",
+   "locator": {
+    "css": "#87343e05-e53c-4829-955d-dd74f83d155f-FSTARTDATE-EDITOR_c",
+    "backendNodeId_bu": 6699,
+    "value_observed": "2026/11/17",
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "员工（F8选择）",
+   "role": "select-button+textbox",
+   "locator": {
+    "backendNodeId_bu": [
+     6717,
+     6720
+    ],
+    "required": true,
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "员工信息-性别/移动电话/固定电话/电子邮箱/联系地址",
+   "role": "textbox(disabled 只读联动)",
+   "locator": {
+    "css_ids": [
+     "...FPGENDER-EDITOR_c",
+     "...FPMOBILE-EDITOR_c",
+     "...FPTEL-EDITOR_c",
+     "...FPEMAIL-EDITOR_c"
+    ],
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "描述(多语言 CN)",
+   "role": "textarea",
+   "locator": {
+    "backendNodeId_bu": [
+     6985,
+     6990
+    ],
+    "page": "BD_NEWSTAFF form"
+   }
+  },
+  {
+   "name": "列表工具栏-过滤",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 7536,
+    "page": "BD_NEWSTAFF list"
+   }
+  },
+  {
+   "name": "列表工具栏-刷新",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 7540,
+    "page": "BD_NEWSTAFF list"
+   }
+  },
+  {
+   "name": "列表工具栏-新增",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 7547,
+    "page": "BD_NEWSTAFF list"
+   }
+  },
+  {
+   "name": "列表工具栏-删除",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 7563,
+    "page": "BD_NEWSTAFF list"
+   },
+   "note": "参考能力：删除 入口（未执行）"
+  },
+  {
+   "name": "列表工具栏-提交",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 7567,
+    "page": "BD_NEWSTAFF list"
+   }
+  },
+  {
+   "name": "列表工具栏-审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 7576,
+    "page": "BD_NEWSTAFF list"
+   },
+   "note": "splitbutton，推测含反审核"
+  },
+  {
+   "name": "列表工具栏-业务操作",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": 7591,
+    "page": "BD_NEWSTAFF list"
+   },
+   "note": "推测含禁用等"
+  },
+  {
+   "name": "列表工具栏-选项/退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_bu": [
+     7636,
+     7707
+    ],
+    "page": "BD_NEWSTAFF list"
+   }
+  },
+  {
+   "name": "快捷过滤-员工任岗编码",
+   "role": "combobox+keyword textbox",
+   "locator": {
+    "backendNodeId_bu": [
+     8725,
+     8850
+    ],
+    "placeholder": "请输入关键字后回车查询",
+    "page": "BD_NEWSTAFF list"
+   }
+  },
+  {
+   "name": "快捷过滤-员工名称",
+   "role": "combobox+keyword textbox",
+   "locator": {
+    "backendNodeId_bu": [
+     8904,
+     9031
+    ],
+    "page": "BD_NEWSTAFF list"
+   }
+  },
+  {
+   "name": "查询按钮",
+   "role": "link",
+   "locator": {
+    "backendNodeId_bu": 8189,
+    "text": "查询",
+    "page": "BD_NEWSTAFF list"
+   }
+  },
+  {
+   "name": "组织树（全部/上海光梭未来/业务部BM000012/仓储部BM000013/采购部BM000014/财务部BM000016/太仓制造部BM000031/钣金生产部BM000032）",
+   "role": "treeitem",
+   "locator": {
+    "backendNodeId_bu": [
+     9572,
+     9580,
+     9589,
+     9594,
+     9599,
+     9604,
+     9609,
+     9614
+    ],
+    "page": "BD_NEWSTAFF list"
+   }
+  },
+  {
+   "name": "列头：员工编码/员工/来源于s-HR/员工任岗编码/所属部门/就任岗位/HR职员任职/禁用状态/数据状态/负责人岗位",
+   "role": "columnheader link",
+   "locator": {
+    "backendNodeId_bu": [
+     9737,
+     9741,
+     9745,
+     9749,
+     9753,
+     9757,
+     9761,
+     9765,
+     9769,
+     9773,
+     9777
+    ],
+    "page": "BD_NEWSTAFF list"
+   }
+  },
+  {
+   "name": "数据行（示例）：0001_GW000093_1 肖启波 业务部-销售员 已审核；004_GW000096_1 马腾 采购部-采购员 已审核；005_GW000097_1 薛桂红 财务部-财务经理 已审核 等",
+   "role": "row link",
+   "locator": {
+    "backendNodeId_bu_examples": [
+     10390,
+     10419,
+     10451,
+     10477,
+     10503,
+     10529
+    ],
+    "row_checkbox_examples": [
+     10328,
+     10338,
+     10354,
+     10380
+    ],
+    "page": "BD_NEWSTAFF list"
+   },
+   "note": "列表已加载多条记录，含「暂存」「审核中」「已审核」数据状态样例"
+  }
+ ],
+ "steps": [
+  {
+   "step_id": "S1",
+   "phase": "navigate",
+   "action": "goto_url",
+   "intent": "打开系统入口",
+   "locator": {
+    "url": "http://58.210.201.106:8090/k3cloud"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud (登录页：金蝶云星空账号)",
+   "note": "登录页可见：命名用户身份/中文(简体)/上海光梭未来，用户名已预填孙海亮"
+  },
+  {
+   "step_id": "S2",
+   "phase": "login",
+   "action": "type_password_and_click_login",
+   "intent": "用账号孙海亮登录",
+   "locator": {
+    "username_backendNodeId": 1924,
+    "password_backendNodeId": 1925,
+    "login_button_backendNodeId": 1938
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud (仍在登录页)",
+   "note": "环境变量 JINDIE_PASSWORD/ARW_WEB_PASSWORD 均不存在；按任务 hints 读项目 .env（agents-to-system-design/.env）的 web_password 填入；未输出明文。弹出「该帐号已登录在线，确认让对方下线」"
+  },
+  {
+   "step_id": "S3",
+   "phase": "login",
+   "action": "click_dialog_confirm",
+   "intent": "确认挤掉旧会话继续登录",
+   "locator": {
+    "confirm_link_backendNodeId": [
+     473,
+     2387
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam=",
+   "note": "进入新版主页，右上角显示用户 孙海亮；第二次经 html5/index.aspx 登录时重复 S2/S3（index.aspx 跳回主页）"
+  },
+  {
+   "step_id": "S4",
+   "phase": "enter",
+   "action": "click_system_menu",
+   "intent": "打开功能导航菜单",
+   "locator": {
+    "css": "span.kd_SystemMenu",
+    "xy": [
+     65,
+     61
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam=",
+   "note": "左侧模块树展开：我的/员工服务/财务会计/…/基础管理"
+  },
+  {
+   "step_id": "S5",
+   "phase": "enter",
+   "action": "click_menu_link",
+   "intent": "进入 基础管理→公共资料→员工任岗 (BD_NEWSTAFF)",
+   "locator": {
+    "backendNodeId_bu": 5072,
+    "text": "员工任岗"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam= (tab: 员工任岗 - 新增)",
+   "note": "打开 BD_NEWSTAFF 新增表单；页面 HTML 含 BD_NEWSTAFF 确认对象一致；工具栏 新增/保存/提交/审核/业务操作/人员详细信息/列表/选项/退出"
+  },
+  {
+   "step_id": "S6",
+   "phase": "enter",
+   "action": "click_menu_list",
+   "intent": "确认列表页（只读查询入口）",
+   "locator": {
+    "backendNodeId_bu": 5931,
+    "text": "列表"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...&custparam= (tab: 员工任岗信息列表)",
+   "note": "列表含 过滤/刷新/新增/删除/提交/审核/业务操作/选项/退出，组织树与数据行已加载"
+  }
+ ]
+}

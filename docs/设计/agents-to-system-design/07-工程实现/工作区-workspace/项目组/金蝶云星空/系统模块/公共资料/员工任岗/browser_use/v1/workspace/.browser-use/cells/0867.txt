@@ -1,0 +1,2 @@
+_ADAPTER_ENV_PATH = Path(__file__).resolve().parent / ".env"
+---

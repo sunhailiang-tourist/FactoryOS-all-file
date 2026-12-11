@@ -1,0 +1,9 @@
+{'text': '基础资料分配', 'tag': 'DIV', 'cls': 'kd-item-title', 'clickableTag': 'DIV', 'clickableCls': 'kd-externallinks-item-container', 'x': 0, 'y': 0, 'vis': False}
+{'text': '分配', 'tag': 'LABEL', 'cls': 'k-checkbox-label', 'clickableTag': 'DIV', 'clickableCls': 'kdmenuitem-content kdmenuitem-checkbox', 'x': 0, 'y': 0, 'vis': False}
+{'text': '取消分配', 'tag': 'LABEL', 'cls': 'k-checkbox-label', 'clickableTag': 'DIV', 'clickableCls': 'kdmenuitem-content kdmenuitem-checkbox', 'x': 0, 'y': 0, 'vis': False}
+{'text': '分配', 'tag': 'SPAN', 'cls': 'kdmenuitem-content ', 'clickableTag': 'SPAN', 'clickableCls': 'kdmenuitem-content ', 'x': 0, 'y': 0, 'vis': False}
+{'text': '取消分配', 'tag': 'SPAN', 'cls': 'kdmenuitem-content ', 'clickableTag': 'SPAN', 'clickableCls': 'kdmenuitem-content ', 'x': 0, 'y': 0, 'vis': False}
+{'text': '分配', 'tag': 'LABEL', 'cls': 'k-checkbox-label', 'clickableTag': 'DIV', 'clickableCls': 'kdmenuitem-content kdmenuitem-checkbox', 'x': 0, 'y': 0, 'vis': False}
+{'text': '取消分配', 'tag': 'LABEL', 'cls': 'k-checkbox-label', 'clickableTag': 'DIV', 'clickableCls': 'kdmenuitem-content kdmenuitem-checkbox', 'x': 0, 'y': 0, 'vis': False}
+{'text': '分配', 'tag': 'SPAN', 'cls': 'kdmenuitem-content ', 'clickableTag': 'SPAN', 'clickableCls': 'kdmenuitem-content ', 'x': 0, 'y': 0, 'vis': False}
+{'text': '取消分配', 'tag': 'SPAN', 'cls': 'kdmenuitem-content ', 'clickableTag': 'SPAN', 'clickableCls': 'kdmenuitem-content ', 'x': 0, 'y': 0, 'vis': False}

@@ -1,0 +1,420 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗（BD_NEWSTAFF）信息列表/新增表单",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+ "controls_found": [
+  {
+   "name": "用户名",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 14,
+    "page": "login",
+    "placeholder": "用户名"
+   }
+  },
+  {
+   "name": "密码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 13,
+    "page": "login",
+    "type": "password"
+   }
+  },
+  {
+   "name": "登录",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 26,
+    "page": "login"
+   }
+  },
+  {
+   "name": "全局搜索图标",
+   "role": "icon-button",
+   "locator": {
+    "css": ".kd-fullsearch-searchicon",
+    "viewport_xy": [
+     962,
+     26
+    ],
+    "page": "portal-header"
+   }
+  },
+  {
+   "name": "搜索输入框(请输入内容进行搜索)",
+   "role": "textbox",
+   "locator": {
+    "css": ".kd-appplat-searchinput",
+    "placeholder": "请输入内容进行搜索",
+    "page": "portal-header"
+   }
+  },
+  {
+   "name": "搜索建议: YGRG 员工任岗 (基础管理>基础资料>公共资料)",
+   "role": "menuitem",
+   "locator": {
+    "css": "搜索结果下拉第一项",
+    "page": "portal-search-dropdown"
+   }
+  },
+  {
+   "name": "搜索建议: YGRGMX 员工任岗明细",
+   "role": "menuitem",
+   "locator": {
+    "css": "搜索结果下拉第二项",
+    "page": "portal-search-dropdown"
+   }
+  },
+  {
+   "name": "员工任岗信息列表-页签",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 6050,
+    "page": "bd_newstaff_list",
+    "title": "员工任岗信息列表"
+   }
+  },
+  {
+   "name": "过滤",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6100,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "刷新",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6104,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "新增",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6111,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "删除",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6127,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "提交",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6131,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6140,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "业务操作",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6155,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "选项",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6200,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6271,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "快捷过滤-员工任岗编码",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 7263,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "快捷过滤-员工名称",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 7439,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "组织树(全部/上海光梭未来/业务部BM000012/仓储部BM000013/采购部BM000014/财务部BM000016/太仓制造部BM000031/钣金生产部BM000032)",
+   "role": "tree",
+   "locator": {
+    "backendNodeId": 8125,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "列表复选框列",
+   "role": "checkbox",
+   "locator": {
+    "css": "列表行首checkbox",
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "员工任岗-新增-页签",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 4348,
+    "page": "bd_newstaff_form",
+    "title": "员工任岗 - 新增"
+   }
+  },
+  {
+   "name": "表单-新增",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4398,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "表单-保存",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4410,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "表单-提交",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4422,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "表单-审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4434,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "表单-业务操作",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4449,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "表单-人员详细信息",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4473,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "表单-列表(切换)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4507,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "表单-选项",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4511,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "表单-退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4531,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "页签:关键信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 4953,
+    "page": "bd_newstaff_form",
+    "selected": true
+   }
+  },
+  {
+   "name": "页签:员工信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 4963,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "创建组织(=100 上海光梭未来,只读)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5207,
+    "page": "bd_newstaff_form",
+    "disabled": true
+   }
+  },
+  {
+   "name": "是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 5217,
+    "page": "bd_newstaff_form",
+    "checked": false
+   }
+  },
+  {
+   "name": "所属部门-F7选择",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 5230,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "使用组织(=100 上海光梭未来,只读)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5248,
+    "page": "bd_newstaff_form",
+    "disabled": true
+   }
+  },
+  {
+   "name": "就任岗位-F7选择",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 5261,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "员工任岗编码(保存时自动生成,只读)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5272,
+    "page": "bd_newstaff_form",
+    "disabled": true
+   }
+  },
+  {
+   "name": "任岗开始日期(默认 2026/11/17)",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 5275,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "员工-F7选择",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 5293,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "性别/电话/邮箱/地址(联动只读)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5514,
+    "page": "bd_newstaff_form",
+    "disabled": true
+   }
+  },
+  {
+   "name": "描述",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5566,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "业务对象标识 data-kdformid=BD_NEWSTAFF",
+   "role": "dom-attr",
+   "locator": {
+    "css": "[data-kdformid=BD_NEWSTAFF]",
+    "page": "bd_newstaff_form"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "step_id": "s1",
+   "phase": "navigate",
+   "action": "goto",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "返回金蝶云星空登录页（含用户名/密码/登录按钮）"
+  },
+  {
+   "step_id": "s2",
+   "phase": "login",
+   "action": "fill_and_click",
+   "intent": "用账号「崔亮亮」填写凭据并点击登录",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "登录成功，跳转到新版主页(BOS_HtmlConsole MainPageId)；密码不回显"
+  },
+  {
+   "step_id": "s3",
+   "phase": "navigate",
+   "action": "click_and_type",
+   "intent": "点击头部全局搜索图标，输入功能名「员工任岗」",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "搜索下拉返回2项：YGRG 员工任岗、YGRGMX 员工任岗明细（路径均为 基础管理>基础资料>公共资料）"
+  },
+  {
+   "step_id": "s4",
+   "phase": "enter",
+   "action": "click_suggestion",
+   "intent": "点击搜索建议 YGRG 员工任岗 进入目标功能",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "SPA 内新开页签「员工任岗 - 新增」，直接进入 BD_NEWSTAFF 新增表单；DOM 校验存在 data-kdformid=\"BD_NEWSTAFF\""
+  },
+  {
+   "step_id": "s5",
+   "phase": "enter",
+   "action": "click_menu",
+   "intent": "点击表单菜单「列表」确认标准列表入口",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "切换到「员工任岗信息列表」页签；工具栏含 过滤/刷新/新增/删除/提交/审核/业务操作/选项/退出；列表数据含 暂存/已审核/审核中/重新审核/创建 等状态记录"
+  }
+ ]
+}

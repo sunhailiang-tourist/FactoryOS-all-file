@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arw.local/contracts/capability.schema.json",
+  "title": "ARWCapability",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "capability_id",
+    "version",
+    "title",
+    "business_verb",
+    "domain",
+    "system_layer",
+    "fidelity",
+    "risk_class",
+    "owner",
+    "steward",
+    "approvers",
+    "status",
+    "org_scope",
+    "master_data_refs",
+    "doc_status_filter",
+    "uom",
+    "currency",
+    "tax",
+    "lot_serial",
+    "exceptions",
+    "effective_dating",
+    "input_schema",
+    "output_schema",
+    "tool_description",
+    "errors",
+    "idempotency",
+    "pagination",
+    "limits",
+    "eval_suite_ref",
+    "evidence_refs",
+    "mcp_tool_name"
+  ],
+  "properties": {
+    "capability_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)+$",
+      "description": "稳定标识，如 sales.lookup_deal_price"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "description": "发布后不可变；变更只升版"
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "business_verb": { "type": "string", "minLength": 1 },
+    "domain": {
+      "type": "string",
+      "enum": ["sales", "inventory", "production", "quality", "procurement", "finance", "oa", "wms"]
+    },
+    "system_layer": {
+      "type": "string",
+      "enum": ["erp", "mes", "wms", "oa", "plm", "other"]
+    },
+    "fidelity": { "type": "string", "enum": ["F1", "F2", "F3"] },
+    "risk_class": {
+      "type": "string",
+      "enum": ["R0_read", "R1_sensitive_read", "R2_write_draft", "R3_write_commit"]
+    },
+    "owner": { "type": "string", "minLength": 1 },
+    "steward": { "type": "string", "minLength": 1 },
+    "approvers": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "in_review", "verified", "published", "deprecated", "retired"]
+    },
+    "org_scope": {
+      "type": "object",
+      "required": ["description"],
+      "properties": {
+        "description": { "type": "string" },
+        "dimensions": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "master_data_refs": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "doc_status_filter": { "type": "string", "minLength": 1 },
+    "uom": {
+      "type": "object",
+      "required": ["applies"],
+      "properties": {
+        "applies": { "type": "boolean" },
+        "rule": { "type": "string" }
+      }
+    },
+    "currency": {
+      "type": "object",
+      "required": ["applies"],
+      "properties": {
+        "applies": { "type": "boolean" },
+        "rule": { "type": "string" }
+      }
+    },
+    "tax": {
+      "type": "object",
+      "required": ["applies"],
+      "properties": {
+        "applies": { "type": "boolean" },
+        "rule": { "type": "string" }
+      }
+    },
+    "lot_serial": {
+      "type": "object",
+      "required": ["applies"],
+      "properties": {
+        "applies": { "type": "boolean" },
+        "rule": { "type": "string" }
+      }
+    },
+    "exceptions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "behavior"],
+        "properties": {
+          "code": { "type": "string" },
+          "behavior": { "type": "string" }
+        }
+      },
+      "minItems": 1
+    },
+    "effective_dating": {
+      "type": "object",
+      "required": ["applies"],
+      "properties": {
+        "applies": { "type": "boolean" },
+        "field": { "type": "string" }
+      }
+    },
+    "input_schema": { "type": "object" },
+    "output_schema": { "type": "object" },
+    "tool_description": { "type": "string", "minLength": 20 },
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "when"],
+        "properties": {
+          "code": { "type": "string" },
+          "when": { "type": "string" }
+        }
+      },
+      "minItems": 1
+    },
+    "idempotency": {
+      "type": "object",
+      "required": ["supported", "key_fields"],
+      "properties": {
+        "supported": { "type": "boolean" },
+        "key_fields": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "pagination": {
+      "type": "object",
+      "required": ["supported"],
+      "properties": {
+        "supported": { "type": "boolean" },
+        "default_limit": { "type": "integer", "minimum": 1 },
+        "max_limit": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "limits": {
+      "type": "object",
+      "properties": {
+        "timeout_ms": { "type": "integer", "minimum": 1 },
+        "max_rows": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "eval_suite_ref": { "type": "string", "minLength": 1 },
+    "evidence_refs": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "mcp_tool_name": {
+      "type": "string",
+      "pattern": "^arw\\.[a-z]+\\.[a-z0-9_]+$"
+    },
+    "rule_sources": {
+      "type": "array",
+      "description": "F2 强制：书面规则真源；有 REA 则追加 evidence_id",
+      "items": {
+        "type": "object",
+        "required": ["kind", "ref"],
+        "properties": {
+          "kind": { "type": "string", "enum": ["document", "rea", "api_spec", "human_signoff"] },
+          "ref": { "type": "string" }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "fidelity": { "const": "F2" } }, "required": ["fidelity"] },
+      "then": { "required": ["rule_sources"], "properties": { "rule_sources": { "minItems": 1 } } }
+    },
+    {
+      "if": { "properties": { "fidelity": { "const": "F3" } }, "required": ["fidelity"] },
+      "then": {
+        "required": ["rule_sources"],
+        "properties": {
+          "rule_sources": {
+            "minItems": 1,
+            "contains": {
+              "type": "object",
+              "properties": { "kind": { "const": "rea" } },
+              "required": ["kind"]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

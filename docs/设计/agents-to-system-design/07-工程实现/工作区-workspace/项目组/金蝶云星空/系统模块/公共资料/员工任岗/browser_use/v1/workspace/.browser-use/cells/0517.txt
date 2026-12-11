@@ -1,0 +1,162 @@
+==================== stage1_entry_checkpoint.json
+{
+ "page_title": "金蝶云星空 - 员工任岗信息列表（BD_NEWSTAFF，公共资料/员工任岗）",
+ "steps": [
+  {
+   "step_id": "S1",
+   "phase": "navigate",
+   "action": "new_tab/goto_url",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "ok": true
+  },
+  {
+   "step_id": "S2",
+   "phase": "login",
+   "action": "type",
+   "intent": "用户名填「孙海亮」(页面已预填, 确认存在)",
+   "ok": true
+  },
+  {
+   "step_id": "S3",
+   "phase": "login",
+   "action": "type",
+   "intent": "从环境变量读取密码填入密码框(JINDIE_PASSWORD, 已脱敏)",
+   "ok": true
+  },
+  {
+   "step_id": "S4",
+   "phase": "login",
+   "action": "click",
+   "intent": "点击「登录」提交凭证",
+   "ok": true
+  },
+  {
+   "step_id": "S5",
+   "phase": "navigate",
+   "action": "click",
+   "intent": "打开主控台菜单(基础管理/公共资料导航)",
+   "ok": true
+  },
+  {
+   "step_id": "S6",
+   "phase": "enter",
+   "action": "click",
+   "intent": "进入目标功能: 公共资料>员工任岗(BD_NEWSTAFF)新增表单",
+   "ok": true
+  },
+  {
+   "step_id": "S7",
+   "phase": "enter",
+   "action": "click",
+   "intent": "切换到列表视图确认列表级能力(删除/查看等)",
+   "ok": true
+  }
+ ],
+ "controls_count": 48
+}
+==================== stage1_login.json
+{
+ "page_title": "金蝶云星空",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=",
+ "steps": [
+  {
+   "step_id": "S1",
+   "phase": "navigate",
+   "action": "navigate",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "登录页加载，含用户名/密码输入框"
+  },
+  {
+   "step_id": "S2",
+   "phase": "login",
+   "action": "fill",
+   "intent": "填入用户名「孙海亮」与环境变量密码（明文未输出）",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "#user 已预填孙海亮；#password 通过 fill_input 写入 9 位密码"
+  },
+  {
+   "step_id": "S3",
+   "phase": "login",
+   "action": "click",
+ 
+==================== stage1_entry_result.json
+{
+ "page_title": "金蝶云星空 - 员工任岗信息列表（BD_NEWSTAFF，公共资料/员工任岗）",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkVFRWKChWVCR%2BKCIjKn4mKylVfismJiR%2BUyoiVClUKyMnUysrdiQkfXYkJGVbVnYkJCx2JCQmKSUnVSYqIn4pKSgnfiYnKiJ%2BUyVUWH4jVVUqJCknVSInIlR2JCR9diQkXVdrdiQkLHYkJGUkYGhaV14lYmNgV1dWWydqZ2Fqal9jY3YkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=",
+ "controls_found": [
+  {
+   "name": "用户名",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5,
+    "placeholder": "用户名",
+    "page": "login",
+    "value_seen": "孙海亮(预填)"
+   }
+  },
+  {
+   "name": "密码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 6,
+    "placeholder": "密码",
+    "page": "login",
+    "value_seen": "已填写(已脱敏)"
+   }
+  },
+  {
+   "name": "登录",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 21,
+    "text": "登录",
+    "page": "login"
+   }
+  },
+  {
+   "name": "身份选择(命名用户身份)",
+ 
+==================== phase1_navigation.json
+{
+ "page_title": "金蝶云星空 - 员工任岗信息列表 (BD_NEWSTAFF)",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+ "steps": [
+  {
+   "step_id": "s1",
+   "phase": "navigate",
+   "action": "navigate",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "locator": {
+    "url": "http://58.210.201.106:8090/k3cloud",
+    "method": "new_tab/goto"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "渲染金蝶云星空登录页：用户名/密码/登录/语言(中文简体)/数据中心(上海光梭未来)；用户名默认已填「孙海亮」"
+  },
+  {
+   "step_id": "s2",
+   "phase": "login",
+   "action": "login",
+   "intent": "以孙海亮登录（密码读自 .env web_password，注入 os.environ['JINDIE_PASSWORD']/['ARW_WEB_PASSWORD']，未在输出中回显）",
+   "locator": {
+    "username": "textbox[placeholder=用户名] 值=孙海亮",
+    "password": "textbox 密码(已填充)",
+    "submit": "button 登录"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "点击登录后弹窗「该帐号已登录在线，确认让对方下线」→点「确认」(id=466)后进入新版主页控制台；登录态有效"
+  },
+  {
+   "step_id": "s3",
+   "phase": "enter",
+   "action": "open_form_via_global_search",
+   "intent": "全局搜索「员工任岗」并打开功能（公共资料>员工任岗, BD_NEWSTAFF）",
+   "locator": {
+    "search_icon": ".kdfullsearchExtend/.kd-fullsearch-searchicon 中心≈(962,22) css px",
+    "search_input": "input.kd-appplat-searchinput placeholder=请输入内容进行搜索",
+    "result_item": ".kd-fu

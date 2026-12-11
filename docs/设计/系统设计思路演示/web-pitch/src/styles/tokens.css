@@ -1,0 +1,16 @@
+:root {
+  --bg: #070b10;
+  --bg-elevated: rgba(16, 22, 31, 0.88);
+  --bg-soft: #151d28;
+  --line: rgba(232, 238, 246, 0.1);
+  --text: #eef3f8;
+  --text-muted: #8b97a8;
+  --accent: #4db0ff;
+  --accent-2: #3ecf8e;
+  --accent-soft: rgba(77, 176, 255, 0.14);
+  --danger-soft: rgba(255, 120, 100, 0.08);
+  --radius: 18px;
+  --font: "Sora", "Noto Sans SC", "PingFang SC", sans-serif;
+  --display: "Sora", "Noto Sans SC", "PingFang SC", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}

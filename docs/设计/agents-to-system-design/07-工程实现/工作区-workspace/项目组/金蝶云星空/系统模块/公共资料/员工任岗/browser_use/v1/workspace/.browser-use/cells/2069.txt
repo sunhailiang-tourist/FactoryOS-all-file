@@ -1,0 +1,21 @@
+[ok] click [22] button "登录" -> page changed
+
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud
+金蝶云星空账号
+[28] listbox
+命名用户身份
+[157] listbox
+中文(简体)
+[33] listbox
+上海光梭未来
+[5] textbox "用户名" = "孙海亮"
+[6] textbox "密码" = "•••••••••"
+[22] button "登录" focused
+忘记密码
+[229] link "用户协议"
+|
+[231] link "隐私政策"
+[240] link "建议浏览器："
+Chrome | 建议分辨率：1280x1024以上像素 |
+[244] link "清除本地缓存"
+[/state]

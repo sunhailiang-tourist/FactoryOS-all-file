@@ -1,0 +1,7 @@
+S1 navigate 打开系统入口 http://58.210.201.106:8090/k3cloud | {}
+S2 fill 填入用户名「孙海亮」 | {}
+S3 fill_secret 从 .env(web_password，映射 JINDIE_PASSWORD/ARW_WEB_PASSWORD) 读取密 | {}
+S4 click 点击「登录」按钮(backendNodeId=21) | {}
+S5 confirm_dialog 点击「确认」踢掉旧在线会话继续登录 | {}
+S6 click 点击顶部应用九宫格图标打开功能菜单 | {}
+S7 click 在「公共资料」分组点击「员工任岗」进入目标业务页 | {}

@@ -1,0 +1,81 @@
+[ok] click [32845] menuitem "新增 " -> page changed
+
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=UmRvUl9fQ0JSX19nUl9fYWVhZTIxMWVaNGNiXlphM2QzWmVdXjJaYmVkYjNlYF1eXmJjUl9fWVJfX0E3MlJfX2dSX18yXl4zMTNeYVpjM2YzWmFjZS9aZS9hYVoyYF9jXjMwYWU0M2BSX19ZUl9fOTNHUl9fZ1JfXzQ6PjFISDk3Rjc%2BNUI%2FYTkvN2BeRUJHYlJfX1lSX186MT5SX19nUmRvUl9fc3A2OXQjdnw6MnovNzxwPTxBOjNSX19nNC86QTNZUl9fc3A2OXI8LzA6MzIhMz8gMz9SX19nNC86QTNZUl9fc3ZBcTdBLzA6MzJ0QDcyID1FcD0%2BR1JfX2c0LzpBM1lSX19zdkFxN0EvMDozMnAzOjohMzFCNz08Ul9fZzQvOkEzWVJfX3NzNzM6MnE3QS8wOjMyITY9RW89QDIzQFJfX2c0LzpBM1lSX19zeTdBQn5DNzE5czc6QjNAby8xOXw6MlJfX2c0LzpBM1lSX19zdjs1czc6M3A9Oz5AM0FBUl9fZzQvOkEzWVJfX3MhR0FCMzsiNz5BIEM6M1JfX2dSX19SX19ZUl9fcyM8bjo6PUUiLzA6M3A9OkM7PG5DQj11NzIyMzxSX19nNC86QTNZUl9fc3A2OSI9PTpvL0BzPTxCeS9ANTN6PTIzUl9fZzQvOkEzWVJfX3MjPHA2OXI8LzA6MzIhMz8gMz9SX19nNC86QTNZUl9fc3A6PUEzeSAiNz5BUl9fZzQvOkEzUmRxUmRx&custparam=
+[40080] file "e4aa10e6-d24c-4fa4-9338-810917bc7eca-FPHOTO-EDITOR_file" (hidden)
+[753] link "上海光梭未来"
+[852] link "孙海亮"
+[1159] link "在线客服"
+[1174] link "帮助"
+[1189] link "消息"
+[1229] textbox
+[1230] textbox
+[1231] textbox
+[1251] tab
+[1358] tab
+[6588] tab "员工任岗信息列表"
+[32774] tab "员工任岗信息列表"
+*[39255] tab "员工任岗信息 - 新增" selected
+*[39502] menuitem
+*[39295] menuitem "新增 "
+*[39307] menuitem "保存"
+*[39319] menuitem "提交 "
+*[39331] menuitem "审核 "
+*[39343] menuitem
+*[39346] menuitem "业务操作 "
+*[39367] menuitem
+*[39370] menuitem "人员详细信息"
+*[39404] menuitem "列表"
+*[39408] menuitem "选项 "
+*[39428] menuitem "退出"
+*[39849] tab "关键信息" selected
+*[39859] tab "员工信息"
+关键信息 业务员类型
+*[40017] listbox
+*[40073] generic "支持ctrl+v粘贴截图"
+创建组织
+*[40103] textbox = "100" disabled
+上海光梭未来 *
+*[40113] checkbox "是否主岗位" unchecked
+所属部门
+*[40126] button "select"
+*[40129] textbox focused
+* 使用组织
+*[40144] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+*[40157] button "select"
+*[40160] textbox
+* 员工任岗编码
+*[40168] textbox "保存时自动生成" disabled
+任岗开始日期
+*[40171] combobox = "2026/11/17" collapsed
+*[40176] button "select"
+* 员工
+*[40189] button "select"
+*[40192] textbox
+* 员工信息 性别
+*[40410] textbox disabled
+移动电话
+*[40435] textbox disabled
+固定电话
+*[40438] textbox disabled
+电子邮箱
+*[40441] textbox disabled
+联系地址
+*[40448] textbox disabled
+描述
+*[40457] button "CN"
+*[40462] textbox
+[1234] textbox
+[1235] textbox
+[1236] textbox
+[/state]
+[1251] tab
+[1358] tab
+[6588] tab "员工任岗信息列表"
+[32774] tab "员工任岗信息列表"
+*[39255] tab "员工任岗信息 - 新增" selected
+*[39307] menuitem "保存"
+*[39849] tab "关键信息" selected
+*[39859] tab "员工信息"
+* 员工任岗编码
+*[40168] textbox "保存时自动生成" disabled

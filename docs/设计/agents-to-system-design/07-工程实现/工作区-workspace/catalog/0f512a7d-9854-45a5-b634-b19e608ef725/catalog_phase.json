@@ -1,0 +1,12 @@
+{
+  "phase": "structure_prechecked",
+  "functions": 3879,
+  "sop_ready": 1332,
+  "blocked": 1617,
+  "sop_ready_leaves": 1755,
+  "blocked_leaves": 2124,
+  "last_scope": "project",
+  "last_scope_functions": 3879,
+  "last_scope_sop_ready_leaves": 1755,
+  "last_scope_blocked_leaves": 2124
+}

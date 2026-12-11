@@ -1,0 +1,2 @@
+pwd loaded, len = 9
+matching secret file: /Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/secrets/sec_ee855965efed4176.json

@@ -1,0 +1,19 @@
+{
+  "project_id": "0f512a7d-9854-45a5-b634-b19e608ef725",
+  "node_id": "07ea5a66-aaa9-4772-a7a3-0fe83d333b7d",
+  "name": "业务员列表",
+  "path": "金蝶云星空/基础资料/公共资料/业务员列表",
+  "verb": "lookup_bd_operator",
+  "form_id": "BD_OPERATOR",
+  "confuse_with": "机器标为可独立候选（有 FormId+查询类语义）；开拆前请人确认",
+  "provenance": {
+    "source": "sql:T_META_CONSOLEDETAIL:BD_OPERATOR",
+    "confidence": "catalog_metadata",
+    "candidate_closed_loop": true,
+    "note": "candidates≠truth；须人工升待命"
+  },
+  "probe": {},
+  "reconcile": {},
+  "lifecycle": "standby",
+  "promoted_by": "actor_it"
+}

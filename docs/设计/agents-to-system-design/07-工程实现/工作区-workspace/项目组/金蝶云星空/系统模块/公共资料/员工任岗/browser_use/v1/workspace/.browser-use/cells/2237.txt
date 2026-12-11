@@ -1,0 +1,124 @@
+{'x': 833, 'y': 452}
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=aHomaHV1WVhodXV9aHV1RUZ7fEd1SUZwdklGSHB3R0V1cEZJfHxweHl1SXV7eHN2Rkd8aHV1b2h1dVdNSGh1dX1odXVIRndIdEhKfHB8eHV4cHdGSHRwe3hIR3B7ekV2RntFdHZ6RnxodXVvaHV1T0ldaHV1fWh1dUpLUkVRT1tzUFBJWFBeSk53V3h2VV5SVGh1dW9odXVQR1RodXV9aHomaHV1KidMTys5LTNQSDFFTVInU1JXUElodXV9SkVQV0lvaHV1KidMTylSRUZQSUg3SVU2SVVodXV9SkVQV0lvaHV1Ki1XKE1XRUZQSUgrVk1INlNbJ1NUXWh1dX1KRVBXSW9odXUqLVcoTVdFRlBJSCdJUFA3SUdYTVNSaHV1fUpFUFdJb2h1dSoqTUlQSChNV0VGUElIN0xTWyZTVkhJVmh1dX1KRVBXSW9odXUqME1XWDVZTUdPKk1QWElWJkVHTzNQSGh1dX1KRVBXSW9odXUqLVFLKk1QSSdTUVRWSVdXaHV1fUpFUFdJb2h1dSo3XVdYSVE4TVRXNllQSWh1dX1odXVodXVvaHV1KjlSJVBQU1s4RUZQSSdTUFlRUiVZWFMsTUhISVJodXV9SkVQV0lvaHV1KidMTzhTU1AmRVYqU1JYMEVWS0kxU0hJaHV1fUpFUFdJb2h1dSo5UidMTylSRUZQSUg3SVU2SVVodXV9SkVQV0lvaHV1KidQU1dJMDY4TVRXaHV1fUpFUFdJaHooaHoo&custparam=
+[701] link "上海光梭未来"
+[800] link "孙海亮"
+[1107] link "在线客服"
+[1122] link "帮助"
+[1137] link "消息"
+[1177] textbox
+[1178] textbox
+[1179] textbox
+[1199] tab
+[1306] tab selected
+我的
+员工服务
+财务会计
+税务管理
+成本管理
+资产管理
+管理会计
+供应链
+PLM
+电商与分销
+生产制造
+智慧车间MES
+质量管理
+流程中心
+星空云服务
+经营分析
+RPA机器人
+基础管理
+基础资料
+公共设置
+消息平台
+业务监控预警
+实施平台
+翻译平台
+移动设置
+报表秀秀
+特性集成
+系统管理
+移动应用
+[1904] link focused
+主数据
+[3974] link "物料"
+[3983] link "物料列表"
+[3992] link "供应商"
+[4001] link "供应商列表"
+[4010] link "客户"
+[4019] link "客户列表"
+[4028] link "部门"
+[4037] link "部门列表"
+[4046] link "员工"
+[4055] link "员工列表"
+公共资料
+[4072] link "币别"
+[4081] link "费用项目"
+[4090] link "岗位信息"
+[4099] link "岗位信息列表"
+[4108] link "岗位汇报关系"
+[4117] link "岗位汇报体系"
+[4126] link "联系对象列表"
+[4135] link "员工任岗"
+[4144] link "员工任岗明细"
+[4153] link "薪资项"
+[4162] link "薪资"
+[4171] link "薪资汇总"
+[4180] link "业务员列表"
+[4189] link "业务组列表"
+[4198] link "计量单位列表"
+[4207] link "存货类别列表"
+[4216] link "物料模板列表"
+[4225] link "物料单位换算列表"
+[4234] link "组织形态列表"
+[4243] link "安全库存设置"
+[4252] link "工作日历模板列表"
+[4261] link "工作日历列表"
+[4270] link "班制列表"
+[4279] link "班次列表"
+[4288] link "成本中心"
+[4305] link "单据类型"
+[4314] link "单据类型列表"
+[4331] link "编码规则"
+[4340] link "编码规则列表"
+财务会计
+[4357] link "汇率体系"
+[4366] link "会计日历"
+[4375] link "会计核算体系"
+[4384] link "银行"
+[4393] link "银行账号"
+[4402] link "会计政策"
+[4411] link "其他往来单位"
+[4420] link "现金账号"
+[4429] link "结算方式"
+[4438] link "差旅费类型"
+税务管理
+[4455] link "税收制度列表"
+[4464] link "税种列表"
+[4473] link "税率列表"
+[4482] link "税务规则列表"
+供应链
+[4499] link "仓库列表"
+[4508] link "仓位值集列表"
+辅助属性
+[4525] link "辅助属性列表"
+[4534] link "辅助属性值列表"
+[4543] link "辅助属性值批量复制"
+[4552] link "辅助属性值组合列表"
+辅助资料
+[4569] link "辅助资料列表"
+多语言管理
+[4586] link "多语言文本翻译"
+快递100
+[4603] link "快递100物流公司列表"
+预置基础资料
+[4620] link "预置基础资料1"
+[4629] link "预置基础资料2"
+[4638] link "预置基础资料3"
+[4647] link "预置基础资料4"
+[4656] link "预置基础资料5"
+[1182] textbox
+[1183] textbox
+[1184] textbox
+[/state]
+['[1199] tab', '[1306] tab selected']

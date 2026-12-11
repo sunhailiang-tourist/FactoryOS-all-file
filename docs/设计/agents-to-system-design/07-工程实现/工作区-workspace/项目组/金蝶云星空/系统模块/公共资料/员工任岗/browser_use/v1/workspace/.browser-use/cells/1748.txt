@@ -1,0 +1,5 @@
+{'item': '新增', 'cls': 'k-icon k-i-arrow-s', 'x': 181, 'y': 88, 'w': 19}
+{'item': '提交', 'cls': 'k-icon k-i-arrow-s', 'x': 309, 'y': 88, 'w': 19}
+{'item': '审核', 'cls': 'k-icon k-i-arrow-s', 'x': 382, 'y': 88, 'w': 19}
+{'item': '业务操作\n禁用\n反禁', 'cls': 'k-icon k-i-arrow-s', 'x': 485, 'y': 88, 'w': 19}
+{'item': '选项', 'cls': 'k-icon k-i-arrow-s', 'x': 560, 'y': 88, 'w': 19}

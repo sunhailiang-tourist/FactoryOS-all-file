@@ -1,0 +1,15 @@
+500 events, 35 net events
+requestWillBeSent http://58.210.201.106:8090/k3cloud/html5/content/themes/images/kd_icon_extend.png?version=8.0.358.10
+requestWillBeSent http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kds
+responseReceived http://58.210.201.106:8090/k3cloud/html5/content/themes/images/kd_icon_extend.png?version=8.0.358.10
+responseReceived http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kds
+requestWillBeSent http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.CallByUrl.commo
+responseReceived http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.CallByUrl.commo
+requestWillBeSent http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kds
+responseReceived http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kds
+requestWillBeSent http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kds
+responseReceived http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kds
+requestWillBeSent http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kds
+responseReceived http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kds
+requestWillBeSent http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kds
+responseReceived http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kds

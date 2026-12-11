@@ -1,0 +1,13 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:Audit",
+  "capability_id": "Audit",
+  "display": "审核",
+  "job_id": "7465b338-9de0-4c86-92f1-5afa40ef0bef",
+  "batch_id": "batch-a30b0ad9b63b",
+  "schedule_state": "running",
+  "round": 1,
+  "started_at": "2026-11-17T05:09:40.642635+00:00",
+  "finished_at": null,
+  "result": null
+}

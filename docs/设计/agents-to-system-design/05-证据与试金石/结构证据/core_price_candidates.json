@@ -1,0 +1,2002 @@
+[
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_AdjPrice"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_AdjPriceEntry"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_AdjPriceOrg"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_CUSTOMER"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_CUSTOMER_F"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_CUSTOMER_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_CUSTOMEREXT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_CUSTOMERGROUP"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_CUSTOMERGROUP_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_CUSTOMERGROUPLEVEL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIAL_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIAL_P"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALAUXPTY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALBASE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALCATEGORY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALCATEGORY_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALGROUP"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALGROUP_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALGROUPLEVEL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALINVPTY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALPLAN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALPLANENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALPRODUCE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALPURCHASE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALQUALITY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALSALE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALSALGROUP"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALSALGROUP_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALSALGROUPLEVEL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALSTOCK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALSUBCON"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALTEMPLATE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_BD_MATERIALTEMPLATE_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_IOS_PRICELIST"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_IOS_PRICELIST_ISSUE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_IOS_PRICELIST_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_IOS_PRICELISTACCTSYS"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_IOS_PRICELISTENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_PUR_PRICELIST"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_PUR_PRICELIST_ISSUE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_PUR_PRICELIST_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_PUR_PRICELISTENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_PUR_PRICELISTENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ADJAPPLYCUSTOMER"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ADJAPPLYSALESMAN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ADJUSTPRICE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ADJUSTPRICE_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ADJUSTPRICEPLAN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ADJUSTPRICERESULT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_APPLYCUSTOMER"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_APPLYSALESMAN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AUTODEINVDATA"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AUTODEINVDATABK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AUTODEORDERDATA"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AUTODEPRIORENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AUTODEPRIORFIELD"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AUTODEPRIORFIELD_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AUTODESCHEME"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AUTODESCHEME_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AUTODESCHEMEITEM"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AUTODESTOCKSETENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AUTOWRITEOFF"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AUTOWRITEOFF_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AUTOWRITEOFFENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AUTOWRITEOFFSTATE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AVAILABLEQTY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_AVAILABLEQTYPARAM"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_BADDEBTLOSS"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_BATCHADJUST"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_BATCHADJUST_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_BATCHADJUST_N478"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_BATCHADJUSTENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CONSIGNWRITEOFFLOG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CONSIGNWRITEOFFPROJ"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CONSIGNWRITEOFFPROJ_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CONSIGSETTENTRYDEL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CONSIGSETTENTRYROW"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CONSIGSETTENTRYROW_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CONSIGSETTENTRYROW_R"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CONSIGSETTEROWSERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CONSIGSETTLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CONSIGSETTLEENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CONSIGSETTLEENTRY_CRE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CONSIGSETTLEENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CONSIGSETTLEENTRY_R"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CONSIGSETTLEFIN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CUSTMATERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CUSTMATERIAL_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CUSTMATMAPPING"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CUSTMATMAPPING_ISSUE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CUSTMATMAPPING_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CUSTMATMAPPINGENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CUSTMATMAPPINGENTRY_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_CUSTSTOCKMAP"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DELIVERYENTRY_CRE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DELIVERYNOTICE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DELIVERYNOTICEENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DELIVERYNOTICEENTRY_E"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DELIVERYNOTICEENTRY_F"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DELIVERYNOTICEENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DELIVERYNOTICEENTRYTAX"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DELIVERYNOTICEFIN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DELIVERYNOTICESERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DELIVERYNOTICETRACE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DELIVERYTRACEDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DELNOTICEDISCDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DISAPPLYCUSTOMER"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DISAPPLYPRICELIST"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DISAPPLYSALESMAN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DISCOUNTLIST"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DISCOUNTLIST_ISSUE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DISCOUNTLIST_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DISCOUNTLISTENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_DNOTICEQUERYQTY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_EXPQTYCONTROL_BT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_EXPQTYCONTROL_ORG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_EXPQTYCONTROLENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_EXPQTYDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_EXPQTYIN_ORG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_EXPQTYINENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_EXPQTYINENTRY_BT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_EXPQTYOUT_ORG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_EXPQTYOUTENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_EXPQTYOUTENTRY_BT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_EXPQTYPARAM"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_FASTBILL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_FASTBILLENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_FASTBILLMAPPING"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_FASTSTOCKSET"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_FASTSTOCKSETENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_INITOUTENTRY_CRE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_INITOUTSTOCK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_INITOUTSTOCKENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_INITOUTSTOCKENTRY_F"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_INITOUTSTOCKENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_INITOUTSTOCKENTRY_R"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_INITOUTSTOCKENTRYTAX"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_INITOUTSTOCKFIN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ISSUESCHEME"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ISSUESCHEME_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ISSUESCHEMEENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_KDNUMFILLBACK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_KUAIDIBILL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_KUAIDIBILLENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_KUAIDIBILLIN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_KUAIDITOKENCONFIG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_LOGISTICINFOPLAN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_LOGISTICPUSHPROJ"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_LOGISTICPUSHPROJ_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_LOGISTICSUBSCRIBE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_LOGISTINFODETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_LONGTIMERATE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MIDAUTODELIVERY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MIDAUTODELIVERYBK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MOBCONFIG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MOBEXTENDFIELDENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MOBFAVMATERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MOBHISORG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MOBHISTORYRECORD"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MOBILEINV"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MOBILESUMINV"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MOBSHOPPINGCART"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MOBTEMPORDER"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MOBTEMPORDERENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MOBUSERPRICELIST"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MULCUSTMATMAPPING"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_MULMATERIALSALE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OEMBOM"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OEMBOM_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OEMBOMENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OEMBOMENTRY_E"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OEMBOMENTRY_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OEMBOMENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDER"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERCHANGE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERCHANGEENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERCHANGEENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERCHGDELIPLAN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERCLAUSE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERCOUNT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERDISCDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERENTRY_B"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERENTRY_CRE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERENTRY_D"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERENTRY_E"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERENTRY_F"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERENTRY_R"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERENTRYDELIPLAN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERENTRYTAX"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERFIN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERPLAN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERPLANENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERRISKCONFIG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERTRACE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_ORDERTRACEDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTINNERBILLTABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTSTOCK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTSTOCKDISCDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTSTOCKENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTSTOCKENTRY_C"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTSTOCKENTRY_CE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTSTOCKENTRY_CRE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTSTOCKENTRY_F"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTSTOCKENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTSTOCKENTRY_R"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTSTOCKENTRYTAX"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTSTOCKFIN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTSTOCKSERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTSTOCKTRACE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OUTSTOCKTRACEDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OVERDUECOUNT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OVERDUEDATE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_OVERRECIEVAAMT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_PRICELIST"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_PRICELIST_ISSUE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_PRICELIST_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_PRICELISTENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_PRICELISTENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_PRICELISTENTRYCHECK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_PRICESYSPARAM"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_PRICESYSPARAMUCCUST"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_PRICESYSPARAMUCMAT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_PRODUCTONSALE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_PRODUCTONSALEENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_PRODUCTQUADRANT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_PRODUCTREFERDATA"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_QUOTATION"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_QUOTATIONDISCDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_QUOTATIONENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_QUOTATIONENTRY_F"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_QUOTATIONENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_QUOTATIONENTRYTAX"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_QUOTATIONFIN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RECAMOUNT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RECAVGRATE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RECEIVABLECOUNT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RECRATE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RECRICK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETINNERBILLTABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETNOTICEDISCDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETNOTICEENTRY_CRE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETSTOCKDISCDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETSTOCKENTRY_CRE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETSTOCKTRACEDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNNOTICE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNNOTICEENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNNOTICEENTRY_E"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNNOTICEENTRY_F"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNNOTICEENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNNOTICEENTRYTAX"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNNOTICEFIN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNNOTICESERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNSTOCK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNSTOCKENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNSTOCKENTRY_C"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNSTOCKENTRY_CE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNSTOCKENTRY_F"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNSTOCKENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNSTOCKENTRY_R"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNSTOCKENTRYTAX"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNSTOCKFIN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNSTOCKSERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RETURNSTOCKTRACE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RFCANALYSISDATA"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RFMPROFILES"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_RFMPROFILESENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SALEQTYEDITSET"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SALEQTYEDITSETENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SALOUTRETURNTABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCCUSTMAT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHEDULEAUTODELOG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHEDULEAUTODESET"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHEDULEAUTODESET_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHEDULEPROCLOG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHEDULESIMQ"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHEDULESIMQ_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHEDULESIMQENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHEDULESIMQLOG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHESIMQCUSTSET"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHESIMQRAWPRICE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHESIMQSELFPRICE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHESIMQSUBPRICE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHESQRAW_IOSPRICE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHESQRAW_ORG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHESQRAW_PRICEL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHESQSELF_IOSPRICE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHESQSELF_ORG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHESQSELF_PRICEL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHESQSUB_ORG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCHESQSUB_PRICEL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCSALERCUST"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SCSALERMAT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SIMPRICEGUIDESCHEME"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SIMPRICEGUIDESCHEME_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SIMPRICESOURCE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SIMPRICESOURCE_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SIMQUOTECOBY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SIMQUOTECUSTFEE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SIMQUOTEDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SIMQUOTEENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SIMQUOTEPRICESET"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SIMULATEQUOTE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SOCHANGESYNRICE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_SOCHANGESYNRICEENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_STDEXCPROP"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_STDEXCPROP_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_STDMGROUPEXRATE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_STDMGROUPEXRATE_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_TRANSWRITEOFF"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_TRANSWRITEOFFENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_WARNCONDITION"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_WRITEOFF"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_WRITEOFFENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDER"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERCLAUSE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERDISCDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERENTRY_B"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERENTRY_D"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERENTRY_E"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERENTRY_F"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERENTRY_R"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERENTRYDELIPLAN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERENTRYTAX"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERFIN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERPLAN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERPLANENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XORDERTRACE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XQUOTATION"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XQUOTATIONDISCDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XQUOTATIONENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XQUOTATIONENTRY_F"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XQUOTATIONENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XQUOTATIONENTRYTAX"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XQUOTATIONFIN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_SAL_XQUOTATIONTAX"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ACCOUNTPARAPLUGINS"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ACCOUNTPARAPLUGINS_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ASSEMBLY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ASSEMBLYPDTSERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ASSEMBLYPRODUCT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ASSEMBLYPRODUCT_C"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ASSEMBLYPRODUCT_CE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ASSEMBLYPRODUCT_CF"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ASSEMBLYPRODUCT_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ASSEMBLYPRODUCT_R"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ASSEMBLYSUBITEM"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ASSEMBLYSUBITEM_C"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ASSEMBLYSUBITEM_CE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ASSEMBLYSUBITEM_CF"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ASSEMBLYSUBSERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_BACKUPPROFILE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_CLOSEPROFILE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_COUNTSEPBILLITEM"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_COUNTSEPBILLITEM_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_COUNTSORTITEM"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_COUNTSORTITEM_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_CYCLECOUNTPLAN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_CYCLECOUNTPLANABC"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_CYCLECOUNTPLANABC_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_CYCLECOUNTPLANMAT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_CYCLECOUNTPLANMAT_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_CYCLECOUNTPLANMATHIS"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_CYCLECOUNTPLANSTOCK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_CYCLECOUNTTABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_CYCLECOUNTTABLEITEM"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_CYCLECOUNTTABLESEPB"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_DELAYUPDATELOT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_FLEXSITEMDETAILCOM"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INITINSTOCK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INITINSTOCKENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INITINSTOCKENTRY_F"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INITINSTOCKENTRY_I"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INITINSTOCKENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INITINSTOCKENTRY_TAX"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INITINSTOCKFIN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCK_FBILLNO"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKDISCDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKENTRY_C"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKENTRY_CA"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKENTRY_CE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKENTRY_CF"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKENTRY_CH"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKENTRY_F"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKENTRY_I"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKENTRY_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKENTRY_TAX"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKFIN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKPURCOST"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INSTOCKSERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVAGEBILLSEQMODEL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVAGERESULT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVAGESCHEME"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVAGESCHEME_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVAGESCHEMEIN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVAGESCHEMEMAT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVAGESCHEMEMATGRP"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVAGESCHEMEORG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVAGETASK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVAGETASK_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVBAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVBALBAK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVENTORY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVENTORYLOG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVENTORYLOGBAK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVINIT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVINITDETAIL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVINITSERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVMINUSCHECK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVMINUSCHECKRESULT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVQUERYITEMCLASSCFG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVQUERYUPQTYDATA"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVSUMQUERY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVSYNTOGYTIME"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVUPDATETOGY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVUPDATETOGYSN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVUPLOCKIDTABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVWARNCONDITION"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVWARNSCHEME"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVWARNSCHEME_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_INVWARNSCHEMEENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOCKSET"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOCKSETSORT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOCKSTOCK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOCKSTOCKLOG"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOCKSTOCKLOGBAK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOCKTABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOTADJUST"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOTADJUSTENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOTADJUSTENTRY_C"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOTADJUSTENTRY_CE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOTADJUSTSERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOTPICKESTOUTDATA"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOTPICKRESERVESET"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOTPICKRESERVESETETY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_LOTRULESETFIELDS"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MATERIALABCGROUP"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MATERIALABCGROUP_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MATERIALABCGROUPETY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MATERIALABCGROUPETY_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MATERIALABCGROUPMAT"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MATERIALLOTCODES"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MATERIALLOTCODESET"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MATERIALLOTCODESET_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MATERIALLOTCODESETETY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MISCELLANEOUS"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MISCELLANEOUSENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MISCELLANEOUSENTRY_C"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MISCELLANEOUSENTRY_CE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MISCELLANEOUSENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MISCELLANEOUSENTRY_R"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MISCELLANEOUSSERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MISDELIVERY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MISDELIVERYENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MISDELIVERYENTRY_C"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MISDELIVERYENTRY_CE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MISDELIVERYENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MISDELIVERYENTRY_R"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_MISDELIVERYSERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_NEGATIVECONDITION"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_NEGATIVEWARN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_NEGATIVEWARNENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMFIELDCONSET"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMFIELDCONSETENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMINSTOCK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMINSTOCKBOM"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMINSTOCKBOM_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMINSTOCKENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMINSTOCKENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMINSTOCKENTRY_R"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMINSTOCKRTN"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMINSTOCKRTNBOM"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMINSTOCKRTNBOM_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMINSTOCKRTNENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMINSTOCKRTNENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMINSTOCKRTNENTRY_R"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMINSTOCKRTNSERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMINSTOCKSERIAL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMRECEIVE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMRECEIVEBOM"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMRECEIVEBOM_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMRECEIVEENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMRECEIVEENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMRECEIVEENTRY_R"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OEMRECEIVEENTRY_S"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_ORGOPERTATINGINFO"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OUTINSTOCKBILL"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OUTINSTOCKBILL_L"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OUTSTOCKAPPLY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OUTSTOCKAPPLYENTRY"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OUTSTOCKAPPLYENTRY_E"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_OUTSTOCKAPPLYENTRY_LK"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_STK_PREINVDIMENSION"
+  }
+]

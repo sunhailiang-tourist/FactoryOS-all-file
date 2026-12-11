@@ -1,0 +1,143 @@
+[ok] type [33151] textbox "请输入关键字后回车查询" = "仓储部" +Enter -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=ei04eigoa2p6KCgweigoKiYqLVsrWSwjW1kqWiMqJlouIy8sWiYjLC0nKlcuK1knK1xXeigoInooKGlfWnooKDB6KChZLVwpLFxZLyMrWystIyomJ1wjWC5YKiNYWy0rLSwvWFdaLSZ6KCgieigoYVtveigoMHooKFxaJ2ApV3AnJ2NkWG1dW15ZXnBraipwJ3ooKCJ6KChiWWZ6KCgwei04eigoPDleYT1LP0ViWkNXX2Q5ZWRpYlt6KCgwXFdiaVsieigoPDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPD9pOl9pV1hiW1o9aF9aSGVtOWVmb3ooKDBcV2JpWyJ6KCg8P2k6X2lXWGJbWjlbYmJJW1lqX2VkeigoMFxXYmlbInooKDw8X1tiWjpfaVdYYltaSV5lbThlaFpbaHooKDBcV2JpWyJ6KCg8Ql9pakdrX1lhPF9ialtoOFdZYUViWnooKDBcV2JpWyJ6KCg8P2NdPF9iWzllY2ZoW2lpeigoMFxXYmlbInooKDxJb2lqW2NKX2ZpSGtiW3ooKDB6KCh6KCgieigoPEtkN2JiZW1KV1hiWzllYmtjZDdramU%2BX1paW2R6KCgwXFdiaVsieigoPDleYUplZWI4V2g8ZWRqQldoXVtDZVpbeigoMFxXYmlbInooKDxLZDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPDliZWlbQkhKX2ZpeigoMFxXYmlbei06ei06&custparam=
+[6917] file "2409b850-c36f-4c5e-8a29-5f8d1ff9d993-FPHOTO-EDITOR_file" (hidden)
+[541] link "上海光梭未来"
+[543] link "孙海亮"
+[546] link "在线客服"
+[548] link "帮助"
+[550] link "消息"
+[517] textbox
+[518] textbox
+[519] textbox
+[556] tab
+[557] tab
+[6091] tab "员工任岗 - 新增" selected
+[7813] tab "员工任岗信息列表"
+[6339] menuitem
+[6132] menuitem "新增 "
+[6144] menuitem "保存"
+[6156] menuitem "提交 "
+[6168] menuitem "审核 "
+[6180] menuitem
+[6183] menuitem "业务操作 "
+[6204] menuitem
+[6207] menuitem "人员详细信息"
+[6241] menuitem "列表"
+[6245] menuitem "选项 "
+[6265] menuitem "退出"
+[6686] tab "关键信息" selected
+[6696] tab "员工信息" selected
+关键信息 业务员类型
+[6854] listbox
+[6910] generic "支持ctrl+v粘贴截图"
+创建组织
+[6940] textbox = "100" disabled
+上海光梭未来 *
+[6950] checkbox "是否主岗位" unchecked
+所属部门
+[6963] button "select"
+[6966] textbox
+* 使用组织
+[6981] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[6994] button "select"
+[6997] textbox
+* 员工任岗编码
+[7005] textbox "保存时自动生成" disabled
+任岗开始日期
+[7008] combobox = "2026/11/17" collapsed
+[7013] button "select"
+* 员工
+[7026] button "select"
+[7029] textbox = "周兵"
+周兵 * 员工信息 性别
+[7247] textbox disabled
+移动电话
+[7272] textbox disabled
+固定电话
+[7275] textbox disabled
+电子邮箱
+[7278] textbox disabled
+联系地址
+[7285] textbox disabled
+描述
+[7294] button "CN"
+[7299] textbox
+[520] textbox
+[521] textbox
+[522] textbox
+部门列表
+[31502] button "Close"
+[31850] menuitem
+[31547] menuitem "返回数据 "
+[31577] menuitem "过滤"
+[31581] menuitem "刷新"
+[31585] menuitem
+[31588] menuitem "新增 "
+[31600] menuitem "修改"
+[31714] menuitem
+[31772] menuitem "退出"
+我的方案 默认方案 部门宽表默认方案 快捷过滤
+[32825] combobox "编码" = "编码" collapsed
+[32826] button "select"
+[32923] listbox
+包含
+*[35236] textbox "请输入关键字后回车查询"
+*[35287] combobox "名称" = "名称" collapsed
+*[35288] button "select"
+*[35390] listbox
+包含
+*[35427] textbox "请输入关键字后回车查询" = "仓储部"
+[32203] link
+保存 重置 分组查询
+[32297] textbox
+分组维度
+[32308] listbox
+部门分组
+[32324] link "查询"
+[32342] link "新增分组"
+[32352] link "编辑分组"
+[32361] link "删除分组"
+[32370] link "刷新"
+[33927] treeitem "全部" selected
+[32600] separator = "50"
+*[36544] link "设置"
+*[36211] link "编码"
+*[36549] link "设置"
+*[36215] link "助记码"
+*[36554] link "设置"
+*[36219] link "名称"
+*[36559] link "设置"
+*[36223] link "上级部门"
+*[36564] link "设置"
+*[36227] link "HR部门"
+*[36569] link "设置"
+*[36231] link "来源于s-HR"
+*[36574] link "设置"
+*[36235] link "数据状态"
+*[36579] link "设置"
+*[36239] link "禁用状态"
+*[36584] link "设置"
+*[36243] link "部门全称"
+*[36275] textbox "过滤条件"
+*[36300] textbox "过滤条件"
+*[36325] textbox "过滤条件"
+*[36350] textbox "过滤条件"
+*[36375] textbox "过滤条件"
+*[36400] textbox "过滤条件"
+*[36425] textbox "过滤条件"
+*[36450] textbox "过滤条件"
+*[36475] textbox "过滤条件"
+*[36641] link "BM000013"
+仓储部 否 否 已审核 否 仓储部
+第
+[32442] textbox = "1"
+1 页 / 1 页
+每页显示
+[32456] combobox = "200" collapsed
+[32457] button "select"
+行/
+共1行
+[/state]
+['*[36641] link "BM000013"']
+共1行

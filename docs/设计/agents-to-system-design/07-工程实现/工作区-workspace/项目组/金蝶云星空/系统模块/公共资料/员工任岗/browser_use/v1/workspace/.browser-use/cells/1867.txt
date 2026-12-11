@@ -1,0 +1,13 @@
+{'txt': '返回数据过滤刷新新增新增复制打开删除提交提交审核', 'x': 1133, 'y': 74, 'w': 46, 'arrowCls': 'k-icon k-i-arrow-s', 'arrowX': 0, 'hasSub': True}
+{'txt': '过滤', 'x': 20, 'y': 74, 'w': 54, 'arrowCls': None, 'arrowX': None, 'hasSub': False}
+{'txt': '刷新', 'x': 76, 'y': 74, 'w': 54, 'arrowCls': None, 'arrowX': None, 'hasSub': False}
+{'txt': '', 'x': 132, 'y': 91, 'w': 1, 'arrowCls': None, 'arrowX': None, 'hasSub': False}
+{'txt': '新增新增复制', 'x': 134, 'y': 74, 'w': 71, 'arrowCls': 'k-icon k-i-arrow-s', 'arrowX': 181, 'hasSub': True}
+{'txt': '删除', 'x': 206, 'y': 74, 'w': 54, 'arrowCls': None, 'arrowX': None, 'hasSub': False}
+{'txt': '提交提交', 'x': 262, 'y': 74, 'w': 71, 'arrowCls': 'k-icon k-i-arrow-s', 'arrowX': 309, 'hasSub': True}
+{'txt': '审核审核反审核', 'x': 335, 'y': 74, 'w': 71, 'arrowCls': 'k-icon k-i-arrow-s', 'arrowX': 382, 'hasSub': True}
+{'txt': '', 'x': 407, 'y': 91, 'w': 1, 'arrowCls': None, 'arrowX': None, 'hasSub': False}
+{'txt': '业务操作禁用反禁用分配取消分配分配日志查询同步批', 'x': 410, 'y': 74, 'w': 100, 'arrowCls': 'k-icon k-i-arrow-s', 'arrowX': 485, 'hasSub': True}
+{'txt': '', 'x': 510, 'y': 91, 'w': 1, 'arrowCls': None, 'arrowX': None, 'hasSub': False}
+{'txt': '选项选项打印预览打印打印所选单据预览预览所选单据', 'x': 513, 'y': 74, 'w': 71, 'arrowCls': 'k-icon k-i-arrow-s', 'arrowX': 560, 'hasSub': True}
+{'txt': '退出', 'x': 585, 'y': 74, 'w': 54, 'arrowCls': None, 'arrowX': None, 'hasSub': False}

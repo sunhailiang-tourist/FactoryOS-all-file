@@ -1,0 +1,2 @@
+row checkbox pos: {'x': 323, 'y': 476, 'rowY': 268, 'h': 416}
+{'checked': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'nSel': '已选 0 行'}

@@ -1,0 +1,1 @@
+residual after blank click: [{"txt": "禁用", "disabled": false, "popupX": 296, "popupY": 65, "itemY": 66}, {"txt": "反禁用", "disabled": false, "popupX": 296, "popupY": 65, "itemY": 93}]

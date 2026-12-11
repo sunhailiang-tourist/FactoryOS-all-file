@@ -1,0 +1,57 @@
+{
+  "endpoint": "/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+  "formId": "SAL_SaleOrder",
+  "fieldKeys": "FBillNo,FDate,FMaterialId.FNumber,FPrice,FTaxPrice,FQty,FCustId.FNumber",
+  "rows": [
+    {
+      "bill_no": "KSLX1260914002",
+      "material": "101-100027",
+      "customer": "CSR0273",
+      "expect_price": 194690.265487,
+      "expect_tax_price": 220000,
+      "got_price": 194690.265487,
+      "got_tax": 220000,
+      "got_qty": 2,
+      "got_date": "2026-09-12T00:00:00",
+      "match_price": true,
+      "match_tax": true,
+      "raw": "[[\"KSLX1260914002\",\"2026-09-12T00:00:00\",\"101-100027\",194690.2654870000,220000.0000000000,2.0000000000,\"CSR0273\"]]"
+    },
+    {
+      "bill_no": "KSLX1260914001",
+      "material": "101-100001",
+      "customer": "CSR0332",
+      "expect_price": 113274.336283,
+      "expect_tax_price": 128000,
+      "got_price": 113274.336283,
+      "got_tax": 128000,
+      "got_qty": 1,
+      "got_date": "2026-09-11T00:00:00",
+      "match_price": true,
+      "match_tax": true,
+      "raw": "[[\"KSLX1260914001\",\"2026-09-11T00:00:00\",\"101-100001\",113274.3362830000,128000.0000000000,1.0000000000,\"CSR0332\"]]"
+    },
+    {
+      "bill_no": "KSLX1260911019",
+      "material": "101-100003",
+      "customer": "CSR0097",
+      "expect_price": 200000,
+      "expect_tax_price": 226000,
+      "got_price": 200000.0,
+      "got_tax": 226000.0,
+      "got_qty": 1.0,
+      "got_date": "2026-09-11T00:00:00",
+      "match_price": true,
+      "match_tax": true,
+      "raw": "[[\"KSLX1260911019\",\"2026-09-11T00:00:00\",\"101-100001\",182300.8849560000,206000.0000000000,1.0000000000,\"CSR0097\"],[\"KSLX1260911019\",\"2026-09-11T00:00:00\",\"101-100003\",200000.0000000000,226000.0000000000,1.0000000000,\"CSR0097\"]]",
+      "note": "单据多行，按物料编码对齐第2行"
+    }
+  ],
+  "all_matched": true,
+  "conclusion": {
+    "ui_form_SAL_QueryLatestPrice": "可自动打开并填过滤；返回价目表，黄金成交价组合常为空",
+    "deal_price_source": "SAL_SaleOrder.ExecuteBillQuery",
+    "fieldKeys": "FBillNo,FDate,FMaterialId.FNumber,FPrice,FTaxPrice,FQty,FCustId.FNumber",
+    "gold_match": "3/3 字段级一致（含税/未税）"
+  }
+}

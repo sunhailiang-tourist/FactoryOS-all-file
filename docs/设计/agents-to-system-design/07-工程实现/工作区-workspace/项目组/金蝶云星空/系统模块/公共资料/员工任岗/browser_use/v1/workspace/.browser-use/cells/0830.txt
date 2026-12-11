@@ -1,0 +1,166 @@
+[ok] click [3101] button "select" -> page changed
+{'grids': [{'cls': 'kd-mouseover-el kd-kdgrid-base', 'w': 799, 'h': 454, 'head': '设置 员工姓名 设置 员工编号 设置 主任岗岗位 设置 主任岗开始日期 设置 移动电话 设置 固定电话 设置 电子邮箱 '}, {'cls': 'kd-grid-panel kd-grid-panel-enableborder', 'w': 799, 'h': 412, 'head': '设置 员工姓名 设置 员工编号 设置 主任岗岗位 设置 主任岗开始日期 设置 移动电话 设置 固定电话 设置 电子邮箱 '}, {'cls': 'kd-grid-element k-grid k-widget k-reorderable', 'w': 799, 'h': 412, 'head': '设置 员工姓名 设置 员工编号 设置 主任岗岗位 设置 主任岗开始日期 设置 移动电话 设置 固定电话 设置 电子邮箱 '}, {'cls': 'k-grid-content k-auto-scrollable', 'w': 799, 'h': 344, 'head': ''}], 'retButtons': [{'tag': 'SPAN', 'x': 196, 'y': 66}, {'tag': 'SPAN', 'x': 209, 'y': 79}]}
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=fjE8fiwsb25%2BLCw0fiwsMzAqKmAxLVsnXS9dKycuXDEsJzIrYGAnLi4zXCwwXi9bXTAxfiwsJn4sLG1jXn4sLDR%2BLCxeMi1bXVsvXCcsLjMtJy5fXV0nXFsyLSczLzFdK18zLCoxMmB%2BLCwmfiwsZV9zfiwsNH4sLGljL2gqcXBvZXBzay5hZSxtcmdkYnRvdH4sLCZ%2BLCxmXWp%2BLCw0fjE8fiwsQD1iZUFPQ0lmXkdbY2g9aWhtZl9%2BLCw0YFtmbV8mfiwsQD1iZT9oW1xmX15NX2tMX2t%2BLCw0YFtmbV8mfiwsQENtPmNtW1xmX15BbGNeTGlxPWlqc34sLDRgW2ZtXyZ%2BLCxAQ20%2BY21bXGZfXj1fZmZNX11uY2lofiwsNGBbZm1fJn4sLEBAY19mXj5jbVtcZl9eTWJpcTxpbF5fbH4sLDRgW2ZtXyZ%2BLCxARmNtbktvY11lQGNmbl9sPFtdZUlmXn4sLDRgW2ZtXyZ%2BLCxAQ2dhQGNmXz1pZ2psX21tfiwsNGBbZm1fJn4sLEBNc21uX2dOY2ptTG9mX34sLDR%2BLCx%2BLCwmfiwsQE9oO2ZmaXFOW1xmXz1pZm9naDtvbmlCY15eX2h%2BLCw0YFtmbV8mfiwsQD1iZU5paWY8W2xAaWhuRltsYV9HaV5ffiwsNGBbZm1fJn4sLEBPaD1iZT9oW1xmX15NX2tMX2t%2BLCw0YFtmbV8mfiwsQD1maW1fRkxOY2ptfiwsNGBbZm1ffjE%2BfjE%2B&custparam=
+[2992] file "d096128c-6cd9-4a36-b0f5-52bf1c52c7a8-FPHOTO-EDITOR_file" (hidden)
+[20649] file "fbb8e0d8-272b-4776-b624-0a677a1d58e4-FPHOTO-EDITOR_file" (hidden)
+[560] link "上海光梭未来"
+[562] link "孙海亮"
+[565] link "在线客服"
+[567] link "帮助"
+[569] link "消息"
+[536] textbox
+[537] textbox
+[538] textbox
+[575] tab
+[576] tab
+[2165] tab "员工任岗 - 新增" selected
+[3861] tab "员工任岗信息列表"
+[19804] tab "员工任岗信息 - 修改"
+[2413] menuitem
+[2206] menuitem "新增 "
+[2218] menuitem "保存"
+[2230] menuitem "提交 "
+[2242] menuitem "审核 "
+[2254] menuitem
+[2257] menuitem "业务操作 "
+[2278] menuitem
+[2281] menuitem "人员详细信息"
+[2315] menuitem "列表"
+[2319] menuitem "选项 "
+[2339] menuitem "退出"
+[2761] tab "关键信息" selected
+[2771] tab "员工信息" selected
+关键信息 业务员类型
+[2929] listbox
+销售员
+[2985] generic "支持ctrl+v粘贴截图"
+创建组织
+[3015] textbox = "100" disabled
+上海光梭未来 *
+[3025] checkbox "是否主岗位" unchecked
+所属部门
+[3038] button "select"
+[3041] textbox
+* 使用组织
+[3056] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[3069] button "select"
+[3072] textbox
+* 员工任岗编码
+[3080] textbox "保存时自动生成" disabled
+任岗开始日期
+[3083] combobox = "2026/11/16" collapsed
+[3088] button "select"
+* 员工
+[3101] button "select"
+[3104] textbox
+* 员工信息 性别
+[3322] textbox disabled
+移动电话
+[3347] textbox disabled
+固定电话
+[3350] textbox disabled
+电子邮箱
+[3353] textbox disabled
+联系地址
+[3360] textbox disabled
+描述
+[3369] button "CN"
+[3374] textbox
+[539] textbox
+[540] textbox
+[541] textbox
+员工列表
+*[21614] button "Close"
+*[21974] menuitem
+*[21659] menuitem "返回数据 "
+*[21689] menuitem "过滤"
+*[21693] menuitem "刷新"
+*[21697] menuitem
+*[21700] menuitem "新增 "
+*[21712] menuitem "修改"
+*[21896] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[22826] combobox "员工编号" = "员工编号" collapsed
+*[22827] button "select"
+*[22894] listbox
+包含
+*[22931] textbox "请输入关键字后回车查询" focused
+*[22982] combobox "员工姓名" = "员工姓名" collapsed
+*[22983] button "select"
+*[23055] listbox
+包含
+*[23092] textbox "请输入关键字后回车查询"
+*[22347] link
+保存 重置
+*[24315] link "设置"
+*[23912] link "员工姓名"
+*[24320] link "设置"
+*[23958] link ""
+*[23916] link "员工编号"
+*[24325] link "设置"
+*[23920] link "主任岗岗位"
+*[24330] link "设置"
+*[23924] link "主任岗开始日期"
+*[24335] link "设置"
+*[23928] link "移动电话"
+*[24340] link "设置"
+*[23932] link "固定电话"
+*[24345] link "设置"
+*[23936] link "电子邮箱"
+*[24350] link "设置"
+*[23940] link "来源于s-HR"
+*[24355] link "设置"
+*[23944] link "数据状态"
+*[24360] link "设置"
+*[23948] link "禁用状态"
+*[24365] link "设置"
+*[23952] link "联系地址"
+*[23990] textbox "过滤条件"
+*[24015] textbox "过滤条件"
+*[24040] textbox "过滤条件"
+... 78 lines cut here (bu.state(max=30000) or js(...))
+*[25998] link "LX211"
+生产 2026/7/1 否 已审核 否
+苏杉
+*[26026] link "LX212"
+否 已审核 否
+商林豪
+*[26054] link "LX213"
+生产 2026/7/1 否 已审核 否
+刘子章
+*[26082] link "LX214"
+生产 2026/7/1 否 已审核 否
+周兵
+*[26110] link "LX215"
+生产 2026/7/1 否 已审核 否
+施发荣
+*[26138] link "LX216"
+生产 2026/7/1 否 已审核 否
+宋连彬
+*[26166] link "LX217"
+仓管员 2026/7/1 否 已审核 否
+汪永福
+*[26194] link "LX218"
+否 已审核 否
+卢师会
+*[26222] link "LX219"
+采购员 2026/7/1 否 已审核 否
+张忠孝
+*[26250] link "LX220"
+否 已审核 否
+杜成东
+*[26278] link "LX221"
+否 已审核 否
+朱永军
+*[26306] link "LX222"
+否 已审核 否
+第
+*[22427] textbox = "1"
+1 页 / 1 页
+每页显示
+*[22441] combobox = "200" collapsed
+*[22442] button "select"
+行/
+共35行
+[/state]

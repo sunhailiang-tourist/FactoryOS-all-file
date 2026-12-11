@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bu.rea_handoff.v1",
+  "title": "BrowserExplore → REA behavior guidance handoff",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "explore_trace_ref",
+    "leaf_ref",
+    "phases",
+    "qualified",
+    "nav_path_hints",
+    "controls_semantic",
+    "mutation_constraints"
+  ],
+  "properties": {
+    "schema_version": { "const": "bu.rea_handoff.v1" },
+    "explore_trace_ref": { "type": "string" },
+    "leaf_ref": { "type": "object" },
+    "phases": { "type": "array" },
+    "qualified": { "type": "boolean" },
+    "nav_path_hints": { "type": "array" },
+    "controls_semantic": { "type": "array" },
+    "mutation_constraints": { "type": "array" },
+    "steps_projection": { "type": "array" },
+    "controls_projection": { "type": "array" },
+    "notes": { "type": "string" }
+  },
+  "additionalProperties": true
+}

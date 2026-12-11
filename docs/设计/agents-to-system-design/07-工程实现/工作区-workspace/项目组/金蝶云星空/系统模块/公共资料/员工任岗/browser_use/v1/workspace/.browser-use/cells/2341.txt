@@ -1,0 +1,5 @@
+active tab: '员工任岗信息列表'
+审核▾: [{"txt": "审核", "disabled": false, "popupX": 335, "popupY": 119, "itemY": 120}, {"txt": "反审核", "disabled": false, "popupX": 335, "popupY": 119, "itemY": 147}]
+业务操作▾: [{"txt": "禁用", "disabled": false, "popupX": 410, "popupY": 119, "itemY": 120}, {"txt": "反禁用", "disabled": false, "popupX": 410, "popupY": 119, "itemY": 147}]
+选项▾: [{"txt": "选项", "disabled": false, "popupX": 513, "popupY": 119, "itemY": 120}, {"txt": "打印", "disabled": false, "popupX": 513, "popupY": 119, "itemY": 147}, {"txt": "预览", "disabled": false, "popupX": 513, "popupY": 119, "itemY": 174}, {"txt": "引入", "disabled": false, "popupX": 513, "popupY": 119, "itemY": 202}, {"txt": "引出", "disabled": false, "popupX": 513, "popupY": 119, "itemY": 229}, {"txt": "附件", "disabled": false, "popupX": 513, "popupY": 119, "itemY": 256}, {"txt": "流式配置", "disabled": false, "popupX": 513, "popupY": 119, "itemY": 283}]
+{}

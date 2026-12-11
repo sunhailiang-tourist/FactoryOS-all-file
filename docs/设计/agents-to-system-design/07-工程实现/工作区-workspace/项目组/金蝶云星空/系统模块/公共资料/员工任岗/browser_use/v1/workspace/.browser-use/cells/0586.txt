@@ -1,0 +1,2 @@
+描述 box center: 525 437
+textarea values: [{'v': ' ', 'vis': True}, {'v': 'agent-e2e-crud2', 'vis': True}, {'v': ' ', 'vis': False}, {'v': ' ', 'vis': False}, {'v': ' ', 'vis': False}, {'v': ' ', 'vis': False}, {'v': ' ', 'vis': False}, {'v': ' ', 'vis': False}, {'v': ' ', 'vis': False}, {'v': ' ', 'vis': False}, {'v': '2026/7/1\n', 'vis': False}, {'v': '销售员\n', 'vis': False}]

@@ -1,0 +1,860 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗 (BD_NEWSTAFF) 表单/列表 控件枚举",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+ "steps": [
+  {
+   "step_id": "E1",
+   "phase": "inspect",
+   "action": "state_enumerate",
+   "intent": "确认上一阶段状态：已登录、员工任岗-新增页签存活，用 bu.state() 枚举当前可见控件",
+   "locator": {
+    "tool": "bu.state()",
+    "tab": {
+     "role": "tab",
+     "name": "员工任岗 - 新增",
+     "id": 9473
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "工具栏/表单字段/页签均与上阶段一致"
+  },
+  {
+   "step_id": "E2",
+   "phase": "inspect",
+   "action": "click_menu_dropdown",
+   "intent": "点开新增表单工具栏「业务操作」下拉，枚举子菜单",
+   "locator": {
+    "role": "menuitem",
+    "name": "业务操作",
+    "id": 9746
+   },
+   "ok": true,
+   "url_after": "同上",
+   "note": "子菜单仅含：禁用[9751]、反禁用[9754]（新增空单态无分配/删除/反审核）"
+  },
+  {
+   "step_id": "E3",
+   "phase": "inspect",
+   "action": "click_submit_button_executed_validation",
+   "intent": "点击「提交」本想看下拉，实际触发提交动作：空表单执行校验并弹出「处理结果」对话框",
+   "locator": {
+    "role": "menuitem",
+    "name": "提交",
+    "id": 9719,
+    "dialog": {
+     "name": "处理结果",
+     "id": 11546,
+     "close_button": {
+      "id": 11554
+     }
+    }
+   },
+   "ok": true,
+   "url_after": "同上",
+   "note": "对话框显示「全部执行失败：5」（员工/就任岗位/所属部门必填、此人员不存在、重复任岗校验）；无任何数据落库；已点 Close 关闭。确认提交按钮是动作按钮，下拉需点其箭头"
+  },
+  {
+   "step_id": "E4",
+   "phase": "inspect",
+   "action": "read_select_options_and_field_states",
+   "intent": "只读枚举页面 select 选项与表单字段状态（禁用/必填/默认值）",
+   "locator": {
+    "method": "js querySelectorAll('select') + AX state",
+    "fields": [
+     "创建组织=100 上海光梭未来 disabled",
+     "使用组织=100 上海光梭未来 disabled",
+     "员工任岗编码=保存时自动生成 disabled",
+     "任岗开始日期=2026/11/17",
+     "是否主岗位=unchecked"
+    ]
+   },
+   "ok": true,
+   "url_after": "同上",
+   "note": "页面顶部可见 select 均为搜索部件（应用菜单/社区知识、匹配方式、分页5/10/15/20）"
+  },
+  {
+   "step_id": "E5",
+   "phase": "navigate",
+   "action": "click_list_button",
+   "intent": "点工具栏「列表」切换到员工任岗信息列表页",
+   "locator": {
+    "role": "menuitem",
+    "name": "列表",
+    "id": 9804
+   },
+   "ok": true,
+   "url_after": "同上(控制台内页签切换)",
+   "note": "新页签「员工任岗信息列表」，含过滤/刷新/新增/删除/提交/审核/业务操作/选项/退出工具栏、快捷过滤、组织树、数据网格"
+  },
+  {
+   "step_id": "E6",
+   "phase": "inspect",
+   "action": "click_menu_dropdown",
+   "intent": "点开列表页「业务操作」下拉",
+   "locator": {
+    "role": "menuitem",
+    "name": "业务操作",
+    "id": 12246
+   },
+   "ok": true,
+   "url_after": "同上",
+   "note": "子菜单仅含：禁用[12251]、反禁用[12254]；未见「分配」"
+  },
+  {
+   "step_id": "E7",
+   "phase": "inspect",
+   "action": "click_splitbutton_arrows",
+   "intent": "逐个点列表页分列按钮的箭头（小三角）枚举子菜单，避免触发动作",
+   "locator": {
+    "审核arrow": [
+     382,
+     88
+    ],
+    "提交arrow": [
+     309,
+     88
+    ],
+    "新增arrow": [
+     181,
+     88
+    ],
+    "选项arrow": [
+     560,
+     88
+    ]
+   },
+   "ok": true,
+   "url_after": "同上",
+   "note": "审核→[审核@336,120, 反审核@336,147]；提交→[提交]；新增→[新增, 复制]；选项→[选项, 打印, 预览, 引入, 引出, 附件, 流式配置]"
+  },
+  {
+   "step_id": "E8",
+   "phase": "inspect",
+   "action": "right_click_grid_row",
+   "intent": "右键列表行查看上下文菜单",
+   "locator": {
+    "row_link": "0001_GW000093_1",
+    "coord": [
+     688,
+     355
+    ],
+    "button": "right"
+   },
+   "ok": true,
+   "url_after": "同上",
+   "note": "上下文菜单仅含：复制/块选择/取消块选择；仍未见「分配」"
+  },
+  {
+   "step_id": "E9",
+   "phase": "navigate",
+   "action": "reopen_list_and_open_record",
+   "intent": "列表页签失效(Target detached)后经「列表」按钮重进，点击行链接打开记录（查看态）",
+   "locator": {
+    "list_button": {
+     "id": 9804
+    },
+    "row_link": {
+     "text": "0001_GW000093_1",
+     "coord": [
+      688,
+      355
+     ]
+    }
+   },
+   "ok": true,
+   "url_after": "同上",
+   "note": "新页签「员工任岗信息 - 修改」：0001_GW000093_1 肖启波/业务部 BM000012/销售员 GW000093/任岗开始 2024/12/31/是否主岗位=checked，全部字段 disabled（已审核记录只读查看）"
+  },
+  {
+   "step_id": "E10",
+   "phase": "inspect",
+   "action": "click_menu_dropdowns_on_record",
+   "intent": "在记录态枚举「业务操作」「审核」「选项」下拉",
+   "locator": {
+    "业务操作": {
+     "id": 19222
+    },
+    "审核arrow": [
+     268,
+     90
+    ],
+    "选项arrow": [
+     614,
+     90
+    ]
+   },
+   "ok": true,
+   "url_after": "同上",
+   "note": "业务操作→[禁用,反禁用]；审核→[审核@222,122, 反审核@222,149]；选项→[选项,附件,流式配置]"
+  },
+  {
+   "step_id": "E11",
+   "phase": "inspect",
+   "action": "allocate_entry_search_negative_finding",
+   "intent": "在本功能（员工任岗 BD_NEWSTAFF）列表/表单所有工具栏、下拉、右键菜单中查找「分配」入口",
+   "locator": {
+    "checked": [
+     "列表工具栏",
+     "表单工具栏(新增态/记录态)",
+     "业务操作下拉",
+     "审核下拉",
+     "选项下拉",
+     "行右键菜单"
+    ]
+   },
+   "ok": true,
+   "url_after": "同上",
+   "note": "结论(实测)：BD_NEWSTAFF 自身工具栏无「分配」命令；「分配」更可能在主页外部链接「基础资料分配」通用功能或组织维度入口（推断，未在本阶段打开验证）"
+  }
+ ],
+ "controls_found": [
+  {
+   "role": "link",
+   "name": "孙海亮",
+   "id": 536,
+   "page": "console-header"
+  },
+  {
+   "role": "button",
+   "name": "主控台菜单",
+   "page": "console",
+   "css": "span.kd_SystemMenu"
+  },
+  {
+   "role": "tab",
+   "name": "员工任岗 - 新增",
+   "id": 9473,
+   "page": "console-tabs"
+  },
+  {
+   "role": "menuitem",
+   "name": "新增(带下拉箭头)",
+   "id": 9695,
+   "page": "form-new-toolbar",
+   "submenu": [
+    "新增",
+    "复制"
+   ]
+  },
+  {
+   "role": "menuitem",
+   "name": "保存",
+   "id": 9707,
+   "page": "form-new-toolbar",
+   "capability": "保存"
+  },
+  {
+   "role": "menuitem",
+   "name": "提交(带下拉箭头)",
+   "id": 9719,
+   "page": "form-new-toolbar",
+   "capability": "提交",
+   "submenu_observed_via_action": [
+    "提交"
+   ],
+   "note": "点label触发动作"
+  },
+  {
+   "role": "menuitem",
+   "name": "审核(带下拉箭头)",
+   "id": 9731,
+   "page": "form-new-toolbar",
+   "capability": "审核",
+   "submenu": []
+  },
+  {
+   "role": "menuitem",
+   "name": "业务操作(带下拉箭头)",
+   "id": 9746,
+   "page": "form-new-toolbar",
+   "submenu": [
+    "禁用",
+    "反禁用"
+   ],
+   "capability": "禁用"
+  },
+  {
+   "role": "menuitem",
+   "name": "人员详细信息",
+   "id": 9770,
+   "page": "form-new-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "列表",
+   "id": 9804,
+   "page": "form-new-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "选项(带下拉箭头)",
+   "id": 9808,
+   "page": "form-new-toolbar",
+   "submenu_not_clicked": true
+  },
+  {
+   "role": "menuitem",
+   "name": "退出",
+   "id": 9828,
+   "page": "form-new-toolbar"
+  },
+  {
+   "role": "tab",
+   "name": "关键信息",
+   "id": 10249,
+   "page": "form-new",
+   "state": "selected"
+  },
+  {
+   "role": "tab",
+   "name": "员工信息",
+   "id": 10259,
+   "page": "form-new"
+  },
+  {
+   "role": "textbox",
+   "name": "创建组织",
+   "id": 10503,
+   "page": "form-new",
+   "value_observed": "100 上海光梭未来",
+   "state": "disabled",
+   "required": true
+  },
+  {
+   "role": "textbox",
+   "name": "使用组织",
+   "id": 10544,
+   "page": "form-new",
+   "value_observed": "100 上海光梭未来",
+   "state": "disabled",
+   "required": true
+  },
+  {
+   "role": "button",
+   "name": "员工 选择(F7)",
+   "id": 10589,
+   "page": "form-new",
+   "required": true
+  },
+  {
+   "role": "textbox",
+   "name": "员工 输入",
+   "id": 10592,
+   "page": "form-new",
+   "required": true
+  },
+  {
+   "role": "button",
+   "name": "所属部门 选择(F7)",
+   "id": 10526,
+   "page": "form-new",
+   "required": true
+  },
+  {
+   "role": "textbox",
+   "name": "所属部门 输入",
+   "id": 10529,
+   "page": "form-new",
+   "required": true
+  },
+  {
+   "role": "textbox",
+   "name": "员工任岗编码",
+   "id": 10568,
+   "page": "form-new",
+   "placeholder": "保存时自动生成",
+   "state": "disabled"
+  },
+  {
+   "role": "button",
+   "name": "就任岗位 选择(F7)",
+   "id": 10557,
+   "page": "form-new",
+   "required": true
+  },
+  {
+   "role": "textbox",
+   "name": "就任岗位 输入",
+   "id": 10560,
+   "page": "form-new",
+   "required": true
+  },
+  {
+   "role": "checkbox",
+   "name": "是否主岗位",
+   "id": 10513,
+   "page": "form-new",
+   "state": "unchecked"
+  },
+  {
+   "role": "combobox",
+   "name": "任岗开始日期",
+   "id": 10571,
+   "page": "form-new",
+   "value_observed": "2026/11/17",
+   "calendar_button": {
+    "id": 10576
+   }
+  },
+  {
+   "role": "listbox",
+   "name": "业务员类型",
+   "id": 10417,
+   "page": "form-new"
+  },
+  {
+   "role": "textbox",
+   "name": "性别",
+   "id": 10810,
+   "page": "form-new",
+   "state": "disabled"
+  },
+  {
+   "role": "textbox",
+   "name": "移动电话",
+   "id": 10835,
+   "page": "form-new",
+   "state": "disabled"
+  },
+  {
+   "role": "textbox",
+   "name": "固定电话",
+   "id": 10838,
+   "page": "form-new",
+   "state": "disabled"
+  },
+  {
+   "role": "textbox",
+   "name": "电子邮箱",
+   "id": 10841,
+   "page": "form-new",
+   "state": "disabled"
+  },
+  {
+   "role": "textbox",
+   "name": "联系地址",
+   "id": 10848,
+   "page": "form-new",
+   "state": "disabled"
+  },
+  {
+   "role": "button",
+   "name": "描述 多语言CN",
+   "id": 10857,
+   "page": "form-new"
+  },
+  {
+   "role": "textbox",
+   "name": "描述",
+   "id": 10862,
+   "page": "form-new"
+  },
+  {
+   "role": "tab",
+   "name": "员工任岗信息列表",
+   "id": 15702,
+   "page": "list"
+  },
+  {
+   "role": "menuitem",
+   "name": "过滤",
+   "id": 15752,
+   "page": "list-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "刷新",
+   "id": 15756,
+   "page": "list-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "新增(带下拉箭头)",
+   "id": 15763,
+   "page": "list-toolbar",
+   "submenu": [
+    "新增",
+    "复制"
+   ]
+  },
+  {
+   "role": "menuitem",
+   "name": "删除",
+   "id": 15779,
+   "page": "list-toolbar",
+   "capability": "删除"
+  },
+  {
+   "role": "menuitem",
+   "name": "提交(带下拉箭头)",
+   "id": 15783,
+   "page": "list-toolbar",
+   "submenu": [
+    "提交"
+   ]
+  },
+  {
+   "role": "menuitem",
+   "name": "审核(带下拉箭头)",
+   "id": 15792,
+   "page": "list-toolbar",
+   "submenu": [
+    "审核",
+    "反审核"
+   ],
+   "capability": "审核/反审核"
+  },
+  {
+   "role": "menuitem",
+   "name": "业务操作(带下拉箭头)",
+   "id": 15807,
+   "page": "list-toolbar",
+   "submenu": [
+    "禁用",
+    "反禁用"
+   ],
+   "capability": "禁用"
+  },
+  {
+   "role": "menuitem",
+   "name": "选项(带下拉箭头)",
+   "id": 15852,
+   "page": "list-toolbar",
+   "submenu": [
+    "选项",
+    "打印",
+    "预览",
+    "引入",
+    "引出",
+    "附件",
+    "流式配置"
+   ]
+  },
+  {
+   "role": "menuitem",
+   "name": "退出",
+   "id": 15923,
+   "page": "list-toolbar"
+  },
+  {
+   "role": "combobox",
+   "name": "过滤方案-员工任岗编码",
+   "id": 16941,
+   "page": "list-filter"
+  },
+  {
+   "role": "textbox",
+   "name": "员工任岗编码 关键字",
+   "id": 17066,
+   "page": "list-filter",
+   "placeholder": "请输入关键字后回车查询"
+  },
+  {
+   "role": "combobox",
+   "name": "过滤方案-员工名称",
+   "id": 17117,
+   "page": "list-filter"
+  },
+  {
+   "role": "textbox",
+   "name": "员工名称 关键字",
+   "id": 17247,
+   "page": "list-filter",
+   "placeholder": "请输入关键字后回车查询"
+  },
+  {
+   "role": "link",
+   "name": "查询",
+   "id": 16405,
+   "page": "list-filter"
+  },
+  {
+   "role": "textbox",
+   "name": "分组维度",
+   "id": 16378,
+   "page": "list-filter"
+  },
+  {
+   "role": "treeitem",
+   "name": "组织树 全部/上海光梭未来/业务部(BM000012)/仓储部(BM000013)/采购部(BM000014)/财务部(BM000016)/太仓制造部(BM000031)/钣金生产部(BM000032)",
+   "id": 17807,
+   "page": "list-orgtree"
+  },
+  {
+   "role": "link",
+   "name": "列设置",
+   "ids": "14494/14499/.../14544",
+   "page": "list-grid-header"
+  },
+  {
+   "role": "link",
+   "name": "员工编码",
+   "id": 17948,
+   "page": "list-grid-header"
+  },
+  {
+   "role": "link",
+   "name": "员工",
+   "id": 17952,
+   "page": "list-grid-header"
+  },
+  {
+   "role": "link",
+   "name": "来源于s-HR",
+   "id": 17956,
+   "page": "list-grid-header"
+  },
+  {
+   "role": "link",
+   "name": "员工任岗编码",
+   "id": 17960,
+   "page": "list-grid-header"
+  },
+  {
+   "role": "link",
+   "name": "所属部门",
+   "id": 17964,
+   "page": "list-grid-header"
+  },
+  {
+   "role": "link",
+   "name": "就任岗位",
+   "id": 17968,
+   "page": "list-grid-header"
+  },
+  {
+   "role": "link",
+   "name": "HR职员任职",
+   "id": 17972,
+   "page": "list-grid-header"
+  },
+  {
+   "role": "link",
+   "name": "禁用状态",
+   "id": 17976,
+   "page": "list-grid-header"
+  },
+  {
+   "role": "link",
+   "name": "数据状态",
+   "id": 17980,
+   "page": "list-grid-header"
+  },
+  {
+   "role": "link",
+   "name": "负责人岗位",
+   "id": 17984,
+   "page": "list-grid-header"
+  },
+  {
+   "role": "checkbox",
+   "name": "全选(表头)",
+   "id": 17919,
+   "page": "list-grid",
+   "state": "unchecked"
+  },
+  {
+   "role": "checkbox",
+   "name": "行选择框(每行)",
+   "ids": "18535/18561/18587/...",
+   "page": "list-grid"
+  },
+  {
+   "role": "link",
+   "name": "行链接-员工任岗编码(打开记录)",
+   "example": "0001_GW000093_1 @641,338 95x34",
+   "page": "list-grid",
+   "data_status_examples": [
+    "暂存",
+    "审核中",
+    "已审核"
+   ]
+  },
+  {
+   "role": "textbox",
+   "name": "页码输入",
+   "id": 16523,
+   "page": "list-pager",
+   "value_observed": "1"
+  },
+  {
+   "role": "combobox",
+   "name": "每页显示行数",
+   "id": 16537,
+   "page": "list-pager",
+   "value_observed": "15"
+  },
+  {
+   "role": "menuitem",
+   "name": "行右键-复制/块选择/取消块选择",
+   "page": "list-context-menu"
+  },
+  {
+   "role": "tab",
+   "name": "员工任岗信息 - 修改",
+   "id": 19110,
+   "page": "record-form",
+   "state": "selected"
+  },
+  {
+   "role": "menuitem",
+   "name": "新增(箭头)",
+   "id": 19171,
+   "page": "record-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "保存",
+   "id": 19183,
+   "page": "record-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "提交(箭头)",
+   "id": 19195,
+   "page": "record-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "审核(箭头)",
+   "id": 19207,
+   "page": "record-toolbar",
+   "submenu": [
+    "审核",
+    "反审核"
+   ],
+   "capability": "审核/反审核"
+  },
+  {
+   "role": "menuitem",
+   "name": "业务操作(箭头)",
+   "id": 19222,
+   "page": "record-toolbar",
+   "submenu": [
+    "禁用",
+    "反禁用"
+   ]
+  },
+  {
+   "role": "menuitem",
+   "name": "人员详细信息",
+   "id": 19246,
+   "page": "record-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "列表",
+   "id": 19280,
+   "page": "record-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "选项(箭头)",
+   "id": 19284,
+   "page": "record-toolbar",
+   "submenu": [
+    "选项",
+    "附件",
+    "流式配置"
+   ]
+  },
+  {
+   "role": "menuitem",
+   "name": "退出",
+   "id": 19304,
+   "page": "record-toolbar"
+  },
+  {
+   "role": "checkbox",
+   "name": "是否主岗位(记录)",
+   "id": 19989,
+   "page": "record-form",
+   "value_observed": "checked",
+   "state": "disabled"
+  },
+  {
+   "role": "textbox",
+   "name": "所属部门(记录)",
+   "id": 20005,
+   "page": "record-form",
+   "value_observed": "BM000012 业务部",
+   "state": "disabled"
+  },
+  {
+   "role": "textbox",
+   "name": "就任岗位(记录)",
+   "id": 20036,
+   "page": "record-form",
+   "value_observed": "GW000093 销售员",
+   "state": "disabled"
+  },
+  {
+   "role": "textbox",
+   "name": "员工任岗编码(记录)",
+   "id": 20044,
+   "page": "record-form",
+   "value_observed": "0001_GW000093_1",
+   "state": "disabled"
+  },
+  {
+   "role": "combobox",
+   "name": "任岗开始日期(记录)",
+   "id": 20047,
+   "page": "record-form",
+   "value_observed": "2024/12/31",
+   "state": "disabled"
+  },
+  {
+   "role": "textbox",
+   "name": "员工(记录)",
+   "id": 20068,
+   "page": "record-form",
+   "value_observed": "肖启波",
+   "state": "disabled"
+  },
+  {
+   "role": "dialog",
+   "name": "处理结果",
+   "id": 11546,
+   "page": "result-dialog",
+   "contents": "全部执行失败：5（必填校验/人员不存在/重复任岗）"
+  },
+  {
+   "role": "button",
+   "name": "处理结果 Close",
+   "id": 11554,
+   "page": "result-dialog"
+  },
+  {
+   "role": "menuitem",
+   "name": "打开",
+   "id": 11599,
+   "page": "result-dialog-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "引出全部记录",
+   "id": 11603,
+   "page": "result-dialog-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "引出失败记录",
+   "id": 11607,
+   "page": "result-dialog-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "退出(对话框)",
+   "id": 11611,
+   "page": "result-dialog-toolbar"
+  },
+  {
+   "role": "note",
+   "name": "分配入口未在 BD_NEWSTAFF 自身界面发现",
+   "page": "observation",
+   "detail": "列表/表单(新增态与记录态)/右键菜单均无「分配」命令；主页外部链接存在「基础资料分配」通用功能(推断为本轮分配验证的候选入口，未在本阶段打开)"
+  }
+ ]
+}

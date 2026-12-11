@@ -1,0 +1,101 @@
+# ARW 业务状态码真源（前后端必须同源生成，禁止手写第二套）
+# 响应信封: { code, message, data, request_id, trace }
+
+version: 1
+envelope:
+  required: [code, message, data, request_id]
+  optional: [trace]
+
+codes:
+  - code: ARW_OK
+    http_hint: 200
+    message_key: ok
+    meaning: 成功
+  - code: ARW_ACCEPTED
+    http_hint: 202
+    message_key: accepted
+    meaning: 异步任务已接受
+  - code: ARW_VALIDATION_ERROR
+    http_hint: 400
+    message_key: validation_error
+    meaning: 入参不合法
+  - code: ARW_UNAUTHORIZED
+    http_hint: 401
+    message_key: unauthorized
+    meaning: 未登录或令牌无效
+  - code: ARW_FORBIDDEN
+    http_hint: 403
+    message_key: forbidden
+    meaning: 无权限（含非只读策略拒绝）
+  - code: ARW_NOT_FOUND
+    http_hint: 404
+    message_key: not_found
+    meaning: 资源不存在
+  - code: ARW_CONFLICT
+    http_hint: 409
+    message_key: conflict
+    meaning: 状态冲突（跳步、重复发布等）
+  - code: ARW_GATE_BLOCKED
+    http_hint: 409
+    message_key: gate_blocked
+    meaning: 人审未通过或未完成
+  - code: ARW_BU_L1_NOT_QUALIFIED
+    http_hint: 409
+    message_key: bu_l1_not_qualified
+    meaning: 无合格 Browser-use L1 真机摸路，禁止启动逆向；应进入摸路工作台
+  - code: ARW_SOD_VIOLATION
+    http_hint: 409
+    message_key: sod_violation
+    meaning: 职责分离冲突
+  - code: ARW_AGENT_FAILED
+    http_hint: 502
+    message_key: agent_failed
+    meaning: 编码 Agent 执行失败
+  - code: ARW_VERIFY_FAILED
+    http_hint: 422
+    message_key: verify_failed
+    meaning: 对照验收未通过
+  - code: ARW_EVAL_INCOMPLETE
+    http_hint: 422
+    message_key: eval_incomplete
+    meaning: 验收套件不完整（缺负例/边界等）
+  - code: ARW_READONLY_VIOLATION
+    http_hint: 403
+    message_key: readonly_violation
+    meaning: 触碰写库/写红线
+  - code: ARW_AUTHZ_MISSING
+    http_hint: 403
+    message_key: authz_missing
+    meaning: 缺少合法逆向授权备案
+  - code: ARW_TARGET_UNREACHABLE
+    http_hint: 503
+    message_key: target_unreachable
+    meaning: 目标库/系统不可达
+  - code: ARW_UPSTREAM_TIMEOUT
+    http_hint: 504
+    message_key: upstream_timeout
+    meaning: 上游工具或数据库超时
+  - code: ARW_FIDELITY_MISMATCH
+    http_hint: 422
+    message_key: fidelity_mismatch
+    meaning: 宣称保真等级高于证据支持
+  - code: ARW_PUBLISH_FROZEN
+    http_hint: 409
+    message_key: publish_frozen
+    meaning: 试图修改已发布不可变版本
+  - code: ARW_TOOL_DEPRECATED
+    http_hint: 410
+    message_key: tool_deprecated
+    meaning: 调用已弃用/退役工具
+  - code: ARW_DESENSITIZE_REQUIRED
+    http_hint: 403
+    message_key: desensitize_required
+    meaning: 导出前必须脱敏
+  - code: ARW_NOT_IMPLEMENTED
+    http_hint: 501
+    message_key: not_implemented
+    meaning: 能力未接入（禁止假成功）
+  - code: ARW_INTERNAL_ERROR
+    http_hint: 500
+    message_key: internal_error
+    meaning: 未分类内部错误

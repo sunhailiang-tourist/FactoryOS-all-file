@@ -1,0 +1,77 @@
+{
+  "ui": {
+    "tabs": [
+      "最新价格查询"
+    ],
+    "titles": [
+      "主控台菜单",
+      "最新价格查询"
+    ],
+    "buttons": [
+      "搜索",
+      "确定"
+    ],
+    "labels": [
+      "最新价格查询",
+      "研发物料管理",
+      "物料分组标准费率维护",
+      "客户仓库对应设置",
+      "客户发货及时率报表",
+      "客户交易分析",
+      "销售价格分析表",
+      "价格综合查询",
+      "【客户-物料】可销控制",
+      "【销售员-客户】可销控制",
+      "【销售员-物料】可销控制",
+      "客户列表",
+      "客户物料对应表",
+      "价格使用组织",
+      "客户",
+      "客户类别",
+      "物料",
+      "币别",
+      "物料编码",
+      "物料名称",
+      "价格系数",
+      "计价单位",
+      "单价",
+      "物料携带计价单位",
+      "生效日期",
+      "失效日期",
+      "业务失效日期",
+      "我的组织及角色",
+      "全部组织",
+      "当前组织",
+      "GUI客户端",
+      "GUI客户端(x86)",
+      "K/3 Cloud客户端(本地版)",
+      "金蝶云零售门店客户端(POS)",
+      "金蝶云零售门店客户端(APP)",
+      "RPA机器人客户端",
+      "PLM协同平台客户端"
+    ],
+    "formIds": [
+      "BOS_HtmlConsole",
+      "BOS_HtmlConsoleMain",
+      "BOS_INFOFLOWLAYOUTPANEL_SMARTCARD",
+      "BAS_HTML5SMARTCOMMFUNCARD",
+      "BAS_H5SMARTDATAVIEWCARD",
+      "BOS_Html5ExtandLinkCard",
+      "BOS_Html5SmartAgencyTaskCard",
+      "BOS_Html5SmartWarnMessageCard",
+      "BOS_Html5SmartNewsCard",
+      "BOS_Html5SmartCloudCommunityElite",
+      "BOS_H5SmartKDCloudCommunityAct",
+      "BOS_HtmlConsoleMainFooter",
+      "BOS_MainSystemMenuCard",
+      "SAL_QueryLatestPrice"
+    ],
+    "hasLatest": true,
+    "hasPrice": true
+  },
+  "q": {
+    "ok": false
+  },
+  "urls": [],
+  "count": 0
+}

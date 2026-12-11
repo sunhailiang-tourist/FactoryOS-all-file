@@ -1,0 +1,35 @@
+{
+  "schema": "arw.source_adjudication.v1",
+  "capability_verb": "BD_NEWSTAFF",
+  "authoritative": null,
+  "candidate": {
+    "kind": "k3_execute_bill_query",
+    "form_id": "BD_NEWSTAFF",
+    "note": "仅来自菜单/待命包候选；须黄金对照后升 authoritative"
+  },
+  "banned_sources": [
+    {
+      "hint": "有 FormId；是否独立闭环请业务裁定后勾选",
+      "reason": "HITL 易混说明（待人写成明确 FormId）"
+    }
+  ],
+  "evidence_refs": [
+    "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1",
+    "read_only",
+    "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗",
+    "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/standby_package.json",
+    "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/business_flow.json",
+    "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/notes.md",
+    "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/schema/summary.json",
+    "fallback_existing_har",
+    "live_capture_skipped_read_only",
+    "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/05-证据与试金石/REA主粮/har/BD_NEWSTAFF-BD_NEWSTAFF.har",
+    "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/执行策略.md",
+    "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/gold/compare.json"
+  ],
+  "adjudicated_at": "2026-11-17T07:52:17Z",
+  "adjudicator": "job_candidate_only",
+  "blockers": [
+    "live_capture_skipped_read_only"
+  ]
+}

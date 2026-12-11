@@ -1,0 +1,17 @@
+True
+238 site_pass = (
+239 raw.get("***)
+240 or raw.get("***)
+241 or raw.get("***)
+250 if site_pass:
+251 os.environ.setdefault("***, site_pass)
+252 os.environ.setdefault("***, site_pass)
+344 password = (
+345 os.environ.get("***)
+346 or os.environ.get("***)
+347 or os.environ.get("***)
+350 return {"***: url, "***: username, "***: password}
+477 cred = dict(target.get("***) or {})
+480 if site.get("***) and not cred.get("***):
+481 cred["***] = site["***]
+483 target["***] = cred

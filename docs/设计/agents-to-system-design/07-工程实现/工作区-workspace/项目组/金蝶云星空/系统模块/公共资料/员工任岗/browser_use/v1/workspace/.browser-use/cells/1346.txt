@@ -1,0 +1,2 @@
+checkbox label at {'x': 326, 'y': 381, 'hasLbl': True}
+selected: 已选 0 行

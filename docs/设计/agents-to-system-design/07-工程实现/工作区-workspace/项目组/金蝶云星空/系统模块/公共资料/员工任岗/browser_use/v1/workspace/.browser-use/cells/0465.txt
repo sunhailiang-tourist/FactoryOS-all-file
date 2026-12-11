@@ -1,0 +1,152 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=S11oS1hYPDtLWFhgS1hYKlcrKykpX1ZTWitfW1NaKiopU15fWl5TWFwrKV1fWy0oVl5bS1hYUktYWDowK0tYWGBLWFgtK14sXixdXVNeX14rU1osVilTKStbWlNYXyhfLSlaKVZXWi1LWFhSS1hYMixAS1hYYEtYWEFbOFopKFcoNStYOiotNio0Pi0%2BNzpWMUtYWFJLWFgzKjdLWFhgS11oS1hYbGkvMm17b3UzK3MoMDVpNjU6MyxLWFhgLSgzOixSS1hYbGkvMms1KCkzLCt5LDh4LDhLWFhgLSgzOixSS1hYbG86ajA6KCkzLCttOTAreDY%2BaTY3QEtYWGAtKDM6LFJLWFhsbzpqMDooKTMsK2ksMzN5LCo7MDY1S1hYYC0oMzosUktYWGxsMCwzK2owOigpMywreS82Pmg2OSssOUtYWGAtKDM6LFJLWFhscjA6O3c8MCoybDAzOyw5aCgqMnUzK0tYWGAtKDM6LFJLWFhsbzQubDAzLGk2NDc5LDo6S1hYYC0oMzosUktYWGx5QDo7LDR6MDc6eDwzLEtYWGBLWFhLWFhSS1hYbHs1ZzMzNj56KCkzLGk2Mzw0NWc8OzZuMCsrLDVLWFhgLSgzOixSS1hYbGkvMno2NjNoKDlsNjU7cig5LixzNissS1hYYC0oMzosUktYWGx7NWkvMms1KCkzLCt5LDh4LDhLWFhgLSgzOixSS1hYbGkzNjoscnh6MDc6S1hYYC0oMzosS11qS11q&custparam=
+[4684] file "3b474056-66ab-48d1-99e2-5c4af61e839f-FPHOTO-EDITOR_file" (hidden)
+[22444] file "10dd7e15-5469-4798-aa51-e9a9bc54aacd-FPHOTO-EDITOR_file" (hidden)
+[30007] file "df58d493-0125-4534-80c0-8d9a8d1b360c-FPHOTO-EDITOR_file" (hidden)
+[558] link "上海光梭未来"
+[560] link "孙海亮"
+[563] link "在线客服"
+[565] link "帮助"
+[567] link "消息"
+[534] textbox
+[535] textbox
+[536] textbox
+[573] tab
+[574] tab
+[3857] tab "员工任岗 - 新增" selected
+[13203] tab "员工任岗信息列表"
+[4105] menuitem
+[3898] menuitem "新增 "
+[3910] menuitem "保存"
+[3922] menuitem "提交 "
+[3934] menuitem "审核 "
+[3946] menuitem
+[3949] menuitem "业务操作 "
+[3970] menuitem
+[3973] menuitem "人员详细信息"
+[4007] menuitem "列表"
+[4011] menuitem "选项 "
+[4031] menuitem "退出"
+[4453] tab "关键信息" selected
+[4463] tab "员工信息" selected
+关键信息 业务员类型
+[4621] listbox
+销售员
+[4677] generic "支持ctrl+v粘贴截图"
+创建组织
+[4707] textbox = "100" disabled
+上海光梭未来 *
+[4717] checkbox "是否主岗位" unchecked
+所属部门
+[4730] button "select"
+[4733] textbox
+* 使用组织
+[4748] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[4761] button "select"
+[4764] textbox
+* 员工任岗编码
+[4772] textbox "保存时自动生成" disabled
+任岗开始日期
+[4775] combobox = "2026/11/16" collapsed
+[4780] button "select"
+* 员工
+[4793] button "select"
+[4796] textbox
+* 员工信息 性别
+[5014] textbox disabled
+移动电话
+[5039] textbox disabled
+固定电话
+[5042] textbox disabled
+电子邮箱
+[5045] textbox disabled
+联系地址
+[5052] textbox disabled
+描述
+[5061] button "CN"
+[5066] textbox
+[537] textbox
+[538] textbox
+[539] textbox
+员工列表
+[16863] button "Close"
+[17223] menuitem
+[16908] menuitem "返回数据 "
+[16938] menuitem "过滤"
+[16942] menuitem "刷新"
+[16946] menuitem
+[16949] menuitem "新增 "
+[16961] menuitem "修改"
+[17145] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[18071] combobox "员工编号" = "员工编号" collapsed
+[18072] button "select"
+[18139] listbox
+包含
+[18176] textbox "请输入关键字后回车查询"
+[18230] combobox "员工姓名" = "员工姓名" collapsed
+[18231] button "select"
+[18300] listbox
+包含
+[18337] textbox "请输入关键字后回车查询"
+[17596] link
+保存 重置
+[19550] link "设置"
+[19147] link "员工姓名"
+[19555] link "设置"
+[19151] link "员工编号"
+[19560] link "设置"
+[19155] link "主任岗岗位"
+[19565] link "设置"
+[19159] link "主任岗开始日期"
+[19570] link "设置"
+[19163] link "移动电话"
+[19575] link "设置"
+[19167] link "固定电话"
+[19580] link "设置"
+[19171] link "电子邮箱"
+[19585] link "设置"
+[19175] link "来源于s-HR"
+[19590] link "设置"
+[19179] link "数据状态"
+[19595] link "设置"
+[19183] link "禁用状态"
+[19600] link "设置"
+[19187] link "联系地址"
+[19225] textbox "过滤条件"
+[19250] textbox "过滤条件"
+[19275] textbox "过滤条件"
+... 387 lines cut here (bu.state(max=30000) or js(...))
+*[29577] menuitem
+*[29580] menuitem "前一 "
+*[29592] menuitem "后一 "
+*[29604] menuitem "列表"
+*[29608] menuitem "选项 "
+*[29625] menuitem "退出"
+*[29973] button "CN"
+*[29976] textbox = "刘子章" disabled
+*[29991] textbox = "100" disabled
+*[30000] generic "支持ctrl+v粘贴截图"
+*[30023] textbox = "020" disabled
+*[30040] textbox = "100" disabled
+*[30073] tab "基本信息" selected
+*[30298] tab "员工任岗信息"
+*[30583] tab "财务信息"
+移动电话
+*[30204] textbox disabled
+固定电话
+*[30207] textbox disabled
+电子邮箱
+*[30210] textbox disabled
+描述
+*[30219] button "CN"
+*[30224] textbox disabled
+联系地址
+*[30236] button "CN"
+*[30241] textbox disabled
+[/state]
+--- 关键行 ---
+[4796] textbox
+* 员工信息 性别
+[5014] textbox disabled
+员工列表

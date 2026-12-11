@@ -1,0 +1,1 @@
+visible popup-related items: [{'text': '撤销', 'x': 174, 'y': 162, 'cls': 'kdmenuitem-content '}]

@@ -1,0 +1,1 @@
+found: True from stage1_entry_result_v2.json:/steps[1]/locatorpassword len: 36

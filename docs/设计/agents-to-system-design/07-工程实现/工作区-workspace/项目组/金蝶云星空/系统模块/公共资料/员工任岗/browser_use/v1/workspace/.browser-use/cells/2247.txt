@@ -1,0 +1,66 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=aHomaHV1WVhodXV9aHV1RUZ7fEd1SUZwdklGSHB3R0V1cEZJfHxweHl1SXV7eHN2Rkd8aHV1b2h1dVdNSGh1dX1odXVIRndIdEhKfHB8eHV4cHdGSHRwe3hIR3B7ekV2RntFdHZ6RnxodXVvaHV1T0ldaHV1fWh1dUpLUkVRT1tzUFBJWFBeSk53V3h2VV5SVGh1dW9odXVQR1RodXV9aHomaHV1KidMTys5LTNQSDFFTVInU1JXUElodXV9SkVQV0lvaHV1KidMTylSRUZQSUg3SVU2SVVodXV9SkVQV0lvaHV1Ki1XKE1XRUZQSUgrVk1INlNbJ1NUXWh1dX1KRVBXSW9odXUqLVcoTVdFRlBJSCdJUFA3SUdYTVNSaHV1fUpFUFdJb2h1dSoqTUlQSChNV0VGUElIN0xTWyZTVkhJVmh1dX1KRVBXSW9odXUqME1XWDVZTUdPKk1QWElWJkVHTzNQSGh1dX1KRVBXSW9odXUqLVFLKk1QSSdTUVRWSVdXaHV1fUpFUFdJb2h1dSo3XVdYSVE4TVRXNllQSWh1dX1odXVodXVvaHV1KjlSJVBQU1s4RUZQSSdTUFlRUiVZWFMsTUhISVJodXV9SkVQV0lvaHV1KidMTzhTU1AmRVYqU1JYMEVWS0kxU0hJaHV1fUpFUFdJb2h1dSo5UidMTylSRUZQSUg3SVU2SVVodXV9SkVQV0lvaHV1KidQU1dJMDY4TVRXaHV1fUpFUFdJaHooaHoo&custparam=
+[5686] file "71a6769c-dfd4-4739-9d73-cd00a30d79ef-FPHOTO-EDITOR_file" (hidden)
+[701] link "上海光梭未来"
+[800] link "孙海亮"
+[1107] link "在线客服"
+[1122] link "帮助"
+[1137] link "消息"
+[1177] textbox
+[1178] textbox
+[1179] textbox
+[1199] tab
+[1306] tab
+[4850] tab "员工任岗信息 - 修改" selected
+[5107] menuitem
+[4900] menuitem "新增 "
+[4912] menuitem "保存"
+[4924] menuitem "提交 "
+[4936] menuitem "审核 "
+[4948] menuitem
+[4951] menuitem "业务操作 "
+[4972] menuitem
+[4975] menuitem "人员详细信息"
+[5009] menuitem "列表"
+[5013] menuitem "选项 "
+[5033] menuitem "退出"
+[5455] tab "关键信息" selected
+[5465] tab "员工信息"
+关键信息 业务员类型
+[5623] listbox
+[5679] generic "支持ctrl+v粘贴截图"
+创建组织
+[5709] textbox = "100" disabled
+上海光梭未来 *
+[5719] checkbox "是否主岗位" unchecked
+所属部门
+[5732] button "select"
+[5735] textbox = "BM000012"
+业务部 * 使用组织
+[5750] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[5763] button "select"
+[5766] textbox = "GW000093"
+销售员 * 员工任岗编码
+[5774] textbox "保存时自动生成" = "004_GW000093_1" disabled
+任岗开始日期
+[5777] combobox = "2026/11/17" collapsed
+[5782] button "select"
+* 员工
+[5798] textbox = "马腾" disabled
+马腾 * 员工信息 性别
+[6016] textbox disabled
+移动电话
+[6041] textbox disabled
+固定电话
+[6044] textbox disabled
+电子邮箱
+[6047] textbox disabled
+联系地址
+[6054] textbox disabled
+描述
+[6063] button "CN"
+[6068] textbox
+[1182] textbox
+[1183] textbox
+[1184] textbox
+[/state]

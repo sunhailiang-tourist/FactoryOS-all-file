@@ -1,0 +1,20 @@
+{
+  "schema": "arw.warehouse.sql_schema_export.v1",
+  "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+  "system_label": "金蝶云星空",
+  "database": "AIS20260911155836",
+  "exported_at": "2026-11-05T09:31:35.232645+00:00",
+  "mode": "structure_only",
+  "no_row_data": true,
+  "table_count": 11321,
+  "column_count": 129907,
+  "constraint_row_count": 10846,
+  "artifacts": [
+    "README.md",
+    "columns.json",
+    "constraints.json",
+    "manifest.json",
+    "tables.json"
+  ],
+  "ceiling": "仅 INFORMATION_SCHEMA 结构 · 无业务行数据"
+}

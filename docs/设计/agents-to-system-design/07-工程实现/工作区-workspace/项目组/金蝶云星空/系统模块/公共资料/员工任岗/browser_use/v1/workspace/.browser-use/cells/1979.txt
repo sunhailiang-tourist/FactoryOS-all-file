@@ -1,0 +1,148 @@
+[ok] click [10019] button "确定" -> page changed
+{"提交":{"content_x":0,"content_w":0,"box_cls":"k-item k-state-default kdmenuitem kdmenu","kids":[{"tag":"SPAN","cls":"k-link","txt":"提交","x":0,"w":0},{"tag":"SPAN","cls":"kdmenuitem-content  ","txt":"提交","x":0,"w":0},{"tag":"SPAN","cls":"k-icon k-i-arrow-s","txt":"","x":0,"w":0},{"tag":"UL","cls":"k-group k-menu-group","txt":"提交撤销","x":0,"w":0},{"tag":"LI","cls":"k-item k-state-default kdmenuitem kdmenuitem-butto","txt":"提交","x":0,"w":0},{"tag":"SPAN","cls":"k-link","txt":"提交","x":0,"w":0},{"tag":"SPAN","cls":"kdmenuitem-content ","txt":"提交","x":0,"w":0},{"tag":"LI","cls":"k-item k-state-default k-last kdmenuitem kdmenuite","txt":"撤销","x":0,"w":0}]},"审核":{"content_x":0,"content_w":0,"box_cls":"k-item k-state-default kdmenuitem kdmenu","kids":[{"tag":"SPAN","cls":"k-link","txt":"审核","x":0,"w":0},{"tag":"SPAN","cls":"kdmenuitem-content  ","txt":"审核","x":0,"w":0},{"tag":"SPAN","cls":"k-icon k-i-arrow-s","txt":"","x":0,"w":0},{"tag":"UL","cls":"k-group k-menu-group","txt":"审核反审核","x":0,"w":0},{"tag":"LI","cls":"k-item k-state-default kdmenuitem kdmenuitem-butto","txt":"审核","x":0,"w":0},{"tag":"SPAN","cls":"k-link","txt":"审核","x":0,"w":0},{"tag":"SPAN","cls":"kdmenuitem-content ","txt":"审核","x":0,"w":0},{"tag":"LI","cls":"k-item k-state-default k-last kdmenuitem kdmenuite","txt":"反审核","x":0,"w":0}]},"业务操作":{"content_x":0,"content_w":0,"box_cls":"k-item k-state-default kdmenuitem kdmenu","kids":[{"tag":"SPAN","cls":"k-link","txt":"业务操作","x":0,"w":0},{"tag":"SPAN","cls":"kdmenuitem-content  ","txt":"业务操作","x":0,"w":0},{"tag":"SPAN","cls":"k-icon k-i-arrow-s","txt":"","x":0,"w":0},{"tag":"UL","cls":"k-group k-menu-group","txt":"禁用反禁用分","x":0,"w":0},{"tag":"LI","cls":"k-item k-state-default kdmenuitem kdmenuitem-butto","txt":"禁用","x":0,"w":0},{"tag":"SPAN","cls":"k-link","txt":"禁用","x":0,"w":0},{"tag":"SPAN","cls":"kdmenuitem-content ","txt":"禁用","x":0,"w":0},{"tag":"LI","cls":"k-item k-state-default kdmenuitem kdmenuitem-butto","txt":"反禁用","x":0,"w":0}]},"选项":{"content_x":0,"content_w":0,"box_cls":"k-item k-state-default kdmenuitem kdmenu","kids":[{"tag":"SPAN","cls":"k-link","txt":"选项","x":0,"w":0},{"tag":"SPAN","cls":"kdmenuitem-content  ","txt":"选项","x":0,"w":0},{"tag":"SPAN","cls":"k-icon k-i-arrow-s","txt":"","x":0,"w":0},{"tag":"UL","cls":"k-group k-menu-group","txt":"打印选项附件","x":0,"w":0},{"tag":"LI","cls":"k-item k-state-default kdmenuitem kdmenuitem-split","txt":"打印","x":0,"w":0},{"tag":"SPAN","cls":"k-link","txt":"打印","x":0,"w":0},{"tag":"SPAN","cls":"kdmenuitem-content  ","txt":"打印","x":0,"w":0},{"tag":"SPAN","cls":"k-icon k-i-arrow-e","txt":"","x":0,"w":0}]},"新增":{"content_x":0,"content_w":0,"box_cls":"k-item k-state-default kdmenuitem kdmenu","kids":[{"tag":"SPAN","cls":"k-link","txt":"新增","x":0,"w":0},{"tag":"SPAN","cls":"kdmenuitem-content  ","txt":"新增","x":0,"w":0},{"tag":"SPAN","cls":"k-icon k-i-arrow-s","txt":"","x":0,"w":0},{"tag":"UL","cls":"k-group k-menu-group","txt":"新增复制","x":0,"w":0},{"tag":"LI","cls":"k-item k-state-default kdmenuitem kdmenuitem-butto","txt":"新增","x":0,"w":0},{"tag":"SPAN","cls":"k-link","txt":"新增","x":0,"w":0},{"tag":"SPAN","cls":"kdmenuitem-content ","txt":"新增","x":0,"w":0},{"tag":"LI","cls":"k-item k-state-default k-last kdmenuitem kdmenuite","txt":"复制","x":0,"w":0}]}}
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=UmRvUl9fQ0JSX19nUl9fYWVhZTIxMWVaNGNiXlphM2QzWmVdXjJaYmVkYjNlYF1eXmJjUl9fWVJfX0E3MlJfX2dSX18yXl4zMTNeYVpjM2YzWmFjZS9aZS9hYVoyYF9jXjMwYWU0M2BSX19ZUl9fOTNHUl9fZ1JfXzQ6PjFISDk3Rjc%2BNUI%2FYTkvN2BeRUJHYlJfX1lSX186MT5SX19nUmRvUl9fc3A2OXQjdnw6MnovNzxwPTxBOjNSX19nNC86QTNZUl9fc3A2OXI8LzA6MzIhMz8gMz9SX19nNC86QTNZUl9fc3ZBcTdBLzA6MzJ0QDcyID1FcD0%2BR1JfX2c0LzpBM1lSX19zdkFxN0EvMDozMnAzOjohMzFCNz08Ul9fZzQvOkEzWVJfX3NzNzM6MnE3QS8wOjMyITY9RW89QDIzQFJfX2c0LzpBM1lSX19zeTdBQn5DNzE5czc6QjNAby8xOXw6MlJfX2c0LzpBM1lSX19zdjs1czc6M3A9Oz5AM0FBUl9fZzQvOkEzWVJfX3MhR0FCMzsiNz5BIEM6M1JfX2dSX19SX19ZUl9fcyM8bjo6PUUiLzA6M3A9OkM7PG5DQj11NzIyMzxSX19nNC86QTNZUl9fc3A2OSI9PTpvL0BzPTxCeS9ANTN6PTIzUl9fZzQvOkEzWVJfX3MjPHA2OXI8LzA6MzIhMz8gMz9SX19nNC86QTNZUl9fc3A6PUEzeSAiNz5BUl9fZzQvOkEzUmRxUmRx&custparam=
+[5721] file "035c97cc-8411-4b56-9caa-4b07b2f2131c-FPHOTO-EDITOR_file" (hidden)
+[753] link "上海光梭未来"
+[852] link "孙海亮"
+[1159] link "在线客服"
+[1174] link "帮助"
+[1189] link "消息"
+[1229] textbox
+[1230] textbox
+[1231] textbox
+[1251] tab
+[1358] tab
+[4884] tab "员工任岗 - 新增"
+[6588] tab "员工任岗信息列表" selected
+*[6600] generic "我的方案 默认方案 快捷过滤   员工任岗编码 select 请输入关键字后回车查询   员工名称 select 请输入关键字后回车查询 保存 重置 50" focused
+[6889] menuitem
+[6649] menuitem "过滤"
+[6653] menuitem "刷新"
+[6657] menuitem
+[6660] menuitem "新增 "
+[6676] menuitem "删除"
+[6680] menuitem "提交 "
+[6689] menuitem "审核 "
+[6701] menuitem
+[6704] menuitem "业务操作 "
+[6746] menuitem
+[6749] menuitem "选项 "
+[6820] menuitem "退出"
+[7812] combobox "员工任岗编码" = "员工任岗编码" collapsed
+[7813] button "select"
+[7900] listbox
+包含
+[7937] textbox "请输入关键字后回车查询"
+[7988] combobox "员工名称" = "员工名称" collapsed
+[7989] button "select"
+[8081] listbox
+包含
+[8118] textbox "请输入关键字后回车查询"
+[7181] link
+分组查询
+[7275] textbox
+分组维度
+[7286] listbox
+组织部门
+[7302] link "查询"
+[8194] treeitem "全部" expanded selected
+[8202] treeitem "上海光梭未来" expanded selected
+[8211] treeitem "业务部（BM000012）" selected
+[8216] treeitem "仓储部（BM000013）" selected
+[8221] treeitem "采购部（BM000014）" selected
+[8226] treeitem "财务部（BM000016）" selected
+[8231] treeitem "太仓制造部（BM000031）" selected
+[8236] treeitem "钣金生产部（BM000032）" selected
+[7578] separator = "50"
+[8947] link "设置"
+[8833] link
+[8808] checkbox unchecked
+[8952] link "设置"
+[8837] link "员工编码"
+[8957] link "设置"
+[8841] link "员工"
+[8962] link "设置"
+[8845] link "来源于s-HR"
+[8967] link "设置"
+[8849] link "员工任岗编码"
+[8972] link "设置"
+[8853] link "所属部门"
+[8977] link "设置"
+[8857] link "就任岗位"
+[8982] link "设置"
+[8861] link "HR职员任职"
+[8987] link "设置"
+[8865] link "禁用状态"
+[8992] link "设置"
+[8869] link "数据状态"
+[8997] link "设置"
+[8873] link "负责人岗位"
+[9424] checkbox unchecked
+X 否
+[9434] link
+否 否 暂存 否
+[9450] checkbox unchecked
+否
+[9460] link
+否 否 暂存 否
+[9476] checkbox unchecked
+0001 肖启波 否
+[9486] link "0001_GW000093_1"
+业务部 销售员 否 否 已审核 否
+[9502] checkbox unchecked
+0001 肖启波 否
+[9515] link "0001_GW000095_1"
+仓储部 仓管员 否 是 审核中 否
+[9537] checkbox unchecked
+004 马腾 否
+[9547] link "004_GW000095_1"
+仓储部 仓管员 否 否 重新审核 否
+[9563] checkbox unchecked
+004 马腾 否
+[9573] link "004_GW000096_1"
+采购部 采购员 否 否 已审核 否
+[9589] checkbox unchecked
+005 薛桂红 否
+[9599] link "005_GW000097_1"
+财务部 财务经理 否 否 已审核 否
+[9615] checkbox unchecked
+006 洪忠 否
+[9625] link "006_GW000098_1"
+财务部 财务总监 否 否 已审核 否
+[9641] checkbox unchecked
+011 王立标 否
+... 5 lines cut here (bu.state(max=30000) or js(...))
+业务部 销售员 否 否 创建 否
+[9693] checkbox unchecked
+220 刘站业 否
+[9703] link "220_GW000123_1"
+钣金生产部 生产 否 否 已审核 否
+[9719] checkbox unchecked
+HB001 杜成萍 否
+[9729] link "HB001_GW000101_1"
+财务部 会计 否 否 已审核 否
+[9745] checkbox unchecked
+JM01 陈玲玲 否
+[9755] link "JM01_GW000095_1"
+仓储部 仓管员 否 否 已审核 否
+[9771] checkbox unchecked
+ks1 宋连海 否
+[9781] link "ks1_GW000093_1"
+业务部 销售员 否 否 已审核 否
+[9797] checkbox unchecked
+KS102 陈波 否
+[9807] link "KS102_GW000096_1"
+采购部 采购员 否 否 已审核 否
+已选 行
+第
+[7420] textbox = "1"
+1 页 / * 页
+每页显示
+[7434] combobox = "15" collapsed
+[7435] button "select"
+行/
+共*行
+[1234] textbox
+[1235] textbox
+[1236] textbox
+[/state]

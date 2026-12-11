@@ -1,0 +1,8 @@
+status completed success True note 
+browser {"cdp_url": "http://127.0.0.1:9222", "attached": true}
+phase: {"name": "enter", "ok": true, "agent_status": "completed"}
+
+phase: {"name": "enumerate", "ok": true, "agent_status": "completed"}
+
+phase: {"name": "crud", "ok": true, "agent_status": "completed"}
+

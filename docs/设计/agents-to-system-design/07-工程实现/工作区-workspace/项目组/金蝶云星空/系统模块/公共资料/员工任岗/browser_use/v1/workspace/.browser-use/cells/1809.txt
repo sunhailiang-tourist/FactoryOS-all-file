@@ -1,0 +1,3 @@
+node: DIV ['class', 'kd-ui-blockingExtention-item']
+[]
+element at list-tab pos now: DIV.kd-ui-blockingExtention-item

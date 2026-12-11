@@ -1,0 +1,14 @@
+{'label': '', 'x': 1133, 'w': 46, 'disabled': False, 'hiddenSubs': ''}
+{'label': '过滤', 'x': 20, 'w': 54, 'disabled': False, 'hiddenSubs': ''}
+{'label': '刷新', 'x': 76, 'w': 54, 'disabled': False, 'hiddenSubs': ''}
+{'label': '', 'x': 132, 'w': 1, 'disabled': False, 'hiddenSubs': ''}
+{'label': '新增', 'x': 134, 'w': 71, 'disabled': False, 'hiddenSubs': '新增|复制'}
+{'label': '删除', 'x': 206, 'w': 54, 'disabled': False, 'hiddenSubs': ''}
+{'label': '提交', 'x': 262, 'w': 71, 'disabled': False, 'hiddenSubs': '提交'}
+{'label': '审核', 'x': 335, 'w': 71, 'disabled': False, 'hiddenSubs': '审核|反审核'}
+{'label': '', 'x': 407, 'w': 1, 'disabled': False, 'hiddenSubs': ''}
+{'label': '业务操作', 'x': 410, 'w': 100, 'disabled': False, 'hiddenSubs': '禁用|反禁用|分配|取消分配|分配日志查询|同步|批改|文本翻译'}
+{'label': '禁用', 'x': 411, 'w': 75, 'disabled': False, 'hiddenSubs': ''}
+{'label': '', 'x': 510, 'w': 1, 'disabled': False, 'hiddenSubs': ''}
+{'label': '选项', 'x': 513, 'w': 71, 'disabled': False, 'hiddenSubs': '选项|打印|预览|打印打印所选单据|打印所选单据|预览预览所选单据|预览所选单据'}
+{'label': '退出', 'x': 585, 'w': 54, 'disabled': False, 'hiddenSubs': ''}

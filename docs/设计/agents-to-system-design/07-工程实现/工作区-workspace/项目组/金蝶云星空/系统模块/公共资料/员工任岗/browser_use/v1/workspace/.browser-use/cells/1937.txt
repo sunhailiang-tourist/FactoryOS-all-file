@@ -1,0 +1,3 @@
+keys found: ['ACCT_ID', 'APP_ID', 'APP_SECRET', 'BASE_URL', 'DOC_FETCH', 'LCID', 'LOGIN_PATHS', 'PASSWORD', 'SQL_SERVER_DB_NAME', 'SQL_SERVER_DB_PWD', 'SQL_SERVER_DB_URL', 'SQL_SERVER_DB_USER', 'USERNAME', 'web_password', 'web_url', 'web_user']
+JINDIE_PASSWORD set: False
+ARW_WEB_PASSWORD set: False

@@ -1,0 +1,16 @@
+{
+  "from_node_structure": {
+    "main_table": "T_HR_EMPINFO",
+    "reason": "structure_ok",
+    "physical_table_ok": true
+  },
+  "schemacrawler_or_info_schema": {
+    "evidence_id": "rev-sc-0858ec7d",
+    "adapter_summary": {
+      "adapter": "schemacrawler",
+      "engine": "information_schema",
+      "bytes": 54872,
+      "path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/evidence/rev-sc-0858ec7d"
+    }
+  }
+}

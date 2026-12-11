@@ -1,0 +1,44 @@
+{
+  "btn": {
+    "_err": {
+      "exceptionId": 3,
+      "text": "Uncaught",
+      "lineNumber": 2,
+      "columnNumber": 41,
+      "scriptId": "1416",
+      "stackTrace": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "1416",
+            "url": "",
+            "lineNumber": 2,
+            "columnNumber": 41
+          },
+          {
+            "functionName": "",
+            "scriptId": "1416",
+            "url": "",
+            "lineNumber": 1,
+            "columnNumber": 77
+          },
+          {
+            "functionName": "",
+            "scriptId": "1416",
+            "url": "",
+            "lineNumber": 16,
+            "columnNumber": 4
+          }
+        ]
+      },
+      "exception": {
+        "type": "object",
+        "subtype": "error",
+        "className": "TypeError",
+        "description": "TypeError: (e.innerText || e.value || \"\").trim is not a function\n    at <anonymous>:3:42\n    at Array.filter (<anonymous>)\n    at <anonymous>:2:78\n    at <anonymous>:17:5",
+        "objectId": "-6923211998676813324.25.2"
+      }
+    }
+  },
+  "summary": []
+}

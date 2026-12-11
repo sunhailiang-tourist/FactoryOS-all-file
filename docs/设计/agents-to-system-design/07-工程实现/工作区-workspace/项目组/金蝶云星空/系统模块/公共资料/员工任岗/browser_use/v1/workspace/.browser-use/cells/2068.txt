@@ -1,0 +1,3 @@
+keys in .env: ['SQL_SERVER_DB_URL', 'SQL_SERVER_DB_USER', 'SQL_SERVER_DB_PWD', 'SQL_SERVER_DB_NAME', 'web_url', 'web_user']
+web_user = 孙海亮 | web_url = http://58.210.201.106:8090/k3cloud
+web_password present: True | len: 9

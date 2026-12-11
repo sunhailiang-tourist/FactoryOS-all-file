@@ -1,0 +1,389 @@
+{
+ "page_title": "员工任岗 - 新增（金蝶云星空 主控台内页签）",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+ "steps": [
+  {
+   "step_id": "S1",
+   "phase": "navigate",
+   "action": "navigate",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "locator": {
+    "url": "http://58.210.201.106:8090/k3cloud",
+    "method": "new_tab"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "登录页渲染：金蝶云星空账号 / 用户名 / 密码 / 登录按钮；用户名已预填「孙海亮」"
+  },
+  {
+   "step_id": "S2",
+   "phase": "login",
+   "action": "type",
+   "intent": "密码框填入 .env 中的密码（web_password，读取后设为 JINDIE_PASSWORD 环境变量，未在轨迹输出明文）",
+   "locator": {
+    "bu_id": 11,
+    "role": "textbox",
+    "name": "密码",
+    "css": "input[type=password]"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "js 校验仅回传长度：len=9，掩码显示 •••••••••"
+  },
+  {
+   "step_id": "S3",
+   "phase": "login",
+   "action": "click",
+   "intent": "点击登录按钮提交登录",
+   "locator": {
+    "bu_id": 23,
+    "role": "button",
+    "name": "登录"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "弹出警告：「该帐号已登录在线，确认让对方下线」"
+  },
+  {
+   "step_id": "S4",
+   "phase": "login",
+   "action": "click",
+   "intent": "在已在线警告框点击「确认」，挤掉旧会话继续登录",
+   "locator": {
+    "bu_id": 473,
+    "role": "link",
+    "name": "确认"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId…&_cnneptstate_=…",
+   "note": "登录成功，进入主控台（mobileform 控制台），主页顶部显示 孙海亮 / 上海光梭未来"
+  },
+  {
+   "step_id": "S5",
+   "phase": "navigate",
+   "action": "click",
+   "intent": "点击顶部「主控台菜单」宫格图标，展开功能菜单",
+   "locator": {
+    "css": "span.kd_SystemMenu",
+    "title": "主控台菜单",
+    "xy": [
+     66,
+     61
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "菜单展开出现：我的/员工服务/…/基础管理（基础资料、公共设置…）及主数据/公共资料等分组"
+  },
+  {
+   "step_id": "S6",
+   "phase": "enter",
+   "action": "click",
+   "intent": "点击 基础管理→基础资料→公共资料 分组下的「员工任岗」进入目标功能",
+   "locator": {
+    "bu_id": 3148,
+    "role": "link",
+    "name": "员工任岗"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "新页签「员工任岗 - 新增」打开；js 验证容器 data-kdformid=\"BD_NEWSTAFF\"，与 object_key 一致"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "用户名",
+   "role": "textbox",
+   "locator": {
+    "bu_id": 10,
+    "value_prefilled": "孙海亮"
+   },
+   "page": "login"
+  },
+  {
+   "name": "密码",
+   "role": "textbox",
+   "locator": {
+    "bu_id": 11,
+    "css": "input[type=password]"
+   },
+   "page": "login"
+  },
+  {
+   "name": "登录",
+   "role": "button",
+   "locator": {
+    "bu_id": 23
+   },
+   "page": "login"
+  },
+  {
+   "name": "确认（该帐号已登录在线，确认让对方下线）",
+   "role": "link",
+   "locator": {
+    "bu_id": 473
+   },
+   "page": "login-dialog"
+  },
+  {
+   "name": "主控台菜单",
+   "role": "button",
+   "locator": {
+    "css": "span.kd_SystemMenu",
+    "xy": [
+     66,
+     61
+    ]
+   },
+   "page": "console"
+  },
+  {
+   "name": "员工任岗（公共资料菜单项）",
+   "role": "link",
+   "locator": {
+    "bu_id": 3148
+   },
+   "page": "console-menu"
+  },
+  {
+   "name": "员工任岗 - 新增（页签）",
+   "role": "tab",
+   "locator": {
+    "bu_id": 3857,
+    "selected": true,
+    "form_id": "BD_NEWSTAFF"
+   },
+   "page": "target"
+  },
+  {
+   "name": "新增",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 3898
+   },
+   "page": "target-toolbar"
+  },
+  {
+   "name": "保存",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 3910
+   },
+   "page": "target-toolbar"
+  },
+  {
+   "name": "提交",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 3922
+   },
+   "page": "target-toolbar"
+  },
+  {
+   "name": "审核",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 3934
+   },
+   "page": "target-toolbar"
+  },
+  {
+   "name": "业务操作",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 3949
+   },
+   "page": "target-toolbar"
+  },
+  {
+   "name": "人员详细信息",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 3973
+   },
+   "page": "target-toolbar"
+  },
+  {
+   "name": "列表",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 4007
+   },
+   "page": "target-toolbar"
+  },
+  {
+   "name": "选项",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 4011
+   },
+   "page": "target-toolbar"
+  },
+  {
+   "name": "退出",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 4031
+   },
+   "page": "target-toolbar"
+  },
+  {
+   "name": "关键信息（页签）",
+   "role": "tab",
+   "locator": {
+    "bu_id": 4453,
+    "selected": true
+   },
+   "page": "target"
+  },
+  {
+   "name": "员工信息（页签）",
+   "role": "tab",
+   "locator": {
+    "bu_id": 4463
+   },
+   "page": "target"
+  },
+  {
+   "name": "业务员类型",
+   "role": "dropdown",
+   "locator": {
+    "bu_id": 4621,
+    "css": ".k-widget.k-dropdown"
+   },
+   "page": "target-form"
+  },
+  {
+   "name": "创建组织",
+   "role": "textbox",
+   "locator": {
+    "bu_id": 4707,
+    "value": "100 上海光梭未来",
+    "disabled": true
+   },
+   "page": "target-form"
+  },
+  {
+   "name": "是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "bu_id": 4717,
+    "css": "input.k-checkbox",
+    "checked": false
+   },
+   "page": "target-form"
+  },
+  {
+   "name": "所属部门",
+   "role": "f7_select",
+   "locator": {
+    "button_bu_id": 4730,
+    "textbox_bu_id": 4733
+   },
+   "page": "target-form"
+  },
+  {
+   "name": "使用组织",
+   "role": "textbox",
+   "locator": {
+    "bu_id": 4748,
+    "value": "100 上海光梭未来",
+    "disabled": true
+   },
+   "page": "target-form"
+  },
+  {
+   "name": "就任岗位",
+   "role": "f7_select",
+   "locator": {
+    "button_bu_id": 4761,
+    "textbox_bu_id": 4764
+   },
+   "page": "target-form"
+  },
+  {
+   "name": "员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "bu_id": 4772,
+    "placeholder": "保存时自动生成",
+    "disabled": true
+   },
+   "page": "target-form"
+  },
+  {
+   "name": "任岗开始日期",
+   "role": "combobox",
+   "locator": {
+    "bu_id": 4775,
+    "css": "input.k-input",
+    "dom_id_suffix": "FSTARTDATE-EDITOR_c",
+    "value": "2026/11/16"
+   },
+   "page": "target-form"
+  },
+  {
+   "name": "员工",
+   "role": "f7_select",
+   "locator": {
+    "button_bu_id": 4793,
+    "textbox_bu_id": 4796
+   },
+   "page": "target-form"
+  },
+  {
+   "name": "性别",
+   "role": "textbox",
+   "locator": {
+    "bu_id": 5014,
+    "disabled": true
+   },
+   "page": "target-form"
+  },
+  {
+   "name": "移动电话",
+   "role": "textbox",
+   "locator": {
+    "bu_id": 5039,
+    "disabled": true
+   },
+   "page": "target-form"
+  },
+  {
+   "name": "固定电话",
+   "role": "textbox",
+   "locator": {
+    "bu_id": 5042,
+    "disabled": true
+   },
+   "page": "target-form"
+  },
+  {
+   "name": "电子邮箱",
+   "role": "textbox",
+   "locator": {
+    "bu_id": 5045,
+    "disabled": true
+   },
+   "page": "target-form"
+  },
+  {
+   "name": "联系地址",
+   "role": "textarea",
+   "locator": {
+    "bu_id": 5052,
+    "disabled": true
+   },
+   "page": "target-form"
+  },
+  {
+   "name": "描述(CN)",
+   "role": "textbox",
+   "locator": {
+    "bu_id": 5066,
+    "cn_button_bu_id": 5061
+   },
+   "page": "target-form"
+  }
+ ]
+}

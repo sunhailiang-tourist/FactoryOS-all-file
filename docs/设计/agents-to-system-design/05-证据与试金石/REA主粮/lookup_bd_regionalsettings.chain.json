@@ -1,0 +1,8 @@
+{
+  "verb": "lookup_bd_regionalsettings",
+  "har": "har/lookup_bd_regionalsettings-BD_RegionalSettings.har",
+  "gold": "captures/auto/lookup_bd_regionalsettings.gold.json",
+  "banned_form_ids": [],
+  "auto_bound": true,
+  "auto_gold_from_har": true
+}

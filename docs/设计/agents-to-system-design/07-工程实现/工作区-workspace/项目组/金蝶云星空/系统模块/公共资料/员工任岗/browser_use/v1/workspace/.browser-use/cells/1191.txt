@@ -1,0 +1,16 @@
+{'type': 'text', 'ph': '请输入内容进行搜索', 'id': '', 'name': '', 'cls': 'k-input kd-appplat-searchinput', 'val': ''}
+{'type': 'text', 'ph': '', 'id': '', 'name': '', 'cls': '', 'val': ''}
+{'type': 'password', 'ph': '', 'id': '', 'name': '', 'cls': '', 'val': ''}
+{'type': 'text', 'ph': '', 'id': '', 'name': '', 'cls': '', 'val': ''}
+{'type': 'text', 'ph': '', 'id': '', 'name': '', 'cls': 'k-input', 'val': '新版主页'}
+{'type': 'hidden', 'ph': '', 'id': 'ctx', 'name': '', 'cls': '', 'val': '{"UserLocale":"zh-CN","LogLoca'}
+{'type': 'hidden', 'ph': '', 'id': 'config', 'name': '', 'cls': '', 'val': '{"serviceUrl":"Service.aspx","'}
+{'type': 'hidden', 'ph': '', 'id': 'IsStartAppPlugIn', 'name': '', 'cls': '', 'val': 'True'}
+{'type': 'hidden', 'ph': '', 'id': 'roleResConfig', 'name': '', 'cls': '', 'val': '{"cssPlugins":{"Version":"9.0.'}
+{'type': 'hidden', 'ph': '', 'id': 'connectConfig', 'name': '', 'cls': '', 'val': '{"aspNetSessionId":"4tt2wjeyty'}
+{'type': 'password', 'ph': '最少输入6位密码', 'id': '', 'name': '', 'cls': 'k-textbox kd-password', 'val': ''}
+{'type': 'password', 'ph': '再次输入解锁密码', 'id': '', 'name': '', 'cls': 'k-textbox k-rePassordword', 'val': ''}
+{'type': 'text', 'ph': '输入组织编码或名称', 'id': '', 'name': '', 'cls': 'k-textbox kd-list-search', 'val': ''}
+{'type': 'text', 'ph': '', 'id': '', 'name': '', 'cls': '', 'val': ''}
+{'type': 'password', 'ph': '', 'id': '', 'name': '', 'cls': '', 'val': ''}
+{'type': 'text', 'ph': '', 'id': '', 'name': '', 'cls': '', 'val': ''}

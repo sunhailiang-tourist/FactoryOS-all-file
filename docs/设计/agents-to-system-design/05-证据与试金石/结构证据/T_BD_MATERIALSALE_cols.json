@@ -1,0 +1,142 @@
+[
+  {
+    "COLUMN_NAME": "FENTRYID",
+    "DATA_TYPE": "int"
+  },
+  {
+    "COLUMN_NAME": "FMATERIALID",
+    "DATA_TYPE": "int"
+  },
+  {
+    "COLUMN_NAME": "FSALEUNITID",
+    "DATA_TYPE": "int"
+  },
+  {
+    "COLUMN_NAME": "FSALEPRICEUNITID",
+    "DATA_TYPE": "int"
+  },
+  {
+    "COLUMN_NAME": "FORDERQTY",
+    "DATA_TYPE": "decimal"
+  },
+  {
+    "COLUMN_NAME": "FMINQTY",
+    "DATA_TYPE": "decimal"
+  },
+  {
+    "COLUMN_NAME": "FMAXQTY",
+    "DATA_TYPE": "decimal"
+  },
+  {
+    "COLUMN_NAME": "FOVERSENDPERCENT",
+    "DATA_TYPE": "decimal"
+  },
+  {
+    "COLUMN_NAME": "FISATPCHECK",
+    "DATA_TYPE": "char"
+  },
+  {
+    "COLUMN_NAME": "FISINVOICE",
+    "DATA_TYPE": "char"
+  },
+  {
+    "COLUMN_NAME": "FISOVERSEND",
+    "DATA_TYPE": "char"
+  },
+  {
+    "COLUMN_NAME": "FISRETURN",
+    "DATA_TYPE": "char"
+  },
+  {
+    "COLUMN_NAME": "FISRETURNPART",
+    "DATA_TYPE": "char"
+  },
+  {
+    "COLUMN_NAME": "FISRETURNCHECK",
+    "DATA_TYPE": "char"
+  },
+  {
+    "COLUMN_NAME": "FSALEURNUM",
+    "DATA_TYPE": "decimal"
+  },
+  {
+    "COLUMN_NAME": "FSALEURNOM",
+    "DATA_TYPE": "decimal"
+  },
+  {
+    "COLUMN_NAME": "FSALEPRICEURNUM",
+    "DATA_TYPE": "decimal"
+  },
+  {
+    "COLUMN_NAME": "FSALEPRICEURNOM",
+    "DATA_TYPE": "decimal"
+  },
+  {
+    "COLUMN_NAME": "FOUTSTOCKLMTH",
+    "DATA_TYPE": "decimal"
+  },
+  {
+    "COLUMN_NAME": "FOUTSTOCKLMTL",
+    "DATA_TYPE": "decimal"
+  },
+  {
+    "COLUMN_NAME": "FAGENTSALREDUCERATE",
+    "DATA_TYPE": "decimal"
+  },
+  {
+    "COLUMN_NAME": "FALLOWPUBLISH",
+    "DATA_TYPE": "char"
+  },
+  {
+    "COLUMN_NAME": "FGOODSTYPEID",
+    "DATA_TYPE": "int"
+  },
+  {
+    "COLUMN_NAME": "FISAFTERSALE",
+    "DATA_TYPE": "char"
+  },
+  {
+    "COLUMN_NAME": "FISPRODUCTFILES",
+    "DATA_TYPE": "char"
+  },
+  {
+    "COLUMN_NAME": "FISWARRANTED",
+    "DATA_TYPE": "char"
+  },
+  {
+    "COLUMN_NAME": "FWARRANTYUNITID",
+    "DATA_TYPE": "char"
+  },
+  {
+    "COLUMN_NAME": "FWARRANTY",
+    "DATA_TYPE": "int"
+  },
+  {
+    "COLUMN_NAME": "FTAXCATEGORYCODEID",
+    "DATA_TYPE": "int"
+  },
+  {
+    "COLUMN_NAME": "FOUTLMTUNIT",
+    "DATA_TYPE": "varchar"
+  },
+  {
+    "COLUMN_NAME": "FISTAXENJOY",
+    "DATA_TYPE": "char"
+  },
+  {
+    "COLUMN_NAME": "FTAXDISCOUNTSTYPE",
+    "DATA_TYPE": "nvarchar"
+  },
+  {
+    "COLUMN_NAME": "FSALGROUP",
+    "DATA_TYPE": "int"
+  },
+  {
+    "COLUMN_NAME": "FUSEORGID",
+    "DATA_TYPE": "int"
+  },
+  {
+    "COLUMN_NAME": "FUNVALIDATEEXPQTY",
+    "DATA_TYPE": "char"
+  }
+]

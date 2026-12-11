@@ -1,0 +1,729 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗 BD_NEWSTAFF（新增表单/信息列表/记录查看 三个页签）",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+ "steps": [
+  {
+   "step_id": "e1",
+   "phase": "other",
+   "action": "enumerate",
+   "intent": "枚举列表页工具栏及各拆分按钮子菜单（DOM+可见性）",
+   "locator": {
+    "tab": "员工任岗信息列表 backendNodeId=3861",
+    "toolbar_vis": "过滤(3911,20,74)/刷新(3915,76,74)/新增split(3922,134,74)/删除(3938,206,74)/提交split(3942,262,74)/审核split(3951,335,74)/业务操作split(3966,410,74)/选项split(4011,513,74)/退出(4082,585,74)/溢出(4151,1133,74)"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "新增split子项=新增/复制；提交split子项=提交(撤销按状态)；审核split子项=审核/反审核；隐藏split=返回数据/打开/s-HR同步(强制更新s-HR数据/s-HR同步日志)/业务查询"
+  },
+  {
+   "step_id": "e2",
+   "phase": "other",
+   "action": "click_view",
+   "intent": "点开列表-业务操作下拉确认可见子集（本轮重点：取消分配）",
+   "locator": {
+    "backendNodeId": 3966,
+    "role": "menuitem",
+    "text": "业务操作"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "实际显示仅 禁用(3971,y120)/反禁用(3974,y147)；DOM 中该下拉共8项：禁用/反禁用/分配/取消分配/分配日志查询/同步/批改/文本翻译，后6项 display:none（含本轮重点取消分配）→ 被 权限或状态 隐藏；Escape 关闭"
+  },
+  {
+   "step_id": "e3",
+   "phase": "other",
+   "action": "click_view",
+   "intent": "点列表-过滤 打开过滤方案面板并枚举后取消关闭",
+   "locator": {
+    "open": {
+     "backendNodeId": 3911,
+     "text": "过滤"
+    },
+    "close": {
+     "backendNodeId": 13496,
+     "text": "取消"
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "面板含方案操作(另存/复制/重置/修改/默认方案/下次以此方案自动进入)、四页签(条件/高级/排序/显示隐藏列)、条件字段 账簿/数据状态/禁用状态/任职状态、行操作 新增行/删除行/全部删除/插入行/复制行、取消/确定"
+  },
+  {
+   "step_id": "e4",
+   "phase": "other",
+   "action": "click_view",
+   "intent": "点行链接 0001_GW000093_1 打开记录查看页（参考能力：查看）",
+   "locator": {
+    "backendNodeId": 6762,
+    "role": "link",
+    "text": "0001_GW000093_1",
+    "row": "0001 肖启波 业务部 销售员 已审核"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "新页签「员工任岗信息 - 修改」(19804) 打开，全部字段 disabled（查看态）；工具栏同款：新增split/保存split/提交split/审核split/业务操作split/人员详细信息/列表/选项split/退出；该表单 保存split 子项 保存/暂存 均 display:none（参考能力暂存在此状态不可见）"
+  },
+  {
+   "step_id": "e5",
+   "phase": "other",
+   "action": "enumerate",
+   "intent": "切到「员工任岗 - 新增」页签，枚举表单工具栏与全部输入控件",
+   "locator": {
+    "tab": {
+     "backendNodeId": 2165,
+     "text": "员工任岗 - 新增"
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "工具栏与查看页同构；保存split子项 保存/暂存 同样 display:none（主按钮=保存）；业务操作split 分配/取消分配/文本翻译 hidden；字段枚举见 controls_found"
+  },
+  {
+   "step_id": "e6",
+   "phase": "other",
+   "action": "click_view",
+   "intent": "点开 业务员类型 下拉枚举候选值后 Escape 关闭",
+   "locator": {
+    "backendNodeId": 2929,
+    "role": "listbox",
+    "label": "业务员类型"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "候选：销售员/采购员/仓管员/计划员/财务人员/质检员/服务人员/驾驶员/程序员"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "列表-过滤",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3911,
+    "page": "list",
+    "pos": "(20,74)"
+   }
+  },
+  {
+   "name": "列表-刷新",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3915,
+    "page": "list",
+    "pos": "(76,74)"
+   }
+  },
+  {
+   "name": "列表-新增(拆分:新增/复制)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3922,
+    "page": "list",
+    "pos": "(134,74)",
+    "subItems": [
+     "新增",
+     "复制"
+    ]
+   }
+  },
+  {
+   "name": "列表-删除",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3938,
+    "page": "list",
+    "pos": "(206,74)",
+    "capability": "删除"
+   }
+  },
+  {
+   "name": "列表-提交(拆分)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3942,
+    "page": "list",
+    "pos": "(262,74)",
+    "subItems_dom": [
+     "提交"
+    ],
+    "note": "撤销按行状态出现",
+    "capability": "提交"
+   }
+  },
+  {
+   "name": "列表-审核(拆分:审核/反审核)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3951,
+    "page": "list",
+    "pos": "(335,74)",
+    "subItems": [
+     "审核",
+     "反审核"
+    ],
+    "capability": [
+     "审核",
+     "反审核"
+    ]
+   }
+  },
+  {
+   "name": "列表-业务操作(拆分)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3966,
+    "page": "list",
+    "pos": "(410,74)",
+    "subItems_visible": [
+     "禁用(3971)",
+     "反禁用(3974)"
+    ],
+    "subItems_hidden_dom": [
+     "分配",
+     "取消分配",
+     "分配日志查询",
+     "同步",
+     "批改",
+     "文本翻译"
+    ],
+    "capability": "禁用"
+   }
+  },
+  {
+   "name": "列表-取消分配(本轮重点)",
+   "role": "menuitem",
+   "locator": {
+    "page": "list_业务操作下拉",
+    "dom_parent": "业务操作 split > ul > li",
+    "state": "display:none",
+    "evidence": "点开下拉仅见禁用/反禁用；勾选1行后再查仍隐藏",
+    "clickable_now": false
+   }
+  },
+  {
+   "name": "列表-分配/分配日志查询/同步/批改/文本翻译",
+   "role": "menuitem",
+   "locator": {
+    "page": "list_业务操作下拉",
+    "state": "display:none 同上"
+   }
+  },
+  {
+   "name": "列表-选项(拆分)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4011,
+    "page": "list",
+    "pos": "(513,74)",
+    "subItems_dom": [
+     "选项",
+     "打印",
+     "预览",
+     "引入",
+     "引出",
+     "附件",
+     "流式配置"
+    ]
+   }
+  },
+  {
+   "name": "列表-退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4082,
+    "page": "list",
+    "pos": "(585,74)"
+   }
+  },
+  {
+   "name": "列表-溢出菜单",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4151,
+    "page": "list",
+    "pos": "(1133,74)",
+    "note": "含全量按钮副本"
+   }
+  },
+  {
+   "name": "列表-隐藏split(返回数据/打开/s-HR同步/业务查询)",
+   "role": "menuitem",
+   "locator": {
+    "page": "list",
+    "state": "display:none",
+    "subItems_dom": [
+     "强制更新s-HR数据",
+     "s-HR同步日志"
+    ]
+   }
+  },
+  {
+   "name": "列表-快捷过滤",
+   "role": "searchbox",
+   "locator": {
+    "page": "list",
+    "combobox_fields": [
+     5100,
+     5279
+    ],
+    "select_buttons": [
+     5101,
+     5280
+    ],
+    "keyword_inputs": [
+     5225,
+     5406
+    ],
+    "query_link": 4564
+   }
+  },
+  {
+   "name": "列表-分组查询/分组维度",
+   "role": "textbox",
+   "locator": {
+    "page": "list",
+    "group_textbox": 4537,
+    "group_dim_listbox": 4548,
+    "preset": "组织部门"
+   }
+  },
+  {
+   "name": "列表-组织树",
+   "role": "treeitem",
+   "locator": {
+    "page": "list",
+    "backendNodeIds": [
+     5966,
+     5974,
+     5983,
+     5988,
+     5993,
+     5998,
+     6003,
+     6008,
+     6013
+    ],
+    "nodes": [
+     "全部",
+     "上海光梭未来",
+     "业务部BM000012",
+     "仓储部BM000013",
+     "采购部BM000014",
+     "工程部BM000015",
+     "财务部BM000016",
+     "太仓制造部BM000031",
+     "钣金生产部BM000032"
+    ]
+   }
+  },
+  {
+   "name": "列表-列头(可排序/设置)",
+   "role": "link",
+   "locator": {
+    "page": "list",
+    "columns": {
+     "全选checkbox": 6093,
+     "员工编码": 6122,
+     "员工": 6126,
+     "来源于s-HR": 6130,
+     "员工任岗编码": 6134,
+     "所属部门": 6138,
+     "就任岗位": 6142,
+     "HR职员任职": 6146,
+     "禁用状态": 6150,
+     "数据状态": 6154,
+     "负责人岗位": 6158
+    }
+   }
+  },
+  {
+   "name": "列表-行复选框",
+   "role": "checkbox",
+   "locator": {
+    "page": "list",
+    "css": "tr 内 input[type=checkbox]，视觉由样式标签绘制",
+    "note": "click_at_xy(332,355) 勾选 0001 肖启波 -> 已选 1 行，再次点击取消"
+   }
+  },
+  {
+   "name": "列表-行链接(查看入口)",
+   "role": "link",
+   "locator": {
+    "page": "list",
+    "backendNodeId": 6762,
+    "text": "0001_GW000093_1",
+    "note": "同类：004_GW000096_1(6788)/005_GW000097_1(6814)/006_GW000098_1(6840)/011_GW000096_1(6866)/019_GW000093_1(6892)/220_GW000123_1(6918)/JM01_GW000095_1(6970)/ks1_GW000093_1(6996)/KS102_GW000096_1(7022)/LX205_GW000095_1(7048)/LX207_GW000122_1(7074)"
+   }
+  },
+  {
+   "name": "列表-分页",
+   "role": "textbox",
+   "locator": {
+    "page": "list",
+    "page_input": 4682,
+    "pagesize_combobox": 4696,
+    "pagesize_button": 4697,
+    "value": "15行/页"
+   }
+  },
+  {
+   "name": "过滤面板-方案操作",
+   "role": "link",
+   "locator": {
+    "page": "filter_panel",
+    "links": {
+     "另存": 13566,
+     "复制": 13575,
+     "重置": 13584,
+     "修改": 13593
+    },
+    "scheme_treeitem": 17946,
+    "auto_apply_checkbox": 13534
+   }
+  },
+  {
+   "name": "过滤面板-页签",
+   "role": "tab",
+   "locator": {
+    "page": "filter_panel",
+    "tabs": {
+     "条件": 13759,
+     "高级": 13857,
+     "排序": 14134,
+     "显示隐藏列": 14267
+    }
+   }
+  },
+  {
+   "name": "过滤面板-显示隐藏列",
+   "role": "checkbox",
+   "locator": {
+    "page": "filter_panel",
+    "backendNodeIds": [
+     14530,
+     14535,
+     14540
+    ],
+    "labels": [
+     "员工信息(checked disabled)",
+     "任职信息",
+     "其他信息"
+    ]
+   }
+  },
+  {
+   "name": "过滤面板-条件字段",
+   "role": "listbox",
+   "locator": {
+    "page": "filter_panel",
+    "fields": {
+     "账簿": 13820,
+     "数据状态": 17374,
+     "禁用状态": 17429,
+     "任职状态": 17479
+    },
+    "row_buttons": [
+     "新增行",
+     "删除行",
+     "全部删除",
+     "插入行",
+     "复制行"
+    ]
+   }
+  },
+  {
+   "name": "过滤面板-取消/确定",
+   "role": "link",
+   "locator": {
+    "page": "filter_panel",
+    "cancel": 13496,
+    "ok": 13501
+   }
+  },
+  {
+   "name": "选项面板-查询显示选项",
+   "role": "checkbox",
+   "locator": {
+    "page": "options_panel",
+    "backendNodeIds": [
+     8124,
+     8132,
+     8140,
+     8148,
+     8156,
+     8164,
+     8172,
+     8180,
+     8188,
+     8240,
+     8248,
+     8312
+    ],
+    "note": "8124 查询合并同一张单据的单据头项目 默认checked；8148 disabled；面板经(964,27)关闭"
+   }
+  },
+  {
+   "name": "选项面板-下推/选单默认单据与禁止清空选中行",
+   "role": "listbox",
+   "locator": {
+    "page": "options_panel",
+    "backendNodeIds": [
+     8201,
+     8223,
+     8259,
+     8262
+    ]
+   }
+  },
+  {
+   "name": "查看页-页签",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 19804,
+    "page": "view_form",
+    "text": "员工任岗信息 - 修改",
+    "record": "0001_GW000093_1"
+   }
+  },
+  {
+   "name": "查看页-工具栏",
+   "role": "menuitem",
+   "locator": {
+    "page": "view_form",
+    "items": {
+     "新增split(新增/复制)": 19864,
+     "保存split": 19876,
+     "提交split(提交/撤销)": 19888,
+     "审核split(审核/反审核)": 19900,
+     "业务操作split": 19915,
+     "人员详细信息": 19939,
+     "列表": 19973,
+     "选项split(选项/附件/流式配置)": 19977,
+     "退出": 19997
+    },
+    "hidden_dom": {
+     "保存split子项": [
+      "保存",
+      "暂存"
+     ],
+     "业务操作split子项": [
+      "分配",
+      "取消分配",
+      "文本翻译"
+     ],
+     "splits": [
+      "业务查询",
+      "前一/首张",
+      "后一/末张"
+     ],
+     "选项子项": [
+      "打印"
+     ]
+    }
+   }
+  },
+  {
+   "name": "查看页-字段(全disabled)",
+   "role": "textbox",
+   "locator": {
+    "page": "view_form",
+    "fields": {
+     "是否主岗位": "20682 checked disabled",
+     "所属部门": "20698=BM000012 业务部",
+     "使用组织": "20713=100 上海光梭未来",
+     "就任岗位": "20729=GW000093 销售员",
+     "员工任岗编码": "20737=0001_GW000093_1",
+     "任岗开始日期": "20740=2024/12/31",
+     "员工": "20761=肖启波",
+     "性别/电话/邮箱/地址/描述": "20979/21004/21007/21010/21031 disabled",
+     "tabs": {
+      "关键信息": 20418,
+      "员工信息": 20428
+     }
+    }
+   }
+  },
+  {
+   "name": "新增页-页签",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 2165,
+    "page": "form_new",
+    "text": "员工任岗 - 新增",
+    "formId": "BD_NEWSTAFF"
+   }
+  },
+  {
+   "name": "新增页-工具栏",
+   "role": "menuitem",
+   "locator": {
+    "page": "form_new",
+    "items": {
+     "新增split(新增/复制)": 2206,
+     "保存(主按钮)": 2218,
+     "提交split(提交/撤销)": 2230,
+     "审核split(审核/反审核)": 2242,
+     "业务操作split(禁用/反禁用)": 2257,
+     "人员详细信息": 2281,
+     "列表": 2315,
+     "选项split(选项/附件/流式配置)": 2319,
+     "退出": 2339
+    },
+    "hidden_dom": {
+     "保存split子项": [
+      "保存",
+      "暂存"
+     ],
+     "业务操作split子项": [
+      "分配",
+      "取消分配",
+      "文本翻译"
+     ],
+     "splits": [
+      "业务查询",
+      "前一/首张",
+      "后一/末张"
+     ]
+    }
+   }
+  },
+  {
+   "name": "新增页-业务员类型",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId": 2929,
+    "page": "form_new",
+    "options_seen": [
+     "销售员",
+     "采购员",
+     "仓管员",
+     "计划员",
+     "财务人员",
+     "质检员",
+     "服务人员",
+     "驾驶员",
+     "程序员"
+    ]
+   }
+  },
+  {
+   "name": "新增页-是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 3025,
+    "page": "form_new",
+    "state": "unchecked"
+   }
+  },
+  {
+   "name": "新增页-所属部门F7",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 3038,
+    "page": "form_new",
+    "paired_textbox": 3041
+   }
+  },
+  {
+   "name": "新增页-就任岗位F7",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 3069,
+    "page": "form_new",
+    "paired_textbox": 3072
+   }
+  },
+  {
+   "name": "新增页-员工F7",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 3101,
+    "page": "form_new",
+    "paired_textbox": 3104
+   }
+  },
+  {
+   "name": "新增页-任岗开始日期",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 3083,
+    "page": "form_new",
+    "value": "2026/11/16(默认当天)",
+    "selectButton": 3088
+   }
+  },
+  {
+   "name": "新增页-员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 3080,
+    "page": "form_new",
+    "placeholder": "保存时自动生成",
+    "state": "disabled"
+   }
+  },
+  {
+   "name": "新增页-创建/使用组织",
+   "role": "textbox",
+   "locator": {
+    "page": "form_new",
+    "backendNodeIds": [
+     3015,
+     3056
+    ],
+    "value": "100 上海光梭未来",
+    "state": "disabled"
+   }
+  },
+  {
+   "name": "新增页-员工信息区(自动带出)",
+   "role": "textbox",
+   "locator": {
+    "page": "form_new",
+    "backendNodeIds": [
+     3322,
+     3347,
+     3350,
+     3353,
+     3360
+    ],
+    "labels": [
+     "性别",
+     "移动电话",
+     "固定电话",
+     "电子邮箱",
+     "联系地址"
+    ],
+    "state": "disabled，选员工后带出"
+   }
+  },
+  {
+   "name": "新增页-描述与多语言",
+   "role": "textbox",
+   "locator": {
+    "page": "form_new",
+    "textarea": 3374,
+    "lang_button": 3369
+   }
+  },
+  {
+   "name": "新增页-头像区",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 2985,
+    "page": "form_new",
+    "note": "支持ctrl+v粘贴截图"
+   }
+  },
+  {
+   "name": "新增页-表单页签",
+   "role": "tab",
+   "locator": {
+    "page": "form_new",
+    "tabs": {
+     "关键信息": 2761,
+     "员工信息": 2771
+    }
+   }
+  }
+ ]
+}

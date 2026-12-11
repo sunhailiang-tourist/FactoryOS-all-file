@@ -1,0 +1,1 @@
+{'header': {'x': 163, 'y': 32, 'w': 876, 'h': 21, 'parent_cls': 'k-window-title'}, 'close_btn': {'x': 1031, 'y': 41, 'cls': 'k-icon k-i-close'}}

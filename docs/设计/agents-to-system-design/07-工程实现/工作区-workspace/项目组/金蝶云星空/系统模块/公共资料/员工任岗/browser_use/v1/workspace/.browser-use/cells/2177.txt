@@ -1,0 +1,67 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WGp1WGVlSUhYZWVtWGVlajhrNWY3ajVgZWdnZWBnaGQ5YDVsazVgajU6aTVmbGg6ZGU6WGVlX1hlZUc9OFhlZW1YZWVkaGlsZWljZWBpY2xrYGdlNjhgNmk6ZGBqNjhra2M3aTZqaGVYZWVfWGVlPzlNWGVlbVhlZTo2O0Y8NkNLP2VOQU1CRTc4RjxDPk44N1hlZV9YZWVAN0RYZWVtWGp1WGVleXY8P3opfCNAOCE1PUJ2Q0JHQDlYZWVtOjVARzlfWGVleXY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXxHdz1HNTZAOTh6Rj04JkNLdkNETVhlZW06NUBHOV9YZWV5fEd3PUc1NkA5OHY5QEAnOTdIPUNCWGVlbTo1QEc5X1hlZXl5PTlAOHc9RzU2QDk4JzxDS3VDRjg5RlhlZW06NUBHOV9YZWV5ID1HSCVJPTc%2FeT1ASDlGdTU3PyNAOFhlZW06NUBHOV9YZWV5fEE7eT1AOXZDQURGOUdHWGVlbTo1QEc5X1hlZXknTUdIOUEoPURHJklAOVhlZW1YZWVYZWVfWGVleSlCdEBAQ0soNTZAOXZDQElBQnRJSEN7PTg4OUJYZWVtOjVARzlfWGVleXY8PyhDQ0B1NUZ5Q0JIIDVGOzkhQzg5WGVlbTo1QEc5X1hlZXkpQnY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXZAQ0c5ICYoPURHWGVlbTo1QEc5WGp3WGp3&custparam=
+[4965] file "194bbb61-295e-44bd-a166-f87c082d0e09-FPHOTO-EDITOR_file" (hidden)
+[10396] file "b850e60f-eed0-4038-98ea-b22d938cfb2b-FPHOTO-EDITOR_file" (hidden)
+[822] link "上海光梭未来"
+[824] link "孙海亮"
+[826] link "在线客服"
+[828] link "帮助"
+[830] link "消息"
+[811] textbox
+[812] textbox
+[813] textbox
+[836] tab
+[837] tab
+[4137] tab "员工任岗 - 新增"
+[5839] tab "员工任岗信息列表"
+[9547] tab "员工任岗信息 - 修改" selected
+*[9818] menuitem
+*[9611] menuitem "新增 "
+*[9623] menuitem "保存"
+*[9635] menuitem "提交 "
+*[9647] menuitem "审核 "
+*[9659] menuitem
+*[9662] menuitem "业务操作 "
+*[9683] menuitem
+*[9686] menuitem "人员详细信息"
+*[9720] menuitem "列表"
+*[9724] menuitem "选项 "
+*[9744] menuitem "退出"
+*[10165] tab "关键信息" selected
+*[10175] tab "员工信息"
+关键信息 业务员类型
+*[10333] listbox disabled
+*[10389] generic "支持ctrl+v粘贴截图"
+创建组织
+*[10419] textbox = "100" disabled
+上海光梭未来 *
+*[10429] checkbox "✓ 是否主岗位" checked disabled
+所属部门
+*[10445] textbox = "BM000012" disabled
+业务部 * 使用组织
+*[10460] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+*[10476] textbox = "GW000093" disabled
+销售员 * 员工任岗编码
+*[10484] textbox "保存时自动生成" = "0001_GW000093_1" disabled
+任岗开始日期
+*[10487] combobox = "2024/12/31" collapsed disabled
+*[10492] button "select"
+* 员工
+*[10508] textbox = "肖启波" disabled
+肖启波 * 员工信息 性别
+*[10726] textbox disabled
+移动电话
+*[10751] textbox disabled
+固定电话
+*[10754] textbox disabled
+电子邮箱
+*[10757] textbox disabled
+联系地址
+*[10764] textbox disabled
+描述
+*[10773] button "CN"
+*[10778] textbox disabled
+[814] textbox
+[815] textbox
+[816] textbox
+[/state]

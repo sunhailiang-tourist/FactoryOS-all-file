@@ -1,0 +1,3 @@
+checkbox xy: [15, 0]
+选: 已选 0 行
+{"dialogs": [], "confirm": false}

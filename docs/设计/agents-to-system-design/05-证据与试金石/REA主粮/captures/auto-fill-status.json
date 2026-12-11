@@ -1,0 +1,21 @@
+{
+  "phase": "need_form_open",
+  "open": {
+    "ok": false,
+    "err": "TypeError: Cannot read properties of null (reading 'customxtype')"
+  },
+  "state": {
+    "tabs": [],
+    "hasForm": false
+  },
+  "cand": {
+    "material_number": "101-100027",
+    "material_name": "立式加工中心",
+    "customer_number": "CSR0273",
+    "customer_name": "无锡叄陆拾科技有限公司",
+    "expect_price": 194690.265487,
+    "expect_tax_price": 220000,
+    "order_date": "2026-09-12T00:00:00",
+    "bill_no": "KSLX1260914002"
+  }
+}

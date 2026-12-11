@@ -1,0 +1,2 @@
+[{'title': '岗位信息列表', 'hasClose': True}, {'closed': '岗位信息列表'}, {'title': '岗位信息 - 修改', 'hasClose': True}, {'closed': '岗位信息 - 修改'}]
+[]

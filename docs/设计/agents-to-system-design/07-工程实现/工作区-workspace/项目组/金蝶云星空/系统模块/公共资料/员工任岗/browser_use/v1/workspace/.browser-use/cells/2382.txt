@@ -1,0 +1,12 @@
+[
+ {
+  "cls": "kd-filterquicker-foot-confirm",
+  "txt": "",
+  "box": [
+   1211,
+   282,
+   70,
+   30
+  ]
+ }
+]

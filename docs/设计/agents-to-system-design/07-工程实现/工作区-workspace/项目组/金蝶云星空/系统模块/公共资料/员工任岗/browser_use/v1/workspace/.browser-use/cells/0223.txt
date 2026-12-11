@@ -1,0 +1,2 @@
+password field filled chars: 9
+captcha field: {'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0}

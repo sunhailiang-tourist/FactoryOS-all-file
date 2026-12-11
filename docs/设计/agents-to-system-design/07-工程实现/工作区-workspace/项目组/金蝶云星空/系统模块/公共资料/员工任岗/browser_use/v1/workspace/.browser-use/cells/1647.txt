@@ -1,0 +1,103 @@
+[ok] click [10708] link "0001_GW000093_1" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=ei04eigoa2p6KCgweigoKiYqLVsrWSwjW1kqWiMqJlouIy8sWiYjLC0nKlcuK1knK1xXeigoInooKGlfWnooKDB6KChZLVwpLFxZLyMrWystIyomJ1wjWC5YKiNYWy0rLSwvWFdaLSZ6KCgieigoYVtveigoMHooKFxaJ2ApV3AnJ2NkWG1dW15ZXnBraipwJ3ooKCJ6KChiWWZ6KCgwei04eigoPDleYT1LP0ViWkNXX2Q5ZWRpYlt6KCgwXFdiaVsieigoPDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPD9pOl9pV1hiW1o9aF9aSGVtOWVmb3ooKDBcV2JpWyJ6KCg8P2k6X2lXWGJbWjlbYmJJW1lqX2VkeigoMFxXYmlbInooKDw8X1tiWjpfaVdYYltaSV5lbThlaFpbaHooKDBcV2JpWyJ6KCg8Ql9pakdrX1lhPF9ialtoOFdZYUViWnooKDBcV2JpWyJ6KCg8P2NdPF9iWzllY2ZoW2lpeigoMFxXYmlbInooKDxJb2lqW2NKX2ZpSGtiW3ooKDB6KCh6KCgieigoPEtkN2JiZW1KV1hiWzllYmtjZDdramU%2BX1paW2R6KCgwXFdiaVsieigoPDleYUplZWI4V2g8ZWRqQldoXVtDZVpbeigoMFxXYmlbInooKDxLZDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPDliZWlbQkhKX2ZpeigoMFxXYmlbei06ei06&custparam=
+[6917] file "2409b850-c36f-4c5e-8a29-5f8d1ff9d993-FPHOTO-EDITOR_file" (hidden)
+[12071] file "b9b98e53-9970-467e-85a8-aff1e52ae276-FPHOTO-EDITOR_file" (hidden)
+[541] link "上海光梭未来"
+[543] link "孙海亮"
+[546] link "在线客服"
+[548] link "帮助"
+[550] link "消息"
+[517] textbox
+[518] textbox
+[519] textbox
+[556] tab
+[557] tab
+[6091] tab "员工任岗 - 新增"
+[7813] tab "员工任岗信息列表"
+*[11221] tab "员工任岗信息 - 修改" selected
+*[11493] menuitem
+*[11286] menuitem "新增 "
+*[11298] menuitem "保存"
+*[11310] menuitem "提交 "
+*[11322] menuitem "审核 "
+*[11334] menuitem
+*[11337] menuitem "业务操作 "
+*[11358] menuitem
+*[11361] menuitem "人员详细信息"
+*[11395] menuitem "列表"
+*[11399] menuitem "选项 "
+*[11419] menuitem "退出"
+*[11840] tab "关键信息" selected
+*[11850] tab "员工信息"
+关键信息 业务员类型
+*[12008] listbox disabled
+*[12064] generic "支持ctrl+v粘贴截图"
+创建组织
+*[12094] textbox = "100" disabled
+上海光梭未来 *
+*[12104] checkbox "✓ 是否主岗位" checked disabled
+是否主岗位 所属部门
+*[12120] textbox = "BM000012" disabled
+业务部 * 使用组织
+*[12135] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+*[12151] textbox = "GW000093" disabled
+销售员 * 员工任岗编码
+*[12159] textbox "保存时自动生成" = "0001_GW000093_1" disabled
+任岗开始日期
+*[12162] combobox = "2024/12/31" collapsed disabled
+*[12167] button "select"
+* 员工
+*[12183] textbox = "肖启波" disabled
+肖启波 * 员工信息 性别
+*[12401] textbox disabled
+移动电话
+*[12426] textbox disabled
+固定电话
+*[12429] textbox disabled
+电子邮箱
+*[12432] textbox disabled
+联系地址
+*[12439] textbox disabled
+描述
+*[12448] button "CN"
+*[12453] textbox disabled
+[520] textbox
+[521] textbox
+[522] textbox
+[/state]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=ei04eigoa2p6KCgweigoKiYqLVsrWSwjW1kqWiMqJlouIy8sWiYjLC0nKlcuK1knK1xXeigoInooKGlfWnooKDB6KChZLVwpLFxZLyMrWystIyomJ1wjWC5YKiNYWy0rLSwvWFdaLSZ6KCgieigoYVtveigoMHooKFxaJ2ApV3AnJ2NkWG1dW15ZXnBraipwJ3ooKCJ6KChiWWZ6KCgwei04eigoPDleYT1LP0ViWkNXX2Q5ZWRpYlt6KCgwXFdiaVsieigoPDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPD9pOl9pV1hiW1o9aF9aSGVtOWVmb3ooKDBcV2JpWyJ6KCg8P2k6X2lXWGJbWjlbYmJJW1lqX2VkeigoMFxXYmlbInooKDw8X1tiWjpfaVdYYltaSV5lbThlaFpbaHooKDBcV2JpWyJ6KCg8Ql9pakdrX1lhPF9ialtoOFdZYUViWnooKDBcV2JpWyJ6KCg8P2NdPF9iWzllY2ZoW2lpeigoMFxXYmlbInooKDxJb2lqW2NKX2ZpSGtiW3ooKDB6KCh6KCgieigoPEtkN2JiZW1KV1hiWzllYmtjZDdramU%2BX1paW2R6KCgwXFdiaVsieigoPDleYUplZWI4V2g8ZWRqQldoXVtDZVpbeigoMFxXYmlbInooKDxLZDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPDliZWlbQkhKX2ZpeigoMFxXYmlbei06ei06&custparam=
+[6917] file "2409b850-c36f-4c5e-8a29-5f8d1ff9d993-FPHOTO-EDITOR_file" (hidden)
+[12071] file "b9b98e53-9970-467e-85a8-aff1e52ae276-FPHOTO-EDITOR_file" (hidden)
+[541] link "上海光梭未来"
+[543] link "孙海亮"
+[546] link "在线客服"
+[548] link "帮助"
+[550] link "消息"
+[517] textbox
+[518] textbox
+[519] textbox
+[556] tab
+[557] tab
+[6091] tab "员工任岗 - 新增"
+[7813] tab "员工任岗信息列表"
+*[11221] tab "员工任岗信息 - 修改" selected
+*[11493] menuitem
+*[11286] menuitem "新增 "
+*[11298] menuitem "保存"
+*[11310] menuitem "提交 "
+*[11322] menuitem "审核 "
+*[11334] menuitem
+*[11337] menuitem "业务操作 "
+*[11358] menuitem
+*[11361] menuitem "人员详细信息"
+*[11395] menuitem "列表"
+*[11399] menuitem "选项 "
+*[11419] menuitem "退出"
+*[11840] tab "关键信息" selected
+*[11850] tab "员工信息"
+关键信息 业务员类型
+*[12008] listbox disabled
+*[12064] generic "支持ctrl+v粘贴截图"
+创建组织
+*[12094] textbox = "100" disabled

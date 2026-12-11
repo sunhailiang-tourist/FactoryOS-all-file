@@ -1,0 +1,13 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:BillQuery",
+  "capability_id": "BillQuery",
+  "display": "单据查询(json)",
+  "job_id": "a4445b0c-ca28-4a0d-8fd5-2c662dfd6432",
+  "batch_id": "batch-b6ac473304fc",
+  "schedule_state": "blocked",
+  "round": 2,
+  "started_at": "2026-11-17T06:42:41.720807+00:00",
+  "finished_at": "2026-11-17T07:09:29.827641+00:00",
+  "result": "still_open"
+}

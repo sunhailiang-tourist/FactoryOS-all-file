@@ -1,0 +1,24 @@
+{
+  "schema_version": "arw.cfm.compile_report.v1",
+  "sources_present": {
+    "corroboration_pack": false,
+    "resource_map_pack": false,
+    "gap_ledger": false,
+    "business_flow": false,
+    "business_flow_reference": false
+  },
+  "missing_sources": [
+    "corroboration_pack",
+    "resource_map_pack",
+    "gap_ledger"
+  ],
+  "field_allowlist_count": 0,
+  "channel_status": {},
+  "node_count": 0,
+  "leaf_business_count": 0,
+  "compile_status": "empty",
+  "notes": [
+    "R1_business_flow_absent_ok"
+  ],
+  "generated_at": "2026-11-16T05:53:19.853407+00:00"
+}

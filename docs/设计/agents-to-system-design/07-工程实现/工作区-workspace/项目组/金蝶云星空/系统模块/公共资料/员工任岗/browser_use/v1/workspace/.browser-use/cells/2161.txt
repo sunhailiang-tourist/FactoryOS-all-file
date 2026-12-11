@@ -1,0 +1,68 @@
+[ok] click [3428] link "员工任岗" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WGp1WGVlSUhYZWVtWGVlajhrNWY3ajVgZWdnZWBnaGQ5YDVsazVgajU6aTVmbGg6ZGU6WGVlX1hlZUc9OFhlZW1YZWVkaGlsZWljZWBpY2xrYGdlNjhgNmk6ZGBqNjhra2M3aTZqaGVYZWVfWGVlPzlNWGVlbVhlZTo2O0Y8NkNLP2VOQU1CRTc4RjxDPk44N1hlZV9YZWVAN0RYZWVtWGp1WGVleXY8P3opfCNAOCE1PUJ2Q0JHQDlYZWVtOjVARzlfWGVleXY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXxHdz1HNTZAOTh6Rj04JkNLdkNETVhlZW06NUBHOV9YZWV5fEd3PUc1NkA5OHY5QEAnOTdIPUNCWGVlbTo1QEc5X1hlZXl5PTlAOHc9RzU2QDk4JzxDS3VDRjg5RlhlZW06NUBHOV9YZWV5ID1HSCVJPTc%2FeT1ASDlGdTU3PyNAOFhlZW06NUBHOV9YZWV5fEE7eT1AOXZDQURGOUdHWGVlbTo1QEc5X1hlZXknTUdIOUEoPURHJklAOVhlZW1YZWVYZWVfWGVleSlCdEBAQ0soNTZAOXZDQElBQnRJSEN7PTg4OUJYZWVtOjVARzlfWGVleXY8PyhDQ0B1NUZ5Q0JIIDVGOzkhQzg5WGVlbTo1QEc5X1hlZXkpQnY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXZAQ0c5ICYoPURHWGVlbTo1QEc5WGp3WGp3&custparam=
+[4965] file "194bbb61-295e-44bd-a166-f87c082d0e09-FPHOTO-EDITOR_file" (hidden)
+[822] link "上海光梭未来"
+[824] link "孙海亮"
+[826] link "在线客服"
+[828] link "帮助"
+[830] link "消息"
+[811] textbox
+[812] textbox
+[813] textbox
+[836] tab
+[837] tab
+*[4137] tab "员工任岗 - 新增" selected
+*[4386] menuitem
+*[4179] menuitem "新增 "
+*[4191] menuitem "保存 "
+*[4203] menuitem "提交 "
+*[4215] menuitem "审核 "
+*[4227] menuitem
+*[4230] menuitem "业务操作 "
+*[4251] menuitem
+*[4254] menuitem "人员详细信息"
+*[4288] menuitem "列表"
+*[4292] menuitem "选项 "
+*[4312] menuitem "退出"
+*[4734] tab "关键信息" selected
+*[4744] tab "员工信息"
+关键信息 业务员类型
+*[4902] listbox
+*[4958] generic "支持ctrl+v粘贴截图"
+创建组织
+*[4988] textbox = "100" disabled
+上海光梭未来 *
+*[4998] checkbox "是否主岗位" unchecked
+所属部门
+*[5011] button "select"
+*[5014] textbox
+* 使用组织
+*[5029] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+*[5042] button "select"
+*[5045] textbox
+* 员工任岗编码
+*[5053] textbox "保存时自动生成" disabled
+任岗开始日期
+*[5056] combobox = "2026/11/17" collapsed
+*[5061] button "select"
+* 员工
+*[5074] button "select"
+*[5077] textbox
+* 员工信息 性别
+*[5295] textbox disabled
+移动电话
+*[5320] textbox disabled
+固定电话
+*[5323] textbox disabled
+电子邮箱
+*[5326] textbox disabled
+联系地址
+*[5333] textbox disabled
+描述
+*[5342] button "CN"
+*[5347] textbox
+[814] textbox
+[815] textbox
+[816] textbox
+[/state]

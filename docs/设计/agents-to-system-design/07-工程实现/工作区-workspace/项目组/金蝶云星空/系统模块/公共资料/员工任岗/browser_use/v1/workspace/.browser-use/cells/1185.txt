@@ -1,0 +1,8 @@
+key: SQL_SERVER_DB_URL len: 20
+key: SQL_SERVER_DB_USER len: 2
+key: SQL_SERVER_DB_PWD len: 10
+key: SQL_SERVER_DB_NAME len: 17
+key: web_url len: 34
+key: web_user len: 3
+key: web_password len: 9
+have pw: False

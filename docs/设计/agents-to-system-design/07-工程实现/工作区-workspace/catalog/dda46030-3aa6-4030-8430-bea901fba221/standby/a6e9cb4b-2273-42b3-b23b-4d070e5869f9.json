@@ -1,0 +1,19 @@
+{
+  "project_id": "dda46030-3aa6-4030-8430-bea901fba221",
+  "node_id": "a6e9cb4b-2273-42b3-b23b-4d070e5869f9",
+  "name": "业务组列表",
+  "path": "金蝶云星空/基础资料/公共资料/业务组列表",
+  "verb": "lookup_bd_operatorgroupbill",
+  "form_id": "BD_OPERATORGROUPBILL",
+  "confuse_with": "机器标为可独立候选（有 FormId+查询类语义）；开拆前请人确认",
+  "provenance": {
+    "source": "sql:T_META_CONSOLEDETAIL:BD_OPERATORGROUPBILL",
+    "confidence": "catalog_metadata",
+    "candidate_closed_loop": true,
+    "note": "candidates≠truth；须人工升待命"
+  },
+  "probe": {},
+  "reconcile": {},
+  "lifecycle": "standby",
+  "promoted_by": "actor_it"
+}

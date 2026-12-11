@@ -1,0 +1,11 @@
+--- toolbar ---
+{'tag': 'A', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNDATACENTER-FBTNDATACENTER', 'cls': 'HeadMenuSplitButtonStyle', 'text': '上海光梭未来', 'x': 255, 'y': 23, 'disabled': False}
+{'tag': 'A', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNUSER-FBTNUSER', 'cls': 'HeadMenuSplitButtonStyle kd-button-inlineStyle', 'text': '孙海亮', 'x': 1127, 'y': 26, 'disabled': False}
+{'tag': 'A', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNONSERVICE-FBTNONSERVICE', 'cls': 'HeadMenuSplitButtonStyle', 'text': '', 'x': 1066, 'y': 24, 'disabled': False}
+{'tag': 'A', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNHELP1-FBTNHELP1', 'cls': 'HeadMenuSplitButtonStyle', 'text': '', 'x': 1030, 'y': 24, 'disabled': False}
+{'tag': 'A', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNMESSAGE-FBTNMESSAGE', 'cls': 'HeadMenuSplitButtonStyle', 'text': '', 'x': 994, 'y': 24, 'disabled': False}
+--- fields (subset) ---
+{'tag': 'INPUT', 'type': 'checkbox', 'id': '212-84b8-b7a97353a9a6_checkbox', 'name': '', 'value': 'false', 'disabled': False}
+{'tag': 'INPUT', 'type': 'text', 'id': '4af61e839f-FSTARTDATE-EDITOR_c', 'name': '', 'value': '2026/11/16', 'disabled': False}
+{'tag': 'TEXTAREA', 'type': 'textarea', 'id': '1794816233904_textarea', 'name': '', 'value': '', 'disabled': True}
+{'tag': 'TEXTAREA', 'type': 'textarea', 'id': '', 'name': '', 'value': '', 'disabled': False}

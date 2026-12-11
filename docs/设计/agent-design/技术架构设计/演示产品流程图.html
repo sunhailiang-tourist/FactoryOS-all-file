@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ax Buddy · 产品流程拓扑 v0.3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --panel: #12151c;
+      --panel2: #171b24;
+      --line: rgba(255,255,255,.08);
+      --line2: rgba(255,255,255,.14);
+      --text: #e8e6e1;
+      --mute: rgba(232,230,225,.55);
+      --dim: rgba(232,230,225,.32);
+      --srv: #5b8def;
+      --srv-bg: rgba(91,141,239,.08);
+      --srv-bd: rgba(91,141,239,.35);
+      --pc: #3dba9c;
+      --pc-bg: rgba(61,186,156,.08);
+      --pc-bd: rgba(61,186,156,.35);
+      --app: #c9a227;
+      --app-bg: rgba(201,162,39,.08);
+      --app-bd: rgba(201,162,39,.35);
+      --warn: #e07a5f;
+      --ok: #6bcb8a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "DM Sans", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      display: flex; flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+    button { font-family: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
+
+    /* header */
+    header {
+      flex: none;
+      display: flex; align-items: flex-end; justify-content: space-between;
+      padding: 28px 40px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand .kicker {
+      font-size: 11px; letter-spacing: .28em; text-transform: uppercase;
+      color: var(--dim); font-weight: 500; margin-bottom: 6px;
+    }
+    .brand h1 {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-weight: 400; font-size: 32px; letter-spacing: -.01em;
+    }
+    .brand h1 em { font-style: italic; color: var(--mute); }
+    .tabs { display: flex; gap: 4px; }
+    .tab {
+      padding: 10px 16px; border-radius: 8px; font-size: 13px; font-weight: 500;
+      color: var(--mute); border: 1px solid transparent;
+    }
+    .tab:hover { color: var(--text); background: rgba(255,255,255,.03); }
+    .tab.on {
+      color: var(--text); background: var(--panel2);
+      border-color: var(--line2);
+    }
+    .tab .n {
+      font-family: "JetBrains Mono", monospace; font-size: 10px;
+      color: var(--dim); margin-right: 8px;
+    }
+
+    /* stage */
+    main {
+      flex: 1; min-height: 0; padding: 24px 40px 20px;
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    .view { display: none; flex: 1; min-height: 0; flex-direction: column; gap: 16px; }
+    .view.on { display: flex; }
+
+    .legend-bar {
+      flex: none; display: flex; align-items: center; gap: 20px;
+      font-size: 12px; color: var(--mute);
+    }
+    .lg { display: inline-flex; align-items: center; gap: 8px; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; }
+    .dot.srv { background: var(--srv); }
+    .dot.pc { background: var(--pc); }
+    .dot.app { background: var(--app); }
+    .dot.warn { background: var(--warn); }
+    .legend-bar .hint { margin-left: auto; color: var(--dim); font-size: 11px; }
+
+    /* topology */
+    .topo {
+      flex: 1; min-height: 0;
+      display: grid;
+      grid-template-rows: 1.15fr 14px 1fr;
+      gap: 0;
+      position: relative;
+    }
+    .layer {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--panel);
+      padding: 18px 20px 16px;
+      display: flex; flex-direction: column; gap: 14px;
+      position: relative;
+    }
+    .layer.srv { border-color: var(--srv-bd); background: linear-gradient(180deg, var(--srv-bg), var(--panel)); }
+    .layer.clients {
+      display: grid; grid-template-columns: 1.35fr 1fr; gap: 14px;
+      border: 0; background: transparent; padding: 0;
+    }
+    .layer.pc {
+      border-color: var(--pc-bd);
+      background: linear-gradient(180deg, var(--pc-bg), var(--panel));
+    }
+    .layer.app {
+      border-color: var(--app-bd);
+      background: linear-gradient(180deg, var(--app-bg), var(--panel));
+    }
+    .layer-head {
+      display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+    }
+    .layer-head h2 {
+      font-size: 13px; font-weight: 600; letter-spacing: .04em;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .layer-head h2 .tag {
+      font-family: "JetBrains Mono", monospace; font-size: 10px; font-weight: 500;
+      padding: 3px 8px; border-radius: 4px;
+    }
+    .layer.srv .tag { background: rgba(91,141,239,.18); color: #9bb8f5; }
+    .layer.pc .tag { background: rgba(61,186,156,.18); color: #7ed9c0; }
+    .layer.app .tag { background: rgba(201,162,39,.18); color: #e0c46a; }
+    .layer-head p { font-size: 12px; color: var(--mute); max-width: 420px; text-align: right; }
+
+    .nodes {
+      display: flex; align-items: stretch; gap: 0; flex: 1; min-height: 0;
+    }
+    .node {
+      flex: 1; min-width: 0;
+      background: var(--panel2);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 14px 12px;
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .node .id {
+      font-family: "JetBrains Mono", monospace; font-size: 10px; color: var(--dim);
+    }
+    .node h3 { font-size: 14px; font-weight: 600; }
+    .node .meta { font-size: 11px; color: var(--mute); line-height: 1.5; }
+    .node .io {
+      margin-top: auto; padding-top: 8px;
+      font-family: "JetBrains Mono", monospace; font-size: 10px;
+      color: var(--dim); border-top: 1px solid var(--line);
+      line-height: 1.45;
+    }
+    .arrow {
+      flex: none; width: 36px; display: flex; align-items: center; justify-content: center;
+      position: relative;
+    }
+    .arrow::before {
+      content: ""; position: absolute; left: 4px; right: 4px; height: 1px;
+      background: var(--line2);
+    }
+    .arrow span {
+      position: relative; z-index: 1;
+      font-family: "JetBrains Mono", monospace; font-size: 9px;
+      background: var(--panel); padding: 2px 5px; color: var(--mute);
+      border: 1px solid var(--line); border-radius: 4px; white-space: nowrap;
+    }
+
+    .bridge {
+      height: 14px; position: relative;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .bridge svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+    .bridge-label {
+      position: relative; z-index: 1;
+      font-family: "JetBrains Mono", monospace; font-size: 10px;
+      color: #9bb8f5; background: var(--bg); padding: 0 10px;
+    }
+
+    .forbid {
+      border-style: dashed; border-color: rgba(224,122,95,.45);
+      opacity: .85;
+    }
+    .forbid h3 { color: var(--warn); }
+    .badge-x {
+      display: inline-block; font-size: 10px; color: var(--warn);
+      border: 1px solid rgba(224,122,95,.4); padding: 1px 6px; border-radius: 4px;
+      margin-left: 6px; font-weight: 500;
+    }
+
+    /* loop pages */
+    .loop {
+      flex: 1; min-height: 0;
+      display: grid;
+      grid-template-columns: 1fr 280px;
+      gap: 20px;
+    }
+    .loop-canvas {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--panel);
+      padding: 28px 28px 24px;
+      position: relative;
+      overflow: auto;
+      display: flex; flex-direction: column; gap: 0;
+    }
+    .loop-side {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--panel);
+      padding: 20px;
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    .loop-side h3 {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-size: 22px; font-weight: 400;
+    }
+    .loop-side .who {
+      font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--dim);
+    }
+    .loop-side p { font-size: 13px; color: var(--mute); line-height: 1.65; }
+    .loop-side dl { font-size: 12px; }
+    .loop-side dt {
+      font-family: "JetBrains Mono", monospace; font-size: 10px;
+      color: var(--dim); margin-top: 12px; margin-bottom: 4px;
+    }
+    .loop-side dd { color: var(--mute); line-height: 1.5; }
+    .close-check {
+      margin-top: auto; padding: 12px;
+      border-radius: 10px; background: rgba(107,203,138,.08);
+      border: 1px solid rgba(107,203,138,.28);
+      font-size: 12px; color: var(--ok); line-height: 1.5;
+    }
+
+    .flow-row {
+      display: flex; align-items: stretch; gap: 0;
+      margin: 8px 0;
+    }
+    .flow-row.stack { flex-direction: column; gap: 10px; }
+    .f-node {
+      flex: 1; min-width: 0;
+      border-radius: 12px; padding: 14px;
+      border: 1px solid var(--line);
+      background: var(--panel2);
+    }
+    .f-node.srv { border-color: var(--srv-bd); }
+    .f-node.pc { border-color: var(--pc-bd); }
+    .f-node.app { border-color: var(--app-bd); }
+    .f-node .layer-tag {
+      font-family: "JetBrains Mono", monospace; font-size: 9px;
+      letter-spacing: .08em; margin-bottom: 6px;
+    }
+    .f-node.srv .layer-tag { color: #9bb8f5; }
+    .f-node.pc .layer-tag { color: #7ed9c0; }
+    .f-node.app .layer-tag { color: #e0c46a; }
+    .f-node h4 { font-size: 13px; font-weight: 600; margin-bottom: 4px; }
+    .f-node p { font-size: 11px; color: var(--mute); line-height: 1.45; }
+    .f-edge {
+      flex: none; width: 56px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 4px; position: relative;
+    }
+    .f-edge::before {
+      content: ""; position: absolute; left: 8px; right: 8px; top: 50%;
+      height: 1px; background: var(--line2);
+    }
+    .f-edge .cap {
+      position: relative; z-index: 1;
+      font-family: "JetBrains Mono", monospace; font-size: 9px;
+      background: var(--panel); border: 1px solid var(--line2);
+      padding: 3px 6px; border-radius: 4px; color: var(--mute);
+      text-align: center; line-height: 1.3; max-width: 72px;
+    }
+    .f-edge .arr { position: relative; z-index: 1; color: var(--mute); font-size: 14px; }
+
+    .v-edge {
+      display: flex; justify-content: center; align-items: center;
+      height: 36px; position: relative;
+    }
+    .v-edge::before {
+      content: ""; position: absolute; top: 0; bottom: 0; left: 50%;
+      width: 1px; background: var(--line2);
+    }
+    .v-edge .cap {
+      position: relative; z-index: 1;
+      font-family: "JetBrains Mono", monospace; font-size: 9px;
+      background: var(--panel); border: 1px solid var(--line2);
+      padding: 3px 8px; border-radius: 4px; color: var(--mute);
+    }
+
+    .zone {
+      border: 1px dashed var(--line2);
+      border-radius: 14px;
+      padding: 14px;
+      margin-top: 4px;
+    }
+    .zone-title {
+      font-size: 11px; color: var(--dim); letter-spacing: .12em;
+      text-transform: uppercase; margin-bottom: 10px;
+    }
+
+    .split-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+    footer {
+      flex: none;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 12px 40px 18px;
+      border-top: 1px solid var(--line);
+      font-size: 11px; color: var(--dim);
+    }
+    footer kbd {
+      font-family: "JetBrains Mono", monospace;
+      border: 1px solid var(--line); padding: 1px 5px; border-radius: 3px;
+      color: var(--mute);
+    }
+
+    @media (max-width: 1100px) {
+      header, main, footer { padding-left: 20px; padding-right: 20px; }
+      .loop { grid-template-columns: 1fr; }
+      .layer.clients { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="kicker">FactoryOS · Product Flow Topology</div>
+      <h1>Ax Buddy <em>分层闭环</em></h1>
+    </div>
+    <nav class="tabs" id="tabs">
+      <button class="tab on" data-v="A"><span class="n">A</span>系统拓扑</button>
+      <button class="tab" data-v="B"><span class="n">B</span>闭环① 货架供给</button>
+      <button class="tab" data-v="C"><span class="n">C</span>闭环② 企业拼装</button>
+      <button class="tab" data-v="D"><span class="n">D</span>闭环③ 跨端任务</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- A: Topology -->
+    <section class="view on" id="view-A">
+      <div class="legend-bar">
+        <span class="lg"><i class="dot srv"></i>服务端 · Ax Lab + Platform</span>
+        <span class="lg"><i class="dot pc"></i>PC 客户端 · 完整终端</span>
+        <span class="lg"><i class="dot app"></i>App 客户端 · 阉割面</span>
+        <span class="lg"><i class="dot warn"></i>禁止边 / 能力边界</span>
+        <span class="hint">节点 = 职责 · 联线标签 = 跨层载荷</span>
+      </div>
+
+      <div class="topo">
+        <div class="layer srv">
+          <div class="layer-head">
+            <h2><span class="tag">L0 SERVER</span>服务端 · 功能块工厂 + 运行时 + 内核</h2>
+            <p>工人不可见。产出可调用技能与关联图；承接任务状态与写账。</p>
+          </div>
+          <div class="nodes">
+            <div class="node">
+              <div class="id">S1</div>
+              <h3>肢解 Agent</h3>
+              <div class="meta">策略拆解目标系统功能入口 → 动词 / SOP / 确认点</div>
+              <div class="io">IN 手册·SOP·结构证据<br>OUT SkillArtifact</div>
+            </div>
+            <div class="arrow"><span>P1</span></div>
+            <div class="node">
+              <div class="id">S2</div>
+              <h3>算法 Agent</h3>
+              <div class="meta">块间关联概率 · 顺序 · 硬依赖 · 冲突边</div>
+              <div class="io">IN Skill 包<br>OUT AffinityGraph</div>
+            </div>
+            <div class="arrow"><span>P2</span></div>
+            <div class="node">
+              <div class="id">S3</div>
+              <h3>货架策略</h3>
+              <div class="meta">试用 / 定价 / 端能力标签 / 人审冻结</div>
+              <div class="io">IN Affinity + 策略<br>OUT Catalog 发布</div>
+            </div>
+            <div class="arrow"><span>P3</span></div>
+            <div class="node">
+              <div class="id">S4</div>
+              <h3>运行时 · 内核</h3>
+              <div class="meta">TaskJob · 确认写账 · 审计 · 结果对象存储</div>
+              <div class="io">IN Job / Confirm<br>OUT Progress · ResultRef</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bridge">
+          <svg viewBox="0 0 1000 14" preserveAspectRatio="none">
+            <line x1="180" y1="0" x2="180" y2="14" stroke="rgba(91,141,239,.5)" stroke-width="1.5"/>
+            <line x1="520" y1="0" x2="320" y2="14" stroke="rgba(91,141,239,.45)" stroke-width="1.5"/>
+            <line x1="820" y1="0" x2="720" y2="14" stroke="rgba(91,141,239,.45)" stroke-width="1.5"/>
+            <line x1="820" y1="0" x2="880" y2="14" stroke="rgba(201,162,39,.5)" stroke-width="1.5" stroke-dasharray="4 3"/>
+          </svg>
+          <span class="bridge-label">P3 Catalog · P4 Affinity 只读 · P5/P6 Task · Result</span>
+        </div>
+
+        <div class="layer clients">
+          <div class="layer pc">
+            <div class="layer-head">
+              <h2><span class="tag">L1 PC</span>Ax Buddy · 完整终端</h2>
+              <p>WorkBuddy 形态：免费办公 + SOP + 企业治理 + 重任务</p>
+            </div>
+            <div class="nodes">
+              <div class="node">
+                <div class="id">C1</div>
+                <h3>免费办公</h3>
+                <div class="meta">表格 / 文档 · 非客户可用</div>
+                <div class="io">不读 Catalog</div>
+              </div>
+              <div class="arrow"><span>—</span></div>
+              <div class="node">
+                <div class="id">C2</div>
+                <h3>SOP 开通</h3>
+                <div class="meta">MES/WMS/OA/ERP · 试用/付费</div>
+                <div class="io">读 P3 Catalog</div>
+              </div>
+              <div class="arrow"><span>—</span></div>
+              <div class="node">
+                <div class="id">C3</div>
+                <h3>企业拼装 · IAM</h3>
+                <div class="meta">AI 按概率推荐 · 角色绑功能块</div>
+                <div class="io">读 P4 Affinity<br>写 租户部署集</div>
+              </div>
+              <div class="arrow"><span>—</span></div>
+              <div class="node">
+                <div class="id">C4</div>
+                <h3>重任务执行</h3>
+                <div class="meta">本机能力 / 长会话 · 可离开</div>
+                <div class="io">发 P5 TaskJob</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="layer app">
+            <div class="layer-head">
+              <h2><span class="tag">L2 APP</span>Ax Buddy App · 阉割面</h2>
+              <p>同账号。只跟结果与轻任务。</p>
+            </div>
+            <div class="nodes">
+              <div class="node">
+                <div class="id">M1</div>
+                <h3>留痕 / 进度</h3>
+                <div class="meta">订阅 PC 已发任务</div>
+                <div class="io">读 P6 Progress</div>
+              </div>
+              <div class="arrow"><span>—</span></div>
+              <div class="node">
+                <div class="id">M2</div>
+                <h3>取结果</h3>
+                <div class="meta">路上打开同一产物</div>
+                <div class="io">读 ResultRef</div>
+              </div>
+              <div class="arrow"><span>—</span></div>
+              <div class="node">
+                <div class="id">M3</div>
+                <h3>轻任务</h3>
+                <div class="meta">批假 / 看报工留痕</div>
+                <div class="io">轻 Confirm</div>
+              </div>
+              <div class="arrow"><span>✕</span></div>
+              <div class="node forbid">
+                <div class="id">M∅</div>
+                <h3>重任务发起<span class="badge-x">禁止</span></h3>
+                <div class="meta">无入口 · 能力标签拦截</div>
+                <div class="io">不可 Create heavy</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- B: Shelf supply loop -->
+    <section class="view" id="view-B">
+      <div class="legend-bar">
+        <span class="lg"><i class="dot srv"></i>本闭环主责在服务端</span>
+        <span class="hint">终点：终端 Catalog 可见已冻结功能块 · 形成供给闭环</span>
+      </div>
+      <div class="loop">
+        <div class="loop-canvas">
+          <div class="zone-title" style="margin-bottom:8px">服务端流水线</div>
+          <div class="flow-row">
+            <div class="f-node srv">
+              <div class="layer-tag">L0 · S0</div>
+              <h4>原料接入</h4>
+              <p>手册 / 岗位 SOP / 授权结构证据<br>不含厂商 DDL</p>
+            </div>
+            <div class="f-edge"><div class="cap">原料</div><div class="arr">→</div></div>
+            <div class="f-node srv">
+              <div class="layer-tag">L0 · S1</div>
+              <h4>肢解 Agent</h4>
+              <p>入口识别 → 动作抽取 → 动词归一 → 补确认点</p>
+            </div>
+            <div class="f-edge"><div class="cap">P1<br>Skill包</div><div class="arr">→</div></div>
+            <div class="f-node srv">
+              <div class="layer-tag">L0 · S2</div>
+              <h4>算法 Agent</h4>
+              <p>关联概率 · 顺序 · 冲突边剔除</p>
+            </div>
+            <div class="f-edge"><div class="cap">P2<br>Affinity</div><div class="arr">→</div></div>
+            <div class="f-node srv">
+              <div class="layer-tag">L0 · S3</div>
+              <h4>货架策略 + 人审</h4>
+              <p>试用 / 价 / 端标签 → Freeze</p>
+            </div>
+          </div>
+
+          <div class="v-edge"><span class="cap">P3 Catalog Publish ↓ 对客户端可见</span></div>
+
+          <div class="zone">
+            <div class="zone-title">客户端消费（只读货架 · 不回流改半成品）</div>
+            <div class="split-2">
+              <div class="f-node pc">
+                <div class="layer-tag">L1 PC · C2</div>
+                <h4>SOP 货架出现</h4>
+                <p>报工 / 确认 / 领料… 可试用或开通。企业拼装池标记随 Catalog 下发。</p>
+              </div>
+              <div class="f-node app">
+                <div class="layer-tag">L2 APP</div>
+                <h4>可见性跟随端标签</h4>
+                <p>「仅 PC 发起」的块在 App 不出现发起入口；可出现进度与结果位。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="v-edge"><span class="cap">反馈虚线 · 探针命中率 → 打回肢解（运营）</span></div>
+          <div class="flow-row">
+            <div class="f-node srv" style="max-width:280px;margin:0 auto">
+              <div class="layer-tag">L0 · 探针</div>
+              <h4>标准意图抽检</h4>
+              <p>「车间要报工」应命中报工+确认。配不上 → 打回 S1。至此供给闭环。</p>
+            </div>
+          </div>
+        </div>
+        <aside class="loop-side">
+          <div class="who">Loop B · Supply</div>
+          <h3>货架供给闭环</h3>
+          <p>证明功能块从哪来、怎样合法上架。客户端不参与肢解，只消费冻结 Catalog。</p>
+          <dl>
+            <dt>关键产物</dt>
+            <dd>SkillArtifact · AffinityGraph · Catalog</dd>
+            <dt>硬闸门</dt>
+            <dd>未 Freeze 的块，PC/App 调不到</dd>
+            <dt>禁止</dt>
+            <dd>把厂商表结构当可售包；AI 自动上架</dd>
+          </dl>
+          <div class="close-check">✓ 闭环：原料 → 技能 → 关联 → 冻结发布 → 终端可见 → 探针可打回</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- C: Enterprise assemble -->
+    <section class="view" id="view-C">
+      <div class="legend-bar">
+        <span class="lg"><i class="dot pc"></i>PC 企业入口发起</span>
+        <span class="lg"><i class="dot srv"></i>服务端只提供已冻结关联图</span>
+        <span class="hint">终点：租户部署集 + 角色×功能块生效</span>
+      </div>
+      <div class="loop">
+        <div class="loop-canvas">
+          <div class="flow-row">
+            <div class="f-node pc">
+              <div class="layer-tag">L1 · 企业版开关</div>
+              <h4>企业管理入口出现</h4>
+              <p>免费层无此栏。开通企业版后侧栏「企业」亮起。</p>
+            </div>
+            <div class="f-edge"><div class="cap">意图<br>报工闭环</div><div class="arr">→</div></div>
+            <div class="f-node pc">
+              <div class="layer-tag">L1 · 拼装角色</div>
+              <h4>读关联图提案</h4>
+              <p>报工↔确认 0.94<br>领料常在前 0.81<br>冲突边直接排除</p>
+            </div>
+            <div class="f-edge"><div class="cap">P4<br>只读</div><div class="arr">→</div></div>
+            <div class="f-node srv">
+              <div class="layer-tag">L0 · Affinity</div>
+              <h4>冻结匹配图</h4>
+              <p>算法 Agent 产物。客户端不发明新块、不改冲突边。</p>
+            </div>
+          </div>
+
+          <div class="v-edge"><span class="cap">人确认推荐组合 ↓</span></div>
+
+          <div class="flow-row">
+            <div class="f-node pc">
+              <div class="layer-tag">L1 · 部署</div>
+              <h4>写入租户部署集</h4>
+              <p>开通报工 + 确认 + 领料。价格来自 Catalog。</p>
+            </div>
+            <div class="f-edge"><div class="cap">部署<br>回写</div><div class="arr">→</div></div>
+            <div class="f-node srv">
+              <div class="layer-tag">L0 · Tenant</div>
+              <h4>租户已部署技能</h4>
+              <p>执行侧工具白名单的真源。</p>
+            </div>
+            <div class="f-edge"><div class="cap">IAM</div><div class="arr">→</div></div>
+            <div class="f-node pc">
+              <div class="layer-tag">L1 · 权限</div>
+              <h4>角色 × 功能块</h4>
+              <p>操作工：报工<br>主任：确认<br>权限单位 = 技能卡</p>
+            </div>
+          </div>
+
+          <div class="v-edge"><span class="cap">执行侧校验：未部署 / 无角色 → 工具不存在 ↓</span></div>
+
+          <div class="flow-row">
+            <div class="f-node pc" style="flex:1.2">
+              <div class="layer-tag">L1 · 执行</div>
+              <h4>按 SOP 干一单</h4>
+              <p>接待判「干」→ 执行调已开通技能 → 确认点等人 → 内核写账</p>
+            </div>
+            <div class="f-edge"><div class="cap">Confirm</div><div class="arr">→</div></div>
+            <div class="f-node srv">
+              <div class="layer-tag">L0 · 内核</div>
+              <h4>唯一写路径</h4>
+              <p>Rule · execution · audit。Agent 不直写。</p>
+            </div>
+          </div>
+        </div>
+        <aside class="loop-side">
+          <div class="who">Loop C · Assemble</div>
+          <h3>企业拼装闭环</h3>
+          <p>定制需求不靠菜单树勾选，而靠消费服务端关联概率；部署与权限落在租户态。</p>
+          <dl>
+            <dt>跨层关系</dt>
+            <dd>PC 拼装 → 只读 L0 Affinity；写回 L0 租户部署集</dd>
+            <dt>便利性</dt>
+            <dd>一句话需求 → 排序提案 → 一键部署，替代百项勾选</dd>
+            <dt>App</dt>
+            <dd>不参与拼装配置（企业治理在 PC）</dd>
+          </dl>
+          <div class="close-check">✓ 闭环：企业入口 → 读图推荐 → 部署 → IAM → 执行可调 → 确认写账</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- D: Cross-device task -->
+    <section class="view" id="view-D">
+      <div class="legend-bar">
+        <span class="lg"><i class="dot pc"></i>PC 发起</span>
+        <span class="lg"><i class="dot srv"></i>运行时登记</span>
+        <span class="lg"><i class="dot app"></i>App 只读结果</span>
+        <span class="lg"><i class="dot warn"></i>App 无 Create heavy</span>
+        <span class="hint">终点：路上打开与 PC 同一份 ResultRef</span>
+      </div>
+      <div class="loop">
+        <div class="loop-canvas">
+          <div class="flow-row">
+            <div class="f-node pc">
+              <div class="layer-tag">L1 · C4</div>
+              <h4>发起重任务</h4>
+              <p>「月报对账」依赖本机表格引擎 · ETA 8–12 min · 人可离开</p>
+            </div>
+            <div class="f-edge"><div class="cap">P5<br>TaskJob<br>heavy·pc</div><div class="arr">→</div></div>
+            <div class="f-node srv">
+              <div class="layer-tag">L0 · S4</div>
+              <h4>运行时登记</h4>
+              <p>JobId · Progress · device=pc<br>capability=heavy 写入元数据</p>
+            </div>
+            <div class="f-edge"><div class="cap">P6<br>订阅</div><div class="arr">→</div></div>
+            <div class="f-node app">
+              <div class="layer-tag">L2 · M1</div>
+              <h4>进行中留痕</h4>
+              <p>只显示进度。首页无「生成月报」按钮。</p>
+            </div>
+          </div>
+
+          <div class="v-edge"><span class="cap">Job complete → ResultRef 落库 ↓</span></div>
+
+          <div class="flow-row">
+            <div class="f-node srv">
+              <div class="layer-tag">L0 · 结果对象</div>
+              <h4>同一份产物</h4>
+              <p>xlsx / 摘要 / 审计 ID。PC 与 App 读同一 ResultRef。</p>
+            </div>
+            <div class="f-edge"><div class="cap">推送</div><div class="arr">→</div></div>
+            <div class="f-node app">
+              <div class="layer-tag">L2 · M2</div>
+              <h4>路上取结果</h4>
+              <p>打开 · 转发主任。不重跑、不改 Job 定义。</p>
+            </div>
+            <div class="f-edge"><div class="cap">并行</div><div class="arr">→</div></div>
+            <div class="f-node app">
+              <div class="layer-tag">L2 · M3</div>
+              <h4>轻任务可并行</h4>
+              <p>批请假等手机能做完的动作。</p>
+            </div>
+          </div>
+
+          <div class="v-edge"><span class="cap">能力边界显式拒绝 ↓</span></div>
+
+          <div class="flow-row">
+            <div class="f-node forbid" style="border:1px dashed rgba(224,122,95,.45);background:rgba(224,122,95,.06)">
+              <div class="layer-tag" style="color:var(--warn)">L2 · 拦截</div>
+              <h4 style="color:var(--warn)">App Create heavy → 拒绝</h4>
+              <p>Catalog 端标签 + 运行时校验双闸。提示：请回 PC 发起。多端闭环在此封口。</p>
+            </div>
+          </div>
+        </div>
+        <aside class="loop-side">
+          <div class="who">Loop D · Cross-device</div>
+          <h3>跨端任务闭环</h3>
+          <p>PC 是执行面，App 是结果面。便利性 = 人走之后结果仍可达，而不是手机复制 PC。</p>
+          <dl>
+            <dt>技术要点</dt>
+            <dd>TaskJob.capability · device · ResultRef 同对象</dd>
+            <dt>分工</dt>
+            <dd>重 / 硬件 / 长会话 → 仅 PC<br>留痕 / 取结果 / 轻批 → App</dd>
+            <dt>与 C 的关系</dt>
+            <dd>能跑的技能仍受租户部署与 IAM 约束</dd>
+          </dl>
+          <div class="close-check">✓ 闭环：PC 发起 → 运行时 → App 进度 → 完成取结果；重发起在 App 被拒</div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>方向键切换视图 · v0.3 分层闭环 · 讨论稿不替代现行锁死策略</span>
+    <span><kbd>←</kbd> <kbd>→</kbd> · <span id="pg">A / 4</span></span>
+  </footer>
+
+  <script>
+    const order = ["A", "B", "C", "D"];
+    let i = 0;
+    const tabs = document.querySelectorAll(".tab");
+    const views = {
+      A: document.getElementById("view-A"),
+      B: document.getElementById("view-B"),
+      C: document.getElementById("view-C"),
+      D: document.getElementById("view-D")
+    };
+
+    function show(id) {
+      i = order.indexOf(id);
+      if (i < 0) i = 0;
+      order.forEach(k => {
+        views[k].classList.toggle("on", k === order[i]);
+      });
+      tabs.forEach(t => t.classList.toggle("on", t.dataset.v === order[i]));
+      document.getElementById("pg").textContent = order[i] + " / 4";
+      location.hash = order[i];
+    }
+
+    tabs.forEach(t => t.addEventListener("click", () => show(t.dataset.v)));
+    document.addEventListener("keydown", e => {
+      if (e.key === "ArrowRight" || e.key === " ") {
+        e.preventDefault();
+        show(order[Math.min(order.length - 1, i + 1)]);
+      }
+      if (e.key === "ArrowLeft") show(order[Math.max(0, i - 1)]);
+    });
+
+    const h = location.hash.slice(1).toUpperCase();
+    show(order.includes(h) ? h : "A");
+  </script>
+</body>
+</html>

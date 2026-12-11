@@ -1,0 +1,3 @@
+{"left":0,"top":0,"h":0,"rowText":"LX216施发荣否LX216_GW000123_1钣金生产部生产否否已审核否"}
+click at 14 0.0
+LX216 row checkbox checked: False

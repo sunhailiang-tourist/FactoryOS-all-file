@@ -1,0 +1,24 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhUShVIlRQISF7IScnIXsjI1Une1AnUiJ7UVFRUVJRIichI1UncyEhenMhIWJYU3MhISlzISFTVVVUJyAnIXskJ1MleyNTIiR7J1MoIHsoVFUmfn4mUyYiVFBzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=
+[5575] file "abe5e5a9-7de1-45da-b081-e17e7c27b0dc-FPHOTO-EDITOR_file" (hidden)
+[539] link "上海光梭未来"
+[545] link "孙海亮"
+[546] link "在线客服"
+[547] link "帮助"
+[548] link "消息"
+[530] textbox
+[531] textbox
+[532] textbox
+[553] tab
+[1085] tab
+[4748] tab "员工任岗 - 新增"
+[13685] tab "员工任岗信息列表"
+[17075] tab "员工任岗信息 - 修改" selected
+[533] textbox
+[534] textbox
+[535] textbox
+[/state]
+[17075] tab "员工任岗信息 - 修改" selected
+[533] textbox
+[534] textbox
+[535] textbox
+[/state]

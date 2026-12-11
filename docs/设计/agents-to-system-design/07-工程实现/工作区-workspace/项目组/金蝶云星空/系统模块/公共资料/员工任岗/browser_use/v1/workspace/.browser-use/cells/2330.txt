@@ -1,0 +1,335 @@
+{
+ "root": "(anon)",
+ "vis": true,
+ "box": [
+  19,
+  76,
+  1160,
+  45
+ ],
+ "names": "||新增|保存|提交|审核||业务操作||人员详细信息|业务查询|前一|后一|列表|选项|退出",
+ "items": [
+  {
+   "txt": "",
+   "vis": false,
+   "x": 0,
+   "subs": []
+  },
+  {
+   "txt": "",
+   "vis": true,
+   "x": 1133,
+   "subs": [
+    {
+     "txt": "新增",
+     "disabled": false
+    },
+    {
+     "txt": "新增",
+     "disabled": false
+    },
+    {
+     "txt": "复制",
+     "disabled": false
+    },
+    {
+     "txt": "保存",
+     "disabled": false
+    },
+    {
+     "txt": "保存",
+     "disabled": false
+    },
+    {
+     "txt": "暂存",
+     "disabled": false
+    },
+    {
+     "txt": "提交",
+     "disabled": false
+    },
+    {
+     "txt": "提交",
+     "disabled": false
+    },
+    {
+     "txt": "撤销",
+     "disabled": false
+    },
+    {
+     "txt": "审核",
+     "disabled": false
+    },
+    {
+     "txt": "审核",
+     "disabled": false
+    },
+    {
+     "txt": "反审核",
+     "disabled": false
+    },
+    {
+     "txt": "业务操作",
+     "disabled": false
+    },
+    {
+     "txt": "禁用",
+     "disabled": false
+    },
+    {
+     "txt": "反禁用",
+     "disabled": false
+    },
+    {
+     "txt": "分配",
+     "disabled": false
+    },
+    {
+     "txt": "取消分配",
+     "disabled": false
+    },
+    {
+     "txt": "文本翻译",
+     "disabled": false
+    },
+    {
+     "txt": "人员详细信息",
+     "disabled": false
+    },
+    {
+     "txt": "业务查询",
+     "disabled": false
+    },
+    {
+     "txt": "前一",
+     "disabled": false
+    },
+    {
+     "txt": "前一",
+     "disabled": false
+    },
+    {
+     "txt": "首张",
+     "disabled": false
+    },
+    {
+     "txt": "后一",
+     "disabled": false
+    },
+    {
+     "txt": "后一",
+     "disabled": false
+    },
+    {
+     "txt": "末张",
+     "disabled": false
+    },
+    {
+     "txt": "列表",
+     "disabled": false
+    },
+    {
+     "txt": "选项",
+     "disabled": false
+    },
+    {
+     "txt": "打印",
+     "disabled": false
+    },
+    {
+     "txt": "选项",
+     "disabled": false
+    },
+    {
+     "txt": "附件",
+     "disabled": false
+    },
+    {
+     "txt": "流式配置",
+     "disabled": false
+    },
+    {
+     "txt": "退出",
+     "disabled": false
+    }
+   ]
+  },
+  {
+   "txt": "新增",
+   "vis": true,
+   "x": 20,
+   "subs": [
+    {
+     "txt": "新增",
+     "disabled": false
+    },
+    {
+     "txt": "复制",
+     "disabled": false
+    }
+   ]
+  },
+  {
+   "txt": "保存",
+   "vis": true,
+   "x": 93,
+   "subs": [
+    {
+     "txt": "保存",
+     "disabled": false
+    },
+    {
+     "txt": "暂存",
+     "disabled": false
+    }
+   ]
+  },
+  {
+   "txt": "提交",
+   "vis": true,
+   "x": 149,
+   "subs": [
+    {
+     "txt": "提交",
+     "disabled": false
+    },
+    {
+     "txt": "撤销",
+     "disabled": false
+    }
+   ]
+  },
+  {
+   "txt": "审核",
+   "vis": true,
+   "x": 221,
+   "subs": [
+    {
+     "txt": "审核",
+     "disabled": false
+    },
+    {
+     "txt": "反审核",
+     "disabled": false
+    }
+   ]
+  },
+  {
+   "txt": "",
+   "vis": true,
+   "x": 294,
+   "subs": []
+  },
+  {
+   "txt": "业务操作",
+   "vis": true,
+   "x": 296,
+   "subs": [
+    {
+     "txt": "禁用",
+     "disabled": false
+    },
+    {
+     "txt": "反禁用",
+     "disabled": false
+    },
+    {
+     "txt": "分配",
+     "disabled": false
+    },
+    {
+     "txt": "取消分配",
+     "disabled": false
+    },
+    {
+     "txt": "文本翻译",
+     "disabled": false
+    }
+   ]
+  },
+  {
+   "txt": "",
+   "vis": true,
+   "x": 397,
+   "subs": []
+  },
+  {
+   "txt": "人员详细信息",
+   "vis": true,
+   "x": 399,
+   "subs": []
+  },
+  {
+   "txt": "业务查询",
+   "vis": false,
+   "x": 0,
+   "subs": []
+  },
+  {
+   "txt": "前一",
+   "vis": false,
+   "x": 0,
+   "subs": [
+    {
+     "txt": "前一",
+     "disabled": false
+    },
+    {
+     "txt": "首张",
+     "disabled": false
+    }
+   ]
+  },
+  {
+   "txt": "后一",
+   "vis": false,
+   "x": 0,
+   "subs": [
+    {
+     "txt": "后一",
+     "disabled": false
+    },
+    {
+     "txt": "末张",
+     "disabled": false
+    }
+   ]
+  },
+  {
+   "txt": "列表",
+   "vis": true,
+   "x": 511,
+   "subs": []
+  },
+  {
+   "txt": "选项",
+   "vis": true,
+   "x": 567,
+   "subs": [
+    {
+     "txt": "打印",
+     "disabled": false
+    },
+    {
+     "txt": "选项",
+     "disabled": false
+    },
+    {
+     "txt": "附件",
+     "disabled": false
+    },
+    {
+     "txt": "流式配置",
+     "disabled": false
+    }
+   ]
+  },
+  {
+   "txt": "退出",
+   "vis": true,
+   "x": 639,
+   "subs": []
+  }
+ ]
+}
+---

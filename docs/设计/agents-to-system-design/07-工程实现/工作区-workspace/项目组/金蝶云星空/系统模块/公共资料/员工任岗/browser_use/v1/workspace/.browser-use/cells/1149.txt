@@ -1,0 +1,2 @@
+['acted', 'acted_at', 'cdp', 'click', 'dialogs', 'drain_events', 'events', 'inflight', 'last', 'last_net', 'log', 'nav_errors', 'settle', 'state', 'type']
+{'url': 'about:blank', 'title': '', 'w': 1200, 'h': 728, 'sx': 0, 'sy': 0, 'pw': 1200, 'ph': 728}

@@ -1,0 +1,609 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗信息列表（BD_NEWSTAFF 读写验证）",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+ "steps": [
+  {
+   "step_id": "w1",
+   "phase": "query",
+   "action": "type_and_enter_search",
+   "intent": "读意图：快捷过滤『员工任岗编码 包含 0001』回车查询",
+   "locator": {
+    "backendNodeId": 9347,
+    "role": "textbox",
+    "placeholder": "请输入关键字后回车查询",
+    "keyword": "0001"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "回车触发查询（共14行），但结果未按编码包含0001收窄（含220/LX207等不匹配行），疑似未按预期过滤，如实记录。"
+  },
+  {
+   "step_id": "w2",
+   "phase": "query",
+   "action": "click_search_button",
+   "intent": "读意图：点击快捷过滤放大镜按钮再次执行查询验证",
+   "locator": {
+    "xy": [
+     605,
+     200
+    ],
+    "class": "kd-filterquicker-btnS",
+    "keyword": "0001"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "编码=0001 仍返回14行（未收窄，系统行为如实记录）。"
+  },
+  {
+   "step_id": "w3",
+   "phase": "query",
+   "action": "filter_by_name",
+   "intent": "读意图：改用『员工名称 包含 沈宗富』验证过滤能力",
+   "locator": {
+    "input_id": "…946F4F01-…_DFR_PPART_VALUE_c",
+    "keyword": "沈宗富",
+    "search_button_xy": [
+     605,
+     200
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "查询精确生效：仅返回1行 LX207_GW000122_1（沈宗富/太仓制造部/生产/已审核）→ 查询能力验证通过。"
+  },
+  {
+   "step_id": "w4",
+   "phase": "query",
+   "action": "reset_and_requery",
+   "intent": "读意图：点击『重置』清空条件后重新查询恢复全量",
+   "locator": {
+    "reset_btn": {
+     "class": "kd-filterquicker-ClearBtn",
+     "xy": [
+      700,
+      205
+     ]
+    },
+    "magnifier_xy": [
+     605,
+     200
+    ],
+    "refresh": {
+     "backendNodeId": 5847,
+     "name": "刷新"
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "重置清空关键字输入但网格保持旧结果，需再点放大镜重新查询：空条件查询恢复13行默认结果。"
+  },
+  {
+   "step_id": "w5",
+   "phase": "create",
+   "action": "click_menu_item",
+   "intent": "写意图：点击『新增』打开员工任岗新增表单",
+   "locator": {
+    "backendNodeId": 5854,
+    "role": "menuitem",
+    "name": "新增"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "新标签『员工任岗信息 - 新增』打开。聚焦所属部门时触发『字段必录提示』面板（所属部门/就任岗位/员工 3处必录项），已关闭。"
+  },
+  {
+   "step_id": "w6",
+   "phase": "create",
+   "action": "fill_field_via_picker",
+   "intent": "写意图：F7选择器选择所属部门=仓储部（BM000013）",
+   "locator": {
+    "select_button": {
+     "backendNodeId": 22874,
+     "name": "select"
+    },
+    "picker": "部门列表",
+    "row": "BM000013 仓储部",
+    "return_button": "返回数据"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "回填成功。注意：点击行内编码链接会打开『部门-修改』对话框（危险），已直接退出未做修改；正确做法为点击行内非链接单元格后『返回数据』。"
+  },
+  {
+   "step_id": "w7",
+   "phase": "create",
+   "action": "fill_field_via_picker",
+   "intent": "写意图：选择就任岗位=仓管员（GW000095，按部门自动过滤仅1行）",
+   "locator": {
+    "select_button": {
+     "backendNodeId": 22905
+    },
+    "picker": "岗位信息列表",
+    "row": "GW000095 仓管员",
+    "return_button": "返回数据"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "回填成功。"
+  },
+  {
+   "step_id": "w8",
+   "phase": "create",
+   "action": "fill_field_via_picker",
+   "intent": "写意图：选择员工=沈宗富（LX207，编号过滤后选择，选无冲突人员）",
+   "locator": {
+    "select_button": {
+     "backendNodeId": 22937
+    },
+    "picker": "员工列表",
+    "keyword": "LX207",
+    "row": "LX207 沈宗富",
+    "return_button": "返回数据"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "回填成功。任岗开始日期保持默认2026/11/17，是否主岗位未勾选。"
+  },
+  {
+   "step_id": "w9",
+   "phase": "save",
+   "action": "click_menu_item",
+   "intent": "写意图：点击『保存』创建单据（参考能力：保存）",
+   "locator": {
+    "backendNodeId": 22021,
+    "role": "menuitem",
+    "name": "保存"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "保存成功：员工任岗编码自动生成为 LX207_GW000095_1（占位文本『保存时自动生成』被实际编码替代），标签由『新增』变为『修改』，字段转只读。已截图留证。"
+  },
+  {
+   "step_id": "w9b",
+   "phase": "explore",
+   "action": "probe_temp_save",
+   "intent": "核查参考能力『暂存』的UI入口",
+   "locator": {
+    "save_arrow": {
+     "class": "k-icon.k-i-arrow-s.kd-ui-hiddenElem",
+     "visible": false
+    },
+    "options_menu": [
+     "选项",
+     "附件",
+     "流式配置"
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "表单工具栏无独立『暂存』按钮；『保存』下拉箭头被标记隐藏（kd-ui-hiddenElem），『选项』子菜单=[选项,附件,流式配置]亦无暂存。列表数据中存在『暂存』状态行，但本表单HTML5界面未发现暂存入口——如实记录为该环境未提供该UI能力。"
+  },
+  {
+   "step_id": "w10",
+   "phase": "verify",
+   "action": "search_in_list",
+   "intent": "验证新记录已入库：编码过滤 LX207",
+   "locator": {
+    "keyword": "LX207",
+    "magnifier_xy": [
+     605,
+     200
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "返回2行：新建 LX207_GW000095_1（仓储部/仓管员/数据状态=创建）+ 原有 LX207_GW000122_1（太仓制造部/生产/已审核）。本次编码过滤生效（与w1的0001未收窄现象并存，如实记录）。"
+  },
+  {
+   "step_id": "w11",
+   "phase": "submit",
+   "action": "select_row_then_submit",
+   "intent": "写意图：勾选新建行执行『提交』（参考能力：提交）",
+   "locator": {
+    "row_checkbox_xy": [
+     325,
+     284
+    ],
+    "submit": {
+     "backendNodeId": 39140,
+     "name": "提交"
+    },
+    "uncheck_other_row_xy": [
+     325,
+     318
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "首次提交失败：弹冲突提示『王春虹…[员工任岗信息-LX207_GW000095_1-修改]冲突，请稍候再使用』——因保存后的『修改』标签页仍占用单据锁；关闭该标签页后重新提交成功：数据状态 创建→审核中。期间发现DOM存在冻结列双副本，点击行复选框需按可见坐标操作并校正多余勾选（已选2行→1行）。"
+  },
+  {
+   "step_id": "w12",
+   "phase": "audit",
+   "action": "select_row_then_audit",
+   "intent": "写意图：执行『审核』（参考能力：审核）",
+   "locator": {
+    "audit": {
+     "backendNodeId": 5883,
+     "name": "审核"
+    },
+    "row": "LX207_GW000095_1（已选1行）"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "审核成功：数据状态 审核中→已审核。"
+  },
+  {
+   "step_id": "w13",
+   "phase": "unaudit",
+   "action": "submenu_unaudit",
+   "intent": "写意图：通过『审核』下拉执行『反审核』（参考能力：反审核）",
+   "locator": {
+    "audit_arrow_xy": [
+     392,
+     90
+    ],
+    "submenu_item": {
+     "name": "反审核",
+     "xy": [
+      373,
+      161
+     ]
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "反审核成功：数据状态 已审核→重新审核。"
+  },
+  {
+   "step_id": "w14",
+   "phase": "delete",
+   "action": "select_row_then_delete",
+   "intent": "写意图：执行『删除』清理测试数据（参考能力：删除）",
+   "locator": {
+    "delete": {
+     "backendNodeId": 5870,
+     "name": "删除"
+    },
+    "row": "LX207_GW000095_1（已选1行）"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "删除成功，系统提示：『员工任岗编码为LX207_GW000095_1员工名称为沈宗富的员工任岗信息，删除成功！』列表由共2行变为共1行（仅剩原有 LX207_GW000122_1），已选0行——测试数据已清理，环境无残留。"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "快捷过滤字段-员工任岗编码",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 7040
+   },
+   "page": "员工任岗信息列表",
+   "intent": "query"
+  },
+  {
+   "name": "快捷过滤关键字输入框",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId_example": 47463,
+    "placeholder": "请输入关键字后回车查询"
+   },
+   "page": "员工任岗信息列表",
+   "intent": "query",
+   "verified": "回车/放大镜触发查询"
+  },
+  {
+   "name": "查询按钮(放大镜)",
+   "role": "button",
+   "locator": {
+    "xy": [
+     605,
+     200
+    ],
+    "class": "kd-filterquicker-btnS"
+   },
+   "page": "员工任岗信息列表",
+   "intent": "query",
+   "verified": "员工名称=沈宗富→1行精确过滤"
+  },
+  {
+   "name": "员工名称过滤输入",
+   "role": "textbox",
+   "locator": {
+    "placeholder": "请输入关键字后回车查询",
+    "second_group": true
+   },
+   "page": "员工任岗信息列表",
+   "intent": "query"
+  },
+  {
+   "name": "重置",
+   "role": "link",
+   "locator": {
+    "class": "kd-filterquicker-ClearBtn",
+    "xy": [
+     700,
+     205
+    ]
+   },
+   "page": "员工任岗信息列表",
+   "intent": "query",
+   "note": "清空输入但需重新点查询才刷新网格"
+  },
+  {
+   "name": "刷新",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 5847
+   },
+   "page": "员工任岗信息列表",
+   "intent": "query"
+  },
+  {
+   "name": "分组查询-查询",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 6496
+   },
+   "page": "员工任岗信息列表",
+   "intent": "query"
+  },
+  {
+   "name": "过滤",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 5843
+   },
+   "page": "员工任岗信息列表",
+   "intent": "query"
+  },
+  {
+   "name": "新增",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 5854
+   },
+   "page": "员工任岗信息列表",
+   "intent": "create",
+   "verified": "打开新增表单"
+  },
+  {
+   "name": "新增表单-保存",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 22021,
+    "context": "员工任岗信息-新增/修改"
+   },
+   "page": "表单",
+   "intent": "save",
+   "verified": "创建LX207_GW000095_1成功"
+  },
+  {
+   "name": "所属部门-select",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 22874
+   },
+   "page": "表单-关键信息",
+   "intent": "create",
+   "note": "打开『部门列表』F7选择器"
+  },
+  {
+   "name": "就任岗位-select",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 22905
+   },
+   "page": "表单-关键信息",
+   "intent": "create",
+   "note": "打开『岗位信息列表』F7选择器"
+  },
+  {
+   "name": "员工-select",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 22937
+   },
+   "page": "表单-关键信息",
+   "intent": "create",
+   "note": "打开『员工列表』F7选择器"
+  },
+  {
+   "name": "员工任岗编码(自动生成)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 22916,
+    "placeholder": "保存时自动生成",
+    "generated_value": "LX207_GW000095_1"
+   },
+   "page": "表单-关键信息",
+   "intent": "save"
+  },
+  {
+   "name": "任岗开始日期",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 22919,
+    "default": "2026/11/17"
+   },
+   "page": "表单-关键信息",
+   "intent": "create"
+  },
+  {
+   "name": "是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 22861,
+    "state": "unchecked"
+   },
+   "page": "表单-关键信息",
+   "intent": "create"
+  },
+  {
+   "name": "F7选择器-返回数据",
+   "role": "menuitem",
+   "locator": {
+    "pickers": [
+     "部门列表",
+     "岗位信息列表",
+     "员工列表"
+    ]
+   },
+   "page": "选择器",
+   "intent": "create",
+   "verified": "选择并回填字段"
+  },
+  {
+   "name": "暂存入口",
+   "role": "menuitem",
+   "locator": {
+    "not_found": true
+   },
+   "page": "表单",
+   "intent": "temp_save",
+   "note": "表单工具栏及保存/选项下拉均未见暂存按钮（保存箭头kd-ui-hiddenElem隐藏）；暂存状态仅存在于列表数据中——该HTML5环境未暴露暂存UI入口"
+  },
+  {
+   "name": "行选择复选框",
+   "role": "checkbox",
+   "locator": {
+    "row_checkbox_visible_xy_example": [
+     325,
+     284
+    ],
+    "note": "原生input隐藏(w=0)，需点击可见复选框位置；提交/审核/删除前置条件"
+   },
+   "page": "员工任岗信息列表",
+   "intent": "row_select"
+  },
+  {
+   "name": "提交",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_examples": [
+     5874,
+     39140
+    ],
+    "submenu": [
+     "提交"
+    ]
+   },
+   "page": "员工任岗信息列表",
+   "intent": "submit",
+   "verified": "创建→审核中成功"
+  },
+  {
+   "name": "审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_examples": [
+     5883,
+     39149
+    ],
+    "submenu": [
+     "审核",
+     "反审核"
+    ],
+    "arrow_xy": [
+     392,
+     90
+    ]
+   },
+   "page": "员工任岗信息列表",
+   "intent": "audit",
+   "verified": "审核中→已审核成功"
+  },
+  {
+   "name": "反审核",
+   "role": "menuitem",
+   "locator": {
+    "parent": "审核下拉",
+    "xy_example": [
+     373,
+     161
+    ]
+   },
+   "page": "员工任岗信息列表",
+   "intent": "unaudit",
+   "verified": "已审核→重新审核成功"
+  },
+  {
+   "name": "删除",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId_examples": [
+     5870,
+     39136
+    ]
+   },
+   "page": "员工任岗信息列表",
+   "intent": "delete",
+   "verified": "LX207_GW000095_1删除成功，系统确认消息"
+  },
+  {
+   "name": "业务操作下拉",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 5898,
+    "submenu_list": [
+     "禁用",
+     "反禁用"
+    ],
+    "submenu_form": [
+     "禁用",
+     "反禁用",
+     "分配",
+     "取消分配",
+     "分配日志",
+     "查询",
+     "同步",
+     "批改",
+     "文本翻译"
+    ]
+   },
+   "page": "员工任岗信息列表/表单",
+   "intent": "biz_op",
+   "note": "禁用/反禁用未执行（避免污染真实业务数据），仅枚举确认存在"
+  },
+  {
+   "name": "无选择数据提示对话框",
+   "role": "dialog",
+   "locator": {
+    "text": "没有选择任何数据，请先选择数据！",
+    "confirm_button": "确定"
+   },
+   "page": "员工任岗信息列表",
+   "note": "未勾选行时点提交/审核/删除触发"
+  },
+  {
+   "name": "单据锁冲突提示",
+   "role": "dialog",
+   "locator": {
+    "text_pattern": "…业务操作-\"[员工任岗信息-…-修改]\"冲突，请稍候再使用",
+    "confirm_button": "确定"
+   },
+   "page": "员工任岗信息列表",
+   "note": "保存后的『修改』标签页未关闭时批量操作被锁拦截"
+  },
+  {
+   "name": "删除成功提示",
+   "role": "toast",
+   "locator": {
+    "text": "…员工任岗信息，删除成功！",
+    "confirm_button": "确定"
+   },
+   "page": "员工任岗信息列表"
+  },
+  {
+   "name": "字段必录提示面板",
+   "role": "panel",
+   "locator": {
+    "text": "共有3处必录项未填",
+    "close_button": "Close"
+   },
+   "page": "表单",
+   "note": "列出所属部门/就任岗位/员工必填校验"
+  }
+ ]
+}

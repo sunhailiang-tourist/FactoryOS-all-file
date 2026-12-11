@@ -1,0 +1,13 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:Allocate",
+  "capability_id": "Allocate",
+  "display": "分配",
+  "job_id": "cb3c0506-d653-4fb5-b14f-cdb99c267c1e",
+  "batch_id": "batch-64a54013f4e8",
+  "schedule_state": "done",
+  "round": 2,
+  "started_at": "2026-11-17T02:47:05.014250+00:00",
+  "finished_at": "2026-11-17T03:23:58.157711+00:00",
+  "result": "verified_ok"
+}

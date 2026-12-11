@@ -1,0 +1,4 @@
+--- explore_trace.json 20052
+top keys: ['schema_version', 'job_id', 'leaf_ref', 'status', 'error_code', 'success', 'browser', 'phases', 'controls_found', 'steps', 'workspace_ref', 'metrics', 'note']
+--- prior_compare.json 5078
+top keys: ['schema_version', 'leaf_ref', 'status', 'items', 'conflicts', 'skipped_reason']

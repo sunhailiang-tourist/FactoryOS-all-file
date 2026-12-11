@@ -1,0 +1,386 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗信息列表（BD_NEWSTAFF，公共资料/员工任岗）CRUD 实测完成",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+ "steps": [
+  {
+   "step_id": "c1",
+   "phase": "other",
+   "action": "click",
+   "intent": "写-创建：新增表单选 业务员类型=销售员",
+   "locator": {
+    "listbox": 2929,
+    "option": 2965,
+    "value": "销售员"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "下拉9个候选项（销售员/采购员/仓管员/计划员/财务人员/质检员/服务人员/驾驶员/程序员），选中后字段显示 销售员"
+  },
+  {
+   "step_id": "c2",
+   "phase": "other",
+   "action": "lookup_select",
+   "intent": "写-创建：员工 F7 → 员工列表(共35行) → 选 魏清/KSLX01 → 返回数据",
+   "locator": {
+    "f7_button": 3101,
+    "lookup_filter": "员工编号/员工姓名",
+    "picked_row": "魏清 KSLX01(无主任岗)",
+    "return_button": 21659
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "员工字段=魏清；是否主岗位 自动勾选（该员工无主任岗）"
+  },
+  {
+   "step_id": "c3",
+   "phase": "other",
+   "action": "lookup_select",
+   "intent": "写-创建：就任岗位 F7 → 岗位信息列表(共11行) → 销售员/GW000093 → 返回数据",
+   "locator": {
+    "f7_button": 3069,
+    "picked_row": "GW000093 销售员 业务部",
+    "return_button": 26881
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "就任岗位=GW000093；所属部门自动带出 BM000012 业务部；任岗开始日期默认 2026/11/16"
+  },
+  {
+   "step_id": "c4",
+   "phase": "other",
+   "action": "click",
+   "intent": "写-创建：点保存提交新记录",
+   "locator": {
+    "backendNodeId": 2218,
+    "text": "保存"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "提示「员工任岗编码为KSLX01_GW000093_1员工名称为魏清的员工任岗信息，保存成功！」；编码自动生成 KSLX01_GW000093_1；页签标题变 员工任岗信息 - 修改；字段转 disabled"
+  },
+  {
+   "step_id": "c5",
+   "phase": "other",
+   "action": "click",
+   "intent": "写-更新：提交（暂存按钮在 保存split 子项中且 display:none，未执行；提交走主按钮）",
+   "locator": {
+    "backendNodeId": 2230,
+    "text": "提交",
+    "暂存_state": "保存split子项 保存/暂存 均 display:none（新增与修改表单同）"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "提示「…提交成功！」；全字段转 disabled（已提交锁定）"
+  },
+  {
+   "step_id": "c6",
+   "phase": "other",
+   "action": "click",
+   "intent": "写-更新：审核",
+   "locator": {
+    "backendNodeId": 2242,
+    "text": "审核"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "提示「…审核成功！」；split 下拉同时展开 审核(2247)/反审核(2250)"
+  },
+  {
+   "step_id": "c7",
+   "phase": "other",
+   "action": "click",
+   "intent": "写-更新：反审核（下拉项）",
+   "locator": {
+    "backendNodeId": 2250,
+    "text": "反审核"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "提示「…反审核成功！」；列表数据状态转为 重新审核；字段重新可编辑(F7按钮恢复)"
+  },
+  {
+   "step_id": "c8",
+   "phase": "other",
+   "action": "attempt_click",
+   "intent": "本轮重点-取消分配：真实点击尝试",
+   "locator": {
+    "menu": "业务操作(列表30050/表单2257) 下拉",
+    "item": "取消分配(tbCancelAllocate)",
+    "state": "display:none",
+    "attempted_with": "选中1行(KSLX01_GW000093_1)后复查仍隐藏"
+   },
+   "ok": false,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "取消分配 在 列表与表单 的 业务操作 下拉中均存在但 display:none（同批隐藏：分配/分配日志查询/同步/批改/文本翻译），可见项仅 禁用/反禁用；未通过权限或组织分配上下文门控，UI 正常路径无法点击（不强制点击隐藏控件）→ 本轮无法完成取消分配验证，需分配权限或已分配数据后复测"
+  },
+  {
+   "step_id": "c9",
+   "phase": "other",
+   "action": "click",
+   "intent": "写-删除：列表勾选 KSLX01_GW000093_1 → 删除（第1次被占用锁拦截）",
+   "locator": {
+    "row_checkbox_click": "(331,622)",
+    "delete_button": 30022,
+    "conflict_dialog": "「孙海亮」使用业务单据：员工任岗信息 业务操作-「员工任岗信息-KSLX01_GW000093_1-修改」冲突，请稍候再使用"
+   },
+   "ok": false,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "记录仍在修改页签打开导致单据锁；关闭冲突提示后关闭该修改页签(mainTabCloseButton 246,63)释放锁"
+  },
+  {
+   "step_id": "c10",
+   "phase": "other",
+   "action": "click",
+   "intent": "写-删除：锁释放后重试删除",
+   "locator": {
+    "delete_button": 30022,
+    "confirm": "删除成功提示自动关闭"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "提示「…删除成功！」；列表刷新后 KSLX01_GW000093_1 行消失"
+  },
+  {
+   "step_id": "c11",
+   "phase": "other",
+   "action": "query",
+   "intent": "读-查询：快捷过滤 员工任岗编码 包含 0001 → 回车",
+   "locator": {
+    "quick_filter_textbox": 33781,
+    "field_combobox": 31184,
+    "op": "包含",
+    "keyword": "0001"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>&custparam=",
+   "note": "结果 共13行/1页（GW000093/GW000096/GW000122/GW000123/GW000101 等编码均含0001子串，0001_GW000093_1 首行）；随后清空过滤恢复全量15行/页多页列表；读路径（列表加载、员工列表35行、岗位列表11行查询）均验证"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "新增页-业务员类型",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId_click": 2929,
+    "option_销售员": 2965,
+    "options": [
+     "销售员",
+     "采购员",
+     "仓管员",
+     "计划员",
+     "财务人员",
+     "质检员",
+     "服务人员",
+     "驾驶员",
+     "程序员"
+    ],
+    "value_set": "销售员"
+   }
+  },
+  {
+   "name": "新增页-员工F7",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 3101,
+    "lookup": "员工列表(共35行)",
+    "picked": "魏清 KSLX01",
+    "return_data": 21659,
+    "note": "选行(k-state-selected)后返回数据；列头含 主任岗岗位/主任岗开始日期"
+   }
+  },
+  {
+   "name": "新增页-就任岗位F7",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 3069,
+    "lookup": "岗位信息列表(共11行)",
+    "picked": "GW000093 销售员",
+    "return_data": 26881,
+    "auto_fill": "所属部门=BM000012 业务部"
+   }
+  },
+  {
+   "name": "新增页-是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 3025,
+    "auto_checked": "选无主任岗员工后自动勾选"
+   }
+  },
+  {
+   "name": "新增页-保存",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 2218,
+    "verified": "保存成功，编码自动生成 KSLX01_GW000093_1"
+   }
+  },
+  {
+   "name": "保存split-暂存(参考能力)",
+   "role": "menuitem",
+   "locator": {
+    "page": "form_new/view_form",
+    "dom": "保存split > ul > li",
+    "state": "display:none（新增与修改表单均隐藏）",
+    "clicked": false,
+    "note": "列表中存在 暂存 状态数据行，操作入口当前不可见"
+   }
+  },
+  {
+   "name": "新增页-提交(拆分:提交/撤销)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 2230,
+    "subItems_dom": [
+     2235,
+     2238
+    ],
+    "verified": "提交成功"
+   }
+  },
+  {
+   "name": "审核split(审核/反审核)",
+   "role": "menuitem",
+   "locator": {
+    "main": 2242,
+    "subItems_dom": [
+     2247,
+     2250
+    ],
+    "verified": "审核成功 / 反审核成功"
+   }
+  },
+  {
+   "name": "业务操作split(禁用/反禁用)",
+   "role": "menuitem",
+   "locator": {
+    "form": 2257,
+    "list": [
+     3966,
+     30050
+    ],
+    "visible_subItems": [
+     "禁用",
+     "反禁用"
+    ],
+    "hidden_subItems": [
+     "分配",
+     "取消分配",
+     "分配日志查询",
+     "同步",
+     "批改",
+     "文本翻译"
+    ]
+   }
+  },
+  {
+   "name": "取消分配(本轮重点)",
+   "role": "menuitem",
+   "locator": {
+    "page": "list_业务操作下拉 & form_业务操作下拉",
+    "dom_id_suffix": "BILLMENU_TOOLBAR-tbCancelAllocate",
+    "state": "display:none",
+    "attempt": "选中行前后均隐藏，未发生点击（不可经正常UI触达）",
+    "ok": false
+   }
+  },
+  {
+   "name": "列表-删除",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 30022,
+    "verified": "删除成功（第1次因记录在修改页签被锁而提示冲突，关闭页签后成功）",
+    "lock_dialog": "业务操作-「员工任岗信息-KSLX01_GW000093_1-修改」冲突"
+   }
+  },
+  {
+   "name": "列表-快捷过滤",
+   "role": "searchbox",
+   "locator": {
+    "backendNodeId_typing": 33781,
+    "field": "员工任岗编码(31184)",
+    "op": "包含",
+    "verified": "输入0001回车→共13行；清空回车→恢复全量"
+   }
+  },
+  {
+   "name": "列表-行复选框/选中",
+   "role": "checkbox",
+   "locator": {
+    "click_xy": "(331,622)",
+    "verified": "已选 1 行"
+   }
+  },
+  {
+   "name": "页签关闭按钮",
+   "role": "button",
+   "locator": {
+    "css": ".mainTabCloseButton",
+    "click_xy": "(246,63)",
+    "note": "关闭 修改 页签释放单据锁"
+   }
+  },
+  {
+   "name": "成功/冲突提示-确定",
+   "role": "button",
+   "locator": {
+    "backendNodeIds_seen": [
+     29565,
+     29660,
+     29756,
+     29856,
+     33356,
+     34127
+    ],
+    "note": "保存/提交/审核/反审核/删除成功提示与删除冲突提示均约2秒自动消失（Target detached）"
+   }
+  },
+  {
+   "name": "列表-刷新/过滤/选项/退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeIds": [
+     29999,
+     29995,
+     30095,
+     30166
+    ],
+    "page": "list"
+   }
+  },
+  {
+   "name": "过滤面板-取消/确定",
+   "role": "link",
+   "locator": {
+    "page": "filter_panel",
+    "cancel": 13496,
+    "ok": 13501,
+    "note": "上一阶段已验证打开/关闭"
+   }
+  },
+  {
+   "name": "员工信息字段区(自动带出)",
+   "role": "textbox",
+   "locator": {
+    "page": "form_new",
+    "backendNodeIds": [
+     3322,
+     3347,
+     3350,
+     3353,
+     3360
+    ],
+    "state": "选员工后仍需数据源填充，当前 disabled"
+   }
+  },
+  {
+   "name": "任岗开始日期",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 3083,
+    "default": "2026/11/16",
+    "selectButton": 3088
+   }
+  }
+ ]
+}

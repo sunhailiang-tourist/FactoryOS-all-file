@@ -1,0 +1,26 @@
+{
+  "schema_version": "bu.rea_handoff.v1",
+  "explore_trace_ref": "browser_use/v1/explore_trace.json",
+  "leaf_ref": {
+    "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+    "node_id": "565dc142-5278-4bdc-be8a-540b06ee88d7",
+    "project_name": "金蝶云星空",
+    "module_name": "基础资料",
+    "function_name": "库存检验控制码",
+    "artifact_root": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/基础资料/库存检验控制码"
+  },
+  "phases": [
+    {
+      "name": "enter",
+      "ok": false,
+      "agent_status": "failed"
+    }
+  ],
+  "qualified": false,
+  "nav_path_hints": [],
+  "controls_semantic": [],
+  "mutation_constraints": [],
+  "steps_projection": [],
+  "controls_projection": [],
+  "notes": "not_qualified_for_reverse; gate reasons=Q3_not_business_full_success,Q4_phase_incomplete:enter,Q4_phase_incomplete:enumerate,Q4_phase_incomplete:crud,Q6_missing_intent:read,Q6_missing_intent:create,Q6_missing_intent:update,Q6_missing_intent:delete"
+}

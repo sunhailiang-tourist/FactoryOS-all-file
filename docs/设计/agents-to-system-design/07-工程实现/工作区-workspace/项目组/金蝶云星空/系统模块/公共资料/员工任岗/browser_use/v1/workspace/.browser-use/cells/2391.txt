@@ -1,0 +1,156 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=fC86fCoqbWx8KioyfCoqMFpeL1oxKlslLC1aLCUsXSksJTEpLColLVwsXi0oLV0qLzAofCoqJHwqKmthXHwqKjJ8KiouWTEpKl5bWSVbLi0oJSwuWTAlWlkwKiVcWV1eLl4uKS4xXVp8KiokfCoqY11xfCoqMnwqKmRlXlpqaV9xYihcK3JjbG5oYWUoZWAoX3wqKiR8KipkW2h8KioyfC86fCoqPjtgYz9NQUdkXEVZYWY7Z2ZrZF18KioyXllka10kfCoqPjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPkFrPGFrWVpkXVw%2FamFcSmdvO2docXwqKjJeWWRrXSR8Kio%2BQWs8YWtZWmRdXDtdZGRLXVtsYWdmfCoqMl5ZZGtdJHwqKj4%2BYV1kXDxha1laZF1cS2BnbzpnalxdanwqKjJeWWRrXSR8Kio%2BRGFrbEltYVtjPmFkbF1qOllbY0dkXHwqKjJeWWRrXSR8Kio%2BQWVfPmFkXTtnZWhqXWtrfCoqMl5ZZGtdJHwqKj5LcWtsXWVMYWhrSm1kXXwqKjJ8Kip8KiokfCoqPk1mOWRkZ29MWVpkXTtnZG1lZjltbGdAYVxcXWZ8KioyXllka10kfCoqPjtgY0xnZ2Q6WWo%2BZ2ZsRFlqX11FZ1xdfCoqMl5ZZGtdJHwqKj5NZjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPjtkZ2tdREpMYWhrfCoqMl5ZZGtdfC88fC88&custparam=
+[449] link "上海光梭未来"
+[451] link "孙海亮"
+[454] link "在线客服"
+[456] link "帮助"
+[458] link "消息"
+[427] textbox
+[428] textbox
+[429] textbox
+[464] tab
+[465] tab selected
+[15415] tab "员工任岗信息列表"
+[37619] tab "员工任岗信息列表"
+我的
+员工服务
+财务会计
+税务管理
+成本管理
+资产管理
+管理会计
+供应链
+PLM
+电商与分销
+生产制造
+智慧车间MES
+质量管理
+流程中心
+星空云服务
+经营分析
+RPA机器人
+基础管理
+基础资料
+公共设置
+消息平台
+业务监控预警
+实施平台
+翻译平台
+移动设置
+报表秀秀
+特性集成
+系统管理
+移动应用
+*[1192] link
+主数据
+*[2886] link "物料"
+*[2895] link "物料列表"
+*[2904] link "供应商"
+*[2913] link "供应商列表"
+*[2922] link "客户"
+*[2931] link "客户列表"
+*[2940] link "部门"
+*[2949] link "部门列表"
+*[2958] link "员工"
+*[2967] link "员工列表"
+公共资料
+*[2984] link "币别"
+*[2993] link "费用项目"
+*[3002] link "岗位信息"
+*[3011] link "岗位信息列表"
+*[3020] link "岗位汇报关系"
+*[3029] link "岗位汇报体系"
+*[3038] link "联系对象列表"
+*[3047] link "员工任岗"
+*[3056] link "员工任岗明细"
+*[3065] link "薪资项"
+*[3074] link "薪资"
+*[3083] link "薪资汇总"
+*[3092] link "业务员列表"
+*[3101] link "业务组列表"
+*[3110] link "计量单位列表"
+*[3119] link "存货类别列表"
+*[3128] link "物料模板列表"
+*[3137] link "物料单位换算列表"
+*[3146] link "组织形态列表"
+*[3155] link "安全库存设置"
+*[3164] link "工作日历模板列表"
+*[3173] link "工作日历列表"
+*[3182] link "班制列表"
+*[3191] link "班次列表"
+*[3200] link "成本中心"
+*[3217] link "单据类型"
+*[3226] link "单据类型列表"
+*[3243] link "编码规则"
+*[3252] link "编码规则列表"
+财务会计
+*[3269] link "汇率体系"
+*[3278] link "会计日历"
+*[3287] link "会计核算体系"
+*[3296] link "银行"
+*[3305] link "银行账号"
+*[3314] link "会计政策"
+*[3323] link "其他往来单位"
+*[3332] link "现金账号"
+*[3341] link "结算方式"
+*[3350] link "差旅费类型"
+税务管理
+*[3367] link "税收制度列表"
+*[3376] link "税种列表"
+*[3385] link "税率列表"
+*[3394] link "税务规则列表"
+供应链
+*[3411] link "仓库列表"
+*[3420] link "仓位值集列表"
+辅助属性
+*[3437] link "辅助属性列表"
+*[3446] link "辅助属性值列表"
+*[3455] link "辅助属性值批量复制"
+*[3464] link "辅助属性值组合列表"
+辅助资料
+*[3481] link "辅助资料列表"
+多语言管理
+*[3498] link "多语言文本翻译"
+快递100
+*[3515] link "快递100物流公司列表"
+预置基础资料
+*[3532] link "预置基础资料1"
+*[3541] link "预置基础资料2"
+*[3550] link "预置基础资料3"
+*[3559] link "预置基础资料4"
+*[3568] link "预置基础资料5"
+[430] textbox
+[431] textbox
+[432] textbox
+[/state]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=Ma
+[449] link "上海光梭未来"
+[451] link "孙海亮"
+[454] link "在线客服"
+[456] link "帮助"
+[458] link "消息"
+[427] textbox
+[428] textbox
+[429] textbox
+[464] tab
+[465] tab selected
+[15415] tab "员工任岗信息列表"
+[37619] tab "员工任岗信息列表"
+我的
+员工服务
+财务会计
+税务管理
+成本管理
+资产管理
+管理会计
+供应链
+PLM
+电商与分销
+生产制造
+智慧车间MES
+质量管理
+流程中心
+星空云服务
+经营分析
+RPA机器人
+基础管理
+基础资料

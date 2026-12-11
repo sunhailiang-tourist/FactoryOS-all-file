@@ -1,0 +1,385 @@
+{
+  "phase": "r1_evidence_skeleton",
+  "status": "needs_human",
+  "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+  "node_id": "77eda487-00fa-41fb-b535-47e6370ca1d3",
+  "job_id": "2505eeda-def6-4032-bf52-9a3c7e64d1af",
+  "verb": "lookup_bd_operator",
+  "form_id": "BD_OPERATOR",
+  "evidence_dir": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1",
+  "artifacts": {
+    "root": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1",
+    "path_names": {
+      "root": "项目组",
+      "project_name": "金蝶云星空",
+      "module_name": "公共资料",
+      "function_name": "业务员列表"
+    },
+    "capability_function_dir": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表",
+    "resource_map": {
+      "ok": true,
+      "skipped": true,
+      "reason": "fingerprint_unchanged",
+      "proposals_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/prior/resource_map/v1/proposals.json",
+      "pack_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/prior/resource_map/v1/pack.json",
+      "report_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/prior/resource_map/v1/report.json",
+      "coverage": {
+        "state": "S0",
+        "aligned": false,
+        "display": "未对齐",
+        "channels_hit": [
+          "sql_schema"
+        ],
+        "channels_miss": [
+          "openapi"
+        ],
+        "missing_hint": "openapi,sql_schema"
+      },
+      "op_manifest_patch": [],
+      "pack": {
+        "schema": "arw.resource_map.pack.v1",
+        "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+        "leaf": {
+          "node_id": "77eda487-00fa-41fb-b535-47e6370ca1d3",
+          "object_keys": {
+            "form_id": "BD_OPERATOR"
+          },
+          "display_name": "业务员列表"
+        },
+        "op_hints": [],
+        "field_allowlist": [],
+        "rea_inject": {
+          "forbid_openapi_path_binding": true
+        },
+        "sql_match": {
+          "strategy": "proposed_existence",
+          "tables_hit": [
+            "T_BD_OPERATOR"
+          ],
+          "status": "hit",
+          "reason": null
+        },
+        "reasons": [],
+        "coverage": {
+          "state": "S0",
+          "aligned": false,
+          "display": "未对齐",
+          "channels_hit": [
+            "sql_schema"
+          ],
+          "channels_miss": [
+            "openapi"
+          ],
+          "missing_hint": "openapi,sql_schema"
+        }
+      },
+      "reasons": [
+        "fingerprint_unchanged"
+      ]
+    },
+    "standby_package": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1/standby_package.json",
+    "business_flow_reference": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1/business_flow_reference.json",
+    "notes": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1/notes.md",
+    "schema": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1/schema/summary.json",
+    "rea_capture": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/05-证据与试金石/REA主粮/har/lookup_bd_operator-BD_OPERATOR.har",
+    "capture_via": "live_cdp",
+    "har": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/05-证据与试金石/REA主粮/har/lookup_bd_operator-BD_OPERATOR.har",
+    "gold_samples_count": 4,
+    "执行策略": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1/执行策略.md",
+    "compare": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1/gold/compare.json",
+    "source_adjudication": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1/source_adjudication.json",
+    "capability_units": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1/capability_units.json",
+    "units_summary": {
+      "total": 10,
+      "ready": 0,
+      "blocked": 0,
+      "discovered": 10
+    },
+    "corroboration_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/prior/corroboration/v1.json",
+    "corroboration_pack": {
+      "openapi": "fuzzy",
+      "sql": "hit",
+      "rules": "miss"
+    },
+    "gap_ledger_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/prior/resource_map/v1/gap_ledger.json",
+    "capture_plan_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/prior/resource_map/v1/capture_plan.json",
+    "closure_suggested": "unknown",
+    "gap_ledger_summary": {
+      "ready": 0,
+      "blocked": 0,
+      "catalog_miss": true,
+      "total": 10,
+      "clickable_constructible_ratio": 1.0
+    },
+    "corroboration_loop": {
+      "disk_ops": 10,
+      "rebuild_ops": 10,
+      "pending": 0,
+      "clickable_constructible_ratio": 1.0,
+      "pack_openapi_status": "fuzzy",
+      "pack_sql_status": "hit",
+      "captured": 0
+    },
+    "capture_drain": {
+      "enabled": true,
+      "attempted": 0,
+      "captured": 0,
+      "failed": 0,
+      "skipped": 0,
+      "stopped_reason": "queue_exhausted",
+      "remaining_pending": 0,
+      "allow_writes": false
+    },
+    "capture_active_op": null,
+    "prior_r1_skipped": "r1_consume_disabled",
+    "corroboration_refreshed": true
+  },
+  "capability_units": {
+    "version": 1,
+    "schema": "arw.capability_units.v1",
+    "generated_at": "2026-11-11T05:22:48.025769+00:00",
+    "form_id": "BD_OPERATOR",
+    "node_id": "77eda487-00fa-41fb-b535-47e6370ca1d3",
+    "verb": "lookup_bd_operator",
+    "units": [
+      {
+        "unit_id": "u.BD_OPERATOR.lookup",
+        "kind": "lookup_eq",
+        "op_id": "lookup",
+        "title": "只读查询(BD_OPERATOR)",
+        "source": "form_id",
+        "morphology": "M0_lookup",
+        "form_id": "BD_OPERATOR",
+        "risk_class": "R0_read",
+        "evidence": {
+          "har": null,
+          "gold_samples": 1,
+          "api_binding": {
+            "mode": "lookup_shell",
+            "path": "R5/代码包/"
+          }
+        },
+        "status": "discovered",
+        "package_rel": "R5/代码包/",
+        "reasons": []
+      },
+      {
+        "unit_id": "u.BD_OPERATOR.0b090a33-c2e4-4be8-a19e-74f206608cae",
+        "kind": "form_operation",
+        "op_id": "0b090a33-c2e4-4be8-a19e-74f206608cae",
+        "title": "删除分录单据体",
+        "source": "business_flow_reference.side_ops",
+        "morphology": "M1_parallel",
+        "form_id": "BD_OPERATOR",
+        "risk_class": "Rx_unresolved",
+        "evidence": {
+          "har": null,
+          "gold_samples": 0,
+          "api_binding": null
+        },
+        "status": "discovered",
+        "package_rel": "R5/units/0b090a33-c2e4-4be8-a19e-74f206608cae/",
+        "reasons": []
+      },
+      {
+        "unit_id": "u.BD_OPERATOR.BatchAddGroup",
+        "kind": "form_operation",
+        "op_id": "BatchAddGroup",
+        "title": "批量添加业务组（空操作）",
+        "source": "business_flow_reference.side_ops",
+        "morphology": "M1_parallel",
+        "form_id": "BD_OPERATOR",
+        "risk_class": "R0_noop",
+        "evidence": {
+          "har": null,
+          "gold_samples": 1,
+          "api_binding": {
+            "mode": "noop",
+            "path": null
+          }
+        },
+        "status": "discovered",
+        "package_rel": "R5/units/BatchAddGroup/",
+        "reasons": [],
+        "noop_allowed": true
+      },
+      {
+        "unit_id": "u.BD_OPERATOR.Delete",
+        "kind": "form_operation",
+        "op_id": "Delete",
+        "title": "删除(空操作)",
+        "source": "business_flow_reference.side_ops",
+        "morphology": "M1_parallel",
+        "form_id": "BD_OPERATOR",
+        "risk_class": "R0_noop",
+        "evidence": {
+          "har": null,
+          "gold_samples": 1,
+          "api_binding": {
+            "mode": "noop",
+            "path": null
+          }
+        },
+        "status": "discovered",
+        "package_rel": "R5/units/Delete/",
+        "reasons": [],
+        "noop_allowed": true
+      },
+      {
+        "unit_id": "u.BD_OPERATOR.DeleteSubEntry",
+        "kind": "form_operation",
+        "op_id": "DeleteSubEntry",
+        "title": "删除子单据体分录",
+        "source": "business_flow_reference.side_ops",
+        "morphology": "M1_parallel",
+        "form_id": "BD_OPERATOR",
+        "risk_class": "Rx_unresolved",
+        "evidence": {
+          "har": null,
+          "gold_samples": 0,
+          "api_binding": null
+        },
+        "status": "discovered",
+        "package_rel": "R5/units/DeleteSubEntry/",
+        "reasons": []
+      },
+      {
+        "unit_id": "u.BD_OPERATOR.Export",
+        "kind": "form_operation",
+        "op_id": "Export",
+        "title": "导出",
+        "source": "business_flow_reference.side_ops",
+        "morphology": "M1_parallel",
+        "form_id": "BD_OPERATOR",
+        "risk_class": "Rx_unresolved",
+        "evidence": {
+          "har": null,
+          "gold_samples": 0,
+          "api_binding": null
+        },
+        "status": "discovered",
+        "package_rel": "R5/units/Export/",
+        "reasons": []
+      },
+      {
+        "unit_id": "u.BD_OPERATOR.ExportData",
+        "kind": "form_operation",
+        "op_id": "ExportData",
+        "title": "引出",
+        "source": "business_flow_reference.side_ops",
+        "morphology": "M1_parallel",
+        "form_id": "BD_OPERATOR",
+        "risk_class": "Rx_unresolved",
+        "evidence": {
+          "har": null,
+          "gold_samples": 0,
+          "api_binding": null
+        },
+        "status": "discovered",
+        "package_rel": "R5/units/ExportData/",
+        "reasons": []
+      },
+      {
+        "unit_id": "u.BD_OPERATOR.NewSubEntry",
+        "kind": "form_operation",
+        "op_id": "NewSubEntry",
+        "title": "新增子单据体分录",
+        "source": "business_flow_reference.side_ops",
+        "morphology": "M1_parallel",
+        "form_id": "BD_OPERATOR",
+        "risk_class": "Rx_unresolved",
+        "evidence": {
+          "har": null,
+          "gold_samples": 0,
+          "api_binding": null
+        },
+        "status": "discovered",
+        "package_rel": "R5/units/NewSubEntry/",
+        "reasons": []
+      },
+      {
+        "unit_id": "u.BD_OPERATOR.Save",
+        "kind": "form_operation",
+        "op_id": "Save",
+        "title": "保存",
+        "source": "business_flow_reference.side_ops",
+        "morphology": "M1_parallel",
+        "form_id": "BD_OPERATOR",
+        "risk_class": "Rx_unresolved",
+        "evidence": {
+          "har": null,
+          "gold_samples": 0,
+          "api_binding": null
+        },
+        "status": "discovered",
+        "package_rel": "R5/units/Save/",
+        "reasons": []
+      },
+      {
+        "unit_id": "u.BD_OPERATOR.c93da0cd-f2f2-4721-b665-0eec3a4d0734",
+        "kind": "form_operation",
+        "op_id": "c93da0cd-f2f2-4721-b665-0eec3a4d0734",
+        "title": "新增分录单据体",
+        "source": "business_flow_reference.side_ops",
+        "morphology": "M1_parallel",
+        "form_id": "BD_OPERATOR",
+        "risk_class": "Rx_unresolved",
+        "evidence": {
+          "har": null,
+          "gold_samples": 0,
+          "api_binding": null
+        },
+        "status": "discovered",
+        "package_rel": "R5/units/c93da0cd-f2f2-4721-b665-0eec3a4d0734/",
+        "reasons": []
+      }
+    ],
+    "summary": {
+      "total": 10,
+      "ready": 0,
+      "blocked": 0,
+      "discovered": 10
+    }
+  },
+  "adjudication": {
+    "schema": "arw.source_adjudication.v1",
+    "capability_verb": "lookup_bd_operator",
+    "authoritative": null,
+    "candidate": {
+      "kind": "k3_execute_bill_query",
+      "form_id": "BD_OPERATOR",
+      "note": "仅来自菜单/待命包候选；须黄金对照后升 authoritative"
+    },
+    "banned_sources": [
+      {
+        "hint": "机器标为可独立候选（有 FormId+查询类语义）；开拆前请人确认",
+        "reason": "HITL 易混说明（待人写成明确 FormId）"
+      }
+    ],
+    "evidence_refs": [
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1/standby_package.json",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1/business_flow_reference.json",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1/notes.md",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1/schema/summary.json",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/05-证据与试金石/REA主粮/har/lookup_bd_operator-BD_OPERATOR.har",
+      "live_cdp",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/05-证据与试金石/REA主粮/har/lookup_bd_operator-BD_OPERATOR.har",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1/执行策略.md",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1/gold/compare.json"
+    ],
+    "adjudicated_at": "2026-11-11T05:22:47Z",
+    "adjudicator": "job_candidate_only",
+    "blockers": []
+  },
+  "blockers": [],
+  "flow_notice": "已带入业务流程图作为参考，未核查，不能当单据顺序",
+  "compare_notice": "本轮已拉起浏览器取证并核对通过，执行策略已写入",
+  "message": "证据骨架已落盘；缺匹配 HAR 或未跑 ≥2 黄金对照 → needs_human（非失败、非假绿）",
+  "next": [
+    "再点逆向：取证须带上查询响应正文，自动抽 ≥2 行写入黄金",
+    "若环境本身不足 2 行：在库里备齐样例后再取证，或节点填写 ≥2 条 gold_samples",
+    "人确认 source_adjudication.authoritative"
+  ]
+}

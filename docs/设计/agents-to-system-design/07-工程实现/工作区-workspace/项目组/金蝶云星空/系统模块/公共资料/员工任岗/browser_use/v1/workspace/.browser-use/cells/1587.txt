@@ -1,0 +1,2 @@
+新增: {'x': 169, 'y': 97}
+form buttons: [{'t': '', 'x': 297, 'y': 319, 'cls': 'k-select'}, {'t': 'select', 'x': 612, 'y': 241, 'cls': 'k-select kd-editor-btn'}, {'t': 'select', 'x': 612, 'y': 266, 'cls': 'k-select kd-editor-btn'}, {'t': '', 'x': 612, 'y': 293, 'cls': 'k-select'}, {'t': 'select', 'x': 297, 'y': 243, 'cls': 'k-select kd-editor-btn'}, {'t': 'CN', 'x': 609, 'y': 438, 'cls': 'k-select kd-editor-btn'}]

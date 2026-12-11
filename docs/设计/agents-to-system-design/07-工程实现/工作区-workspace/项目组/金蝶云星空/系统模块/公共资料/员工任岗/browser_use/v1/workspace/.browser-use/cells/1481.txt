@@ -1,0 +1,2 @@
+['acted', 'acted_at', 'cdp', 'click', 'dialogs', 'drain_events', 'events', 'inflight', 'last', 'last_net', 'log', 'nav_errors', 'settle', 'state', 'type']
+['activate_tab', 'close_tab', 'current_tab', 'ensure_real_tab', 'goto_url', 'list_tabs', 'new_tab', 'switch_tab']

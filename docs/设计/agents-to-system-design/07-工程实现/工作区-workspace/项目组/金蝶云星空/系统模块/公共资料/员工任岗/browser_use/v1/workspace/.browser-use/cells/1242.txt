@@ -1,0 +1,14 @@
+{'ph': '', 'val': '100', 'dis': True, 'type': 'text'}
+{'ph': '', 'val': 'BM000012', 'dis': True, 'type': 'text'}
+{'ph': '', 'val': '100', 'dis': True, 'type': 'text'}
+{'ph': '', 'val': 'GW000093', 'dis': True, 'type': 'text'}
+{'ph': '保存时自动生成', 'val': '0001_GW000093_1', 'dis': True, 'type': 'text'}
+{'ph': '', 'val': '2024/12/31', 'dis': True, 'type': 'text'}
+{'ph': '', 'val': '肖启波', 'dis': True, 'type': 'text'}
+{'ph': '', 'val': '', 'dis': True, 'type': 'text'}
+{'ph': '', 'val': ' ', 'dis': True, 'type': 'text'}
+{'ph': '', 'val': ' ', 'dis': True, 'type': 'text'}
+{'ph': '', 'val': ' ', 'dis': True, 'type': 'text'}
+{'ph': '', 'val': ' ', 'dis': True, 'type': 'textarea'}
+{'ph': '', 'val': ' ', 'dis': True, 'type': 'textarea'}
+['', '', '新增', '保存', '提交', '审核', '', '业务操作', '', '人员详细信息', '业务查询', '前一', '后一', '列表', '选项', '退出']

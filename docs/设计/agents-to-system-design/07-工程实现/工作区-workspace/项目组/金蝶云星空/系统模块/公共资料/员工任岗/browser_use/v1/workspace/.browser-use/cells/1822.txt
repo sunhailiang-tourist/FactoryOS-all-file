@@ -1,0 +1,4 @@
+hit: SPAN.kdmenuitem-content 
+是 button: [{'x': 1039, 'y': 373, 'w': 99, 'h': 34}, {'x': 1044, 'y': 373, 'w': 94, 'h': 34}]
+row after delete: |004|马腾|否|004_GW000095_1|仓储部|仓管员|否|否|已审核|否
+messages: ["操作过于频繁，请稍后再试！|确定"]

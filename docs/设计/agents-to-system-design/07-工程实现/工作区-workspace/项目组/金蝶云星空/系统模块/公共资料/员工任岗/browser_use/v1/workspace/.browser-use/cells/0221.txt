@@ -1,0 +1,87 @@
+(selector, text, clear_first=True, timeout=0.0)
+def fill_input(selector, text, clear_first=True, timeout=0.0):
+    """Fill a framework-managed input (React controlled, Vue v-model, Ember tracked).
+
+    type_text() uses Input.insertText which bypasses framework event listeners and leaves
+    submit buttons disabled. This helper focuses the element, clears it, types via real
+    key events, then fires synthetic input+change events so the framework sees the update.
+
+    Raises RuntimeError if the element is not found. Pass timeout>0 to wait for
+    late-rendered elements (e.g. after a route change) before typing.
+    """
+    if timeout > 0:
+        if not wait_for_element(selector, timeout=timeout):
+            raise RuntimeError(f"fill_input: element not found: {selector!r}")
+    focused = js(
+        f"(()=>{{const e=document.querySelector({json.dumps(selector)});"
+        f"if(!e)return false;e.focus();return true;}})()"
+    )
+    if not focused:
+        raise RuntimeError(f"fill_input: element not found: {selector!r}")
+    if clear_first:
+        # Dispatch select-all directly — NOT via press_key, which always emits a
+        # `char` event for single-char keys. With Ctrl/Cmd held, that `char`
+        # makes Chrome treat the input as a printable "a" instead of firing the
+        # select-all shortcut, leaving the field uncleared.
+        mods = _select_all_modifier()
+        select_all = {"key": "a", "code": "KeyA", "modifiers": mods,
+                      "windowsVirtualKeyCode": 65, "nativeVirtualKeyCode": 65,
+                      "commands": ["SelectAll"]}
+        cdp("Input.dispatchKeyEvent", type="rawKeyDown", **select_all)
+        cdp("Input.dispatchKeyEvent", type="keyUp",
+            **{k: v for k, v in select_all.items() if k != "commands"})
+        press_key("Backspace")
+    for ch in text:
+        press_key(ch)
+    js(
+        f"(()=>{{const e=document.querySelector({json.dumps(selector)});"
+        f"if(!e)return;"
+        f"e.dispatchEvent(new Event('input',{{bubbles:true}}));"
+        f"e.dispatchEvent(new Event('change',{{bubbles:true}}));}})();"
+    )
+
+	def type_secret(name, id=None):
+		"""Type the secret called `name` into the input with backendNodeId `id`, replacing its text, or into the focused
+		element. Its value is hidden from your text output.
+		A domain-scoped secret types only while the frame that receives the text matches its domain. A secret whose
+		name ends in 'bu_2fa_code' is a TOTP seed: the current 6-digit code is typed, never the seed (0.x)."""
+		candidates = [(totp(v) if name.endswith('bu_2fa_code') else v, scope) for n, v, scope in secrets if n == name]
+		if not candidates:
+			raise KeyError(f'No secret named {name!r}; secret_names() lists them')
+		scoped = [(v, scope) for v, scope in candidates if scope is not None]
+		if id is not None:  # Pi's fillSecret(name, backendNodeId); focus and select the text so the keys replace it, as bu.type
+			helpers.cdp('DOM.focus', backendNodeId=id)
+			a = {'key': 'a', 'code': 'KeyA', 'windowsVirtualKeyCode': 65, 'modifiers': 2}
+			helpers.cdp('Input.dispatchKeyEvent', type='rawKeyDown', **a, commands=['selectAll'])
+			helpers.cdp('Input.dispatchKeyEvent', type='keyUp', **a)
+		try:  # the browser's own records (frame trees, isolated worlds), never page JS
+			url, node = _recipient()
+		except Exception:  # unknown recipient: scoped secrets fail closed below
+			url, node = '', {}
+
+		def type_into_field(value: str) -> None:
+			attrs, editable = (node or {}).get('attributes') or [], (node or {}).get('_editable')
+			page = node is not None and node.get('nodeName') in ('BODY', 'HTML')
+			if node is None or (page and (not editable if editable is not None else 'contenteditable' not in attrs[::2])):
+				# the keys went to the page itself and type_secret returned None: the agent believed it typed the value
+				where = 'nothing' if node is None else f'the page <{node["nodeName"].lower()}>'
+				raise RuntimeError(f'type_secret({name!r}): no field is focused ({where} is). Click or focus the input first.')
+			if editable is False:  # a button, a read-only or disabled input, contenteditable="false"
+				raise RuntimeError(
+					f'type_secret({name!r}): the focused <{node["nodeName"].lower()}> is not an editable field. Click or focus '
+					'the input first.'
+				)
+			_type_keys(value)
+
+		if scoped:
+			for value, scope in scoped:
+				if url and domain_matches(url, scope):
+					return type_into_field(value)
+		for value, scope in candidates:
+			if scope is None:
+				return type_into_field(value)
+		raise PermissionError(
+			f'Secret {name!r} may only be typed on {", ".join(sorted({s for _, s in scoped}))}; the focused frame is '
+			f'{url or "unknown"}. Focus a field on the right site first.'
+		)
+

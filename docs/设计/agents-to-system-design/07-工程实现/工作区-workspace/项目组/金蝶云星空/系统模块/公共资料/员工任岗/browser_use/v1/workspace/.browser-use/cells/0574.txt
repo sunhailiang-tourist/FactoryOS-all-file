@@ -1,0 +1,14 @@
+============ stage3_crud_result.json len: 18965
+ - S1 other confirm_session | 确认会话(孙海亮)与列表页签 | ok= True | 免登录
+ - S2 read query_filter | 查询(读): 快捷过滤关键字=0001 回车 | ok= True | 结果 共13行(员工任岗编码包含0001, 如0001_GW000093_1/220_GW000123_1等), 1页/共13行
+ - S3 read query_filter | 查询(读): 关键字=LX216 回车; 验证过滤响应性 | ok= True | 共1行, 仅 LX216_GW000123_1; 附注: 清空输入后回车不刷新(过滤模型粘滞), 重置可清输入但空关键字查询返回共0行(系统行为, 已如实记录)
+ - S4 create open_form+lookup_emp | 新增(写): 切到「员工任岗-新增」页签, 员工字段lookup选择 LX216 施发荣 | ok= True | 首次点行链接误开员工资料查看层→退出(40282)关闭; 改为点行选中(k-state-selected)+返回数据, 员工=施发荣
+ - S5 create lookup_position | 新增(写): 就任岗位lookup选择 GW000093 销售员 | ok= True | 返回数据后 所属部门自动带出=BM000012 业务部; 是否主岗位保持不勾(施发荣已有主任岗)
+ - S6 create fill_desc_with_recovery | 新增(写): 填写描述 agent-e2e-20261116 | ok= True | 一次失败: bu.type(4968)被就任岗位模糊下拉遮挡(covered); 且表单出现「内容已经修改」提示条, 点取消(181,182)回滚误输入; 重新
+ - S7 create save | 新增(写): 点击保存 | ok= True | 提示「员工任岗编码为 LX216_GW000093_1 员工名称为 施发荣 的员工任岗信息，保存成功！」; 编码自动生成; 页签转为「员工任岗信息-修改」; 数
+ - S8 update edit+save | 编辑(写): 修改描述为 agent-e2e-20261116-upd 并保存 | ok= True | selectAll+Backspace+type_text; 再次提示保存成功; 读回验证 textarea.value=agent-e2e-20261116-
+ - S9 read query_verify | 查询(读): 列表过滤 LX216_GW000093 验证新记录落库 | ok= True | 共1行: LX216_GW000093_1 业务部 销售员 创建 — 新增读回一致
+ - S10 delete select_row+delete | 删除(写): 勾选行并点删除(第一次尝试) | ok= False | 已选1行; 删除被拒: 孙海亮 使用业务单据「员工任岗信息」业务操作 [员工任岗信息-LX216_GW000093_1-修改] 冲突，请稍候再使用 — 单据仍在
+ - S11 delete close_tab+retry_delete | 删除(写): 退出表单页签释放业务锁后重试删除 | ok= True | 退出无脏数据提示直接关闭; 重试删除→提示「…LX216_GW000093_1…删除成功！」; 列表 共0行, 「很抱歉，暂时没有相关数据~」
+ - S12 read cleanup_verify | 恢复现场并验证: 重置过滤+查询; 关键字0001复查询 | ok= True | 空关键字查询返回0行(系统行为); 0001→共13行且渲染正常, 确认其余数据完好、被删记录不在列表
+============ stage3_crud_checkpoint.json len: 145

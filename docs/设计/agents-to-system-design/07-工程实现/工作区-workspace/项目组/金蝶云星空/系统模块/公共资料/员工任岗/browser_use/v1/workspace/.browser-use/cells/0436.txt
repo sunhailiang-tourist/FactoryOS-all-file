@@ -1,0 +1,83 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=S11oS1hYPDtLWFhgS1hYKlcrKykpX1ZTWitfW1NaKiopU15fWl5TWFwrKV1fWy0oVl5bS1hYUktYWDowK0tYWGBLWFgtK14sXixdXVNeX14rU1osVilTKStbWlNYXyhfLSlaKVZXWi1LWFhSS1hYMixAS1hYYEtYWEFbOFopKFcoNStYOiotNio0Pi0%2BNzpWMUtYWFJLWFgzKjdLWFhgS11oS1hYbGkvMm17b3UzK3MoMDVpNjU6MyxLWFhgLSgzOixSS1hYbGkvMms1KCkzLCt5LDh4LDhLWFhgLSgzOixSS1hYbG86ajA6KCkzLCttOTAreDY%2BaTY3QEtYWGAtKDM6LFJLWFhsbzpqMDooKTMsK2ksMzN5LCo7MDY1S1hYYC0oMzosUktYWGxsMCwzK2owOigpMywreS82Pmg2OSssOUtYWGAtKDM6LFJLWFhscjA6O3c8MCoybDAzOyw5aCgqMnUzK0tYWGAtKDM6LFJLWFhsbzQubDAzLGk2NDc5LDo6S1hYYC0oMzosUktYWGx5QDo7LDR6MDc6eDwzLEtYWGBLWFhLWFhSS1hYbHs1ZzMzNj56KCkzLGk2Mzw0NWc8OzZuMCsrLDVLWFhgLSgzOixSS1hYbGkvMno2NjNoKDlsNjU7cig5LixzNissS1hYYC0oMzosUktYWGx7NWkvMms1KCkzLCt5LDh4LDhLWFhgLSgzOixSS1hYbGkzNjoscnh6MDc6S1hYYC0oMzosS11qS11q&custparam=
+[4684] file "3b474056-66ab-48d1-99e2-5c4af61e839f-FPHOTO-EDITOR_file" (hidden)
+[558] link "上海光梭未来"
+[560] link "孙海亮"
+[563] link "在线客服"
+[565] link "帮助"
+[567] link "消息"
+[534] textbox
+[535] textbox
+[536] textbox
+[573] tab
+[574] tab
+[3857] tab "员工任岗 - 新增" selected
+[4105] menuitem
+[3898] menuitem "新增 "
+[3910] menuitem "保存"
+[3922] menuitem "提交 "
+[3934] menuitem "审核 "
+[3946] menuitem
+[3949] menuitem "业务操作 "
+[3970] menuitem
+[3973] menuitem "人员详细信息"
+[4007] menuitem "列表"
+[4011] menuitem "选项 "
+[4031] menuitem "退出"
+[4453] tab "关键信息" selected
+[4463] tab "员工信息"
+关键信息 业务员类型
+[4621] listbox
+[4677] generic "支持ctrl+v粘贴截图"
+创建组织
+[4707] textbox = "100" disabled
+上海光梭未来 *
+[4717] checkbox "是否主岗位" unchecked
+所属部门
+[4730] button "select"
+[4733] textbox
+* 使用组织
+[4748] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[4761] button "select"
+[4764] textbox
+* 员工任岗编码
+[4772] textbox "保存时自动生成" disabled
+任岗开始日期
+[4775] combobox = "2026/11/16" collapsed
+[4780] button "select"
+* 员工
+[4793] button "select"
+[4796] textbox
+* 员工信息 性别
+[5014] textbox disabled
+移动电话
+[5039] textbox disabled
+固定电话
+[5042] textbox disabled
+电子邮箱
+[5045] textbox disabled
+联系地址
+[5052] textbox disabled
+描述
+[5061] button "CN"
+[5066] textbox
+[537] textbox
+[538] textbox
+[539] textbox
+[/state]
+[4105] menuitem
+[3898] menuitem "新增 "
+[3910] menuitem "保存"
+[3922] menuitem "提交 "
+[3934] menuitem "审核 "
+[3946] menuitem
+[3949] menuitem "业务操作 "
+[3970] menuitem
+[3973] menuitem "人员详细信息"
+[4007] menuitem "列表"
+[4011] menuitem "选项 "
+[4031] menuitem "退出"
+* 使用组织
+* 员工任岗编码
+* 员工
+* 员工信息 性别

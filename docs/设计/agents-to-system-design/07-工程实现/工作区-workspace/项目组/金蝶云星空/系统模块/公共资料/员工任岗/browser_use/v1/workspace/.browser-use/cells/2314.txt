@@ -1,0 +1,2 @@
+业务操作▾ popup: [{"txt": "禁用", "x": 334, "y": 136, "cls": "k-item k-state-default kdmenuitem kdmenu"}, {"txt": "反禁用", "x": 334, "y": 163, "cls": "k-item k-state-default kdmenuitem kdmenu"}]
+选项▾ popup: [{"txt": "选项", "x": 612, "y": 136, "cls": "k-item k-state-default kdmenuitem kdmenu"}, {"txt": "附件", "x": 612, "y": 163, "cls": "k-item k-state-default kdmenuitem kdmenu"}, {"txt": "流式配置", "x": 612, "y": 190, "cls": "k-item k-state-default k-last kdmenuitem"}]

@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "schema": "arw.capability_units.v1",
+  "generated_at": "2026-11-17T07:52:17.171911+00:00",
+  "form_id": "BD_NEWSTAFF",
+  "node_id": "9a6a3801-efe9-45fc-b5dc-ef4c3d24b607",
+  "verb": "BD_NEWSTAFF",
+  "units": [
+    {
+      "unit_id": "u.BD_NEWSTAFF.lookup",
+      "kind": "lookup_eq",
+      "op_id": "lookup",
+      "title": "只读查询(BD_NEWSTAFF)",
+      "source": "form_id",
+      "morphology": "M0_lookup",
+      "form_id": "BD_NEWSTAFF",
+      "risk_class": "R0_read",
+      "evidence": {
+        "har": null,
+        "gold_samples": 1,
+        "api_binding": {
+          "mode": "lookup_shell",
+          "path": "R5/代码包/"
+        },
+        "field_notes": {
+          "tables": [
+            "T_BAS_HRCLOUDMAPPING4S",
+            "T_BD_STAFF",
+            "T_BD_STAFFINTRANSINFO",
+            "T_BD_STAFFPOSTINFO",
+            "T_BD_STAFFROLE"
+          ],
+          "field_count": 57,
+          "source": "resource_map"
+        }
+      },
+      "status": "discovered",
+      "package_rel": "R5/代码包/",
+      "reasons": []
+    },
+    {
+      "unit_id": "u.BD_NEWSTAFF.Delete",
+      "kind": "form_operation",
+      "op_id": "Delete",
+      "title": "删除",
+      "source": "business_flow.side_ops",
+      "morphology": "M1_parallel",
+      "form_id": "BD_NEWSTAFF",
+      "risk_class": "Rx_unresolved",
+      "evidence": {
+        "har": null,
+        "gold_samples": 0,
+        "api_binding": null,
+        "field_notes": {
+          "tables": [
+            "T_BAS_HRCLOUDMAPPING4S",
+            "T_BD_STAFF",
+            "T_BD_STAFFINTRANSINFO",
+            "T_BD_STAFFPOSTINFO",
+            "T_BD_STAFFROLE"
+          ],
+          "field_count": 57,
+          "source": "resource_map"
+        }
+      },
+      "status": "discovered",
+      "package_rel": "R5/units/Delete/",
+      "reasons": []
+    },
+    {
+      "unit_id": "u.BD_NEWSTAFF.DoNothing",
+      "kind": "form_operation",
+      "op_id": "DoNothing",
+      "title": "同步",
+      "source": "business_flow.side_ops",
+      "morphology": "M1_parallel",
+      "form_id": "BD_NEWSTAFF",
+      "risk_class": "Rx_unresolved",
+      "evidence": {
+        "har": null,
+        "gold_samples": 0,
+        "api_binding": null,
+        "field_notes": {
+          "tables": [
+            "T_BAS_HRCLOUDMAPPING4S",
+            "T_BD_STAFF",
+            "T_BD_STAFFINTRANSINFO",
+            "T_BD_STAFFPOSTINFO",
+            "T_BD_STAFFROLE"
+          ],
+          "field_count": 57,
+          "source": "resource_map"
+        }
+      },
+      "status": "discovered",
+      "package_rel": "R5/units/DoNothing/",
+      "reasons": []
+    },
+    {
+      "unit_id": "u.BD_NEWSTAFF.ShowDetails",
+      "kind": "form_operation",
+      "op_id": "ShowDetails",
+      "title": "人员详细信息",
+      "source": "business_flow.side_ops",
+      "morphology": "M1_parallel",
+      "form_id": "BD_NEWSTAFF",
+      "risk_class": "Rx_unresolved",
+      "evidence": {
+        "har": null,
+        "gold_samples": 0,
+        "api_binding": null,
+        "field_notes": {
+          "tables": [
+            "T_BAS_HRCLOUDMAPPING4S",
+            "T_BD_STAFF",
+            "T_BD_STAFFINTRANSINFO",
+            "T_BD_STAFFPOSTINFO",
+            "T_BD_STAFFROLE"
+          ],
+          "field_count": 57,
+          "source": "resource_map"
+        }
+      },
+      "status": "discovered",
+      "package_rel": "R5/units/ShowDetails/",
+      "reasons": []
+    },
+    {
+      "unit_id": "u.BD_NEWSTAFF.UnAudit",
+      "kind": "form_operation",
+      "op_id": "UnAudit",
+      "title": "反审核",
+      "source": "business_flow.side_ops",
+      "morphology": "M1_parallel",
+      "form_id": "BD_NEWSTAFF",
+      "risk_class": "Rx_unresolved",
+      "evidence": {
+        "har": null,
+        "gold_samples": 0,
+        "api_binding": null,
+        "field_notes": {
+          "tables": [
+            "T_BAS_HRCLOUDMAPPING4S",
+            "T_BD_STAFF",
+            "T_BD_STAFFINTRANSINFO",
+            "T_BD_STAFFPOSTINFO",
+            "T_BD_STAFFROLE"
+          ],
+          "field_count": 57,
+          "source": "resource_map"
+        }
+      },
+      "status": "discovered",
+      "package_rel": "R5/units/UnAudit/",
+      "reasons": []
+    },
+    {
+      "unit_id": "u.BD_NEWSTAFF.main_chain",
+      "kind": "flow_chain",
+      "op_id": "main_chain",
+      "title": "单据主链",
+      "source": "business_flow.injectable",
+      "morphology": "M2_single_chain",
+      "form_id": "BD_NEWSTAFF",
+      "risk_class": "Rx_unresolved",
+      "evidence": {
+        "har": null,
+        "gold_samples": 1,
+        "api_binding": {
+          "mode": "local_replay",
+          "path": "chain:main_chain"
+        },
+        "field_notes": {
+          "tables": [
+            "T_BAS_HRCLOUDMAPPING4S",
+            "T_BD_STAFF",
+            "T_BD_STAFFINTRANSINFO",
+            "T_BD_STAFFPOSTINFO",
+            "T_BD_STAFFROLE"
+          ],
+          "field_count": 57,
+          "source": "resource_map"
+        }
+      },
+      "status": "discovered",
+      "package_rel": "R5/units/main_chain/",
+      "reasons": [],
+      "steps": [
+        {
+          "from": "op:Save",
+          "to": "op:Submit"
+        },
+        {
+          "from": "op:Submit",
+          "to": "op:Audit"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total": 6,
+    "ready": 0,
+    "blocked": 0,
+    "discovered": 6
+  }
+}

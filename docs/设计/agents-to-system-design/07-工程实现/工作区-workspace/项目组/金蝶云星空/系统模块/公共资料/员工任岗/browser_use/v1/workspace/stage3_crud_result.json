@@ -1,0 +1,300 @@
+{
+ "page_title": "金蝶云星空",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmYFlmZkg%2BOVlmZm5ZZmZlazo6ZzprN2FrazZnYWg3OGthbDdqOmFnazZlZGhnbWxpODZZZmZgWWZmQDpOWWZmbllmZk85RUY%2FTzc7R0RpPEw9ZEVFS2c6Sz1oR1lmZmBZZmZBOEVZZmZuWWt2WWZmenc9QHsqfSRBOSI2PkN3RENIQTpZZmZuOzZBSDpgWWZmenc9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmen1IeD5INjdBOjl7Rz45J0RMd0RFTllmZm47NkFIOmBZZmZ6fUh4Pkg2N0E6OXc6QUEoOjhJPkRDWWZmbjs2QUg6YFlmZnp6PjpBOXg%2BSDY3QTo5KD1ETHZERzk6R1lmZm47NkFIOmBZZmZ6IT5ISSZKPjhAej5BSTpHdjY4QCRBOVlmZm47NkFIOmBZZmZ6fUI8ej5BOndEQkVHOkhIWWZmbjs2QUg6YFlmZnooTkhJOkIpPkVIJ0pBOllmZm5ZZmZZZmZgWWZmeipDdUFBREwpNjdBOndEQUpCQ3VKSUR8Pjk5OkNZZmZuOzZBSDpgWWZmenc9QClEREF2Nkd6RENJITZHPDoiRDk6WWZmbjs2QUg6YFlmZnoqQ3c9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmendBREg6IScpPkVIWWZmbjs2QUg6WWt4WWt4&custparam=",
+ "steps": [
+  {
+   "step_id": "C1",
+   "phase": "read_query",
+   "action": "filter_and_query",
+   "intent": "读/查询：列表快捷过滤「员工任岗编码 包含 LX21」回车触发查询（单据查询 json）",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmYFlmZkg%2BOVlmZm5ZZmZlazo6ZzprN2FrazZnYWg3OGthbDdqOmFnazZlZGhnbWxpODZZZmZgWWZmQDpOWWZmbllmZk85RUY%2FTzc7R0RpPEw9ZEVFS2c6Sz1oR1lmZmBZZmZBOEVZZmZuWWt2WWZmenc9QHsqfSRBOSI2PkN3RENIQTpZZmZuOzZBSDpgWWZmenc9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmen1IeD5INjdBOjl7Rz45J0RMd0RFTllmZm47NkFIOmBZZmZ6fUh4Pkg2N0E6OXc6QUEoOjhJPkRDWWZmbjs2QUg6YFlmZnp6PjpBOXg%2BSDY3QTo5KD1ETHZERzk6R1lmZm47NkFIOmBZZmZ6IT5ISSZKPjhAej5BSTpHdjY4QCRBOVlmZm47NkFIOmBZZmZ6fUI8ej5BOndEQkVHOkhIWWZmbjs2QUg6YFlmZnooTkhJOkIpPkVIJ0pBOllmZm5ZZmZZZmZgWWZmeipDdUFBREwpNjdBOndEQUpCQ3VKSUR8Pjk5OkNZZmZuOzZBSDpgWWZmenc9QClEREF2Nkd6RENJITZHPDoiRDk6WWZmbjs2QUg6YFlmZnoqQ3c9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmendBREg6IScpPkVIWWZmbjs2QUg6WWt4WWt4&custparam=",
+   "note": "命中 共11行，含 LX212_GW000099_1(苏杉,重新审核) 与 LX213_GW000094_1(商林豪,创建)；CDP 网络证据：查询经 Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kds / CallByUrl.common.kds JSON 端点"
+  },
+  {
+   "step_id": "C2",
+   "phase": "write_create",
+   "action": "fill_and_save",
+   "intent": "写/新增：表单填 所属部门(BM000016 财务部)、就任岗位(GW000099 成本会计)、员工(苏杉)，点「保存」",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmYFlmZkg%2BOVlmZm5ZZmZlazo6ZzprN2FrazZnYWg3OGthbDdqOmFnazZlZGhnbWxpODZZZmZgWWZmQDpOWWZmbllmZk85RUY%2FTzc7R0RpPEw9ZEVFS2c6Sz1oR1lmZmBZZmZBOEVZZmZuWWt2WWZmenc9QHsqfSRBOSI2PkN3RENIQTpZZmZuOzZBSDpgWWZmenc9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmen1IeD5INjdBOjl7Rz45J0RMd0RFTllmZm47NkFIOmBZZmZ6fUh4Pkg2N0E6OXc6QUEoOjhJPkRDWWZmbjs2QUg6YFlmZnp6PjpBOXg%2BSDY3QTo5KD1ETHZERzk6R1lmZm47NkFIOmBZZmZ6IT5ISSZKPjhAej5BSTpHdjY4QCRBOVlmZm47NkFIOmBZZmZ6fUI8ej5BOndEQkVHOkhIWWZmbjs2QUg6YFlmZnooTkhJOkIpPkVIJ0pBOllmZm5ZZmZZZmZgWWZmeipDdUFBREwpNjdBOndEQUpCQ3VKSUR8Pjk5OkNZZmZuOzZBSDpgWWZmenc9QClEREF2Nkd6RENJITZHPDoiRDk6WWZmbjs2QUg6YFlmZnoqQ3c9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmendBREg6IScpPkVIWWZmbjs2QUg6WWt4WWt4&custparam=",
+   "note": "三个 F7 选择器逐一点选行(非链接单元格)+返回数据 回填；提示「员工任岗编码为LX212_GW000099_1…保存成功！」，单据页签转为「员工任岗信息 - 修改」"
+  },
+  {
+   "step_id": "C3",
+   "phase": "write_update",
+   "action": "check_and_save",
+   "intent": "写/更新：勾选「是否主岗位」并再次「保存」",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmYFlmZkg%2BOVlmZm5ZZmZlazo6ZzprN2FrazZnYWg3OGthbDdqOmFnazZlZGhnbWxpODZZZmZgWWZmQDpOWWZmbllmZk85RUY%2FTzc7R0RpPEw9ZEVFS2c6Sz1oR1lmZmBZZmZBOEVZZmZuWWt2WWZmenc9QHsqfSRBOSI2PkN3RENIQTpZZmZuOzZBSDpgWWZmenc9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmen1IeD5INjdBOjl7Rz45J0RMd0RFTllmZm47NkFIOmBZZmZ6fUh4Pkg2N0E6OXc6QUEoOjhJPkRDWWZmbjs2QUg6YFlmZnp6PjpBOXg%2BSDY3QTo5KD1ETHZERzk6R1lmZm47NkFIOmBZZmZ6IT5ISSZKPjhAej5BSTpHdjY4QCRBOVlmZm47NkFIOmBZZmZ6fUI8ej5BOndEQkVHOkhIWWZmbjs2QUg6YFlmZnooTkhJOkIpPkVIJ0pBOllmZm5ZZmZZZmZgWWZmeipDdUFBREwpNjdBOndEQUpCQ3VKSUR8Pjk5OkNZZmZuOzZBSDpgWWZmenc9QClEREF2Nkd6RENJITZHPDoiRDk6WWZmbjs2QUg6YFlmZnoqQ3c9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmendBREg6IScpPkVIWWZmbjs2QUg6WWt4WWt4&custparam=",
+   "note": "checkbox 原生 input 被 Kendo 隐藏，改用坐标点击可见 label 后 checked=True；再次保存成功"
+  },
+  {
+   "step_id": "C4",
+   "phase": "write_submit",
+   "action": "click",
+   "intent": "写/提交：点「提交」[3931]",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmYFlmZkg%2BOVlmZm5ZZmZlazo6ZzprN2FrazZnYWg3OGthbDdqOmFnazZlZGhnbWxpODZZZmZgWWZmQDpOWWZmbllmZk85RUY%2FTzc7R0RpPEw9ZEVFS2c6Sz1oR1lmZmBZZmZBOEVZZmZuWWt2WWZmenc9QHsqfSRBOSI2PkN3RENIQTpZZmZuOzZBSDpgWWZmenc9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmen1IeD5INjdBOjl7Rz45J0RMd0RFTllmZm47NkFIOmBZZmZ6fUh4Pkg2N0E6OXc6QUEoOjhJPkRDWWZmbjs2QUg6YFlmZnp6PjpBOXg%2BSDY3QTo5KD1ETHZERzk6R1lmZm47NkFIOmBZZmZ6IT5ISSZKPjhAej5BSTpHdjY4QCRBOVlmZm47NkFIOmBZZmZ6fUI8ej5BOndEQkVHOkhIWWZmbjs2QUg6YFlmZnooTkhJOkIpPkVIJ0pBOllmZm5ZZmZZZmZgWWZmeipDdUFBREwpNjdBOndEQUpCQ3VKSUR8Pjk5OkNZZmZuOzZBSDpgWWZmenc9QClEREF2Nkd6RENJITZHPDoiRDk6WWZmbjs2QUg6YFlmZnoqQ3c9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmendBREg6IScpPkVIWWZmbjs2QUg6WWt4WWt4&custparam=",
+   "note": "提示「…提交成功！」，表单全部字段转为 disabled 只读态；提交下拉含 提交/撤销 子项"
+  },
+  {
+   "step_id": "C5",
+   "phase": "write_audit",
+   "action": "click",
+   "intent": "写/审核：点「审核」[3943]",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmYFlmZkg%2BOVlmZm5ZZmZlazo6ZzprN2FrazZnYWg3OGthbDdqOmFnazZlZGhnbWxpODZZZmZgWWZmQDpOWWZmbllmZk85RUY%2FTzc7R0RpPEw9ZEVFS2c6Sz1oR1lmZmBZZmZBOEVZZmZuWWt2WWZmenc9QHsqfSRBOSI2PkN3RENIQTpZZmZuOzZBSDpgWWZmenc9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmen1IeD5INjdBOjl7Rz45J0RMd0RFTllmZm47NkFIOmBZZmZ6fUh4Pkg2N0E6OXc6QUEoOjhJPkRDWWZmbjs2QUg6YFlmZnp6PjpBOXg%2BSDY3QTo5KD1ETHZERzk6R1lmZm47NkFIOmBZZmZ6IT5ISSZKPjhAej5BSTpHdjY4QCRBOVlmZm47NkFIOmBZZmZ6fUI8ej5BOndEQkVHOkhIWWZmbjs2QUg6YFlmZnooTkhJOkIpPkVIJ0pBOllmZm5ZZmZZZmZgWWZmeipDdUFBREwpNjdBOndEQUpCQ3VKSUR8Pjk5OkNZZmZuOzZBSDpgWWZmenc9QClEREF2Nkd6RENJITZHPDoiRDk6WWZmbjs2QUg6YFlmZnoqQ3c9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmendBREg6IScpPkVIWWZmbjs2QUg6WWt4WWt4&custparam=",
+   "note": "提示「…审核成功！」"
+  },
+  {
+   "step_id": "C6",
+   "phase": "write_unaudit",
+   "action": "click",
+   "intent": "写/反审核：点「审核」分体展开后点「反审核」[3951]",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmYFlmZkg%2BOVlmZm5ZZmZlazo6ZzprN2FrazZnYWg3OGthbDdqOmFnazZlZGhnbWxpODZZZmZgWWZmQDpOWWZmbllmZk85RUY%2FTzc7R0RpPEw9ZEVFS2c6Sz1oR1lmZmBZZmZBOEVZZmZuWWt2WWZmenc9QHsqfSRBOSI2PkN3RENIQTpZZmZuOzZBSDpgWWZmenc9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmen1IeD5INjdBOjl7Rz45J0RMd0RFTllmZm47NkFIOmBZZmZ6fUh4Pkg2N0E6OXc6QUEoOjhJPkRDWWZmbjs2QUg6YFlmZnp6PjpBOXg%2BSDY3QTo5KD1ETHZERzk6R1lmZm47NkFIOmBZZmZ6IT5ISSZKPjhAej5BSTpHdjY4QCRBOVlmZm47NkFIOmBZZmZ6fUI8ej5BOndEQkVHOkhIWWZmbjs2QUg6YFlmZnooTkhJOkIpPkVIJ0pBOllmZm5ZZmZZZmZgWWZmeipDdUFBREwpNjdBOndEQUpCQ3VKSUR8Pjk5OkNZZmZuOzZBSDpgWWZmenc9QClEREF2Nkd6RENJITZHPDoiRDk6WWZmbjs2QUg6YFlmZnoqQ3c9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmendBREg6IScpPkVIWWZmbjs2QUg6WWt4WWt4&custparam=",
+   "note": "提示「…反审核成功！」，字段恢复可编辑；列表查询显示该单 数据状态=重新审核"
+  },
+  {
+   "step_id": "C7",
+   "phase": "write_create2",
+   "action": "fill_and_save",
+   "intent": "写/新增第二张：新增表单填 BM000015 工程部 / GW000094 工程师 / 商林豪，点「保存」",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmYFlmZkg%2BOVlmZm5ZZmZlazo6ZzprN2FrazZnYWg3OGthbDdqOmFnazZlZGhnbWxpODZZZmZgWWZmQDpOWWZmbllmZk85RUY%2FTzc7R0RpPEw9ZEVFS2c6Sz1oR1lmZmBZZmZBOEVZZmZuWWt2WWZmenc9QHsqfSRBOSI2PkN3RENIQTpZZmZuOzZBSDpgWWZmenc9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmen1IeD5INjdBOjl7Rz45J0RMd0RFTllmZm47NkFIOmBZZmZ6fUh4Pkg2N0E6OXc6QUEoOjhJPkRDWWZmbjs2QUg6YFlmZnp6PjpBOXg%2BSDY3QTo5KD1ETHZERzk6R1lmZm47NkFIOmBZZmZ6IT5ISSZKPjhAej5BSTpHdjY4QCRBOVlmZm47NkFIOmBZZmZ6fUI8ej5BOndEQkVHOkhIWWZmbjs2QUg6YFlmZnooTkhJOkIpPkVIJ0pBOllmZm5ZZmZZZmZgWWZmeipDdUFBREwpNjdBOndEQUpCQ3VKSUR8Pjk5OkNZZmZuOzZBSDpgWWZmenc9QClEREF2Nkd6RENJITZHPDoiRDk6WWZmbjs2QUg6YFlmZnoqQ3c9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmendBREg6IScpPkVIWWZmbjs2QUg6WWt4WWt4&custparam=",
+   "note": "提示「员工任岗编码为LX213_GW000094_1…保存成功！」；岗位选择器按所属部门自动过滤(工程部仅1岗位)"
+  },
+  {
+   "step_id": "C8",
+   "phase": "write_savetemp",
+   "action": "attempt_dropdown_click",
+   "intent": "写/暂存：尝试触发「保存」分体下拉中的「暂存」子项(tbSaveTemp)",
+   "ok": false,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmYFlmZkg%2BOVlmZm5ZZmZlazo6ZzprN2FrazZnYWg3OGthbDdqOmFnazZlZGhnbWxpODZZZmZgWWZmQDpOWWZmbllmZk85RUY%2FTzc7R0RpPEw9ZEVFS2c6Sz1oR1lmZmBZZmZBOEVZZmZuWWt2WWZmenc9QHsqfSRBOSI2PkN3RENIQTpZZmZuOzZBSDpgWWZmenc9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmen1IeD5INjdBOjl7Rz45J0RMd0RFTllmZm47NkFIOmBZZmZ6fUh4Pkg2N0E6OXc6QUEoOjhJPkRDWWZmbjs2QUg6YFlmZnp6PjpBOXg%2BSDY3QTo5KD1ETHZERzk6R1lmZm47NkFIOmBZZmZ6IT5ISSZKPjhAej5BSTpHdjY4QCRBOVlmZm47NkFIOmBZZmZ6fUI8ej5BOndEQkVHOkhIWWZmbjs2QUg6YFlmZnooTkhJOkIpPkVIJ0pBOllmZm5ZZmZZZmZgWWZmeipDdUFBREwpNjdBOndEQUpCQ3VKSUR8Pjk5OkNZZmZuOzZBSDpgWWZmenc9QClEREF2Nkd6RENJITZHPDoiRDk6WWZmbjs2QUg6YFlmZnoqQ3c9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmendBREg6IScpPkVIWWZmbjs2QUg6WWt4WWt4&custparam=",
+   "note": "UI 未暴露下拉：分体单击总是执行默认「保存」(两次 observed)；隐藏 DOM click()、hover(mouseMoved/JS 合成事件)、__more 溢出按钮(不可见)、kendoMenu API 均未能打开下拉；暂存未能在 UI 验证；DOM 中存在 #...BILLMENU_TOOLBAR-tbSaveTemp(保存暂存 k-menu-group)"
+  },
+  {
+   "step_id": "C9",
+   "phase": "read_verify",
+   "action": "filter_and_query",
+   "intent": "读/复核：回车过滤 LX21 验证两张新单已入库可查询",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmYFlmZkg%2BOVlmZm5ZZmZlazo6ZzprN2FrazZnYWg3OGthbDdqOmFnazZlZGhnbWxpODZZZmZgWWZmQDpOWWZmbllmZk85RUY%2FTzc7R0RpPEw9ZEVFS2c6Sz1oR1lmZmBZZmZBOEVZZmZuWWt2WWZmenc9QHsqfSRBOSI2PkN3RENIQTpZZmZuOzZBSDpgWWZmenc9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmen1IeD5INjdBOjl7Rz45J0RMd0RFTllmZm47NkFIOmBZZmZ6fUh4Pkg2N0E6OXc6QUEoOjhJPkRDWWZmbjs2QUg6YFlmZnp6PjpBOXg%2BSDY3QTo5KD1ETHZERzk6R1lmZm47NkFIOmBZZmZ6IT5ISSZKPjhAej5BSTpHdjY4QCRBOVlmZm47NkFIOmBZZmZ6fUI8ej5BOndEQkVHOkhIWWZmbjs2QUg6YFlmZnooTkhJOkIpPkVIJ0pBOllmZm5ZZmZZZmZgWWZmeipDdUFBREwpNjdBOndEQUpCQ3VKSUR8Pjk5OkNZZmZuOzZBSDpgWWZmenc9QClEREF2Nkd6RENJITZHPDoiRDk6WWZmbjs2QUg6YFlmZnoqQ3c9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmendBREg6IScpPkVIWWZmbjs2QUg6WWt4WWt4&custparam=",
+   "note": "快捷过滤需在关键字框回车触发(占位符即提示)；命中 共11行"
+  },
+  {
+   "step_id": "C10",
+   "phase": "delete",
+   "action": "select_and_delete",
+   "intent": "删/删除：勾选 LX212_GW000099_1 与 LX213_GW000094_1 两行(坐标点击可见复选框，已选2行)，点「删除」[32177]",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmYFlmZkg%2BOVlmZm5ZZmZlazo6ZzprN2FrazZnYWg3OGthbDdqOmFnazZlZGhnbWxpODZZZmZgWWZmQDpOWWZmbllmZk85RUY%2FTzc7R0RpPEw9ZEVFS2c6Sz1oR1lmZmBZZmZBOEVZZmZuWWt2WWZmenc9QHsqfSRBOSI2PkN3RENIQTpZZmZuOzZBSDpgWWZmenc9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmen1IeD5INjdBOjl7Rz45J0RMd0RFTllmZm47NkFIOmBZZmZ6fUh4Pkg2N0E6OXc6QUEoOjhJPkRDWWZmbjs2QUg6YFlmZnp6PjpBOXg%2BSDY3QTo5KD1ETHZERzk6R1lmZm47NkFIOmBZZmZ6IT5ISSZKPjhAej5BSTpHdjY4QCRBOVlmZm47NkFIOmBZZmZ6fUI8ej5BOndEQkVHOkhIWWZmbjs2QUg6YFlmZnooTkhJOkIpPkVIJ0pBOllmZm5ZZmZZZmZgWWZmeipDdUFBREwpNjdBOndEQUpCQ3VKSUR8Pjk5OkNZZmZuOzZBSDpgWWZmenc9QClEREF2Nkd6RENJITZHPDoiRDk6WWZmbjs2QUg6YFlmZnoqQ3c9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmendBREg6IScpPkVIWWZmbjs2QUg6WWt4WWt4&custparam=",
+   "note": "批量结果：LX212_GW000099_1 删除成功；LX213_GW000094_1 失败——「孙海亮 使用业务单据 冲突」因该单仍开着(修改页签占用锁)"
+  },
+  {
+   "step_id": "C11",
+   "phase": "delete",
+   "action": "close_tab_and_delete",
+   "intent": "删/重试：退出占用单据的「员工任岗信息 - 修改」页签(工具栏 退出 [4040]) 释放锁，重新勾选 LX213_GW000094_1 并删除",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmYFlmZkg%2BOVlmZm5ZZmZlazo6ZzprN2FrazZnYWg3OGthbDdqOmFnazZlZGhnbWxpODZZZmZgWWZmQDpOWWZmbllmZk85RUY%2FTzc7R0RpPEw9ZEVFS2c6Sz1oR1lmZmBZZmZBOEVZZmZuWWt2WWZmenc9QHsqfSRBOSI2PkN3RENIQTpZZmZuOzZBSDpgWWZmenc9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmen1IeD5INjdBOjl7Rz45J0RMd0RFTllmZm47NkFIOmBZZmZ6fUh4Pkg2N0E6OXc6QUEoOjhJPkRDWWZmbjs2QUg6YFlmZnp6PjpBOXg%2BSDY3QTo5KD1ETHZERzk6R1lmZm47NkFIOmBZZmZ6IT5ISSZKPjhAej5BSTpHdjY4QCRBOVlmZm47NkFIOmBZZmZ6fUI8ej5BOndEQkVHOkhIWWZmbjs2QUg6YFlmZnooTkhJOkIpPkVIJ0pBOllmZm5ZZmZZZmZgWWZmeipDdUFBREwpNjdBOndEQUpCQ3VKSUR8Pjk5OkNZZmZuOzZBSDpgWWZmenc9QClEREF2Nkd6RENJITZHPDoiRDk6WWZmbjs2QUg6YFlmZnoqQ3c9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmendBREg6IScpPkVIWWZmbjs2QUg6WWt4WWt4&custparam=",
+   "note": "提示「…删除成功！」；列表过滤 LX21 后 共9行，两张自建单均不存在——测试数据已全部清理"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "表单工具栏-保存(分体)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3919,
+    "css": "#f9289c18-96e8-48dc-8de6-0144f8ba5978-BILLMENU_TOOLBAR-tbSplitSave",
+    "rect": {
+     "x": 106,
+     "y": 89,
+     "w": 28,
+     "h": 20
+    }
+   },
+   "note": "单击执行默认保存；下拉子项 保存(tbSave)/暂存(tbSaveTemp) 存在于 k-menu-group，UI 悬停未展开"
+  },
+  {
+   "name": "表单工具栏-提交(分体)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3931
+   },
+   "note": "单击执行提交；子项 提交[3936]/撤销[3939]"
+  },
+  {
+   "name": "表单工具栏-审核(分体)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3943
+   },
+   "note": "单击执行审核；子项 审核[3948]/反审核[3951]"
+  },
+  {
+   "name": "表单工具栏-新增",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3907
+   },
+   "note": "打开「员工任岗信息 - 新增」表单"
+  },
+  {
+   "name": "表单工具栏-退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4040
+   },
+   "note": "关闭单据页签并释放单据锁"
+  },
+  {
+   "name": "字段-是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "css": "#dc6991d6-65db-4f41-8247-95ea2acd8530_checkbox",
+    "labelXY": {
+     "x": 148,
+     "y": 290
+    }
+   },
+   "note": "原生 input 被 Kendo 隐藏，需点击可见 label；本阶段已实测勾选并保存"
+  },
+  {
+   "name": "字段-所属部门 select",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 4739
+   },
+   "note": "打开「部门列表」F7(共13行)，行内非链接单元格选中+「返回数据」回填编码(如 BM000016)"
+  },
+  {
+   "name": "字段-就任岗位 select",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 4770
+   },
+   "note": "打开「岗位信息列表」F7，按所属部门过滤(财务部5岗位/工程部1岗位)"
+  },
+  {
+   "name": "字段-员工 select",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 4802
+   },
+   "note": "打开「员工列表」F7(共35行)，选中 LX212 苏杉 / LX213 商林豪"
+  },
+  {
+   "name": "字段-员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4781
+   },
+   "note": "保存时自动生成：LX212_GW000099_1 / LX213_GW000094_1"
+  },
+  {
+   "name": "部门列表F7-返回数据",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 15929
+   },
+   "note": "行点击编码链接会误开「部门-修改」详情浮层(k-i-close 位于 x1092,y93 可关)"
+  },
+  {
+   "name": "岗位信息列表F7-返回数据",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 21494
+   }
+  },
+  {
+   "name": "员工列表F7-返回数据",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 24187
+   }
+  },
+  {
+   "name": "列表工具栏-删除",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 32177
+   },
+   "note": "批量删除，返回「查看/引出全部记录/引出失败记录」结果弹窗(Close [37430])；单据被打开占用时会报锁冲突"
+  },
+  {
+   "name": "列表工具栏-过滤/刷新/新增/提交/审核/业务操作/选项/退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeIds": [
+     32150,
+     32154,
+     32161,
+     32181,
+     32190,
+     32205,
+     32250,
+     32321
+    ]
+   }
+  },
+  {
+   "name": "列表快捷过滤-员工任岗编码关键字",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 33520,
+    "placeholder": "请输入关键字后回车查询"
+   },
+   "note": "必须回车触发查询；列表重渲染后 backendNodeId 会变化"
+  },
+  {
+   "name": "列表-查询",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 32803
+   }
+  },
+  {
+   "name": "列表-行复选框(LX212_GW000099_1)",
+   "role": "checkbox",
+   "locator": {
+    "xy": {
+     "x": 325,
+     "y": 346
+    }
+   },
+   "note": "Kendo 隐藏原生 input，用可见 label 坐标点击；勾选后「已选 2 行」"
+  },
+  {
+   "name": "列表-行复选框(LX213_GW000094_1)",
+   "role": "checkbox",
+   "locator": {
+    "xy": {
+     "x": 325,
+     "y": 416
+    }
+   }
+  },
+  {
+   "name": "列表分页/统计",
+   "role": "generic",
+   "locator": {
+    "backendNodeIds": [
+     32921,
+     32935
+    ]
+   },
+   "note": "过滤后显示 共11行→删除后 共9行，每页15行"
+  },
+  {
+   "name": "保存成功提示-确定",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 29207
+   },
+   "note": "成功提示框确定按钮常在点击前自动 detach(应用自动关闭)，属正常现象"
+  }
+ ]
+}

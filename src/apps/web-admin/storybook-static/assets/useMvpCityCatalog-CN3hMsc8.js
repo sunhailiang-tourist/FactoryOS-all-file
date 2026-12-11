@@ -1,0 +1,1 @@
+import{u as e,Q as r,h as u}from"./client-xM85eS_M.js";import{m as a}from"./Stack-Beladw_o.js";function y(t,o){return e(t,r)}async function n(){return u.get("/v1/mvp-city/catalog")}function p(){return y({queryKey:a.catalog(),queryFn:n})}export{p as u};

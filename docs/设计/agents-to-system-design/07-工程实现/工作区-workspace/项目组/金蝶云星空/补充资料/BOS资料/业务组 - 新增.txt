@@ -1,0 +1,6 @@
+Webid=BD_OperatorGroup classname=WebForm caption=业务组 - 新增 Level=
+controlid=FNUMBER classname=textfield  caption=业务组编码 page=0
+controlid=FNAME classname=kdlangtextfield  caption=业务组名称 page=0
+controlid=FISUSE classname=kdcheckbox  caption=启用 page=0
+controlid=FOPERATORGROUPTYPE classname=kdcombo  caption=业务组类型 page=0
+controlid=FBIZORGID classname=bosf7field  caption=业务组织 page=0

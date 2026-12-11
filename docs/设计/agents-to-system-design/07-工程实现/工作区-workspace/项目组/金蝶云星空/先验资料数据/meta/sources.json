@@ -1,0 +1,20 @@
+{
+  "schema": "arw.prior.sources.v1",
+  "official_orgs": ["kingdee"],
+  "portal_root_paths": [
+    "/k3cloud/open",
+    "/k3cloud/open/home",
+    "/k3cloud/open/home.aspx"
+  ],
+  "entries": [
+    {
+      "id": "official_open_kingdee_com",
+      "channel": "official",
+      "host": "open.kingdee.com",
+      "base_url": "https://open.kingdee.com/",
+      "docs_url": "https://help.open.kingdee.com/",
+      "notes": "confirm_official；门户根页是 chrome，抓取优先 docs_url",
+      "confirmed_by": "actor_it"
+    }
+  ]
+}

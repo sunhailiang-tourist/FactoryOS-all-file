@@ -1,0 +1,54 @@
+tab	最新价格查询
+StaticText	最新价格查询
+InlineTextBox	最新价格查询
+StaticText	价格使用组织
+StaticText	客户
+StaticText	客户类别
+StaticText	物料
+StaticText	币别
+InlineTextBox	价格使用组织
+InlineTextBox	客户
+InlineTextBox	客户类别
+InlineTextBox	物料
+InlineTextBox	币别
+row	设置 序号  设置 价目表编号 设置 价目表名称 设置 币别 设置 物料编码 设置 物料名称 设置 价格系数 设置 至 设置 计价单位 设置 单价 设置 最低限价 设置
+columnheader	设置 币别
+columnheader	设置 物料编码
+columnheader	设置 物料名称
+columnheader	设置 价格系数
+columnheader	设置 计价单位
+columnheader	设置 单价
+columnheader	设置 物料携带计价单位
+columnheader	设置 生效日期
+columnheader	设置 失效日期
+columnheader	设置 业务失效日期
+link	币别
+link	物料编码
+link	物料名称
+link	价格系数
+link	计价单位
+link	单价
+link	物料携带计价单位
+link	生效日期
+link	失效日期
+link	业务失效日期
+StaticText	币别
+StaticText	物料编码
+StaticText	物料名称
+StaticText	价格系数
+StaticText	计价单位
+StaticText	单价
+StaticText	物料携带计价单位
+StaticText	生效日期
+StaticText	失效日期
+StaticText	业务失效日期
+InlineTextBox	币别
+InlineTextBox	物料编码
+InlineTextBox	物料名称
+InlineTextBox	价格系数
+InlineTextBox	计价单位
+InlineTextBox	单价
+InlineTextBox	物料携带计价单位
+InlineTextBox	生效日期
+InlineTextBox	失效日期
+InlineTextBox	业务失效日期

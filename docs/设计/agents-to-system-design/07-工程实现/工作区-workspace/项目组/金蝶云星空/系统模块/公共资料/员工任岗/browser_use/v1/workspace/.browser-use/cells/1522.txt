@@ -1,0 +1,151 @@
+[ok] click [5931] menuitem "列表" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cSQvcX5%2BYmFxfn4ncX5%2BflAkISQhUn55UFIkUnkhJCJOeSUiJX15TiZ8ICVPISUjTiFTcX5%2BeHF%2BfmBWUXF%2Bfidxfn4kfFJSfE9QUHlSJlNSeSEgUiV5JU8mIHl8IVJQU1EhJiJOJCJxfn54cX5%2BWFJmcX5%2BJ3F%2BflpfVWZ8VFVgXWJZXX1TVVJkW2JgYFFeUHF%2Bfnhxfn5ZUF1xfn4ncSQvcX5%2BMzBVWDRCNjxZUTpOVlswXFtgWVJxfn4nU05ZYFJ4cX5%2BMzBVWDJbTk9ZUlFAUl4%2FUl5xfn4nU05ZYFJ4cX5%2BMzZgMVZgTk9ZUlE0X1ZRP1xkMFxdZnF%2BfidTTllgUnhxfn4zNmAxVmBOT1lSUTBSWVlAUlBhVlxbcX5%2BJ1NOWWBSeHF%2BfjMzVlJZUTFWYE5PWVJRQFVcZC9cX1FSX3F%2BfidTTllgUnhxfn4zOVZgYT5iVlBYM1ZZYVJfL05QWDxZUXF%2BfidTTllgUnhxfn4zNlpUM1ZZUjBcWl1fUmBgcX5%2BJ1NOWWBSeHF%2BfjNAZmBhUlpBVl1gP2JZUnF%2Bfidxfn5xfn54cX5%2BM0JbLllZXGRBTk9ZUjBcWWJaWy5iYVw1VlFRUltxfn4nU05ZYFJ4cX5%2BMzBVWEFcXFkvTl8zXFthOU5fVFI6XFFScX5%2BJ1NOWWBSeHF%2BfjNCWzBVWDJbTk9ZUlFAUl4%2FUl5xfn4nU05ZYFJ4cX5%2BMzBZXGBSOT9BVl1gcX5%2BJ1NOWWBScSQxcSQx&custparam=
+[6608] file "87343e05-e53c-4829-955d-dd74f83d155f-FPHOTO-EDITOR_file" (hidden)
+[2470] link "上海光梭未来"
+[2472] link "孙海亮"
+[2475] link "在线客服"
+[2477] link "帮助"
+[2479] link "消息"
+[2447] textbox
+[2448] textbox
+[2449] textbox
+[2485] tab
+[2486] tab
+[5781] tab "员工任岗 - 新增"
+*[11057] tab "员工任岗信息列表" selected
+*[11347] menuitem
+*[11107] menuitem "过滤"
+*[11111] menuitem "刷新"
+*[11115] menuitem
+*[11118] menuitem "新增 "
+*[11134] menuitem "删除"
+*[11138] menuitem "提交 "
+*[11147] menuitem "审核 "
+*[11159] menuitem
+*[11162] menuitem "业务操作 "
+*[11204] menuitem
+*[11207] menuitem "选项 "
+*[11278] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[12301] combobox "员工任岗编码" = "员工任岗编码" collapsed
+*[12302] button "select"
+*[12389] listbox
+包含
+*[12426] textbox "请输入关键字后回车查询" focused
+*[12477] combobox "员工名称" = "员工名称" collapsed
+*[12478] button "select"
+*[12570] listbox
+包含
+*[12607] textbox "请输入关键字后回车查询"
+*[11639] link
+保存 重置 分组查询
+*[11733] textbox
+分组维度
+*[11744] listbox
+组织部门
+*[11760] link "查询"
+*[13157] treeitem "全部" expanded selected
+*[13165] treeitem "上海光梭未来" expanded selected
+*[13174] treeitem "业务部（BM000012）" selected
+*[13179] treeitem "仓储部（BM000013）" selected
+*[13184] treeitem "采购部（BM000014）" selected
+*[13189] treeitem "财务部（BM000016）" selected
+*[13194] treeitem "太仓制造部（BM000031）" selected
+*[13199] treeitem "钣金生产部（BM000032）" selected
+*[12036] separator = "50"
+*[13417] link "设置"
+*[13303] link
+*[13278] checkbox unchecked
+*[13422] link "设置"
+*[13307] link "员工编码"
+*[13427] link "设置"
+*[13311] link "员工"
+*[13432] link "设置"
+*[13315] link "来源于s-HR"
+*[13437] link "设置"
+*[13319] link "员工任岗编码"
+*[13442] link "设置"
+*[13323] link "所属部门"
+*[13447] link "设置"
+*[13327] link "就任岗位"
+*[13452] link "设置"
+*[13331] link "HR职员任职"
+*[13457] link "设置"
+*[13335] link "禁用状态"
+*[13462] link "设置"
+*[13339] link "数据状态"
+*[13467] link "设置"
+*[13343] link "负责人岗位"
+*[13894] checkbox unchecked
+X 否
+*[13904] link
+否 否 暂存 否
+*[13920] checkbox unchecked
+否
+*[13930] link
+否 否 暂存 否
+*[13946] checkbox unchecked
+0001 肖启波 否
+*[13956] link "0001_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[13972] checkbox unchecked
+0001 肖启波 否
+*[13985] link "0001_GW000095_1"
+仓储部 仓管员 否 是 审核中 否
+*[14007] checkbox unchecked
+004 马腾 否
+*[14017] link "004_GW000096_1"
+采购部 采购员 否 否 已审核 否
+*[14033] checkbox unchecked
+005 薛桂红 否
+*[14043] link "005_GW000097_1"
+财务部 财务经理 否 否 已审核 否
+*[14059] checkbox unchecked
+006 洪忠 否
+*[14069] link "006_GW000098_1"
+财务部 财务总监 否 否 已审核 否
+*[14085] checkbox unchecked
+011 王立标 否
+*[14095] link "011_GW000096_1"
+采购部 采购员 否 否 已审核 否
+*[14111] checkbox unchecked
+019 刘子章 否
+*[14121] link "019_GW000093_1"
+业务部 销售员 否 否 创建 否
+*[14137] checkbox unchecked
+220 刘站业 否
+*[14147] link "220_GW000123_1"
+钣金生产部 生产 否 否 已审核 否
+*[14163] checkbox unchecked
+HB001 杜成萍 否
+*[14173] link "HB001_GW000101_1"
+财务部 会计 否 否 已审核 否
+*[14189] checkbox unchecked
+JM01 陈玲玲 否
+*[14199] link "JM01_GW000095_1"
+仓储部 仓管员 否 否 已审核 否
+*[14215] checkbox unchecked
+ks1 宋连海 否
+*[14225] link "ks1_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[14241] checkbox unchecked
+KS102 陈波 否
+*[14251] link "KS102_GW000096_1"
+采购部 采购员 否 否 已审核 否
+*[14267] checkbox unchecked
+LX205 吴月 否
+*[14277] link "LX205_GW000095_1"
+仓储部 仓管员 否 否 已审核 否
+已选 0 行
+第
+*[11878] textbox = "1"
+1 页 / * 页
+每页显示
+*[11892] combobox = "15" collapsed
+*[11893] button "select"
+行/
+共*行
+[2450] textbox
+[2451] textbox
+[2452] textbox
+[/state]

@@ -1,0 +1,74 @@
+{
+  "sig": {
+    "ShowFormParameter": "function(e,t){this.FormId=e,this.ShowFormType=0,this.IsShowModel=!0,this.ResizeMode=2,t?this.LayoutId=t:this.LayoutId=\"\",this.CustomParams={},this.Height=0,this.Width=0,this.Caption=\"\",this.PageId=\"\",this.IsLookUp=!1,this.IsShowModel=!1,this.InlineStyleCss={},this.ListFilterParameter=null,this.TitleVisible=!0,this.CacheId=\"\"}",
+    "ShowClientDynamicForm": "function(e,t,i){var a=$('<div data-kdrole=\"ShowClientDynamicForm\">').KDForm(),n=e.CreateWebParams.call(e);0!=e.ResizeMode&&e.TitleVisible||(n.showmaxbutton=!1,n.resizable=!1),e.modal&&(n.modal=e.modal),e.activeVerifyBannerTip&&(n.activeVerifyBannerTip=e.activeVerifyBannerTip);\nvar o=this;o.showFormPara=n,a.LoadDynamicFormByParemeter.call(a,n,function(t,i){var n=t.getHostWindowProxy.call(t);if(n){a._childFormProxy&&(n.close=function(){a._childFormProxy.invokeCloseAction.call(a._childFormProxy)}),n.loadConfig.call(n,i);var r={resizable:KD.getValue(i,\"resizable\",!0),resizeStop:function(e){this._childFormProxy&&this._childFormProxy.doLayout&&this._childFormProxy.doLayout.call(this._childFormProxy)}};if(o.showFormPara.modal&&(r.modal=o.showFormPara.modal),!e.hideform){e.showformoption=r,o.showF",
+    "rootForm": true,
+    "rootFormKeys": [
+      "isMain",
+      "baseId",
+      "el",
+      "rendered",
+      "FormTheme",
+      "controlFactoryProxy",
+      "changedData",
+      "entrySelections",
+      "messageController",
+      "dformConfig",
+      "server",
+      "_isBusy",
+      "fireGotFocus",
+      "fireControlFocusEvents",
+      "hasMenu",
+      "metaFlowConverter",
+      "hasLoadKDVGridResource",
+      "key",
+      "config",
+      "elHeight",
+      "innerHeight",
+      "sync",
+      "InlineStyle",
+      "InlineStyleValue",
+      "isChilderLoaded",
+      "style",
+      "hscroll",
+      "vscroll",
+      "border",
+      "backgroundimage",
+      "ImageShowStyle",
+      "zindex",
+      "children",
+      "loaded",
+      "isInit",
+      "firstLoaded",
+      "_hasCommitFiled"
+    ],
+    "showDynamicForm": "function(e,t){var i=this,a=i.loadFormPlugins(e);a||(MindFusion.Diagramming.Diagram.prototype.clearTooltip(),i.showDynamicFormCore(e,t))}"
+  },
+  "jqClick": {
+    "count": 1,
+    "info": [
+      {
+        "id": "BOS_MainSystemMenuCard-5efd83a8fceccb",
+        "cls": "kd_consolerightmenu_divlink",
+        "html": "<div id=\"BOS_MainSystemMenuCard-5efd83a8fceccb\" class=\"kd_consolerightmenu_divlink\" style=\"width: 175px\" groupid=\"BussinessPanel_0b3c5ede7e2d4e71b9caeaee7f853b8f\" data-itemid=\"5efd83a8fceccb\"><span da"
+      }
+    ],
+    "has$": true,
+    "hasPanel": false
+  },
+  "state": {
+    "titles": [
+      "主控台菜单"
+    ],
+    "tabTexts": [],
+    "iframes": [],
+    "href": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageI"
+  },
+  "ents": [
+    {
+      "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+      "post": "{\"ap0\":\"H4sIAAAAAAAAAytOLSrLTE41NTAAAOCUY68KAAAA\",\"ap1\":\"H4sIAAAAAAAAA3PyD473TczMC64sLknN9U3NK3VOLEoBAOZ97XsWAAAA\",\"ap2\":\"H4sIAAAAAAAAA%2FNLLMv0L0gtckwuyczPAwDmjF7lDgAAAA%3D%3D\",\"ap3\":\"H4sIAAAAAAAAA1M1dVI1MipOzUlNLvFNzSsFclSNnIGkkTGEaQDhQjh5pTk5CEoVqNccpD3ePRWoubg4MT01HqTQ2LGkqDRV1dwFpAioAsgwBSEAzk0",
+      "body": "H4sIAAAAAAAEAO1daW8cx5n+KwsuAjgLyaj78H6Sr40Qyw58JAi8xqJOizA1JMihY68RgLYlkbop67Zky1SsWPHGlLJrnZTsH2N2D/kpf2Gru4fSTE9TnFRbzUEgCQJmprur+3n03vVW9dsfjSnTHp9stdQ+N/bc2FtTVrXdC5Ot9vTkxBvt8HlmbMfYlJpW+2bGnnv7"
+    }
+  ]
+}

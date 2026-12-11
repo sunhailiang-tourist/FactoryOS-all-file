@@ -1,0 +1,8 @@
+{
+  "verb": "HR_ORG_HRPOST",
+  "har": "har/HR_ORG_HRPOST-HR_ORG_HRPOST.har",
+  "gold": "captures/auto/HR_ORG_HRPOST.gold.json",
+  "banned_form_ids": [],
+  "auto_bound": true,
+  "auto_gold_from_har": true
+}

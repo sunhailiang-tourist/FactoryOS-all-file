@@ -1,0 +1,103 @@
+[ok] type [9358] textbox "请输入关键字后回车查询" = "肖启波" +Enter -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=ei04eigoa2p6KCgweigoKiYqLVsrWSwjW1kqWiMqJlouIy8sWiYjLC0nKlcuK1knK1xXeigoInooKGlfWnooKDB6KChZLVwpLFxZLyMrWystIyomJ1wjWC5YKiNYWy0rLSwvWFdaLSZ6KCgieigoYVtveigoMHooKFxaJ2ApV3AnJ2NkWG1dW15ZXnBraipwJ3ooKCJ6KChiWWZ6KCgwei04eigoPDleYT1LP0ViWkNXX2Q5ZWRpYlt6KCgwXFdiaVsieigoPDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPD9pOl9pV1hiW1o9aF9aSGVtOWVmb3ooKDBcV2JpWyJ6KCg8P2k6X2lXWGJbWjlbYmJJW1lqX2VkeigoMFxXYmlbInooKDw8X1tiWjpfaVdYYltaSV5lbThlaFpbaHooKDBcV2JpWyJ6KCg8Ql9pakdrX1lhPF9ialtoOFdZYUViWnooKDBcV2JpWyJ6KCg8P2NdPF9iWzllY2ZoW2lpeigoMFxXYmlbInooKDxJb2lqW2NKX2ZpSGtiW3ooKDB6KCh6KCgieigoPEtkN2JiZW1KV1hiWzllYmtjZDdramU%2BX1paW2R6KCgwXFdiaVsieigoPDleYUplZWI4V2g8ZWRqQldoXVtDZVpbeigoMFxXYmlbInooKDxLZDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPDliZWlbQkhKX2ZpeigoMFxXYmlbei06ei06&custparam=
+[6917] file "2409b850-c36f-4c5e-8a29-5f8d1ff9d993-FPHOTO-EDITOR_file" (hidden)
+[541] link "上海光梭未来"
+[543] link "孙海亮"
+[546] link "在线客服"
+[548] link "帮助"
+[550] link "消息"
+[517] textbox
+[518] textbox
+[519] textbox
+[556] tab
+[557] tab
+[6091] tab "员工任岗 - 新增"
+[7813] tab "员工任岗信息列表" selected
+[8103] menuitem
+[7863] menuitem "过滤"
+[7867] menuitem "刷新"
+[7871] menuitem
+[7874] menuitem "新增 "
+[7890] menuitem "删除"
+[7894] menuitem "提交 "
+[7903] menuitem "审核 "
+[7915] menuitem
+[7918] menuitem "业务操作 "
+[7960] menuitem
+[7963] menuitem "选项 "
+[8034] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[9052] combobox "员工任岗编码" = "员工任岗编码" collapsed
+[9053] button "select"
+[9140] listbox
+包含
+*[13056] textbox "请输入关键字后回车查询"
+*[13107] combobox "员工名称" = "员工名称" collapsed
+*[13108] button "select"
+*[13200] listbox
+包含
+*[13237] textbox "请输入关键字后回车查询" = "肖启波"
+[8395] link
+保存 重置 分组查询
+[8489] textbox
+分组维度
+[8500] listbox
+组织部门
+[8516] link "查询"
+[9918] treeitem "全部" expanded selected
+[9926] treeitem "上海光梭未来" expanded selected
+[9935] treeitem "业务部（BM000012）" selected
+[9940] treeitem "仓储部（BM000013）" selected
+[9945] treeitem "采购部（BM000014）" selected
+[9950] treeitem "财务部（BM000016）" selected
+[9955] treeitem "太仓制造部（BM000031）" selected
+[9960] treeitem "钣金生产部（BM000032）" selected
+[8792] separator = "50"
+*[13933] link "设置"
+*[13819] link
+*[13794] checkbox unchecked
+*[13938] link "设置"
+*[13823] link "员工编码"
+*[13943] link "设置"
+*[13827] link "员工"
+*[13948] link "设置"
+*[13831] link "来源于s-HR"
+*[13953] link "设置"
+*[13835] link "员工任岗编码"
+*[13958] link "设置"
+*[13839] link "所属部门"
+*[13963] link "设置"
+*[13843] link "就任岗位"
+*[13968] link "设置"
+*[13847] link "HR职员任职"
+*[13973] link "设置"
+*[13851] link "禁用状态"
+*[13978] link "设置"
+*[13855] link "数据状态"
+*[13983] link "设置"
+*[13859] link "负责人岗位"
+*[14085] checkbox unchecked
+0001 肖启波 否
+*[14095] link "0001_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[14111] checkbox unchecked
+0001 肖启波 否
+*[14124] link "0001_GW000095_1"
+仓储部 仓管员 否 是 审核中 否
+已选 0 行
+第
+[8634] textbox = "1"
+1 页 / 1 页
+每页显示
+[8648] combobox = "15" collapsed
+[8649] button "select"
+行/
+共2行
+[520] textbox
+[521] textbox
+[522] textbox
+[/state]
+*[14095] link "0001_GW000093_1"
+*[14124] link "0001_GW000095_1"
+已选 0 行
+共2行

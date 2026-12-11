@@ -1,0 +1,8 @@
+{'text': '返回数据', 'rect': [196, 66, 100, 46], 'cls': 'k-link', 'z': 'auto', 'pos': 'static', 'vis': 'visible', 'op': '1'}
+{'text': '返回数据', 'rect': [209, 79, 56, 20], 'cls': 'kdmenuitem-content  ', 'z': 'auto', 'pos': 'static', 'vis': 'visible', 'op': '1'}
+{'text': '刷新', 'rect': [353, 66, 54, 46], 'cls': 'k-item k-state-default kdmenuitem kdmenu', 'z': 'auto', 'pos': 'relative', 'vis': 'visible', 'op': '1'}
+{'text': '刷新', 'rect': [353, 66, 54, 46], 'cls': 'k-link', 'z': 'auto', 'pos': 'static', 'vis': 'visible', 'op': '1'}
+{'text': '刷新', 'rect': [366, 79, 28, 20], 'cls': 'kdmenuitem-content ', 'z': 'auto', 'pos': 'static', 'vis': 'visible', 'op': '1'}
+{'text': '刷新', 'rect': [215, 52, 54, 46], 'cls': 'k-item k-state-default kdmenuitem kdmenu', 'z': 'auto', 'pos': 'relative', 'vis': 'visible', 'op': '1'}
+{'text': '刷新', 'rect': [215, 52, 54, 46], 'cls': 'k-link', 'z': 'auto', 'pos': 'static', 'vis': 'visible', 'op': '1'}
+{'text': '刷新', 'rect': [229, 65, 28, 20], 'cls': 'kdmenuitem-content ', 'z': 'auto', 'pos': 'static', 'vis': 'visible', 'op': '1'}

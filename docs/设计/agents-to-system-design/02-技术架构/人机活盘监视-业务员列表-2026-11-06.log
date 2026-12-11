@@ -1,0 +1,10 @@
+=== watch start 2026-11-06T16:33:45+08:00 node=77eda487-00fa-41fb-b535-47e6370ca1d3 ===
+watching nid=77eda487-00fa-41fb-b535-47e6370ca1d3 existing_reports=52
+{"ts": "2026-11-06T08:33:45.948428+00:00", "node": {"lifecycle": "draft", "closed_loop": 0, "verb": "lookup_bd_operator", "sop_grade": "sop_ready", "status": "draft", "form_id": "BD_OPERATOR", "standby_file": false}, "matched_new_reports": []}
+watching nid=77eda487-00fa-41fb-b535-47e6370ca1d3 existing_reports=52
+{"ts": "2026-11-06T08:34:12.163638+00:00", "node": {"lifecycle": "draft", "closed_loop": 0, "verb": "lookup_bd_operator", "sop_grade": "sop_ready", "status": "draft", "form_id": "BD_OPERATOR", "standby_file": false}, "matched_new_reports": []}
+{"ts": "2026-11-06T08:35:51.446010+00:00", "node": {"lifecycle": "standby", "closed_loop": 1, "verb": "lookup_bd_operator", "sop_grade": "sop_ready", "status": "confirmed", "form_id": "BD_OPERATOR", "standby_file": true}, "matched_new_reports": []}
+{"ts": "2026-11-06T08:36:51.604881+00:00", "node": {"lifecycle": "standby", "closed_loop": 1, "verb": "lookup_bd_operator", "sop_grade": "sop_ready", "status": "confirmed", "form_id": "BD_OPERATOR", "standby_file": true}, "matched_new_reports": [{"file": "1ea32df2-0dbf-4164-81e9-45aca513f734.json", "status": "needs_human", "phase": "r1_evidence_skeleton", "job_id": "1ea32df2-0dbf-4164-81e9-45aca513f734", "blockers": [], "evidence_dir": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/业务员列表/R1"}]}
+{"ts": "2026-11-06T08:36:54.611281+00:00", "node": {"lifecycle": "standby", "closed_loop": 1, "verb": "lookup_bd_operator", "sop_grade": "sop_ready", "status": "confirmed", "form_id": "BD_OPERATOR", "standby_file": true}, "matched_new_reports": []}
+{"ts": "2026-11-06T09:12:42.565977+00:00", "node": {"lifecycle": "draft", "closed_loop": 0, "verb": "lookup_bd_operator", "sop_grade": "sop_ready", "status": "draft", "form_id": "BD_OPERATOR", "standby_file": false}, "matched_new_reports": []}
+watch end

@@ -1,0 +1,58 @@
+[
+ {
+  "tag": "LABEL",
+  "cls": "k-checkbox-label",
+  "vis": "visible",
+  "disp": "block",
+  "op": 1
+ },
+ {
+  "tag": "DIV",
+  "cls": "kd-grid-celldiv kd-grid-selector ",
+  "vis": "visible",
+  "disp": "block",
+  "op": 0.8
+ },
+ {
+  "tag": "TD",
+  "cls": "k-state-focused",
+  "vis": "visible",
+  "disp": "table-cell",
+  "op": 1
+ },
+ {
+  "tag": "TABLE",
+  "cls": "k-selectable",
+  "vis": "visible",
+  "disp": "table",
+  "op": 1
+ },
+ {
+  "tag": "DIV",
+  "cls": "k-virtual-scrollable-wrap",
+  "vis": "visible",
+  "disp": "block",
+  "op": 1
+ },
+ {
+  "tag": "DIV",
+  "cls": "k-grid-content k-auto-scrollable",
+  "vis": "visible",
+  "disp": "block",
+  "op": 1
+ },
+ {
+  "tag": "DIV",
+  "cls": "kd-grid-element k-grid k-widget k-reorderable",
+  "vis": "visible",
+  "disp": "block",
+  "op": 1
+ },
+ {
+  "tag": "DIV",
+  "cls": "kd-grid-panel kd-grid-panel-enableborder",
+  "vis": "visible",
+  "disp": "block",
+  "op": 1
+ }
+]

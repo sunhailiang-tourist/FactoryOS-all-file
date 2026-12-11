@@ -1,0 +1,135 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=fjE8fiwsb25%2BLCw0fiwsMzAqKmAxLVsnXS9dKycuXDEsJzIrYGAnLi4zXCwwXi9bXTAxfiwsJn4sLG1jXn4sLDR%2BLCxeMi1bXVsvXCcsLjMtJy5fXV0nXFsyLSczLzFdK18zLCoxMmB%2BLCwmfiwsZV9zfiwsNH4sLGljL2gqcXBvZXBzay5hZSxtcmdkYnRvdH4sLCZ%2BLCxmXWp%2BLCw0fjE8fiwsQD1iZUFPQ0lmXkdbY2g9aWhtZl9%2BLCw0YFtmbV8mfiwsQD1iZT9oW1xmX15NX2tMX2t%2BLCw0YFtmbV8mfiwsQENtPmNtW1xmX15BbGNeTGlxPWlqc34sLDRgW2ZtXyZ%2BLCxAQ20%2BY21bXGZfXj1fZmZNX11uY2lofiwsNGBbZm1fJn4sLEBAY19mXj5jbVtcZl9eTWJpcTxpbF5fbH4sLDRgW2ZtXyZ%2BLCxARmNtbktvY11lQGNmbl9sPFtdZUlmXn4sLDRgW2ZtXyZ%2BLCxAQ2dhQGNmXz1pZ2psX21tfiwsNGBbZm1fJn4sLEBNc21uX2dOY2ptTG9mX34sLDR%2BLCx%2BLCwmfiwsQE9oO2ZmaXFOW1xmXz1pZm9naDtvbmlCY15eX2h%2BLCw0YFtmbV8mfiwsQD1iZU5paWY8W2xAaWhuRltsYV9HaV5ffiwsNGBbZm1fJn4sLEBPaD1iZT9oW1xmX15NX2tMX2t%2BLCw0YFtmbV8mfiwsQD1maW1fRkxOY2ptfiwsNGBbZm1ffjE%2BfjE%2B&custparam=
+[2992] file "d096128c-6cd9-4a36-b0f5-52bf1c52c7a8-FPHOTO-EDITOR_file" (hidden)
+[560] link "上海光梭未来"
+[562] link "孙海亮"
+[565] link "在线客服"
+[567] link "帮助"
+[569] link "消息"
+[536] textbox
+[537] textbox
+[538] textbox
+[575] tab
+[576] tab
+[2165] tab "员工任岗 - 新增"
+[3861] tab "员工任岗信息列表" selected
+[4151] menuitem
+[3911] menuitem "过滤"
+[3915] menuitem "刷新"
+[3919] menuitem
+[3922] menuitem "新增 "
+[3938] menuitem "删除"
+[3942] menuitem "提交 "
+[3951] menuitem "审核 "
+[3963] menuitem
+[3966] menuitem "业务操作 "
+[4008] menuitem
+[4011] menuitem "选项 "
+[4082] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[5100] combobox "员工任岗编码" = "员工任岗编码" collapsed
+[5101] button "select"
+[5188] listbox
+包含
+[5225] textbox "请输入关键字后回车查询"
+[5279] combobox "员工名称" = "员工名称" collapsed
+[5280] button "select"
+[5369] listbox
+包含
+[5406] textbox "请输入关键字后回车查询"
+[4443] link
+保存 重置 分组查询
+[4537] textbox
+分组维度
+[4548] listbox
+组织部门
+[4564] link "查询"
+[5966] treeitem "全部" expanded selected
+[5974] treeitem "上海光梭未来" expanded selected
+[5983] treeitem "业务部（BM000012）" selected
+[5988] treeitem "仓储部（BM000013）" selected
+[5993] treeitem "采购部（BM000014）" selected
+[5998] treeitem "工程部（BM000015）" selected
+[6003] treeitem "财务部（BM000016）" selected
+[6008] treeitem "太仓制造部（BM000031）" selected
+[6013] treeitem "钣金生产部（BM000032）" selected
+[4840] separator = "50"
+[6232] link "设置"
+[6118] link
+[6093] checkbox unchecked
+[6237] link "设置"
+[6122] link "员工编码"
+[6242] link "设置"
+[6126] link "员工"
+[6247] link "设置"
+[6130] link "来源于s-HR"
+[6252] link "设置"
+[6134] link "员工任岗编码"
+[6257] link "设置"
+[6138] link "所属部门"
+[6262] link "设置"
+[6142] link "就任岗位"
+[6267] link "设置"
+[6146] link "HR职员任职"
+[6272] link "设置"
+[6150] link "禁用状态"
+[6277] link "设置"
+[6154] link "数据状态"
+[6282] link "设置"
+[6158] link "负责人岗位"
+[6700] checkbox unchecked
+X 否
+[6710] link
+否 否 暂存 否
+[6726] checkbox unchecked
+否
+[6736] link
+否 否 暂存 否
+[6752] checkbox unchecked
+0001 肖启波 否
+[6762] link "0001_GW000093_1"
+业务部 销售员 否 否 已审核 否
+[6778] checkbox unchecked
+004 马腾 否
+[6788] link "004_GW000096_1"
+采购部 采购员 否 否 已审核 否
+[6804] checkbox unchecked
+005 薛桂红 否
+[6814] link "005_GW000097_1"
+财务部 财务经理 否 否 已审核 否
+[6830] checkbox unchecked
+006 洪忠 否
+[6840] link "006_GW000098_1"
+财务部 财务总监 否 否 已审核 否
+[6856] checkbox unchecked
+011 王立标 否
+[6866] link "011_GW000096_1"
+采购部 采购员 否 否 已审核 否
+[6882] checkbox unchecked
+019 刘子章 否
+[6892] link "019_GW000093_1"
+业务部 销售员 否 否 创建 否
+[6908] checkbox unchecked
+220 刘站业 否
+[6918] link "220_GW000123_1"
+钣金生产部 生产 否 否 已审核 否
+... 58 lines cut here (bu.state(max=30000) or js(...))
+[8124] checkbox "✓ 查询合并同一张单据的单据头项目" checked
+[8132] checkbox "显示序号列" unchecked
+[8140] checkbox "显示分录行号" unchecked
+[8148] checkbox "过滤方案可选组织每次取当前登录组织" unchecked disabled
+[8156] checkbox "提交后自动审核" unchecked
+[8164] checkbox "自动保存私有过滤方案" unchecked
+[8172] checkbox "列表首次进入不查询数据" unchecked
+[8180] checkbox "列表查询显示单据数量" unchecked
+[8188] checkbox "上查、下查、全流程跟踪时按整单查询" unchecked
+下推操作默认单据
+[8201] listbox
+选单操作默认单据
+[8223] listbox
+[8240] checkbox "操作后清空选中行" unchecked
+[8248] checkbox "列表打印预览所选行" unchecked
+禁止清空选中行操作
+[8259] button "select"
+[8262] textbox
+[8312] checkbox "表头自动换行" unchecked
+[/state]

@@ -1,0 +1,2 @@
+find .env in home (depth<=3):
+

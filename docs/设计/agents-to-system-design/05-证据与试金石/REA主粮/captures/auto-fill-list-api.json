@@ -1,0 +1,198 @@
+{
+  "cand": {
+    "material_number": "101-100027",
+    "material_name": "立式加工中心",
+    "customer_number": "CSR0273",
+    "customer_name": "无锡叄陆拾科技有限公司",
+    "expect_price": 194690.265487,
+    "expect_tax_price": 220000,
+    "order_date": "2026-09-12T00:00:00",
+    "bill_no": "KSLX1260914002"
+  },
+  "meta": {
+    "keys": [
+      "formID",
+      "Caption",
+      "isLookup",
+      "isshowmodel",
+      "titlevisible",
+      "InlineStyleCss"
+    ],
+    "proto": [
+      "CreateWebParams",
+      "LoadConfig",
+      "FormId",
+      "ShowFormType",
+      "IsShowModel",
+      "ResizeMode",
+      "LayoutId",
+      "CustomParams",
+      "Height",
+      "Width",
+      "Caption",
+      "PageId",
+      "IsLookUp",
+      "InlineStyleCss",
+      "ListFilterParameter",
+      "TitleVisible",
+      "CacheId"
+    ]
+  },
+  "openList": {
+    "ok": true,
+    "keys": [
+      "formID",
+      "Caption",
+      "isLookup",
+      "isshowmodel",
+      "titlevisible",
+      "InlineStyleCss"
+    ]
+  },
+  "menuOpen": {
+    "_err": {
+      "exceptionId": 4,
+      "text": "Uncaught",
+      "lineNumber": 6,
+      "columnNumber": 101,
+      "scriptId": "2492",
+      "stackTrace": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "2492",
+            "url": "",
+            "lineNumber": 6,
+            "columnNumber": 101
+          },
+          {
+            "functionName": "",
+            "scriptId": "2492",
+            "url": "",
+            "lineNumber": 23,
+            "columnNumber": 4
+          }
+        ]
+      },
+      "exception": {
+        "type": "object",
+        "subtype": "error",
+        "className": "ReferenceError",
+        "description": "ReferenceError: k is not defined\n    at <anonymous>:7:102\n    at <anonymous>:24:5",
+        "objectId": "-6923211998676813324.28.2"
+      }
+    }
+  },
+  "item": {
+    "ok": true,
+    "x": 542.5,
+    "y": 695.5,
+    "w": 175,
+    "h": 29
+  },
+  "st": {
+    "titles": [
+      "主控台菜单",
+      "100  上海光梭未来",
+      "个人信息（孙海亮）",
+      "上传头像",
+      "修改密码",
+      "undefined",
+      "我的权限",
+      "我的组织及角色",
+      "我的功能权限",
+      "我的字段权限",
+      "我的角色",
+      "我的设置",
+      "个性化配置",
+      "我的格式和时区",
+      "用户协议与隐私政策",
+      "我的过滤方案管理",
+      "锁定金蝶云星空",
+      "我的任务",
+      "我的企业需求",
+      "我的冲突操作列表",
+      "我的登录历史",
+      "我的后台任务",
+      "我的打印任务",
+      "主控台菜单显示模式",
+      "全部组织",
+      "当前组织",
+      "个性主页",
+      "卡片主页",
+      "经典主页",
+      "个性主页"
+    ],
+    "kdforms": [
+      "BOS_HtmlConsole",
+      "BOS_HtmlConsoleMain",
+      "BOS_INFOFLOWLAYOUTPANEL_SMARTCARD",
+      "BAS_HTML5SMARTCOMMFUNCARD",
+      "BAS_H5SMARTDATAVIEWCARD",
+      "BOS_Html5ExtandLinkCard",
+      "BOS_Html5SmartAgencyTaskCard",
+      "BOS_Html5SmartWarnMessageCard",
+      "BOS_Html5SmartNewsCard",
+      "BOS_Html5SmartCloudCommunityElite",
+      "BOS_H5SmartKDCloudCommunityAct",
+      "BOS_HtmlConsoleMainFooter",
+      "BOS_MainSystemMenuCard",
+      "SAL_QueryLatestPrice",
+      "SAL_SaleOrder"
+    ],
+    "hasListTitle": true
+  },
+  "apiQ": {},
+  "net": [
+    {
+      "url": ".BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+      "post": "{\"ap0\":\"H4sIAAAAAAAAA3PLL8r1TS1JdEksSQxOLSrLTE4FAKlGLDYTAAAA\",\"ap1\":\"H4sIAAAAAAAAAwt29IkPTsxJ9S9KSS0",
+      "body": "H4sIAAAAAAAEAG1STWvcMBD9K0EQn+xgy9Z6d8GUkpCyNGkK3pyLZI3XorK9yNpNlhDoMZfc0vYWSE45hf6pLem/qGY/Qpb2JM2bN6P3RnNFOjBzVcC50WRI8nVwwLvpJfHJlBto7Gc+gZEkw2amNWLriDBeinIQRkHZK1mQpFIE/YQmAU2YoEVYsjJmrodQWo+V1eBK"
+    },
+    {
+      "url": ".BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+      "post": "{\"ap0\":\"H4sIAAAAAAAAAytOLSrLTE41NDAAADw8aqgKAAAA\",\"ap1\":\"H4sIAAAAAAAAAzNNTEtKszQw1E0zSzPVNTFPSdK1MDE",
+      "body": "H4sIAAAAAAAEAO09a2/kyHF/5UD4o+6Wo9dK+sYhORKzHJJLcvTwriBQMy0tszPDCYezu7rDAhcgycUG7DiAEztxjBhODjYM+OIgTmxcAhjwbzntnv9FqpuPab7ZlHZvtZLPe7fT7Kqurq6urqqu7n70CecMA9ebTp0J4na4A8cNdn13pEzdgFvhZo7vTObczqPpYjw+"
+    },
+    {
+      "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/images/ui_loading.gif",
+      "post": "",
+      "body": ""
+    },
+    {
+      "url": "data:image/jpeg;base64,./TempfilePath/",
+      "post": "",
+      "body": ""
+    },
+    {
+      "url": ".BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+      "post": "{\"ap0\":\"H4sIAAAAAAAAAytOLSrLTE41NDAAADw8aqgKAAAA\",\"ap1\":\"H4sIAAAAAAAAAzNNTEtKszQw1E0zSzPVNTFPSdK1MDE",
+      "body": "H4sIAAAAAAAEAOVbW2/bRhb+KwXRRyWlXDS71RtFDmVuSQ7NIRN7I8OgpbFNmBeBpGxrgzzsQx9aoEB/QAsULYICBRbYl8Uu0Lf+ljb9Gz3Di0RdwovkNNE6RmxxeM43Z85lzpmLnr/gnFHihkHg+JTrcfZk7CRUDIMkCj2SwOeY63ATJ3L8mOs9f8Fd0xmQyURQETYl"
+    },
+    {
+      "url": ".BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+      "post": "{\"ap0\":\"H4sIAAAAAAAAAytOLSrLTE41NDAAADw8aqgKAAAA\",\"ap1\":\"H4sIAAAAAAAAAzNNTEtKszQw1E0zSzPVNTFPSdK1MDE",
+      "body": "H4sIAAAAAAAEAIuOBQApu0wNAgAAAA=="
+    },
+    {
+      "url": ".BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+      "post": "{\"ap0\":\"H4sIAAAAAAAAAytOLSrLTE41NTAAAOCUY68KAAAA\",\"ap1\":\"H4sIAAAAAAAAA3PyD473TczMC64sLknN9U3NK3VOLEo",
+      "body": "H4sIAAAAAAAEAO1daW8cx5n+KwsuAjgLyaj78H6Sr40Qyw58JAi8xqJOizA1JMihY68RgLYlkbop67Zky1SsWPHGlLJrnZTsH2N2D/kpf2Gru4fSTE9TnFRbzUEgCQJmprur+3n03vVW9dsfjSnTHp9stdQ+N/bc2FtTVrXdC5Ot9vTkxBvt8HlmbMfYlJpW+2bGnnv7"
+    },
+    {
+      "url": ".BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+      "post": "{\"ap0\":\"H4sIAAAAAAAAAytOLSrLTE41NDAAADw8aqgKAAAA\",\"ap1\":\"H4sIAAAAAAAAAzNNTEtKszQw1E0zSzPVNTFPSdK1MDE",
+      "body": "H4sIAAAAAAAEAIuOBQApu0wNAgAAAA=="
+    },
+    {
+      "url": "cloud/html5/content/themes/thirdpart/kendo/fonts/glyphs/KendoUIGlyphs.ttf?wi2r8m",
+      "post": "",
+      "body": ""
+    },
+    {
+      "url": "Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+      "post": "{\"data\":{\"FormId\":\"SAL_SaleOrder\",\"FieldKeys\":\"FBILLNO,FDATE,FMATERIALID,FPRICE,FTAXPRICE,FALLAMOUNT",
+      "body": ""
+    }
+  ]
+}

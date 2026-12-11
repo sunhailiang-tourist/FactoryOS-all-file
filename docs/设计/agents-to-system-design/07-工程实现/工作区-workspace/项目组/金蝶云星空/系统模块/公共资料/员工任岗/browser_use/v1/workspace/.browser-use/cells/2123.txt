@@ -1,0 +1,89 @@
+[ok] click [4764] tab "员工任岗信息 - 修改" -> page changed
+
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=
+[5601] file "f12039bb-5df9-4301-b541-099a5fdd7d35-FPHOTO-EDITOR_file" (hidden)
+[761] link "上海光梭未来"
+[860] link "孙海亮"
+[1167] link "在线客服"
+[1182] link "帮助"
+[1197] link "消息"
+[1237] textbox
+[1238] textbox
+[1239] textbox
+[1259] tab
+[1378] tab
+[4764] tab "员工任岗信息 - 修改" selected
+[6681] tab "员工任岗信息列表"
+*[5022] menuitem
+*[4815] menuitem "新增 "
+*[4827] menuitem "保存"
+*[4839] menuitem "提交 "
+*[4851] menuitem "审核 "
+*[4863] menuitem
+*[4866] menuitem "业务操作 "
+*[4887] menuitem
+*[4890] menuitem "人员详细信息"
+*[4924] menuitem "列表"
+*[4928] menuitem "选项 "
+*[4948] menuitem "退出"
+*[5370] tab "关键信息" selected
+*[5380] tab "员工信息"
+关键信息 业务员类型
+*[5538] listbox
+*[5594] generic "支持ctrl+v粘贴截图"
+创建组织
+*[5624] textbox = "100" disabled
+上海光梭未来 *
+*[5634] checkbox "✓ 是否主岗位" checked
+所属部门
+*[5647] button "select"
+*[5650] textbox = "BM000016"
+财务部 * 使用组织
+*[5665] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+*[5678] button "select"
+*[5681] textbox = "GW000101"
+会计 * 员工任岗编码
+*[5689] textbox "保存时自动生成" = "021_GW000101_1" disabled
+任岗开始日期
+*[5692] combobox = "2026/11/17" collapsed
+*[5697] button "select"
+* 员工
+*[5713] textbox = "甘伟元" disabled
+甘伟元 * 员工信息 性别
+*[5931] textbox disabled
+移动电话
+*[5956] textbox disabled
+固定电话
+*[5959] textbox disabled
+电子邮箱
+*[5962] textbox disabled
+联系地址
+*[5969] textbox disabled
+描述
+*[5978] button "CN"
+*[5983] textbox
+[1242] textbox
+[1243] textbox
+[1244] textbox
+[/state]
+t"
+* 员工
+*[5713] textbox = "甘伟元" disabled
+甘伟元 * 员工信息 性别
+*[5931] textbox disabled
+移动电话
+*[5956] textbox disabled
+固定电话
+*[5959] textbox disabled
+电子邮箱
+*[5962] textbox disabled
+联系地址
+*[5969] textbox disabled
+描述
+*[5978] button "CN"
+*[5983] textbox
+[1242] textbox
+[1243] textbox
+[1244] textbox
+[/state]

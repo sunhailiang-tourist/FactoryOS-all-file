@@ -1,0 +1,47 @@
+[
+ {
+  "p": [
+   191,
+   98
+  ],
+  "tag": "SPAN",
+  "cls": "k-icon k-i-arrow-s",
+  "isIcon": true
+ },
+ {
+  "p": [
+   319,
+   98
+  ],
+  "tag": "SPAN",
+  "cls": "k-icon k-i-arrow-s",
+  "isIcon": true
+ },
+ {
+  "p": [
+   392,
+   98
+  ],
+  "tag": "SPAN",
+  "cls": "k-icon k-i-arrow-s",
+  "isIcon": true
+ },
+ {
+  "p": [
+   494,
+   98
+  ],
+  "tag": "SPAN",
+  "cls": "k-icon k-i-arrow-s",
+  "isIcon": true
+ },
+ {
+  "p": [
+   575,
+   99
+  ],
+  "tag": "SPAN",
+  "cls": "k-icon k-i-arrow-s",
+  "isIcon": true
+ }
+]

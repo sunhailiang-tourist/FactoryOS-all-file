@@ -1,0 +1,4 @@
+row rect: {'x': 200, 'y': 287, 'w': 788, 'h': 35}
+row selected: True
+{'found': True, 'li_cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto'}
+{'post_set': True, 'windows_open': 0}

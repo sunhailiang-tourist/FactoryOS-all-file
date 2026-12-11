@@ -1,0 +1,2 @@
+673
+{'nodeId': '1650', 'ignored': True, 'ignoredReasons': [{'name': 'notRendered', 'value': {'type': 'boolean', 'value': True}}], 'role': {'type': 'role', 'value': 'none'}, 'chromeRole': {'type': 'internalRole', 'value': 0}, 'parentId': '410', 'childIds': [], 'backendDOMNodeId': 1650}

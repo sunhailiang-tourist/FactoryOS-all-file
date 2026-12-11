@@ -1,0 +1,60 @@
+[ok] click [973] link "确认" -> navigated to http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhKChVUyIjISJ7IFQiI3sjKCYoeychI1R7JVImIiEnIShUJCcicyEhenMhIWJYU3MhISlzISEmJFBSJFMjUXsnflNQeyNTflB7KCBVJHsgICgmIFMgUiIoIlJzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhKChVUyIjISJ7IFQiI3sjKCYoeychI1R7JVImIiEnIShUJCcicyEhenMhIWJYU3MhISlzISEmJFBSJFMjUXsnflNQeyNTflB7KCBVJHsgICgmIFMgUiIoIlJzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam= | loading: 1
+*[1058] link "上海光梭未来"
+*[1060] link "孙海亮"
+*[1063] link "在线客服"
+*[1065] link "帮助"
+*[1067] link "消息"
+*[1036] textbox
+*[1037] textbox
+*[1038] textbox
+*[1073] tab selected
+*[1074] tab
+新版主页
+*[1078] link "切换方案"
+*[1049] link "编辑方案"
+常用功能
+*[1346] link "展开"
+人人报销
+*[1400] link
+*[1402] link "展开"
+取数时间：11-17 08:00 0 未还款的费用申请单 0 未还款的出差申请单 0 审核中的差旅费报销单 待办任务
+*[1461] link "查看全部"
+*[1464] link
+*[1466] link "展开"
+待处理监控消息
+*[1502] link "查看全部(0)"
+*[1505] link
+*[1507] link "展开"
+很抱歉，暂时没有相关数据~
+企业新闻
+*[1549] link "更多动态"
+*[1552] link "展开"
+*[1566] listbox
+*[1567] option "用EBC，向管理要效益 未来40年，我们要靠什么？我们更应该靠管理 01-05 18:06 · Administrator"
+*[1573] option "企业自建新闻指引 帮助用户快速掌握企业新闻的发布方法 01-05 18:05 · Administrator"
+热门活动
+*[1601] link
+*[1604] link
+外部链接
+*[1639] link "展开"
+*[1642] link "查看全部"
+我的成长
+*[1667] link "更多>"
+*[1676] link
+*[1679] link
+*[1686] link
+*[1689] link
+*[1694] link
+©1993-2026 金蝶国际软件集团有限公司版权所有
+*[1083] link "|"
+*[1085] link "金蝶云社区"
+*[1087] link "关于我们"
+*[1089] link "在线体验"
+*[1091] link "|"
+*[1093] link "|"
+*[1095] link "客服热线 4008-836-836"
+*[1039] textbox
+*[1040] textbox
+*[1041] textbox
+[/state]

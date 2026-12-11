@@ -1,0 +1,100 @@
+[
+ {
+  "btn": "新增新增复制",
+  "subs": [
+   {
+    "txt": "新增",
+    "disabled": false
+   },
+   {
+    "txt": "复制",
+    "disabled": false
+   }
+  ]
+ },
+ {
+  "btn": "保存保存暂存",
+  "subs": [
+   {
+    "txt": "保存",
+    "disabled": false
+   },
+   {
+    "txt": "暂存",
+    "disabled": false
+   }
+  ]
+ },
+ {
+  "btn": "提交提交撤销",
+  "subs": [
+   {
+    "txt": "提交",
+    "disabled": false
+   },
+   {
+    "txt": "撤销",
+    "disabled": false
+   }
+  ]
+ },
+ {
+  "btn": "审核审核反审核",
+  "subs": [
+   {
+    "txt": "审核",
+    "disabled": false
+   },
+   {
+    "txt": "反审核",
+    "disabled": false
+   }
+  ]
+ },
+ {
+  "btn": "业务操作禁用反禁用分",
+  "subs": [
+   {
+    "txt": "禁用",
+    "disabled": false
+   },
+   {
+    "txt": "反禁用",
+    "disabled": false
+   },
+   {
+    "txt": "分配",
+    "disabled": false
+   },
+   {
+    "txt": "取消分配",
+    "disabled": false
+   },
+   {
+    "txt": "文本翻译",
+    "disabled": false
+   }
+  ]
+ },
+ {
+  "btn": "选项打印选项附件流式",
+  "subs": [
+   {
+    "txt": "打印",
+    "disabled": false
+   },
+   {
+    "txt": "选项",
+    "disabled": false
+   },
+   {
+    "txt": "附件",
+    "disabled": false
+   },
+   {
+    "txt": "流式配置",
+    "disabled": false
+   }
+  ]
+ }
+]

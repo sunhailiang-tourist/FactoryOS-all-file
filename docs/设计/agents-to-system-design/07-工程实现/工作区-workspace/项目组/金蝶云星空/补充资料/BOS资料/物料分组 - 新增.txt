@@ -1,0 +1,4 @@
+Webid=SAL_MATERIALGROUP classname=WebForm caption=物料分组 - 新增 Level=
+controlid=FNUMBER classname=textfield  caption=编码 page=0
+controlid=FNAME classname=kdlangtextfield  caption=名称 page=0
+controlid=FPARENTID classname=numberfield  caption=上级分组 page=0

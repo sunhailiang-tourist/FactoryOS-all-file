@@ -1,0 +1,20 @@
+{
+ "tabs": [
+  "员工任岗 - 新增",
+  "员工任岗 - 新增 [selected]",
+  "新增",
+  "保存",
+  "提交",
+  "审核",
+  "业务操作",
+  "人员详细信息",
+  "列表",
+  "选项",
+  "退出",
+  "关键信息",
+  "员工信息"
+ ],
+ "gridPresent": true,
+ "gridTxt": "代码名称",
+ "url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formT"
+}

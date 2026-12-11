@@ -1,0 +1,166 @@
+[ok] click [6681] tab "员工任岗信息列表" -> page changed
+
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=
+[5601] file "f12039bb-5df9-4301-b541-099a5fdd7d35-FPHOTO-EDITOR_file" (hidden)
+[761] link "上海光梭未来"
+[860] link "孙海亮"
+[1167] link "在线客服"
+[1182] link "帮助"
+[1197] link "消息"
+[1237] textbox
+[1238] textbox
+[1239] textbox
+[1259] tab
+[1378] tab
+[4764] tab "员工任岗信息 - 修改"
+[6681] tab "员工任岗信息列表" selected
+*[6981] menuitem
+*[6741] menuitem "过滤"
+*[6745] menuitem "刷新"
+*[6749] menuitem
+*[6752] menuitem "新增 "
+*[6768] menuitem "删除"
+*[6772] menuitem "提交 "
+*[6781] menuitem "审核 "
+*[6793] menuitem
+*[6796] menuitem "业务操作 "
+*[6838] menuitem
+*[6841] menuitem "选项 "
+*[6912] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[7904] combobox "员工任岗编码" = "员工任岗编码" collapsed
+*[7905] button "select"
+*[7992] listbox
+包含
+*[8029] textbox "请输入关键字后回车查询"
+*[8080] combobox "员工名称" = "员工名称" collapsed
+*[8081] button "select"
+*[8173] listbox
+包含
+*[8210] textbox "请输入关键字后回车查询"
+*[7273] link
+保存 重置 分组查询
+*[7367] textbox
+分组维度
+*[7378] listbox
+组织部门
+*[7394] link "查询"
+*[8286] treeitem "全部" expanded selected
+*[8294] treeitem "上海光梭未来" expanded selected
+*[8303] treeitem "业务部（BM000012）" selected
+*[8308] treeitem "仓储部（BM000013）" selected
+*[8313] treeitem "采购部（BM000014）" selected
+*[8318] treeitem "财务部（BM000016）" selected
+*[8323] treeitem "太仓制造部（BM000031）" selected
+*[8328] treeitem "钣金生产部（BM000032）" selected
+*[7670] separator = "50"
+*[9047] link "设置"
+*[8933] link
+*[8908] checkbox unchecked
+*[9052] link "设置"
+*[8937] link "员工编码"
+*[9057] link "设置"
+*[8941] link "员工"
+*[9062] link "设置"
+*[8945] link "来源于s-HR"
+*[9067] link "设置"
+*[8949] link "员工任岗编码"
+*[9072] link "设置"
+*[8953] link "所属部门"
+*[9077] link "设置"
+*[8957] link "就任岗位"
+*[9082] link "设置"
+*[8961] link "HR职员任职"
+*[9087] link "设置"
+*[8965] link "禁用状态"
+*[9092] link "设置"
+*[8969] link "数据状态"
+*[9097] link "设置"
+*[8973] link "负责人岗位"
+*[9524] checkbox unchecked
+X 否
+*[9534] link
+否 否 暂存 否
+*[9550] checkbox unchecked
+否
+*[9560] link
+否 否 暂存 否
+*[9576] checkbox unchecked
+0001 肖启波 否
+*[9586] link "0001_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[9602] checkbox unchecked
+0001 肖启波 否
+*[9615] link "0001_GW000095_1"
+仓储部 仓管员 否 是 审核中 否
+*[9637] checkbox unchecked
+004 马腾 否
+*[9647] link "004_GW000095_1"
+仓储部 仓管员 否 否 重新审核 否
+*[9663] checkbox unchecked
+004 马腾 否
+*[9673] link "004_GW000096_1"
+采购部 采购员 否 否 已审核 否
+*[9689] checkbox unchecked
+005 薛桂红 否
+*[9699] link "005_GW000097_1"
+财务部 财务经理 否 否 已审核 否
+*[9715] checkbox unchecked
+006 洪忠 否
+*[9725] link "006_GW000098_1"
+财务部 财务总监 否 否 已审核 否
+*[9741] checkbox unchecked
+011 王立标 否
+... 6 lines cut here (bu.state(max=30000) or js(...))
+*[9793] checkbox unchecked
+220 刘站业 否
+*[9803] link "220_GW000123_1"
+钣金生产部 生产 否 否 已审核 否
+*[9819] checkbox unchecked
+HB001 杜成萍 否
+*[9829] link "HB001_GW000101_1"
+财务部 会计 否 否 已审核 否
+*[9845] checkbox unchecked
+JM01 陈玲玲 否
+*[9855] link "JM01_GW000095_1"
+仓储部 仓管员 否 否 已审核 否
+*[9871] checkbox unchecked
+ks1 宋连海 否
+*[9881] link "ks1_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[9897] checkbox unchecked
+KS102 陈波 否
+*[9907] link "KS102_GW000096_1"
+采购部 采购员 否 否 已审核 否
+已选 0 行
+第
+*[7512] textbox = "1"
+1 页 / * 页
+每页显示
+*[7526] combobox = "15" collapsed
+*[7527] button "select"
+行/
+共*行
+[1242] textbox
+[1243] textbox
+[1244] textbox
+[/state]
+[6681] tab "员工任岗信息列表" selected
+*[6981] menuitem
+*[6741] menuitem "过滤"
+*[6745] menuitem "刷新"
+*[6749] menuitem
+*[6752] menuitem "新增 "
+*[6768] menuitem "删除"
+*[6772] menuitem "提交 "
+*[6781] menuitem "审核 "
+*[6793] menuitem
+*[6796] menuitem "业务操作 "
+*[6838] menuitem
+*[6841] menuitem "选项 "
+*[6912] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[7904] combobox "员工任岗编码" = "员工任岗编码" collapsed
+*[7905] button "select"
+*[799
+grid rows with our record: []

@@ -1,0 +1,392 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗 - 新增 (BD_NEWSTAFF)",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+ "steps": [
+  {
+   "step_id": "S1",
+   "phase": "navigate",
+   "action": "navigate",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "locator": {
+    "url": "http://58.210.201.106:8090/k3cloud",
+    "method": "goto_url"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "页面加载为金蝶云星空登录页（金蝶云星空账号/命名用户身份/中文(简体)/上海光梭未来），用户名框已预填「孙海亮」"
+  },
+  {
+   "step_id": "S2",
+   "phase": "login",
+   "action": "fill_password_and_click_login",
+   "intent": "登录：用户名「孙海亮」，密码从环境变量 JINDIE_PASSWORD/ARW_WEB_PASSWORD（.env web_password，9位，未输出明文）填入密码框，点击登录按钮",
+   "locator": {
+    "username": {
+     "role": "textbox",
+     "name": "用户名",
+     "id": 5
+    },
+    "password": {
+     "role": "textbox",
+     "name": "密码",
+     "id": 6,
+     "input_type": "password"
+    },
+    "submit": {
+     "role": "button",
+     "name": "登录",
+     "id": 22
+    },
+    "env_keys": [
+     "JINDIE_PASSWORD",
+     "ARW_WEB_PASSWORD",
+     ".env:web_password"
+    ],
+    "password_echoed": false
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "密码以 json 字符串经 Runtime.evaluate 注入 password 输入框（value 长度校验=9），全程未打印明文；点击登录后弹出提示「该帐号已登录在线，确认让对方下线」"
+  },
+  {
+   "step_id": "S3",
+   "phase": "login",
+   "action": "confirm_dialog",
+   "intent": "处理「帐号已在线」对话框，点击「确认」让对方下线并完成登录",
+   "locator": {
+    "dialog": "该帐号已登录在线，确认让对方下线",
+    "button": {
+     "role": "link",
+     "name": "确认",
+     "id": 449
+    },
+    "cancel": {
+     "role": "link",
+     "name": "取消",
+     "id": 443
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "登录成功，进入新版主页（BOS_HtmlConsole），右上角显示已登录用户「孙海亮」"
+  },
+  {
+   "step_id": "S4",
+   "phase": "enter",
+   "action": "open_console_menu",
+   "intent": "点击左上角「主控台菜单」宫格按钮，展开功能菜单树",
+   "locator": {
+    "role": "button",
+    "title": "主控台菜单",
+    "css": "span.kd_SystemMenu",
+    "coord": [
+     65,
+     61
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "菜单列出域模块：我的/员工服务/财务会计/.../基础管理；「基础管理」下含「基础资料」子系统"
+  },
+  {
+   "step_id": "S5",
+   "phase": "enter",
+   "action": "expand_group_basic_data",
+   "intent": "展开「基础资料」子系统（公共资料功能分组所在）",
+   "locator": {
+    "role": "menuitem",
+    "title": "基础资料",
+    "css": "div[title='基础资料']",
+    "method": "js click (元素在视口外)"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "展开后公共资料分组（BussinessPanel_600201）内可见：物料/供应商/客户/部门/员工/岗位信息/岗位汇报关系/员工任岗/员工任岗明细/薪资项 等"
+  },
+  {
+   "step_id": "S6",
+   "phase": "enter",
+   "action": "click_menu_item",
+   "intent": "点击「员工任岗」菜单项，打开目标业务页（object_key=BD_NEWSTAFF）",
+   "locator": {
+    "role": "menuitem",
+    "title": "员工任岗",
+    "css": "a.kd_consolerightmenu_link[title='员工任岗']",
+    "parent": "div[data-itemid='effd5e7d40a74e97827f576b94f60c32']",
+    "group_panel": "BussinessPanel_600201 (公共资料)",
+    "coord": [
+     833,
+     452
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "控制台内新开页签「员工任岗 - 新增」，为 BD_NEWSTAFF 表单页（直接进入新增态）；首次真实鼠标点击未响应，第二次精确坐标点击成功打开"
+  },
+  {
+   "step_id": "S7",
+   "phase": "enter",
+   "action": "cleanup_duplicate_tabs",
+   "intent": "关闭重复打开的 3 个「员工任岗 - 新增」页签，仅保留 1 个并确认其处于选中态",
+   "locator": {
+    "css": ".k-tabstrip li .mainTabCloseButton",
+    "closed_at": [
+     [
+      207,
+      55
+     ],
+     [
+      352,
+      55
+     ],
+     [
+      498,
+      55
+     ]
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "最终仅剩 1 个「员工任岗 - 新增」页签（k-state-active 选中），页面枚举确认目标业务页可见可用"
+  }
+ ],
+ "controls_found": [
+  {
+   "role": "textbox",
+   "name": "用户名",
+   "id": 5,
+   "page": "login",
+   "value_observed": "孙海亮"
+  },
+  {
+   "role": "textbox",
+   "name": "密码",
+   "id": 6,
+   "page": "login",
+   "input_type": "password"
+  },
+  {
+   "role": "button",
+   "name": "登录",
+   "id": 22,
+   "page": "login"
+  },
+  {
+   "role": "link",
+   "name": "确认",
+   "id": 449,
+   "page": "login-dialog",
+   "context": "该帐号已登录在线，确认让对方下线"
+  },
+  {
+   "role": "link",
+   "name": "取消",
+   "id": 443,
+   "page": "login-dialog"
+  },
+  {
+   "role": "button",
+   "name": "主控台菜单",
+   "page": "console",
+   "css": "span.kd_SystemMenu"
+  },
+  {
+   "role": "menuitem",
+   "name": "基础资料",
+   "page": "console-menu",
+   "css": "div[title='基础资料']"
+  },
+  {
+   "role": "menuitem",
+   "name": "员工任岗",
+   "page": "console-menu",
+   "css": "a.kd_consolerightmenu_link[title='员工任岗']",
+   "data_itemid": "effd5e7d40a74e97827f576b94f60c32"
+  },
+  {
+   "role": "tab",
+   "name": "员工任岗 - 新增",
+   "id": 9473,
+   "page": "target",
+   "state": "selected"
+  },
+  {
+   "role": "menuitem",
+   "name": "新增",
+   "id": 9695,
+   "page": "target-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "保存",
+   "id": 9707,
+   "page": "target-toolbar",
+   "capability": "保存"
+  },
+  {
+   "role": "menuitem",
+   "name": "提交",
+   "id": 9719,
+   "page": "target-toolbar",
+   "capability": "提交"
+  },
+  {
+   "role": "menuitem",
+   "name": "审核",
+   "id": 9731,
+   "page": "target-toolbar",
+   "capability": "审核（当前新增态为灰色不可用）"
+  },
+  {
+   "role": "menuitem",
+   "name": "业务操作",
+   "id": 9746,
+   "page": "target-toolbar",
+   "context": "含删除/反审核/禁用等业务操作的入口菜单"
+  },
+  {
+   "role": "menuitem",
+   "name": "人员详细信息",
+   "id": 9770,
+   "page": "target-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "列表",
+   "id": 9804,
+   "page": "target-toolbar",
+   "context": "切换到员工任岗列表页（分配/查看/删除等后续验证入口）"
+  },
+  {
+   "role": "menuitem",
+   "name": "选项",
+   "id": 9808,
+   "page": "target-toolbar"
+  },
+  {
+   "role": "menuitem",
+   "name": "退出",
+   "id": 9828,
+   "page": "target-toolbar"
+  },
+  {
+   "role": "tab",
+   "name": "关键信息",
+   "id": 10249,
+   "page": "target-form",
+   "state": "selected"
+  },
+  {
+   "role": "tab",
+   "name": "员工信息",
+   "id": 10259,
+   "page": "target-form"
+  },
+  {
+   "role": "textbox",
+   "name": "创建组织",
+   "id": 10503,
+   "page": "target-form",
+   "value_observed": "上海光梭未来 (100)",
+   "state": "disabled"
+  },
+  {
+   "role": "textbox",
+   "name": "使用组织",
+   "id": 10544,
+   "page": "target-form",
+   "value_observed": "上海光梭未来 (100)",
+   "state": "disabled"
+  },
+  {
+   "role": "button+textbox",
+   "name": "员工",
+   "id": 10589,
+   "page": "target-form",
+   "required": true
+  },
+  {
+   "role": "button+textbox",
+   "name": "所属部门",
+   "id": 10526,
+   "page": "target-form",
+   "required": true
+  },
+  {
+   "role": "textbox",
+   "name": "员工任岗编码",
+   "id": 10568,
+   "page": "target-form",
+   "placeholder": "保存时自动生成",
+   "state": "disabled"
+  },
+  {
+   "role": "button+textbox",
+   "name": "就任岗位",
+   "id": 10557,
+   "page": "target-form",
+   "required": true
+  },
+  {
+   "role": "checkbox",
+   "name": "是否主岗位",
+   "id": 10513,
+   "page": "target-form",
+   "state": "unchecked"
+  },
+  {
+   "role": "combobox",
+   "name": "任岗开始日期",
+   "id": 10571,
+   "page": "target-form",
+   "value_observed": "2026/11/17"
+  },
+  {
+   "role": "listbox",
+   "name": "业务员类型",
+   "id": 10417,
+   "page": "target-form"
+  },
+  {
+   "role": "textbox",
+   "name": "性别",
+   "id": 10810,
+   "page": "target-form",
+   "state": "disabled"
+  },
+  {
+   "role": "textbox",
+   "name": "移动电话",
+   "id": 10835,
+   "page": "target-form",
+   "state": "disabled"
+  },
+  {
+   "role": "textbox",
+   "name": "固定电话",
+   "id": 10838,
+   "page": "target-form",
+   "state": "disabled"
+  },
+  {
+   "role": "textbox",
+   "name": "电子邮箱",
+   "id": 10841,
+   "page": "target-form",
+   "state": "disabled"
+  },
+  {
+   "role": "textbox",
+   "name": "联系地址",
+   "id": 10848,
+   "page": "target-form",
+   "state": "disabled"
+  },
+  {
+   "role": "button",
+   "name": "描述 CN",
+   "id": 10857,
+   "page": "target-form"
+  }
+ ]
+}

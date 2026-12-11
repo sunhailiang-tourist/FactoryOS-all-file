@@ -1,0 +1,137 @@
+[{'text': '员工任岗信息 - 修改 ', 'x': 169, 'y': 60, 'on': False}, {'text': '员工任岗信息列表 ', 'x': 335, 'y': 61, 'on': True}, {'text': '员工任岗信息 - 修改 ', 'x': 501, 'y': 60, 'on': False}]
+[ok] click [11111] -> page changed
+rows: []
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cSQvcX5%2BYmFxfn4ncX5%2BflAkISQhUn55UFIkUnkhJCJOeSUiJX15TiZ8ICVPISUjTiFTcX5%2BeHF%2BfmBWUXF%2Bfidxfn4kfFJSfE9QUHlSJlNSeSEgUiV5JU8mIHl8IVJQU1EhJiJOJCJxfn54cX5%2BWFJmcX5%2BJ3F%2BflpfVWZ8VFVgXWJZXX1TVVJkW2JgYFFeUHF%2Bfnhxfn5ZUF1xfn4ncSQvcX5%2BMzBVWDRCNjxZUTpOVlswXFtgWVJxfn4nU05ZYFJ4cX5%2BMzBVWDJbTk9ZUlFAUl4%2FUl5xfn4nU05ZYFJ4cX5%2BMzZgMVZgTk9ZUlE0X1ZRP1xkMFxdZnF%2BfidTTllgUnhxfn4zNmAxVmBOT1lSUTBSWVlAUlBhVlxbcX5%2BJ1NOWWBSeHF%2BfjMzVlJZUTFWYE5PWVJRQFVcZC9cX1FSX3F%2BfidTTllgUnhxfn4zOVZgYT5iVlBYM1ZZYVJfL05QWDxZUXF%2BfidTTllgUnhxfn4zNlpUM1ZZUjBcWl1fUmBgcX5%2BJ1NOWWBSeHF%2BfjNAZmBhUlpBVl1gP2JZUnF%2Bfidxfn5xfn54cX5%2BM0JbLllZXGRBTk9ZUjBcWWJaWy5iYVw1VlFRUltxfn4nU05ZYFJ4cX5%2BMzBVWEFcXFkvTl8zXFthOU5fVFI6XFFScX5%2BJ1NOWWBSeHF%2BfjNCWzBVWDJbTk9ZUlFAUl4%2FUl5xfn4nU05ZYFJ4cX5%2BMzBZXGBSOT9BVl1gcX5%2BJ1NOWWBScSQxcSQx&custparam=
+[6608] file "87343e05-e53c-4829-955d-dd74f83d155f-FPHOTO-EDITOR_file" (hidden)
+[15322] file "d2d17ce5-2749-42ba-b64e-4ce0dcc7849f-FPHOTO-EDITOR_file" (hidden)
+[2470] link "上海光梭未来"
+[2472] link "孙海亮"
+[2475] link "在线客服"
+[2477] link "帮助"
+[2479] link "消息"
+[2447] textbox
+[2448] textbox
+[2449] textbox
+[2485] tab
+[2486] tab
+[5781] tab "员工任岗信息 - 修改"
+[11057] tab "员工任岗信息列表" selected
+[14476] tab "员工任岗信息 - 修改"
+*[11347] menuitem
+*[11107] menuitem "过滤"
+*[11111] menuitem "刷新"
+*[11115] menuitem
+*[11118] menuitem "新增 "
+*[11134] menuitem "删除"
+*[11138] menuitem "提交 "
+*[11147] menuitem "审核 "
+*[11159] menuitem
+*[11162] menuitem "业务操作 "
+*[11204] menuitem
+*[11207] menuitem "选项 "
+*[11278] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[12301] combobox "员工任岗编码" = "员工任岗编码" collapsed
+*[12302] button "select"
+*[12389] listbox
+包含
+*[31627] textbox "请输入关键字后回车查询" = "000"
+*[31678] combobox "员工名称" = "员工名称" collapsed
+*[31679] button "select"
+*[31771] listbox
+包含
+*[31808] textbox "请输入关键字后回车查询"
+*[11639] link
+保存 重置 分组查询
+*[11733] textbox
+分组维度
+*[11744] listbox
+组织部门
+*[11760] link "查询"
+*[13157] treeitem "全部" expanded selected
+*[13165] treeitem "上海光梭未来" expanded selected
+*[13174] treeitem "业务部（BM000012）" selected
+*[13179] treeitem "仓储部（BM000013）" selected
+*[13184] treeitem "采购部（BM000014）" selected
+*[13189] treeitem "财务部（BM000016）" selected
+*[13194] treeitem "太仓制造部（BM000031）" selected
+*[13199] treeitem "钣金生产部（BM000032）" selected
+*[12036] separator = "50"
+*[32489] link "设置"
+*[32375] link
+*[32350] checkbox unchecked
+*[32494] link "设置"
+*[32379] link "员工编码"
+*[32499] link "设置"
+*[32383] link "员工"
+*[32504] link "设置"
+*[32387] link "来源于s-HR"
+*[32509] link "设置"
+*[32391] link "员工任岗编码"
+*[32514] link "设置"
+*[32395] link "所属部门"
+*[32519] link "设置"
+*[32399] link "就任岗位"
+*[32524] link "设置"
+*[32403] link "HR职员任职"
+*[32529] link "设置"
+*[32407] link "禁用状态"
+*[32534] link "设置"
+*[32411] link "数据状态"
+*[32539] link "设置"
+*[32415] link "负责人岗位"
+*[32966] checkbox unchecked
+0001 肖启波 否
+*[32976] link "0001_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[32992] checkbox unchecked
+0001 肖启波 否
+*[33005] link "0001_GW000095_1"
+仓储部 仓管员 否 是 审核中 否
+*[33027] checkbox unchecked
+004 马腾 否
+*[33037] link "004_GW000096_1"
+采购部 采购员 否 否 已审核 否
+*[33053] checkbox unchecked
+005 薛桂红 否
+*[33063] link "005_GW000097_1"
+财务部 财务经理 否 否 已审核 否
+*[33079] checkbox unchecked
+006 洪忠 否
+*[33089] link "006_GW000098_1"
+财务部 财务总监 否 否 已审核 否
+*[33105] checkbox unchecked
+011 王立标 否
+... 19 lines cut here (bu.state(max=30000) or js(...))
+ks1 宋连海 否
+*[33245] link "ks1_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[33261] checkbox unchecked
+KS102 陈波 否
+*[33271] link "KS102_GW000096_1"
+采购部 采购员 否 否 已审核 否
+*[33287] checkbox unchecked
+LX205 吴月 否
+*[33297] link "LX205_GW000095_1"
+仓储部 仓管员 否 否 已审核 否
+*[33313] checkbox unchecked
+LX207 沈宗富 否
+*[33323] link "LX207_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+*[33339] checkbox unchecked
+LX208 张森 否
+*[33349] link "LX208_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+已选 0 行
+第
+*[11878] textbox = "1"
+1 页 / * 页
+每页显示
+*[11892] combobox = "15" collapsed
+*[11893] button "select"
+行/
+共*行
+[2450] textbox
+[2451] textbox
+[2452] textbox
+[/state]

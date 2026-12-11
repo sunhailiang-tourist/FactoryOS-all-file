@@ -1,0 +1,940 @@
+{
+  "schema_version": "bu.rea_handoff.v1",
+  "explore_trace_ref": "browser_use/v1/explore_trace.json",
+  "leaf_ref": {
+    "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+    "node_id": "9a6a3801-efe9-45fc-b5dc-ef4c3d24b607",
+    "project_name": "金蝶云星空",
+    "module_name": "公共资料",
+    "function_name": "员工任岗",
+    "artifact_root": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗"
+  },
+  "phases": [
+    {
+      "name": "enter",
+      "ok": true,
+      "agent_status": "completed"
+    },
+    {
+      "name": "enumerate",
+      "ok": true,
+      "agent_status": "completed"
+    },
+    {
+      "name": "crud",
+      "ok": true,
+      "agent_status": "completed"
+    }
+  ],
+  "qualified": false,
+  "nav_path_hints": [],
+  "controls_semantic": [],
+  "mutation_constraints": [],
+  "steps_projection": [
+    {
+      "step_id": "S1",
+      "phase": "navigate",
+      "action": "new_tab",
+      "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+      "locator": {
+        "url": "http://58.210.201.106:8090/k3cloud"
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud",
+      "note": "到达金蝶云星空登录页(数据中心:上海光梭未来,语言:中文(简体),用户名已预填孙海亮)"
+    },
+    {
+      "step_id": "S2",
+      "phase": "login",
+      "action": "type+click",
+      "intent": "填入密码并点击登录按钮完成登录(密码不在输出中回显)",
+      "locator": {
+        "textbox_password": 11,
+        "button_login": 24
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "登录成功,主页右上显示身份链接: 上海光梭未来 / 孙海亮"
+    },
+    {
+      "step_id": "S3",
+      "phase": "enter",
+      "action": "click",
+      "intent": "点击顶部主控台菜单按钮展开功能导航",
+      "locator": {
+        "css": "span.kd_SystemMenu",
+        "viewport_xy": [
+          67,
+          63
+        ]
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "菜单树展开,含 我的/员工服务/财务会计/.../基础管理(基础资料、公共资料等分组);注意:截图像素坐标需按视口1200x728换算(DPR=2缩放)"
+    },
+    {
+      "step_id": "S4",
+      "phase": "enter",
+      "action": "click",
+      "intent": "点击 公共资料 > 员工任岗 进入目标功能页",
+      "locator": {
+        "backendNodeId": 3047,
+        "menu_path": "基础管理 > 公共资料 > 员工任岗"
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "打开新页签「员工任岗 - 新增」(BD_NEWSTAFF 新增/编辑表单),工具栏:新增/保存/提交/审核(灰)/业务操作/人员详细信息/列表/选项/退出;表单含 关键信息+员工信息 两页签"
+    },
+    {
+      "step_id": "S5",
+      "phase": "verify",
+      "action": "read",
+      "intent": "确认目标业务页已打开并枚举控件",
+      "locator": {
+        "tab_title": "员工任岗 - 新增"
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnnept",
+      "note": "bu.state()+截图确认: 页签标题「员工任岗 - 新增」选中,表单字段(创建组织/使用组织=上海光梭未来,任岗开始日期默认2026/11/17等)可见;backendNodeId 会随后续导航过期,以 name/role+菜单路径为准"
+    },
+    {
+      "step_id": "S6",
+      "phase": "enumerate",
+      "action": "click",
+      "intent": "点击表单工具栏[列表]按钮打开列表页",
+      "locator": {
+        "viewport_xy": [
+          538,
+          99
+        ]
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "新页签「员工任岗信息列表」激活,列表含过滤/刷新/新增/删除/提交/审核/业务操作/选项/退出工具栏+快捷过滤+分组查询+数据表格+分页"
+    },
+    {
+      "step_id": "S7",
+      "phase": "enumerate",
+      "action": "read",
+      "intent": "枚举列表页全部可交互控件",
+      "locator": {
+        "page": "员工任岗信息列表"
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "bu.state 枚举:快捷过滤(员工任岗编码/员工名称+包含+关键字),组织部门树(6部门),表格列头10列,行复选框,单据编号链接,分页(第1页/每页15行);数据状态列观察值:暂存/创建/已审核/审核中/重新审核——单据主链状态证据"
+    },
+    {
+      "step_id": "S8",
+      "phase": "verify_view",
+      "action": "click(误触)+read",
+      "intent": "意外点击表单态[提交]主体按钮,观察到空表单校验结果弹窗(查看类验证,无数据变更)",
+      "locator": {
+        "viewport_xy": [
+          319,
+          98
+        ],
+        "dialog": "处理结果"
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "弹窗显示 全部执行失败:5——字段必填项错误(员工/就任岗位/所属部门)+此人员不存在+重复任岗校验;全部失败故数据库无变更;弹窗工具栏:打开/引出全部记录/引出失败记录/退出;点击X关闭"
+    },
+    {
+      "step_id": "S9",
+      "phase": "enumerate",
+      "action": "click_arrow",
+      "intent": "点击表单工具栏各▾箭头枚举下拉项",
+      "locator": {
+        "arrows": {
+          "新增": [
+            77,
+            100
+          ],
+          "提交": [
+            205,
+            100
+          ],
+          "审核": [
+            278,
+            100
+          ],
+          "业务操作": [
+            381,
+            100
+          ],
+          "选项": [
+            629,
+            100
+          ]
+        }
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "弹出项: 新增[新增,复制(灰)] 提交[提交,撤销] 审核[审核,反审核] 业务操作[禁用,反禁用] 选项[选项,附件,流式配置]"
+    },
+    {
+      "step_id": "S10",
+      "phase": "enumerate",
+      "action": "js_read_dom",
+      "intent": "直读表单工具栏DOM完整菜单树(避免点击污染)",
+      "locator": {
+        "method": "querySelectorAll('ul.k-menu :scope > li.k-item')"
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "完整子菜单: 保存[保存,暂存] 提交[提交,撤销] 审核[审核,反审核] 业务操作[禁用,反禁用,分配,取消分配,文本翻译] 业务查询[前一,首张,后一,末张] 选项[打印,选项,附件,流式配置];右侧还有»更多折叠菜单;另获页签右键菜单与用户菜单结构"
+    },
+    {
+      "step_id": "S11",
+      "phase": "enumerate",
+      "action": "click_arrow+escape",
+      "intent": "第一次尝试枚举列表工具栏下拉(失败方法)",
+      "locator": {
+        "arrows": {
+          "新增": [
+            191,
+            98
+          ],
+          "提交": [
+            319,
+            98
+          ],
+          "审核": [
+            392,
+            98
+          ],
+          "业务操作": [
+            494,
+            98
+          ],
+          "选项": [
+            575,
+            99
+          ]
+        }
+      },
+      "ok": false,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "Escape无法关闭弹出层且鼠标移动路径hover级联导致弹层错位(读到表单页签残留弹层),结果不可靠——改用hover法重试"
+    },
+    {
+      "step_id": "S12",
+      "phase": "recover",
+      "action": "click",
+      "intent": "恢复被意外关闭的列表页签(两次)",
+      "locator": {
+        "via": "表单工具栏[列表]按钮(538,99) 及 主控台菜单面板内 公共资料>员工任岗(832,460)"
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "期间发生 Target detached/backendNodeId 过期,员工任岗-新增页签被重建(新backendNodeId: 13727页签/13768新增/13780保存/13792提交/13804审核/13819业务操作/13877列表/13881选项/13901退出)"
+    },
+    {
+      "step_id": "S13",
+      "phase": "enumerate",
+      "action": "hover_arrow",
+      "intent": "用纯hover(mouseMoved,不点击)枚举列表工具栏全部下拉",
+      "locator": {
+        "method": "Input.dispatchMouseEvent mouseMoved + popupX对齐锚点验证",
+        "arrows": {
+          "新增": [
+            191,
+            98
+          ],
+          "提交": [
+            319,
+            98
+          ],
+          "审核": [
+            392,
+            98
+          ],
+          "业务操作": [
+            494,
+            98
+          ],
+          "选项": [
+            575,
+            99
+          ]
+        }
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "弹层位置与锚点精确对齐(popupX=134/262/335/410/513): 列表-新增▾[新增,复制] 提交▾[提交] 审核▾[审核,反审核] 业务操作▾[禁用,反禁用] 选项▾[选项,打印,预览,引入,引出,附件,流式配置]"
+    },
+    {
+      "step_id": "S14",
+      "phase": "verify_view",
+      "action": "click",
+      "intent": "确认列表页签激活状态并复位界面",
+      "locator": {
+        "final_state": "员工任岗信息列表 selected"
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "当前激活页签: 员工任岗信息列表; 弹出层已全部收起; 未执行任何修改类业务操作(仅查看+一次空表单校验)"
+    },
+    {
+      "step_id": "S6",
+      "phase": "enumerate",
+      "action": "click",
+      "intent": "点击表单工具栏[列表]按钮打开列表页",
+      "locator": {
+        "viewport_xy": [
+          538,
+          99
+        ]
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "新页签「员工任岗信息列表」激活,列表含过滤/刷新/新增/删除/提交/审核/业务操作/选项/退出工具栏+快捷过滤+分组查询+数据表格+分页"
+    },
+    {
+      "step_id": "S7",
+      "phase": "enumerate",
+      "action": "read",
+      "intent": "枚举列表页全部可交互控件",
+      "locator": {
+        "page": "员工任岗信息列表"
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "bu.state 枚举:快捷过滤(员工任岗编码/员工名称+包含+关键字),组织部门树(6部门),表格列头10列,行复选框,单据编号链接,分页(第1页/每页15行);数据状态列观察值:暂存/创建/已审核/审核中/重新审核——单据主链状态证据"
+    },
+    {
+      "step_id": "S8",
+      "phase": "verify_view",
+      "action": "click(误触)+read",
+      "intent": "意外点击表单态[提交]主体按钮,观察到空表单校验结果弹窗(查看类验证,无数据变更)",
+      "locator": {
+        "viewport_xy": [
+          319,
+          98
+        ],
+        "dialog": "处理结果"
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "弹窗显示 全部执行失败:5——字段必填项错误(员工/就任岗位/所属部门)+此人员不存在+重复任岗校验;全部失败故数据库无变更;弹窗工具栏:打开/引出全部记录/引出失败记录/退出;点击X关闭"
+    },
+    {
+      "step_id": "S9",
+      "phase": "enumerate",
+      "action": "click_arrow",
+      "intent": "点击表单工具栏各▾箭头枚举下拉项",
+      "locator": {
+        "arrows": {
+          "新增": [
+            77,
+            100
+          ],
+          "提交": [
+            205,
+            100
+          ],
+          "审核": [
+            278,
+            100
+          ],
+          "业务操作": [
+            381,
+            100
+          ],
+          "选项": [
+            629,
+            100
+          ]
+        }
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "弹出项: 新增[新增,复制(灰)] 提交[提交,撤销] 审核[审核,反审核] 业务操作[禁用,反禁用] 选项[选项,附件,流式配置]"
+    },
+    {
+      "step_id": "S10",
+      "phase": "enumerate",
+      "action": "js_read_dom",
+      "intent": "直读表单工具栏DOM完整菜单树(避免点击污染)",
+      "locator": {
+        "method": "querySelectorAll('ul.k-menu :scope > li.k-item')"
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "完整子菜单: 保存[保存,暂存] 提交[提交,撤销] 审核[审核,反审核] 业务操作[禁用,反禁用,分配,取消分配,文本翻译] 业务查询[前一,首张,后一,末张] 选项[打印,选项,附件,流式配置];右侧还有»更多折叠菜单;另获页签右键菜单与用户菜单结构"
+    },
+    {
+      "step_id": "S11",
+      "phase": "enumerate",
+      "action": "click_arrow+escape",
+      "intent": "第一次尝试枚举列表工具栏下拉(失败方法)",
+      "locator": {
+        "arrows": {
+          "新增": [
+            191,
+            98
+          ],
+          "提交": [
+            319,
+            98
+          ],
+          "审核": [
+            392,
+            98
+          ],
+          "业务操作": [
+            494,
+            98
+          ],
+          "选项": [
+            575,
+            99
+          ]
+        }
+      },
+      "ok": false,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "Escape无法关闭弹出层且鼠标移动路径hover级联导致弹层错位(读到表单页签残留弹层),结果不可靠——改用hover法重试"
+    },
+    {
+      "step_id": "S12",
+      "phase": "recover",
+      "action": "click",
+      "intent": "恢复被意外关闭的列表页签(两次)",
+      "locator": {
+        "via": "表单工具栏[列表]按钮(538,99) 及 主控台菜单面板内 公共资料>员工任岗(832,460)"
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "期间发生 Target detached/backendNodeId 过期,员工任岗-新增页签被重建(新backendNodeId: 13727页签/13768新增/13780保存/13792提交/13804审核/13819业务操作/13877列表/13881选项/13901退出)"
+    },
+    {
+      "step_id": "S13",
+      "phase": "enumerate",
+      "action": "hover_arrow",
+      "intent": "用纯hover(mouseMoved,不点击)枚举列表工具栏全部下拉",
+      "locator": {
+        "method": "Input.dispatchMouseEvent mouseMoved + popupX对齐锚点验证",
+        "arrows": {
+          "新增": [
+            191,
+            98
+          ],
+          "提交": [
+            319,
+            98
+          ],
+          "审核": [
+            392,
+            98
+          ],
+          "业务操作": [
+            494,
+            98
+          ],
+          "选项": [
+            575,
+            99
+          ]
+        }
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "弹层位置与锚点精确对齐(popupX=134/262/335/410/513): 列表-新增▾[新增,复制] 提交▾[提交] 审核▾[审核,反审核] 业务操作▾[禁用,反禁用] 选项▾[选项,打印,预览,引入,引出,附件,流式配置]"
+    },
+    {
+      "step_id": "S14",
+      "phase": "verify_view",
+      "action": "click",
+      "intent": "确认列表页签激活状态并复位界面",
+      "locator": {
+        "final_state": "员工任岗信息列表 selected"
+      },
+      "ok": true,
+      "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+      "note": "当前激活页签: 员工任岗信息列表; 弹出层已全部收起; 未执行任何修改类业务操作(仅查看+一次空表单校验)"
+    }
+  ],
+  "controls_projection": [
+    {
+      "name": "工具栏-新增(▾)",
+      "role": "menuitem",
+      "locator": {
+        "backendNodeId": 13768,
+        "viewport_xy": [
+          56,
+          99
+        ],
+        "submenu": [
+          "新增",
+          "复制"
+        ]
+      }
+    },
+    {
+      "name": "工具栏-保存(▾)",
+      "role": "menuitem",
+      "locator": {
+        "viewport_xy": [
+          120,
+          99
+        ],
+        "submenu": [
+          "保存",
+          "暂存"
+        ],
+        "note": "暂存=保存子菜单第二项,新增态可直接暂存"
+      }
+    },
+    {
+      "name": "工具栏-提交(▾)",
+      "role": "menuitem",
+      "locator": {
+        "backendNodeId": 13792,
+        "viewport_xy": [
+          184,
+          99
+        ],
+        "submenu": [
+          "提交",
+          "撤销"
+        ]
+      }
+    },
+    {
+      "name": "工具栏-审核(▾)",
+      "role": "menuitem",
+      "locator": {
+        "backendNodeId": 13804,
+        "viewport_xy": [
+          257,
+          99
+        ],
+        "submenu": [
+          "审核",
+          "反审核"
+        ],
+        "note": "新增未保存态呈灰色"
+      }
+    },
+    {
+      "name": "工具栏-业务操作(▾)",
+      "role": "menuitem",
+      "locator": {
+        "backendNodeId": 13819,
+        "viewport_xy": [
+          346,
+          99
+        ],
+        "submenu": [
+          "禁用",
+          "反禁用",
+          "分配",
+          "取消分配",
+          "文本翻译"
+        ]
+      }
+    },
+    {
+      "name": "工具栏-人员详细信息",
+      "role": "menuitem",
+      "locator": {
+        "backendNodeId": 13843,
+        "viewport_xy": [
+          454,
+          99
+        ]
+      }
+    },
+    {
+      "name": "工具栏-业务查询(查看态显示)",
+      "role": "menuitem",
+      "locator": {
+        "submenu": [
+          "前一",
+          "首张",
+          "后一",
+          "末张"
+        ],
+        "note": "保存/查看态出现,用于单条记录翻页"
+      }
+    },
+    {
+      "name": "工具栏-列表",
+      "role": "menuitem",
+      "locator": {
+        "backendNodeId": 13877,
+        "viewport_xy": [
+          538,
+          99
+        ],
+        "note": "点击切换/打开 员工任岗信息列表 页签"
+      }
+    },
+    {
+      "name": "工具栏-选项(▾)",
+      "role": "menuitem",
+      "locator": {
+        "backendNodeId": 13881,
+        "viewport_xy": [
+          602,
+          99
+        ],
+        "submenu": [
+          "打印",
+          "选项",
+          "附件",
+          "流式配置"
+        ]
+      }
+    },
+    {
+      "name": "工具栏-退出",
+      "role": "menuitem",
+      "locator": {
+        "backendNodeId": 13901,
+        "viewport_xy": [
+          666,
+          99
+        ]
+      }
+    },
+    {
+      "name": "工具栏右侧-更多(»)",
+      "role": "menuitem",
+      "locator": {
+        "note": "折叠隐藏的按钮,内含全部工具项"
+      }
+    },
+    {
+      "name": "处理结果对话框(操作反馈)",
+      "role": "dialog",
+      "locator": {
+        "toolbar": [
+          "打开",
+          "引出全部记录",
+          "引出失败记录",
+          "退出"
+        ],
+        "columns": [
+          "序号",
+          "关键字",
+          "问题描述",
+          "信息类型"
+        ]
+      }
+    },
+    {
+      "name": "列表工具栏-过滤",
+      "role": "menuitem",
+      "locator": {
+        "viewport_xy": [
+          47,
+          99
+        ]
+      }
+    },
+    {
+      "name": "列表工具栏-刷新",
+      "role": "menuitem",
+      "locator": {
+        "viewport_xy": [
+          103,
+          99
+        ]
+      }
+    },
+    {
+      "name": "列表工具栏-新增(▾)",
+      "role": "menuitem",
+      "locator": {
+        "anchor_x": 134,
+        "arrow_xy": [
+          191,
+          98
+        ],
+        "submenu": [
+          "新增",
+          "复制"
+        ]
+      }
+    },
+    {
+      "name": "列表工具栏-删除",
+      "role": "menuitem",
+      "locator": {
+        "viewport_xy": [
+          233,
+          99
+        ],
+        "note": "需勾选行后可用"
+      }
+    },
+    {
+      "name": "列表工具栏-提交(▾)",
+      "role": "menuitem",
+      "locator": {
+        "anchor_x": 262,
+        "arrow_xy": [
+          319,
+          98
+        ],
+        "submenu": [
+          "提交"
+        ]
+      }
+    },
+    {
+      "name": "列表工具栏-审核(▾)",
+      "role": "menuitem",
+      "locator": {
+        "anchor_x": 335,
+        "arrow_xy": [
+          392,
+          98
+        ],
+        "submenu": [
+          "审核",
+          "反审核"
+        ]
+      }
+    },
+    {
+      "name": "列表工具栏-业务操作(▾)",
+      "role": "menuitem",
+      "locator": {
+        "anchor_x": 410,
+        "arrow_xy": [
+          494,
+          98
+        ],
+        "submenu": [
+          "禁用",
+          "反禁用"
+        ]
+      }
+    },
+    {
+      "name": "列表工具栏-选项(▾)",
+      "role": "menuitem",
+      "locator": {
+        "anchor_x": 513,
+        "arrow_xy": [
+          575,
+          99
+        ],
+        "submenu": [
+          "选项",
+          "打印",
+          "预览",
+          "引入",
+          "引出",
+          "附件",
+          "流式配置"
+        ]
+      }
+    },
+    {
+      "name": "列表工具栏-退出",
+      "role": "menuitem",
+      "locator": {
+        "viewport_xy": [
+          612,
+          99
+        ]
+      }
+    },
+    {
+      "name": "快捷过滤-过滤方案(方案切换)",
+      "role": "combobox",
+      "locator": {
+        "backendNodeId": 6810,
+        "value": "员工任岗编码"
+      }
+    },
+    {
+      "name": "快捷过滤-字段1+操作(包含)+关键字",
+      "role": "textbox",
+      "locator": {
+        "placeholder": "请输入关键字后回车查询"
+      }
+    },
+    {
+      "name": "快捷过滤-字段2(员工名称)+包含+关键字",
+      "role": "textbox",
+      "locator": {
+        "placeholder": "请输入关键字后回车查询"
+      }
+    },
+    {
+      "name": "过滤方案-保存/重置",
+      "role": "link",
+      "locator": {
+        "note": "快捷过滤区按钮"
+      }
+    },
+    {
+      "name": "分组查询-分组维度(组织部门)",
+      "role": "listbox",
+      "locator": {
+        "backendNodeId": 6201
+      }
+    },
+    {
+      "name": "分组查询-组织部门树",
+      "role": "tree",
+      "locator": {
+        "nodes": [
+          "全部",
+          "上海光梭未来",
+          "业务部（BM000012）",
+          "仓储部（BM000013）",
+          "采购部（BM000014）",
+          "财务部（BM000016）",
+          "太仓制造部（BM000031）",
+          "钣金生产部（BM000032）"
+        ]
+      }
+    },
+    {
+      "name": "分组查询-查询按钮",
+      "role": "link",
+      "locator": {
+        "backendNodeId": 6217
+      }
+    },
+    {
+      "name": "表格-全选复选框",
+      "role": "checkbox",
+      "locator": {
+        "backendNodeId": 7747
+      }
+    },
+    {
+      "name": "表格-列头",
+      "role": "link",
+      "locator": {
+        "columns": [
+          "员工编码",
+          "员工",
+          "来源于s-HR",
+          "员工任岗编码",
+          "所属部门",
+          "就任岗位",
+          "HR职员任职",
+          "禁用状态",
+          "数据状态",
+          "负责人岗位"
+        ],
+        "extra": "每列带[设置]链接"
+      }
+    },
+    {
+      "name": "表格-单据编号链接(行点击查看)",
+      "role": "link",
+      "locator": {
+        "samples": [
+          "0001_GW000093_1",
+          "0001_GW000095_1",
+          "004_GW000093_1",
+          "HB001_GW000101_1"
+        ]
+      }
+    },
+    {
+      "name": "表格-数据状态实际值(单据主链证据)",
+      "role": "cell",
+      "locator": {
+        "observed_values": [
+          "暂存",
+          "创建",
+          "已审核",
+          "审核中",
+          "重新审核"
+        ]
+      }
+    },
+    {
+      "name": "表格-禁用状态列",
+      "role": "cell",
+      "locator": {
+        "observed_values": [
+          "否",
+          "是"
+        ]
+      }
+    },
+    {
+      "name": "分页控件",
+      "role": "textbox",
+      "locator": {
+        "backendNodeId": 6335,
+        "fields": [
+          "页码输入(=1)",
+          "每页显示15行(combobox 6349)",
+          "共*行",
+          "已选0行"
+        ]
+      }
+    },
+    {
+      "name": "页签右键菜单",
+      "role": "menu",
+      "locator": {
+        "items": [
+          "关闭当前页签",
+          "关闭其他页签",
+          "关闭右侧页签",
+          "关闭左侧页签",
+          "关闭所有页签"
+        ]
+      }
+    },
+    {
+      "name": "用户菜单(孙海亮)",
+      "role": "menu",
+      "locator": {
+        "items": [
+          "个人信息（孙海亮）",
+          "上传头像",
+          "修改密码",
+          "我的权限[我的组织及角色/我的功能权限/我的字段权限/我的角色]",
+          "我的设置[个性化配置/我的格式和时区/用户协议与隐私政策/我的过滤方案管理/锁定金蝶云星空]",
+          "我的任务[我的企业需求/我的冲突操作列表/我的登录历史/我的后台任务/我的打印任务]"
+        ]
+      }
+    },
+    {
+      "name": "主控台菜单面板(全屏功能导航)",
+      "role": "panel",
+      "locator": {
+        "trigger": "span.kd_SystemMenu (67,63)",
+        "groups": [
+          "我的",
+          "员工服务",
+          "财务会计",
+          "税务管理",
+          "成本管理",
+          "资产管理",
+          "管理会计",
+          "供应链",
+          "PLM",
+          "电商与分销",
+          "生产制造",
+          "智慧车间MES",
+          "质量管理",
+          "流程中心",
+          "星空云服务",
+          "经营分析",
+          "RPA机器人",
+          "基础管理[基础资料/公共设置/...]",
+          "系统管理",
+          "移动应用"
+        ],
+        "entry": "基础管理>公共资料>员工任岗"
+      }
+    }
+  ],
+  "notes": "not_qualified_for_reverse; gate reasons=Q6_missing_intent:create,Q6_missing_intent:update,Q6_missing_intent:delete"
+}

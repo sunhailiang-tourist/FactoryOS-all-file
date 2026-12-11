@@ -1,0 +1,302 @@
+{
+  "fetched_at_utc": "2026-10-16T08:03:19.920960+00:00",
+  "repos": [],
+  "searches": {
+    "iMCP Duvaragesh": {
+      "total": 0,
+      "items": []
+    },
+    "legacy2mcp": {
+      "total": 2,
+      "items": [
+        {
+          "stars": 4,
+          "name": "bvenkata/legacy2mcp",
+          "desc": "legacy2mcp: turn a legacy SOAP/WSDL service, database, or REST API into a safe, typed, audit-logged MCP server",
+          "pushed": "2026-10-14T20:58:24Z"
+        },
+        {
+          "stars": 3,
+          "name": "yucai0302/legacy2mcp",
+          "desc": "Turn legacy business systems into MCP / Tools that AI can call — an Agent Skill for Claude Code / Codex / OpenCode / Cod",
+          "pushed": "2026-10-10T06:27:01Z"
+        }
+      ]
+    },
+    "AgentBridge agent kit MCP": {
+      "total": 0,
+      "items": []
+    },
+    "atlas-mcp reverse": {
+      "total": 1,
+      "items": [
+        {
+          "stars": 0,
+          "name": "atlasfetch-dev/atlasfetch-mcp",
+          "desc": "MCP server for AtlasFetch: reverse geocode coordinates to country, region and municipality (ISO 3166), and match your ow",
+          "pushed": "2026-10-15T21:53:21Z"
+        }
+      ]
+    },
+    "ghidra MCP": {
+      "total": 243,
+      "items": [
+        {
+          "stars": 278823,
+          "name": "morluto/rea",
+          "desc": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+          "pushed": "2026-10-16T07:58:14Z"
+        },
+        {
+          "stars": 11299,
+          "name": "LaurieWired/GhidraMCP",
+          "desc": "MCP Server for Ghidra",
+          "pushed": "2026-10-10T20:08:37Z"
+        },
+        {
+          "stars": 5670,
+          "name": "bethington/ghidra-mcp",
+          "desc": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, ",
+          "pushed": "2026-10-16T01:17:04Z"
+        },
+        {
+          "stars": 1266,
+          "name": "LING71671/open-reverselab",
+          "desc": "Open-source AI reverse-engineering agent platform and MCP server for Ghidra, Frida, x64dbg and Rizin — automated PE/APK/",
+          "pushed": "2026-10-15T10:21:59Z"
+        },
+        {
+          "stars": 875,
+          "name": "cyberkaida/reverse-engineering-assistant",
+          "desc": "MCP server for reverse engineering tasks in Ghidra 👩‍💻",
+          "pushed": "2026-10-13T04:13:00Z"
+        },
+        {
+          "stars": 774,
+          "name": "symgraph/GhidrAssistMCP",
+          "desc": "An native MCP server extension for Ghidra",
+          "pushed": "2026-10-09T18:32:10Z"
+        },
+        {
+          "stars": 581,
+          "name": "morluto/awesome-reverse-engineering",
+          "desc": "Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.",
+          "pushed": "2026-10-15T02:18:56Z"
+        },
+        {
+          "stars": 446,
+          "name": "clearbluejar/pyghidra-mcp",
+          "desc": "Python Command-Line Ghidra MCP",
+          "pushed": "2026-10-10T21:43:51Z"
+        },
+        {
+          "stars": 260,
+          "name": "guanyue91141/GhidraMCP-AI-rename",
+          "desc": "基于Ghidra逆向Mcp的快速脚本，批量自动重命名函数、批量导出函数txt文件。分析完可以调用樱桃或者cursor更有逻辑地分析。",
+          "pushed": "2026-05-04T12:56:02Z"
+        },
+        {
+          "stars": 191,
+          "name": "mrphrazer/ghidra-headless-mcp",
+          "desc": "Headless Ghidra MCP server — giving AI agents deep reverse-engineering capabilities.",
+          "pushed": "2026-09-16T14:34:06Z"
+        }
+      ]
+    },
+    "binary ninja MCP": {
+      "total": 20,
+      "items": [
+        {
+          "stars": 454,
+          "name": "fosdickio/binary_ninja_mcp",
+          "desc": "A Binary Ninja plugin containing an MCP server that enables seamless integration with your favorite LLM/MCP client.",
+          "pushed": "2026-10-06T17:12:35Z"
+        },
+        {
+          "stars": 257,
+          "name": "mrphrazer/binary-ninja-headless-mcp",
+          "desc": "Headless Binary Ninja MCP server — giving AI agents deep reverse-engineering capabilities via 180 tools.",
+          "pushed": "2026-09-19T15:35:42Z"
+        },
+        {
+          "stars": 67,
+          "name": "Invoke-RE/binja-lattice-mcp",
+          "desc": "Plugin interface for remote communications with Binary Ninja database and MCP server for interfacing with LLMs.",
+          "pushed": "2026-07-01T14:32:51Z"
+        },
+        {
+          "stars": 51,
+          "name": "MCPPhalanx/binaryninja-mcp",
+          "desc": "Another™ MCP Server for Binary Ninja with superpower 🥵",
+          "pushed": "2025-05-13T03:16:11Z"
+        },
+        {
+          "stars": 51,
+          "name": "symgraph/BinAssistMCP",
+          "desc": "Binary Ninja plugin to provide MCP functionality.",
+          "pushed": "2026-10-09T20:11:50Z"
+        },
+        {
+          "stars": 11,
+          "name": "akrutsinger/binja-codemode-mcp",
+          "desc": "Code Execution MCP Server for Binary Ninja",
+          "pushed": "2026-09-22T00:19:44Z"
+        },
+        {
+          "stars": 5,
+          "name": "oakkaya/edb-debugger-mcp",
+          "desc": "EDB (Evan's Debugger) → MCP server. 147 debugging tools for AI-assisted reverse engineering. GDB MI + pwntools + Binary ",
+          "pushed": "2026-07-12T22:18:11Z"
+        },
+        {
+          "stars": 4,
+          "name": "opensensor/bn_cline_mcp",
+          "desc": "An MCP server for Cline that works with Binary Ninja",
+          "pushed": "2025-09-29T15:37:14Z"
+        },
+        {
+          "stars": 2,
+          "name": "Jeremiah-gdut/Binja-NO-MCP",
+          "desc": "Export the analysis results of the current Binary Ninja for the identified functions.",
+          "pushed": "2026-07-16T08:45:22Z"
+        },
+        {
+          "stars": 1,
+          "name": "ek0/bn-mcp",
+          "desc": "Binary Ninja MCP Server",
+          "pushed": "2026-06-01T02:05:44Z"
+        }
+      ]
+    },
+    "openapi to mcp": {
+      "total": 548,
+      "items": [
+        {
+          "stars": 20672,
+          "name": "Evil0ctal/Douyin_TikTok_Download_API",
+          "desc": "🚀 抖音、TikTok 数据采集与无水印视频下载 API，自托管，支持 MCP 调用与 Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video dow",
+          "pushed": "2026-10-02T00:45:24Z"
+        },
+        {
+          "stars": 6027,
+          "name": "oomol-lab/open-connector",
+          "desc": "Open-source auth gateway connecting 1500+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.",
+          "pushed": "2026-10-16T05:55:06Z"
+        },
+        {
+          "stars": 4402,
+          "name": "open-webui/mcpo",
+          "desc": "A simple, secure MCP-to-OpenAPI proxy server",
+          "pushed": "2026-05-17T20:40:30Z"
+        },
+        {
+          "stars": 2524,
+          "name": "docmd-io/docmd",
+          "desc": "Documentation compiler for humans and machines. One Markdown source to website, search, AI context, and knowledge format",
+          "pushed": "2026-10-14T10:24:31Z"
+        },
+        {
+          "stars": 904,
+          "name": "janwilmake/openapi-mcp-server",
+          "desc": "Allow AI to wade through complex OpenAPIs using Simple Language",
+          "pushed": "2026-07-07T15:21:11Z"
+        },
+        {
+          "stars": 728,
+          "name": "Kymo-MCP/mcpcan",
+          "desc": "MCPCAN is a centralized management platform for MCP services. It deploys each MCP service using a container deployment m",
+          "pushed": "2026-04-03T03:15:31Z"
+        },
+        {
+          "stars": 640,
+          "name": "harsha-iiiv/openapi-mcp-generator",
+          "desc": "A tool that converts OpenAPI specifications to MCP server",
+          "pushed": "2026-09-26T23:54:07Z"
+        },
+        {
+          "stars": 625,
+          "name": "automation-ai-labs/mcp-link",
+          "desc": "Convert Any OpenAPI V3 API to MCP Server",
+          "pushed": "2025-04-03T15:48:57Z"
+        },
+        {
+          "stars": 596,
+          "name": "RekklesNA/ProxmoxMCP-Plus",
+          "desc": "Use MCP and OpenAPI to safely control Proxmox VE VMs, LXCs, backups, and snapshots from LLMs and AI agents.",
+          "pushed": "2026-10-12T06:10:42Z"
+        },
+        {
+          "stars": 346,
+          "name": "Lap-Platform/LAP",
+          "desc": "Your agents are guessing at APIs. Give them the actual Agent-Native spec. 1500+ API's Ready To-Use skills,  Compile any ",
+          "pushed": "2026-10-13T18:20:23Z"
+        }
+      ]
+    },
+    "sql mcp server database": {
+      "total": 628,
+      "items": [
+        {
+          "stars": 26940,
+          "name": "t8y2/dbx",
+          "desc": "25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB",
+          "pushed": "2026-10-16T07:47:37Z"
+        },
+        {
+          "stars": 5222,
+          "name": "TabularisDB/tabularis",
+          "desc": "Open-source desktop SQL workspace with 3 built-in database drivers and 16 shipped plugins, including SQL Server, DuckDB,",
+          "pushed": "2026-10-16T04:15:20Z"
+        },
+        {
+          "stars": 3659,
+          "name": "bytebase/dbhub",
+          "desc": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite.",
+          "pushed": "2026-10-13T15:23:25Z"
+        },
+        {
+          "stars": 1726,
+          "name": "dineug/erd-editor",
+          "desc": "ERD Editor: design database schemas visually, import SQL DDL, GraphQL, DBML and AML, export DDL and code for 22 language",
+          "pushed": "2026-10-16T07:24:23Z"
+        },
+        {
+          "stars": 420,
+          "name": "runekaagaard/mcp-alchemy",
+          "desc": "A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite,",
+          "pushed": "2026-10-15T18:27:18Z"
+        },
+        {
+          "stars": 396,
+          "name": "RichardHan/mssql_mcp_server",
+          "desc": "A Model Context Protocol (MCP) server for Microsoft SQL Server that enables secure database interactions through a contr",
+          "pushed": "2025-11-02T12:51:25Z"
+        },
+        {
+          "stars": 359,
+          "name": "dbcodeio/public",
+          "desc": "The database IDE for VS Code, Cursor, and Windsurf. 80+ databases: Postgres, MySQL, SQL Server, MongoDB, Snowflake, and ",
+          "pushed": "2026-10-13T06:34:51Z"
+        },
+        {
+          "stars": 147,
+          "name": "iolufemi/Express-REST-API-and-MCP-Server-Framework",
+          "desc": "Express REST API and MCP Server Framework is a comprehensive development framework for building RESTful APIs and MCP ser",
+          "pushed": "2026-07-27T02:54:28Z"
+        },
+        {
+          "stars": 129,
+          "name": "jparkerweb/mcp-sqlite",
+          "desc": "🐇 Model Context Protocol (MCP) server that provides comprehensive SQLite database interaction capabilities",
+          "pushed": "2026-04-05T04:51:05Z"
+        },
+        {
+          "stars": 128,
+          "name": "faucetdb/faucet",
+          "desc": "Faucet is an open-source, single-binary server that turns any SQL database into a secure, governed REST API with role-ba",
+          "pushed": "2026-10-11T18:35:24Z"
+        }
+      ]
+    }
+  }
+}

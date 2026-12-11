@@ -1,0 +1,89 @@
+Webid=BD_UNIT classname=WebForm caption=计量单位 - 新增 Level=
+controlid=ToolBar classname=toolbar  caption=ToolBar page=0
+controlid=tbSplitNew classname=splitbutton  caption=新增 page=ToolBar
+controlid=tbNew classname=button  caption=新增 page=tbSplitNew
+controlid=tbCopy classname=button  caption=复制 page=tbSplitNew
+controlid=tbEdit classname=button  caption=修改 page=ToolBar
+controlid=tbSplitSave classname=splitbutton  caption=保存 page=ToolBar
+controlid=tbSave classname=button  caption=保存 page=tbSplitSave
+controlid=tbSaveTemp classname=button  caption=暂存 page=tbSplitSave
+controlid=tbSplitSubmit classname=splitbutton  caption=提交 page=ToolBar
+controlid=tbSubmit classname=button  caption=提交 page=tbSplitSubmit
+controlid=tbCancelAssign classname=button  caption=撤销 page=tbSplitSubmit
+controlid=tbSplitApprove classname=splitbutton  caption=审核 page=ToolBar
+controlid=tbApprove classname=button  caption=审核 page=tbSplitApprove
+controlid=tbReject classname=button  caption=反审核 page=tbSplitApprove
+controlid=PSeperator_5 classname=separator  caption=PSeperator_5 page=ToolBar
+controlid=tbSplitRelaQuery classname=splitbutton  caption=关联查询 page=ToolBar
+controlid=tbWorkflowchart classname=button  caption=查看流程图 page=tbSplitRelaQuery
+controlid=tbSyncMatRate classname=button  caption=同步物料换算率 page=ToolBar
+controlid=tbSyncBom classname=button  caption=更新BOM page=ToolBar
+controlid=tbSplitBussinessOpt classname=splitbutton  caption=业务操作 page=ToolBar
+controlid=tbForbid classname=button  caption=禁用 page=tbSplitBussinessOpt
+controlid=tbEnable classname=button  caption=反禁用 page=tbSplitBussinessOpt
+controlid=tbLangTextTransla classname=button  caption=文本翻译 page=tbSplitBussinessOpt
+controlid=tbDirectAuthUser classname=button  caption=直接授权用户查询 page=tbSplitBussinessOpt
+controlid=tbIssue classname=button  caption=分发 page=ToolBar
+controlid=tbCancelIssue classname=button  caption=取消分发 page=ToolBar
+controlid=PSeperator_995 classname=separator  caption=PSeperator_995 page=ToolBar
+controlid=tbSplitPrevious classname=splitbutton  caption=前一 page=ToolBar
+controlid=tbPrevious classname=button  caption=前一 page=tbSplitPrevious
+controlid=tbFirst classname=button  caption=首张 page=tbSplitPrevious
+controlid=tbSplitNext classname=splitbutton  caption=后一 page=ToolBar
+controlid=tbNext classname=button  caption=后一 page=tbSplitNext
+controlid=tbLast classname=button  caption=末张 page=tbSplitNext
+controlid=tbCallList classname=button  caption=列表 page=ToolBar
+controlid=tbParaList classname=splitbutton  caption=选项 page=ToolBar
+controlid=tbPara classname=button  caption=选项 page=tbParaList
+controlid=PSeperator_999_2 classname=separator  caption=PSeperator_999_2 page=tbParaList
+controlid=tbAccessory classname=button  caption=附件 page=tbParaList
+controlid=tbFluidSettings classname=button  caption=流式配置 page=tbParaList
+controlid=tbClose classname=button  caption=退出 page=ToolBar
+controlid=tbB_BOS_FileDownLoad classname=button  caption=附件下载（不可见、不可用，仅用于权限管理） page=ToolBar
+controlid=tbB_BOS_FileOnLineView classname=button  caption=在线预览（不可见、不可用，仅用于权限管理） page=ToolBar
+controlid=tbB_BOS_FileOnLinePrint classname=button  caption=在线预览打印（不可见、不可用，仅用于权限管理） page=ToolBar
+controlid=tbB_BOS_NotePrintSetAlluser classname=button  caption=套打设置应用到所有用户（不可见、不可用，仅用于权限管理） page=ToolBar
+controlid=tbB_BAS_SendSMS classname=button  caption=发送短信（不可见、不可用，仅用于权限管理） page=ToolBar
+controlid=FTAB classname=tabpanel  caption=计量单位组 page=0
+controlid=FTAB_P0 classname=kdtabpage  caption=基本 page=FTAB
+controlid=FCURRENTUNIT classname=textfield  caption=当前单位 page=FTAB_P0
+controlid=FBASEUNIT classname=textfield  caption=基准单位 page=FTAB_P0
+controlid=FDESCRIPTION classname=kdlangtextarea  caption=描述 page=FTAB_P0
+controlid=FUNITGROUPID classname=bosf7field  caption=所属组别 page=FTAB_P0
+controlid=FCONVERTTYPE classname=kdcombo  caption=换算类型 page=FTAB_P0
+controlid=FPRECISION classname=numberfield  caption=精度 page=FTAB_P0
+controlid=FROUNDTYPE classname=kdcombo  caption=舍入类型 page=FTAB_P0
+controlid=FLABELTEXT1 classname=label  caption=2. 关于换算分子、换算分母，如果修改了物料库存单位和基本单位的换算分子、换算分母，则即时库存和库存报表的库存单位数量是按物料的库存单位和基本单位的最新换算分子、换算分母进行即时计算，不会按历史的换算分子、换算分母计算，修改时请慎重。 page=FTAB_P0
+controlid=FLABEL1 classname=label  caption= =  page=FTAB_P0
+controlid=FLABEL11 classname=label  caption= *  page=FTAB_P0
+controlid=FLABEL111 classname=label  caption= *  page=FTAB_P0
+controlid=FLABEL21 classname=label  caption=换算关系： page=FTAB_P0
+controlid=FLABEL2 classname=label  caption=当前单位 page=FTAB_P0
+controlid=FISBASEUNIT classname=kdcheckbox  caption=基准计量单位 page=FTAB_P0
+controlid=FPANEL1 classname=panel  caption=面板 page=FTAB_P0
+controlid=FMODIFYDATE1 classname=datefield  caption=修改日期 page=FPANEL1
+controlid=FLABEL12 classname=label  caption= =  page=FTAB_P0
+controlid=FLABEL112 classname=label  caption= *  page=FTAB_P0
+controlid=FLABEL22 classname=label  caption=换算分子 page=FTAB_P0
+controlid=FLABEL23 classname=label  caption=基准单位 page=FTAB_P0
+controlid=FLABEL24 classname=label  caption=换算分母 page=FTAB_P0
+controlid=FCONVERTNUMERATOR classname=numberfield  caption=换算分子 page=FTAB_P0
+controlid=FLABELTEXT classname=label  caption=1. 计量单位的精度会影响数量字段的小数位数。如果计量单位被使用，精度由大改小时，则数量字段多余的小数位数部分会被截断，修改时请慎重。 page=FTAB_P0
+controlid=FLABELMAIN classname=label  caption=说明： page=FTAB_P0
+controlid=FLABEL1111 classname=label  caption= *  page=FTAB_P0
+controlid=FLABELTEXT11 classname=label  caption=3. 修改了换算分母或换算分子后，需要执行“同步物料换算率”、“更新BOM”操作，否则物料的换算率和BOM中的基本单位分子、分母会按旧的换算关系计算。 page=FTAB_P0
+controlid=FCONVERTDENOMINATOR classname=numberfield  caption=换算分母 page=FTAB_P0
+controlid=FDOCUMENTSTATUS classname=kdcombo  caption=数据状态 page=FTAB_P0
+controlid=FTAB_P1 classname=kdtabpage  caption=其他 page=FTAB
+controlid=FCREATORID classname=textfield  caption=创建人 page=FTAB_P1
+controlid=FCREATEDATE classname=datefield  caption=创建日期 page=FTAB_P1
+controlid=FMODIFIERID classname=textfield  caption=修改人 page=FTAB_P1
+controlid=FMODIFYDATE classname=datefield  caption=修改日期 page=FTAB_P1
+controlid=FAPPROVERID classname=textfield  caption=审核人 page=FTAB_P1
+controlid=FAPPROVEDATE classname=datefield  caption=审核日期 page=FTAB_P1
+controlid=FFORBIDSTATUS classname=kdcombo  caption=禁用状态 page=FTAB_P1
+controlid=FFORBIDDERID classname=textfield  caption=禁用人 page=FTAB_P1
+controlid=FFORBIDDATE classname=datefield  caption=禁用日期 page=FTAB_P1
+controlid=FPANEL classname=panel  caption=面板 page=0
+controlid=FNUMBER classname=textfield  caption=编码 page=FPANEL
+controlid=FNAME classname=kdlangtextfield  caption=名称 page=FPANEL

@@ -1,0 +1,1580 @@
+{
+  "phase": "r1_evidence_skeleton",
+  "status": "needs_human",
+  "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+  "node_id": "9a6a3801-efe9-45fc-b5dc-ef4c3d24b607",
+  "job_id": "7433e375-6bd2-4d42-ae56-a921fb51577f",
+  "verb": "BD_NEWSTAFF",
+  "form_id": "BD_NEWSTAFF",
+  "evidence_dir": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1",
+  "artifacts": {
+    "root": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1",
+    "path_names": {
+      "root": "项目组",
+      "project_name": "金蝶云星空",
+      "module_name": "公共资料",
+      "function_name": "员工任岗"
+    },
+    "capture_mode": "full_capture",
+    "capability_function_dir": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗",
+    "resource_map": {
+      "ok": true,
+      "skipped": true,
+      "reason": "fingerprint_unchanged",
+      "proposals_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/先验/资源图/v1/提案.json",
+      "pack_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/先验/资源图/v1/包.json",
+      "report_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/先验/资源图/v1/报告.json",
+      "coverage": {
+        "state": "S1",
+        "aligned": true,
+        "display": "已对齐",
+        "channels_hit": [
+          "openapi",
+          "sql_schema"
+        ],
+        "channels_miss": [],
+        "missing_hint": ""
+      },
+      "op_manifest_patch": [
+        {
+          "op_id": "Delete",
+          "title": "删除",
+          "text": "删除",
+          "selector": null
+        },
+        {
+          "op_id": "View",
+          "title": "查看",
+          "text": "查看",
+          "selector": null
+        },
+        {
+          "op_id": "Draft",
+          "title": "暂存",
+          "text": "暂存",
+          "selector": null
+        },
+        {
+          "op_id": "Save",
+          "title": "保存",
+          "text": "保存",
+          "selector": null
+        },
+        {
+          "op_id": "Submit",
+          "title": "提交",
+          "text": "提交",
+          "selector": null
+        },
+        {
+          "op_id": "Audit",
+          "title": "审核",
+          "text": "审核",
+          "selector": null
+        },
+        {
+          "op_id": "UnAudit",
+          "title": "反审核",
+          "text": "反审核",
+          "selector": null
+        },
+        {
+          "op_id": "Forbid",
+          "title": "禁用",
+          "text": "禁用",
+          "selector": null
+        },
+        {
+          "op_id": "Enable",
+          "title": "反禁用",
+          "text": "反禁用",
+          "selector": null
+        },
+        {
+          "op_id": "Allocate",
+          "title": "分配",
+          "text": "分配",
+          "selector": null
+        },
+        {
+          "op_id": "CancelAllocate",
+          "title": "取消分配",
+          "text": "取消分配",
+          "selector": null
+        },
+        {
+          "op_id": "CancelAssign",
+          "title": "撤销",
+          "text": "撤销",
+          "selector": null
+        },
+        {
+          "op_id": "DoNothing",
+          "title": "同步",
+          "text": "同步",
+          "selector": null
+        },
+        {
+          "op_id": "None",
+          "title": "None",
+          "text": "None",
+          "selector": null
+        },
+        {
+          "op_id": "ValidateUser",
+          "title": "登录",
+          "text": "登录",
+          "selector": null
+        },
+        {
+          "op_id": "BatchSave",
+          "title": "批量保存",
+          "text": "批量保存",
+          "selector": null
+        },
+        {
+          "op_id": "ExecuteBillQuery",
+          "title": "单据查询",
+          "text": "单据查询",
+          "selector": null
+        },
+        {
+          "op_id": "BillQuery",
+          "title": "单据查询(json)",
+          "text": "单据查询(json)",
+          "selector": null
+        },
+        {
+          "op_id": "QueryBusinessInfo",
+          "title": "元数据查询",
+          "text": "元数据查询",
+          "selector": null
+        },
+        {
+          "op_id": "WorkflowAudit",
+          "title": "工作流审批",
+          "text": "工作流审批",
+          "selector": null
+        },
+        {
+          "op_id": "SwitchOrg",
+          "title": "切换组织",
+          "text": "切换组织",
+          "selector": null
+        }
+      ],
+      "pack": {
+        "schema": "arw.resource_map.pack.v1",
+        "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+        "leaf": {
+          "node_id": "9a6a3801-efe9-45fc-b5dc-ef4c3d24b607",
+          "object_keys": {
+            "form_id": "BD_NEWSTAFF"
+          },
+          "display_name": "员工任岗"
+        },
+        "op_hints": [
+          {
+            "op_id": "Delete",
+            "title": "删除",
+            "text": "删除",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.Delete",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "View",
+            "title": "查看",
+            "text": "查看",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.View",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "Draft",
+            "title": "暂存",
+            "text": "暂存",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.Draft",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "Save",
+            "title": "保存",
+            "text": "保存",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.Save",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "Submit",
+            "title": "提交",
+            "text": "提交",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.Submit",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "Audit",
+            "title": "审核",
+            "text": "审核",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.Audit",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "UnAudit",
+            "title": "反审核",
+            "text": "反审核",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.UnAudit",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "Forbid",
+            "title": "禁用",
+            "text": "禁用",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.Forbid",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "Enable",
+            "title": "反禁用",
+            "text": "反禁用",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.Enable",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "Allocate",
+            "title": "分配",
+            "text": "分配",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.Allocate",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "CancelAllocate",
+            "title": "取消分配",
+            "text": "取消分配",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.CancelAllocate",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "CancelAssign",
+            "title": "撤销",
+            "text": "撤销",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.CancelAssign",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "DoNothing",
+            "title": "同步",
+            "text": "同步",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.DoNothing",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "None",
+            "title": "None",
+            "text": "None",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.None",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "ValidateUser",
+            "title": "登录",
+            "text": "登录",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.ValidateUser",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "BatchSave",
+            "title": "批量保存",
+            "text": "批量保存",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.BatchSave",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "ExecuteBillQuery",
+            "title": "单据查询",
+            "text": "单据查询",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.ExecuteBillQuery",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "BillQuery",
+            "title": "单据查询(json)",
+            "text": "单据查询(json)",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.BillQuery",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "QueryBusinessInfo",
+            "title": "元数据查询",
+            "text": "元数据查询",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.QueryBusinessInfo",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "WorkflowAudit",
+            "title": "工作流审批",
+            "text": "工作流审批",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.WorkflowAudit",
+              "via": "proposer"
+            }
+          },
+          {
+            "op_id": "SwitchOrg",
+            "title": "切换组织",
+            "text": "切换组织",
+            "source_ref": {
+              "channel": "openapi",
+              "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+              "locator": "BD_NEWSTAFF.SwitchOrg",
+              "via": "proposer"
+            }
+          }
+        ],
+        "field_allowlist": [
+          {
+            "name": "FSTAFFID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FSTAFFID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FMASTERID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FMASTERID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FNUMBER",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FNUMBER",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FPERSONID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FPERSONID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FPOSTID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FPOSTID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FFIRSTCARDID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FFIRSTCARDID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FISHR",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FISHR",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FSTARTDATE",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FSTARTDATE",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FCREATEORGID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FCREATEORGID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FUSEORGID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FUSEORGID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FCREATORID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FCREATORID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FCREATEDATE",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FCREATEDATE",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FMODIFIERID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FMODIFIERID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FMODIFYDATE",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FMODIFYDATE",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FAUDITORID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FAUDITORID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FAUDITDATE",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FAUDITDATE",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FFORBIDDERID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FFORBIDDERID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FFORBIDDATE",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FFORBIDDATE",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FDOCUMENTSTATUS",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FDOCUMENTSTATUS",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FFORBIDSTATUS",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FFORBIDSTATUS",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FDEPTID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FDEPTID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FMGRCENTERID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FMGRCENTERID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FENDDATE",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FENDDATE",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FHRBOID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FHRBOID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FEMPINFOID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FEMPINFOID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FSTAFFNUMBER",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FSTAFFNUMBER",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FPERSONTYPE",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FPERSONTYPE",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FTEMPSTAFFID",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FTEMPSTAFFID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FISSHR",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FISSHR",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FOPERATORTYPE",
+            "table": "T_BD_STAFF",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFF.FOPERATORTYPE",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FSTAFFROLEID",
+            "table": "T_BD_STAFFROLE",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFROLE.FSTAFFROLEID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FSTAFFID",
+            "table": "T_BD_STAFFROLE",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFROLE.FSTAFFID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FROLEID",
+            "table": "T_BD_STAFFROLE",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFROLE.FROLEID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FROLEENABLE",
+            "table": "T_BD_STAFFROLE",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFROLE.FROLEENABLE",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FISSTAFFROLE",
+            "table": "T_BD_STAFFROLE",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFROLE.FISSTAFFROLE",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FSTAFFID",
+            "table": "T_BD_STAFFPOSTINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFPOSTINFO.FSTAFFID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FENTRYID",
+            "table": "T_BD_STAFFPOSTINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFPOSTINFO.FENTRYID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FPOSTBILLNO",
+            "table": "T_BD_STAFFPOSTINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFPOSTINFO.FPOSTBILLNO",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FPOSTTYPE",
+            "table": "T_BD_STAFFPOSTINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFPOSTINFO.FPOSTTYPE",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FPOSTBILLID",
+            "table": "T_BD_STAFFPOSTINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFPOSTINFO.FPOSTBILLID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FPOSTSTATUS",
+            "table": "T_BD_STAFFPOSTINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFPOSTINFO.FPOSTSTATUS",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FISFIRSTPOST",
+            "table": "T_BD_STAFFPOSTINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFPOSTINFO.FISFIRSTPOST",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FJOBSTATUS",
+            "table": "T_BD_STAFFPOSTINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFPOSTINFO.FJOBSTATUS",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FJOBID",
+            "table": "T_BD_STAFFPOSTINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFPOSTINFO.FJOBID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FJOBLEVELID",
+            "table": "T_BD_STAFFPOSTINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFPOSTINFO.FJOBLEVELID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FGRADEID",
+            "table": "T_BD_STAFFPOSTINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFPOSTINFO.FGRADEID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FENDTYPE",
+            "table": "T_BD_STAFFPOSTINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFPOSTINFO.FENDTYPE",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FSTAFFID",
+            "table": "T_BD_STAFFINTRANSINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFINTRANSINFO.FSTAFFID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FENTRYID",
+            "table": "T_BD_STAFFINTRANSINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFINTRANSINFO.FENTRYID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FINTRANEFFECTDATE",
+            "table": "T_BD_STAFFINTRANSINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFINTRANSINFO.FINTRANEFFECTDATE",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FINTRANID",
+            "table": "T_BD_STAFFINTRANSINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFINTRANSINFO.FINTRANID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FINTRANSTATUS",
+            "table": "T_BD_STAFFINTRANSINFO",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BD_STAFFINTRANSINFO.FINTRANSTATUS",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FMAPID",
+            "table": "T_BAS_HRCLOUDMAPPING4S",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BAS_HRCLOUDMAPPING4S.FMAPID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FSHRID",
+            "table": "T_BAS_HRCLOUDMAPPING4S",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BAS_HRCLOUDMAPPING4S.FSHRID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FSTAFFID",
+            "table": "T_BAS_HRCLOUDMAPPING4S",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BAS_HRCLOUDMAPPING4S.FSTAFFID",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FNUMBER",
+            "table": "T_BAS_HRCLOUDMAPPING4S",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BAS_HRCLOUDMAPPING4S.FNUMBER",
+              "via": "proposer"
+            }
+          },
+          {
+            "name": "FSTATUS",
+            "table": "T_BAS_HRCLOUDMAPPING4S",
+            "confidence": "medium",
+            "source_ref": {
+              "channel": "sql_schema",
+              "rel_path": "完整sql库表结构/columns.json",
+              "locator": "T_BAS_HRCLOUDMAPPING4S.FSTATUS",
+              "via": "proposer"
+            }
+          }
+        ],
+        "rea_inject": {
+          "forbid_openapi_path_binding": true
+        },
+        "sql_match": {
+          "strategy": "proposed_existence",
+          "tables_hit": [
+            "T_BAS_HRCLOUDMAPPING4S",
+            "T_BD_STAFF",
+            "T_BD_STAFFINTRANSINFO",
+            "T_BD_STAFFPOSTINFO",
+            "T_BD_STAFFROLE"
+          ],
+          "status": "miss",
+          "reason": "sql_resolve_miss:BD_NEWSTAFF"
+        },
+        "reasons": [
+          "pack_ok"
+        ],
+        "coverage": {
+          "state": "S1",
+          "aligned": true,
+          "display": "已对齐",
+          "channels_hit": [
+            "openapi",
+            "sql_schema"
+          ],
+          "channels_miss": [],
+          "missing_hint": ""
+        }
+      },
+      "reasons": [
+        "fingerprint_unchanged"
+      ]
+    },
+    "standby_package": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/standby_package.json",
+    "business_flow": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/business_flow.json",
+    "notes": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/notes.md",
+    "schema": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/schema/summary.json",
+    "capture_via": "fallback_existing_har",
+    "capture_fallback_reason": "live_capture_deferred_to_drain",
+    "har": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/05-证据与试金石/REA主粮/har/BD_NEWSTAFF-BD_NEWSTAFF.har",
+    "gold_samples_count": 20,
+    "执行策略": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/执行策略.md",
+    "compare": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/gold/compare.json",
+    "source_adjudication": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/source_adjudication.json",
+    "capability_units": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/capability_units.json",
+    "units_summary": {
+      "total": 6,
+      "ready": 0,
+      "blocked": 0,
+      "discovered": 6
+    },
+    "corroboration_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/先验/印证包/v1.json",
+    "corroboration_pack": {
+      "openapi": "exact",
+      "sql": "miss",
+      "rules": "miss"
+    },
+    "gap_ledger_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/先验/资源图/v1/缺口台账.json",
+    "capture_plan_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/先验/资源图/v1/捕获计划.json",
+    "closure_suggested": "unknown",
+    "gap_ledger_summary": {
+      "ready": 0,
+      "blocked": 0,
+      "catalog_miss": false,
+      "total": 24,
+      "clickable_constructible_ratio": 0.0
+    },
+    "corroboration_loop": {
+      "disk_ops": 24,
+      "rebuild_ops": 24,
+      "pending": 3,
+      "clickable_constructible_ratio": 0.0,
+      "pack_openapi_status": "exact",
+      "pack_sql_status": "miss",
+      "captured": 0
+    },
+    "infra_ok": true,
+    "infra": {
+      "ok": true,
+      "reason": "",
+      "rea_bin": "/opt/homebrew/lib/node_modules/rea-agents/scripts/rea.mjs",
+      "cdp": "http://127.0.0.1:9222",
+      "target_id": "DBFD77AE929AE9AFE182FBF9BEE9949B"
+    },
+    "required_total": 0,
+    "capture_drain": {
+      "enabled": true,
+      "attempted": 20,
+      "captured": 0,
+      "failed": 0,
+      "skipped": 0,
+      "deferred": 20,
+      "stopped_reason": null,
+      "remaining_pending": 3,
+      "allow_writes": true,
+      "capture_mode": "full_capture"
+    },
+    "drain_stopped_reason": null,
+    "attempted": 20,
+    "captured": 0,
+    "deferred": 20,
+    "failed": 0,
+    "blocked_ops": [
+      {
+        "op_id": "Audit",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "required"
+      },
+      {
+        "op_id": "DoNothing",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "required"
+      },
+      {
+        "op_id": "ShowDetails",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "required"
+      },
+      {
+        "op_id": "UnAudit",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "required"
+      },
+      {
+        "op_id": "Delete",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "required"
+      },
+      {
+        "op_id": "Save",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "required"
+      },
+      {
+        "op_id": "Submit",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "required"
+      },
+      {
+        "op_id": "BillQuery",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": null
+      },
+      {
+        "op_id": "ExecuteBillQuery",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": null
+      },
+      {
+        "op_id": "lookup",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": null
+      },
+      {
+        "op_id": "QueryBusinessInfo",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "optional"
+      },
+      {
+        "op_id": "View",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "optional"
+      },
+      {
+        "op_id": "Allocate",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "optional"
+      },
+      {
+        "op_id": "CancelAllocate",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "optional"
+      },
+      {
+        "op_id": "CancelAssign",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "optional"
+      },
+      {
+        "op_id": "Enable",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "optional"
+      },
+      {
+        "op_id": "Forbid",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "optional"
+      },
+      {
+        "op_id": "None",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "optional"
+      },
+      {
+        "op_id": "SwitchOrg",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "optional"
+      },
+      {
+        "op_id": "ValidateUser",
+        "status": "deferred",
+        "reason": "locator_kind_unsupported",
+        "lane": "optional"
+      },
+      {
+        "op_id": "WorkflowAudit",
+        "status": "pending",
+        "reason": "remaining_pending",
+        "lane": "optional"
+      },
+      {
+        "op_id": "BatchSave",
+        "status": "pending",
+        "reason": "remaining_pending",
+        "lane": "optional"
+      },
+      {
+        "op_id": "Draft",
+        "status": "pending",
+        "reason": "remaining_pending",
+        "lane": "optional"
+      }
+    ],
+    "corroboration_summary": {
+      "ok": 1,
+      "failed": 0,
+      "skipped": 0,
+      "limitations": [],
+      "captured": 0,
+      "blocked": 23
+    },
+    "capture_active_op": "ValidateUser",
+    "web_rea": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/web_rea/v1/report.json",
+    "web_rea_summary": {
+      "ok": true,
+      "tiers_run": [
+        "L0",
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5"
+      ],
+      "bindings_projected": 0,
+      "reasons": [
+        "web_rea_unavailable:no_target",
+        "locator_kind_unsupported",
+        "l1_skipped_no_cdp_or_target",
+        "l3_enabled_but_no_target",
+        "l4_enabled_but_no_pcap"
+      ],
+      "inventory_used_count": 4,
+      "active_op_id": "ValidateUser",
+      "corroboration_ref": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/先验/印证包/v1.json",
+      "drain": {
+        "enabled": true,
+        "attempted": 20,
+        "captured": 0,
+        "failed": 0,
+        "skipped": 0,
+        "deferred": 20,
+        "stopped_reason": null,
+        "remaining_pending": 3,
+        "allow_writes": true,
+        "capture_mode": "full_capture"
+      }
+    },
+    "prior_r1_skipped": "r1_consume_disabled",
+    "corroboration_refreshed": true
+  },
+  "capability_units": {
+    "version": 1,
+    "schema": "arw.capability_units.v1",
+    "generated_at": "2026-11-12T01:00:22.279671+00:00",
+    "form_id": "BD_NEWSTAFF",
+    "node_id": "9a6a3801-efe9-45fc-b5dc-ef4c3d24b607",
+    "verb": "BD_NEWSTAFF",
+    "units": [
+      {
+        "unit_id": "u.BD_NEWSTAFF.lookup",
+        "kind": "lookup_eq",
+        "op_id": "lookup",
+        "title": "只读查询(BD_NEWSTAFF)",
+        "source": "form_id",
+        "morphology": "M0_lookup",
+        "form_id": "BD_NEWSTAFF",
+        "risk_class": "R0_read",
+        "evidence": {
+          "har": null,
+          "gold_samples": 1,
+          "api_binding": {
+            "mode": "lookup_shell",
+            "path": "R5/代码包/"
+          },
+          "field_notes": {
+            "tables": [
+              "T_BAS_HRCLOUDMAPPING4S",
+              "T_BD_STAFF",
+              "T_BD_STAFFINTRANSINFO",
+              "T_BD_STAFFPOSTINFO",
+              "T_BD_STAFFROLE"
+            ],
+            "field_count": 57,
+            "source": "resource_map"
+          }
+        },
+        "status": "discovered",
+        "package_rel": "R5/代码包/",
+        "reasons": []
+      },
+      {
+        "unit_id": "u.BD_NEWSTAFF.Delete",
+        "kind": "form_operation",
+        "op_id": "Delete",
+        "title": "删除",
+        "source": "business_flow.side_ops",
+        "morphology": "M1_parallel",
+        "form_id": "BD_NEWSTAFF",
+        "risk_class": "Rx_unresolved",
+        "evidence": {
+          "har": null,
+          "gold_samples": 0,
+          "api_binding": null,
+          "field_notes": {
+            "tables": [
+              "T_BAS_HRCLOUDMAPPING4S",
+              "T_BD_STAFF",
+              "T_BD_STAFFINTRANSINFO",
+              "T_BD_STAFFPOSTINFO",
+              "T_BD_STAFFROLE"
+            ],
+            "field_count": 57,
+            "source": "resource_map"
+          }
+        },
+        "status": "discovered",
+        "package_rel": "R5/units/Delete/",
+        "reasons": []
+      },
+      {
+        "unit_id": "u.BD_NEWSTAFF.DoNothing",
+        "kind": "form_operation",
+        "op_id": "DoNothing",
+        "title": "同步",
+        "source": "business_flow.side_ops",
+        "morphology": "M1_parallel",
+        "form_id": "BD_NEWSTAFF",
+        "risk_class": "Rx_unresolved",
+        "evidence": {
+          "har": null,
+          "gold_samples": 0,
+          "api_binding": null,
+          "field_notes": {
+            "tables": [
+              "T_BAS_HRCLOUDMAPPING4S",
+              "T_BD_STAFF",
+              "T_BD_STAFFINTRANSINFO",
+              "T_BD_STAFFPOSTINFO",
+              "T_BD_STAFFROLE"
+            ],
+            "field_count": 57,
+            "source": "resource_map"
+          }
+        },
+        "status": "discovered",
+        "package_rel": "R5/units/DoNothing/",
+        "reasons": []
+      },
+      {
+        "unit_id": "u.BD_NEWSTAFF.ShowDetails",
+        "kind": "form_operation",
+        "op_id": "ShowDetails",
+        "title": "人员详细信息",
+        "source": "business_flow.side_ops",
+        "morphology": "M1_parallel",
+        "form_id": "BD_NEWSTAFF",
+        "risk_class": "Rx_unresolved",
+        "evidence": {
+          "har": null,
+          "gold_samples": 0,
+          "api_binding": null,
+          "field_notes": {
+            "tables": [
+              "T_BAS_HRCLOUDMAPPING4S",
+              "T_BD_STAFF",
+              "T_BD_STAFFINTRANSINFO",
+              "T_BD_STAFFPOSTINFO",
+              "T_BD_STAFFROLE"
+            ],
+            "field_count": 57,
+            "source": "resource_map"
+          }
+        },
+        "status": "discovered",
+        "package_rel": "R5/units/ShowDetails/",
+        "reasons": []
+      },
+      {
+        "unit_id": "u.BD_NEWSTAFF.UnAudit",
+        "kind": "form_operation",
+        "op_id": "UnAudit",
+        "title": "反审核",
+        "source": "business_flow.side_ops",
+        "morphology": "M1_parallel",
+        "form_id": "BD_NEWSTAFF",
+        "risk_class": "Rx_unresolved",
+        "evidence": {
+          "har": null,
+          "gold_samples": 0,
+          "api_binding": null,
+          "field_notes": {
+            "tables": [
+              "T_BAS_HRCLOUDMAPPING4S",
+              "T_BD_STAFF",
+              "T_BD_STAFFINTRANSINFO",
+              "T_BD_STAFFPOSTINFO",
+              "T_BD_STAFFROLE"
+            ],
+            "field_count": 57,
+            "source": "resource_map"
+          }
+        },
+        "status": "discovered",
+        "package_rel": "R5/units/UnAudit/",
+        "reasons": []
+      },
+      {
+        "unit_id": "u.BD_NEWSTAFF.main_chain",
+        "kind": "flow_chain",
+        "op_id": "main_chain",
+        "title": "单据主链",
+        "source": "business_flow.injectable",
+        "morphology": "M2_single_chain",
+        "form_id": "BD_NEWSTAFF",
+        "risk_class": "Rx_unresolved",
+        "evidence": {
+          "har": null,
+          "gold_samples": 1,
+          "api_binding": {
+            "mode": "local_replay",
+            "path": "chain:main_chain"
+          },
+          "field_notes": {
+            "tables": [
+              "T_BAS_HRCLOUDMAPPING4S",
+              "T_BD_STAFF",
+              "T_BD_STAFFINTRANSINFO",
+              "T_BD_STAFFPOSTINFO",
+              "T_BD_STAFFROLE"
+            ],
+            "field_count": 57,
+            "source": "resource_map"
+          }
+        },
+        "status": "discovered",
+        "package_rel": "R5/units/main_chain/",
+        "reasons": [],
+        "steps": [
+          {
+            "from": "op:Save",
+            "to": "op:Submit"
+          },
+          {
+            "from": "op:Submit",
+            "to": "op:Audit"
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "total": 6,
+      "ready": 0,
+      "blocked": 0,
+      "discovered": 6
+    }
+  },
+  "adjudication": {
+    "schema": "arw.source_adjudication.v1",
+    "capability_verb": "BD_NEWSTAFF",
+    "authoritative": null,
+    "candidate": {
+      "kind": "k3_execute_bill_query",
+      "form_id": "BD_NEWSTAFF",
+      "note": "仅来自菜单/待命包候选；须黄金对照后升 authoritative"
+    },
+    "banned_sources": [
+      {
+        "hint": "有 FormId；是否独立闭环请业务裁定后勾选",
+        "reason": "HITL 易混说明（待人写成明确 FormId）"
+      }
+    ],
+    "evidence_refs": [
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1",
+      "full_capture",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/standby_package.json",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/business_flow.json",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/notes.md",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/schema/summary.json",
+      "fallback_existing_har",
+      "live_capture_deferred_to_drain",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/05-证据与试金石/REA主粮/har/BD_NEWSTAFF-BD_NEWSTAFF.har",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/执行策略.md",
+      "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/gold/compare.json"
+    ],
+    "adjudicated_at": "2026-11-12T00:58:33Z",
+    "adjudicator": "job_candidate_only",
+    "blockers": [
+      "live_capture_deferred_to_drain"
+    ]
+  },
+  "blockers": [
+    "live_capture_deferred_to_drain"
+  ],
+  "flow_notice": "",
+  "compare_notice": "本轮浏览器取证未完成，已回退主粮旧录包并核对通过，执行策略已写入（取证原因：live_capture_deferred_to_drain）",
+  "message": "证据骨架已落盘；缺匹配 HAR 或未跑 ≥2 黄金对照 → needs_human（非失败、非假绿）",
+  "next": [
+    "再点逆向：取证须带上查询响应正文，自动抽 ≥2 行写入黄金",
+    "若环境本身不足 2 行：在库里备齐样例后再取证，或节点填写 ≥2 条 gold_samples",
+    "人确认 source_adjudication.authoritative"
+  ]
+}

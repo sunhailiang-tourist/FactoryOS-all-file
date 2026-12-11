@@ -1,0 +1,142 @@
+[ok] type [50409] textbox "请输入关键字后回车查询" = "0001" +Enter -> page changed
+rows with 0001: 共13行
+[ok] click [6168] link "查询" -> page changed
+rows after reset+query: 共13行
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkVFRWKChWVCR%2BKCIjKn4mKylVfismJiR%2BUyoiVClUKyMnUysrdiQkfXYkJGVbVnYkJCx2JCQmKSUnVSYqIn4pKSgnfiYnKiJ%2BUyVUWH4jVVUqJCknVSInIlR2JCR9diQkXVdrdiQkLHYkJGUkYGhaV14lYmNgV1dWWydqZ2Fqal9jY3YkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=
+[22247] file "4ea232dd-cadc-4cc7-aeb3-74c91a936681-FPHOTO-EDITOR_file" (hidden)
+[23943] file "0a1cbe07-26c3-40fe-8c92-33a5ee1b028a-FPHOTO-EDITOR_file" (hidden)
+[441] link "上海光梭未来"
+[443] link "孙海亮"
+[446] link "在线客服"
+[448] link "帮助"
+[450] link "消息"
+[417] textbox
+[418] textbox
+[419] textbox
+[456] tab
+[457] tab
+[5465] tab "员工任岗信息列表" selected
+[21401] tab "员工任岗信息 - 修改"
+[23097] tab "员工任岗信息 - 修改"
+[5755] menuitem
+[5515] menuitem "过滤"
+[5519] menuitem "刷新"
+[5523] menuitem
+[5526] menuitem "新增 "
+[5542] menuitem "删除"
+[5546] menuitem "提交 "
+[5555] menuitem "审核 "
+[5567] menuitem
+[5570] menuitem "业务操作 "
+[5612] menuitem
+[5615] menuitem "选项 "
+[5686] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[6761] combobox "员工任岗编码" = "员工任岗编码" collapsed
+[6762] button "select"
+[6849] listbox
+包含
+*[53433] textbox "请输入关键字后回车查询"
+*[53484] combobox "员工名称" = "员工名称" collapsed
+*[53485] button "select"
+*[53577] listbox
+包含
+*[53614] textbox "请输入关键字后回车查询"
+[6047] link
+保存 重置 分组查询
+[6141] textbox
+分组维度
+[6152] listbox
+组织部门
+[6168] link "查询" focused
+*[53768] treeitem "全部" expanded selected
+*[53783] treeitem "上海光梭未来" selected
+[6444] separator = "50"
+*[52387] link "设置"
+*[52273] link
+*[52248] checkbox unchecked
+*[52392] link "设置"
+*[52277] link "员工编码"
+*[52397] link "设置"
+*[52281] link "员工"
+*[52402] link "设置"
+*[52285] link "来源于s-HR"
+*[52407] link "设置"
+*[52289] link "员工任岗编码"
+*[52412] link "设置"
+*[52293] link "所属部门"
+*[52417] link "设置"
+*[52297] link "就任岗位"
+*[52422] link "设置"
+*[52301] link "HR职员任职"
+*[52427] link "设置"
+*[52305] link "禁用状态"
+*[52432] link "设置"
+*[52309] link "数据状态"
+*[52437] link "设置"
+*[52313] link "负责人岗位"
+*[52805] checkbox unchecked
+0001 肖启波 否
+*[52815] link "0001_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[52831] checkbox unchecked
+220 刘站业 否
+*[52841] link "220_GW000123_1"
+钣金生产部 生产 否 否 已审核 否
+*[52857] checkbox unchecked
+HB001 杜成萍 否
+*[52867] link "HB001_GW000101_1"
+财务部 会计 否 否 已审核 否
+*[52883] checkbox unchecked
+LX207 沈宗富 否
+*[52893] link "LX207_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+*[52909] checkbox unchecked
+LX208 张森 否
+*[52919] link "LX208_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+*[52935] checkbox unchecked
+LX209 罗禹科 否
+*[52945] link "LX209_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+*[52961] checkbox unchecked
+LX210 朱恩迪 否
+*[52971] link "LX210_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+*[52987] checkbox unchecked
+LX211 黎光松 否
+*[52997] link "LX211_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+*[53013] checkbox unchecked
+LX212 苏杉 否
+*[53023] link "LX212_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+*[53039] checkbox unchecked
+LX213 商林豪 否
+*[53049] link "LX213_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+*[53065] checkbox unchecked
+LX214 刘子章 否
+*[53075] link "LX214_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+*[53091] checkbox unchecked
+LX215 周兵 否
+*[53101] link "LX215_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+*[53117] checkbox unchecked
+LX216 施发荣 否
+*[53127] link "LX216_GW000123_1"
+钣金生产部 生产 否 否 已审核 否
+已选 0 行
+第
+[6286] textbox = "1"
+1 页 / 1 页
+每页显示
+[6300] combobox = "15" collapsed
+[6301] button "select"
+行/
+共13行
+[420] textbox
+[421] textbox
+[422] textbox
+[/state]

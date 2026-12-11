@@ -1,0 +1,59 @@
+sysmenu: {'x': 66, 'y': 61}
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=aHomaHV1WVhodXV9aHV1RUZ7fEd1SUZwdklGSHB3R0V1cEZJfHxweHl1SXV7eHN2Rkd8aHV1b2h1dVdNSGh1dX1odXVIRndIdEhKfHB8eHV4cHdGSHRwe3hIR3B7ekV2RntFdHZ6RnxodXVvaHV1T0ldaHV1fWh1dUpLUkVRT1tzUFBJWFBeSk53V3h2VV5SVGh1dW9odXVQR1RodXV9aHomaHV1KidMTys5LTNQSDFFTVInU1JXUElodXV9SkVQV0lvaHV1KidMTylSRUZQSUg3SVU2SVVodXV9SkVQV0lvaHV1Ki1XKE1XRUZQSUgrVk1INlNbJ1NUXWh1dX1KRVBXSW9odXUqLVcoTVdFRlBJSCdJUFA3SUdYTVNSaHV1fUpFUFdJb2h1dSoqTUlQSChNV0VGUElIN0xTWyZTVkhJVmh1dX1KRVBXSW9odXUqME1XWDVZTUdPKk1QWElWJkVHTzNQSGh1dX1KRVBXSW9odXUqLVFLKk1QSSdTUVRWSVdXaHV1fUpFUFdJb2h1dSo3XVdYSVE4TVRXNllQSWh1dX1odXVodXVvaHV1KjlSJVBQU1s4RUZQSSdTUFlRUiVZWFMsTUhISVJodXV9SkVQV0lvaHV1KidMTzhTU1AmRVYqU1JYMEVWS0kxU0hJaHV1fUpFUFdJb2h1dSo5UidMTylSRUZQSUg3SVU2SVVodXV9SkVQV0lvaHV1KidQU1dJMDY4TVRXaHV1fUpFUFdJaHooaHoo&custparam=
+[701] link "上海光梭未来"
+[800] link "孙海亮"
+[1107] link "在线客服"
+[1122] link "帮助"
+[1137] link "消息"
+[1177] textbox
+[1178] textbox
+[1179] textbox
+[1199] tab selected
+[1306] tab
+新版主页
+[1646] link "切换方案"
+[1679] link "编辑方案"
+常用功能
+[2112] link "展开"
+暂无内容
+[2834] link "立即添加"
+人人报销
+[2179] link
+[2182] link "展开"
+取数时间：11-17 12:00 0 未还款的费用申请单 0 未还款的出差申请单 0 审核中的差旅费报销单 待办任务
+[2308] link "查看全部(0)"
+[2315] link
+[2318] link "展开"
+很抱歉，暂时没有相关数据~
+待处理监控消息
+[2385] link "查看全部(0)"
+[2392] link
+[2395] link "展开"
+很抱歉，暂时没有相关数据~
+企业新闻
+[2477] link "更多动态"
+[2484] link "展开"
+[2511] listbox
+[2520] option "用EBC，向管理要效益 未来40年，我们要靠什么？我们更应该靠管理 01-05 18:06 · Administrator"
+[2526] option "企业自建新闻指引 帮助用户快速掌握企业新闻的发布方法 01-05 18:05 · Administrator"
+热门活动
+[2571] link
+[2583] link
+外部链接
+[2635] link "展开"
+[2642] link "查看全部"
+权限管理 基础资料分配 金蝶云星空安全防护专题 玩转金蝶云星空客户端 我的成长
+[2747] link "更多>"
+很抱歉，暂时没有相关数据~ ©1993-2026 金蝶国际软件集团有限公司版权所有
+[2025] link "|"
+[2031] link "金蝶云社区"
+[2038] link "关于我们"
+[2045] link "在线体验"
+[2052] link "|"
+[2058] link "|"
+[2064] link "客服热线 4008-836-836"
+[1182] textbox
+[1183] textbox
+[1184] textbox
+[/state]
+[]

@@ -1,0 +1,165 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=ei04eigoa2p6KCgweigoKiYqLVsrWSwjW1kqWiMqJlouIy8sWiYjLC0nKlcuK1knK1xXeigoInooKGlfWnooKDB6KChZLVwpLFxZLyMrWystIyomJ1wjWC5YKiNYWy0rLSwvWFdaLSZ6KCgieigoYVtveigoMHooKFxaJ2ApV3AnJ2NkWG1dW15ZXnBraipwJ3ooKCJ6KChiWWZ6KCgwei04eigoPDleYT1LP0ViWkNXX2Q5ZWRpYlt6KCgwXFdiaVsieigoPDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPD9pOl9pV1hiW1o9aF9aSGVtOWVmb3ooKDBcV2JpWyJ6KCg8P2k6X2lXWGJbWjlbYmJJW1lqX2VkeigoMFxXYmlbInooKDw8X1tiWjpfaVdYYltaSV5lbThlaFpbaHooKDBcV2JpWyJ6KCg8Ql9pakdrX1lhPF9ialtoOFdZYUViWnooKDBcV2JpWyJ6KCg8P2NdPF9iWzllY2ZoW2lpeigoMFxXYmlbInooKDxJb2lqW2NKX2ZpSGtiW3ooKDB6KCh6KCgieigoPEtkN2JiZW1KV1hiWzllYmtjZDdramU%2BX1paW2R6KCgwXFdiaVsieigoPDleYUplZWI4V2g8ZWRqQldoXVtDZVpbeigoMFxXYmlbInooKDxLZDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPDliZWlbQkhKX2ZpeigoMFxXYmlbei06ei06&custparam=
+[50900] file "4117ad05-e9b5-449d-93af-c497dc30e40f-FPHOTO-EDITOR_file" (hidden)
+[541] link "上海光梭未来"
+[543] link "孙海亮"
+[546] link "在线客服"
+[548] link "帮助"
+[550] link "消息"
+[517] textbox
+[518] textbox
+[519] textbox
+[556] tab
+[557] tab
+[7813] tab "员工任岗信息列表"
+[39843] tab "员工任岗信息列表"
+[50075] tab "员工任岗信息 - 新增" selected
+[50322] menuitem
+[50115] menuitem "新增 "
+[50127] menuitem "保存"
+[50139] menuitem "提交 "
+[50151] menuitem "审核 "
+[50163] menuitem
+[50166] menuitem "业务操作 "
+[50187] menuitem
+[50190] menuitem "人员详细信息"
+[50224] menuitem "列表"
+[50228] menuitem "选项 "
+[50248] menuitem "退出"
+[50669] tab "关键信息" selected
+[50679] tab "员工信息"
+关键信息 业务员类型
+[50837] listbox
+[50893] generic "支持ctrl+v粘贴截图"
+创建组织
+[50923] textbox = "100" disabled
+上海光梭未来 *
+[50933] checkbox "是否主岗位" unchecked
+所属部门
+[50946] button "select"
+[50949] textbox
+* 使用组织
+[50964] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[50977] button "select"
+[50980] textbox
+* 员工任岗编码
+[50988] textbox "保存时自动生成" disabled
+任岗开始日期
+[50991] combobox = "2026/11/17" collapsed
+[50996] button "select"
+* 员工
+[51009] button "select"
+[51012] textbox
+* 员工信息 性别
+[51230] textbox disabled
+移动电话
+[51255] textbox disabled
+固定电话
+[51258] textbox disabled
+电子邮箱
+[51261] textbox disabled
+联系地址
+[51268] textbox disabled
+描述
+[51277] button "CN"
+[51282] textbox
+[520] textbox
+[521] textbox
+[522] textbox
+员工列表
+*[51957] button "Close"
+*[52317] menuitem
+*[52002] menuitem "返回数据 "
+*[52032] menuitem "过滤"
+*[52036] menuitem "刷新"
+*[52040] menuitem
+*[52043] menuitem "新增 "
+*[52055] menuitem "修改"
+*[52239] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[53165] combobox "员工编号" = "员工编号" collapsed
+*[53166] button "select"
+*[53233] listbox
+包含
+*[53270] textbox "请输入关键字后回车查询" focused
+*[53324] combobox "员工姓名" = "员工姓名" collapsed
+*[53325] button "select"
+*[53394] listbox
+包含
+*[53431] textbox "请输入关键字后回车查询"
+*[52690] link
+保存 重置
+*[54659] link "设置"
+*[54299] link ""
+*[54256] link "员工姓名"
+*[54664] link "设置"
+*[54260] link "员工编号"
+*[54669] link "设置"
+*[54264] link "主任岗岗位"
+*[54674] link "设置"
+*[54268] link "主任岗开始日期"
+*[54679] link "设置"
+*[54272] link "移动电话"
+*[54684] link "设置"
+*[54276] link "固定电话"
+*[54689] link "设置"
+*[54280] link "电子邮箱"
+*[54694] link "设置"
+*[54284] link "来源于s-HR"
+*[54699] link "设置"
+*[54288] link "数据状态"
+*[54704] link "设置"
+*[54292] link "禁用状态"
+*[54709] link "设置"
+*[54296] link "联系地址"
+*[54334] textbox "过滤条件"
+*[54359] textbox "过滤条件"
+*[54384] textbox "过滤条件"
+*[54409] textbox "过滤条件"
+*[54434] textbox "过滤条件"
+... 76 lines cut here (bu.state(max=30000) or js(...))
+*[56342] link "LX211"
+生产 2026/7/1 否 已审核 否
+苏杉
+*[56370] link "LX212"
+否 已审核 否
+商林豪
+*[56398] link "LX213"
+生产 2026/7/1 否 已审核 否
+刘子章
+*[56426] link "LX214"
+生产 2026/7/1 否 已审核 否
+周兵
+*[56454] link "LX215"
+生产 2026/7/1 否 已审核 否
+施发荣
+*[56482] link "LX216"
+生产 2026/7/1 否 已审核 否
+宋连彬
+*[56510] link "LX217"
+仓管员 2026/7/1 否 已审核 否
+汪永福
+*[56538] link "LX218"
+否 已审核 否
+卢师会
+*[56566] link "LX219"
+采购员 2026/7/1 否 已审核 否
+张忠孝
+*[56594] link "LX220"
+否 已审核 否
+杜成东
+*[56622] link "LX221"
+否 已审核 否
+朱永军
+*[56650] link "LX222"
+否 已审核 否
+第
+*[52770] textbox = "1"
+1 页 / 1 页
+每页显示
+*[52784] combobox = "200" collapsed
+*[52785] button "select"
+行/
+共35行
+[/state]
+dialog: ['员工列表'] kb boxes: [('53270', '', ' focused'), ('53431', '', '')] focused: ['*[53270] textbox "请输入关键字后回车查询" focused']

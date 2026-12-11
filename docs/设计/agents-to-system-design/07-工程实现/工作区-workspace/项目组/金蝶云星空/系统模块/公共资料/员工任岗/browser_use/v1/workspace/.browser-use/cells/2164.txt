@@ -1,0 +1,78 @@
+{
+ "sysmenu": {
+  "tag": "span",
+  "cls": "k-link kd_SystemMenu",
+  "text": "主控台菜单",
+  "x": 66,
+  "y": 61,
+  "title": "主控台菜单"
+ },
+ "toolbar_n": 16,
+ "btn_query": {
+  "tag": "div",
+  "cls": "kd-mouseover-el",
+  "text": "查询",
+  "x": 261,
+  "y": 265,
+  "id": "154d1a82-a9cc-4927-8013-27266d27fc94-FGROUPQUERY",
+  "sel": "a,div,span"
+ },
+ "btn_filter": {
+  "tag": "span",
+  "cls": "k-link",
+  "text": "过滤",
+  "x": 47,
+  "y": 97,
+  "sel": "a,div,span"
+ },
+ "btn_refresh": {
+  "tag": "span",
+  "cls": "k-link",
+  "text": "刷新",
+  "x": 103,
+  "y": 97,
+  "sel": "a,div,span"
+ },
+ "btn_add": {
+  "tag": "span",
+  "cls": "k-link",
+  "text": "新增",
+  "x": 169,
+  "y": 97,
+  "sel": "a,div,span"
+ },
+ "btn_del": {
+  "tag": "span",
+  "cls": "k-link",
+  "text": "删除",
+  "x": 234,
+  "y": 97,
+  "sel": "a,div,span"
+ },
+ "btn_submit": {
+  "tag": "span",
+  "cls": "k-link",
+  "text": "提交",
+  "x": 298,
+  "y": 97,
+  "sel": "a,div,span"
+ },
+ "btn_audit": {
+  "tag": "span",
+  "cls": "k-link",
+  "text": "审核",
+  "x": 370,
+  "y": 97,
+  "sel": "a,div,span"
+ },
+ "btn_exit": {
+  "tag": "span",
+  "cls": "k-link",
+  "text": "退出",
+  "x": 612,
+  "y": 97,
+  "sel": "a,div,span"
+ }
+}
+URL: http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formT
+title: 金蝶云星空

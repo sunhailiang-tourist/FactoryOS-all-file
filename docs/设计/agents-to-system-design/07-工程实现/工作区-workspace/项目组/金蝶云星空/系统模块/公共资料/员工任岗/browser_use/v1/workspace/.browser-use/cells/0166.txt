@@ -1,0 +1,10 @@
+[{'cls': 'k-checkbox kd_Enter2tab', 'x': 0, 'y': 0, 'rowTxt': None},
+ {'cls': 'k-checkbox kd_Enter2tab', 'x': 0, 'y': 0, 'rowTxt': None},
+ {'cls': 'k-checkbox kd_Enter2tab', 'x': 0, 'y': 0, 'rowTxt': None},
+ {'cls': 'k-checkbox kd_Enter2tab', 'x': 0, 'y': 0, 'rowTxt': None},
+ {'cls': 'k-checkbox kd_Enter2tab', 'x': 0, 'y': 0, 'rowTxt': None},
+ {'cls': 'k-checkbox kd_Enter2tab', 'x': 0, 'y': 0, 'rowTxt': None},
+ {'cls': 'k-checkbox kd_Enter2tab', 'x': 0, 'y': 0, 'rowTxt': None},
+ {'cls': 'k-checkbox kd_Enter2tab', 'x': 0, 'y': 0, 'rowTxt': None},
+ {'cls': 'k-checkbox kd_Enter2tab', 'x': 0, 'y': 0, 'rowTxt': None},
+ {'cls': 'k-checkbox kd_Enter2tab', 'x': 0, 'y': 0, 'rowTxt': None}]

@@ -1,0 +1,9 @@
+['acted', 'acted_at', 'cdp', 'click', 'dialogs', 'drain_events', 'events', 'inflight', 'last', 'last_net', 'log', 'nav_errors', 'settle', 'state', 'type']
+env files found: 7
+  /Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/.env
+  /Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/.env.example
+  /Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/爬虫/.env
+  /Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/后端-api/.env.browser_explore.example
+  /Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/后端-api/adapters/browser_use/.env
+  /Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/后端-api/adapters/browser_use/.env.example
+  /Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现-规划/.env

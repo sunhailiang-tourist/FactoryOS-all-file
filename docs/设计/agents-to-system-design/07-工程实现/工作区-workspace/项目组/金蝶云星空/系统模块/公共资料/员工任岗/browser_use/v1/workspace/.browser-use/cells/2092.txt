@@ -1,0 +1,82 @@
+[
+ {
+  "name": "",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "新增",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "保存",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "提交",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "审核",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "业务操作",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "人员详细信息",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "业务查询",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "前一",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "后一",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "列表",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "选项",
+  "depth": 0,
+  "children": []
+ },
+ {
+  "name": "退出",
+  "depth": 0,
+  "children": []
+ }
+]

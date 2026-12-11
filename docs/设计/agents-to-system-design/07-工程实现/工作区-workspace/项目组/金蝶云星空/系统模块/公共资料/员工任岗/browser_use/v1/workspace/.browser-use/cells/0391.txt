@@ -1,0 +1,2 @@
+{'t': '审核', 'liCls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kendo-color', 'itCls': 'k-item k-state-default kdmenuitem kdmenuitem-butto'}
+{'t': '反审核', 'liCls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kendo-color', 'itCls': 'k-item k-state-default k-last kdmenuitem kdmenuite'}

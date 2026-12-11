@@ -1,0 +1,1 @@
+after hover: [{"display":"none","liCls":"k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color","arrowHTML":"has-arrow"}]

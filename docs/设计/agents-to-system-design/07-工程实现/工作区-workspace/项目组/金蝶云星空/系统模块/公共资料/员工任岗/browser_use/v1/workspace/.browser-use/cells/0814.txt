@@ -1,0 +1,18 @@
+{'id': '', 'text': '', 'x': 0, 'y': 0, 'vis': False, 'cls': '', 'hasSub': False, 'subItems': []}
+{'id': '', 'text': '', 'x': 1133, 'y': 74, 'vis': True, 'cls': 'split', 'hasSub': True, 'subItems': ['返回数据', '过滤', '刷新', '新增', '新增', '复制', '打开', '删除', '提交', '提交']}
+{'id': '', 'text': '返回数据', 'x': 0, 'y': 0, 'vis': False, 'cls': '', 'hasSub': False, 'subItems': []}
+{'id': '', 'text': '过滤', 'x': 20, 'y': 74, 'vis': True, 'cls': '', 'hasSub': False, 'subItems': []}
+{'id': '', 'text': '刷新', 'x': 76, 'y': 74, 'vis': True, 'cls': '', 'hasSub': False, 'subItems': []}
+{'id': '', 'text': '', 'x': 132, 'y': 91, 'vis': True, 'cls': '', 'hasSub': False, 'subItems': []}
+{'id': '', 'text': '新增', 'x': 134, 'y': 74, 'vis': True, 'cls': 'split', 'hasSub': True, 'subItems': ['新增', '复制']}
+{'id': '', 'text': '打开', 'x': 0, 'y': 0, 'vis': False, 'cls': '', 'hasSub': False, 'subItems': []}
+{'id': '', 'text': '删除', 'x': 206, 'y': 74, 'vis': True, 'cls': '', 'hasSub': False, 'subItems': []}
+{'id': '', 'text': '提交', 'x': 262, 'y': 74, 'vis': True, 'cls': 'split', 'hasSub': True, 'subItems': ['提交']}
+{'id': '', 'text': '审核', 'x': 335, 'y': 74, 'vis': True, 'cls': 'split', 'hasSub': True, 'subItems': ['审核', '反审核']}
+{'id': '', 'text': '', 'x': 407, 'y': 91, 'vis': True, 'cls': '', 'hasSub': False, 'subItems': []}
+{'id': '', 'text': '业务操作', 'x': 410, 'y': 74, 'vis': True, 'cls': 'split', 'hasSub': False, 'subItems': []}
+{'id': '', 'text': 's-HR同步强制更新s-HR数据s-HR', 'x': 0, 'y': 0, 'vis': False, 'cls': 'split', 'hasSub': True, 'subItems': ['强制更新s-HR数据', 's-HR同步日志']}
+{'id': '', 'text': '', 'x': 510, 'y': 91, 'vis': True, 'cls': '', 'hasSub': False, 'subItems': []}
+{'id': '', 'text': '选项', 'x': 513, 'y': 74, 'vis': True, 'cls': 'split', 'hasSub': True, 'subItems': ['选项', '打印', '预览', '打印', '预览', '引入', '引出', '附件', '流式配置']}
+{'id': '', 'text': '业务查询', 'x': 0, 'y': 0, 'vis': False, 'cls': 'split', 'hasSub': True, 'subItems': []}
+{'id': '', 'text': '退出', 'x': 585, 'y': 74, 'vis': True, 'cls': '', 'hasSub': False, 'subItems': []}

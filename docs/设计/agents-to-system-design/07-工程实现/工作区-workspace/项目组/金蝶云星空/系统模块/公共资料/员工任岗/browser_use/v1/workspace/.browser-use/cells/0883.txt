@@ -1,0 +1,27 @@
+{"name": "列表-删除", "role": "menuitem", "locator": {"backendNodeId": 3928, "page": "list", "note": "参考能力:删除；未点击"}}
+{"name": "列表-提交(split)", "role": "menuitem", "locator": {"backendNodeId": 3932, "page": "list", "split": ["提交", "撤销"], "verified": "子菜单已展开复核"}}
+{"name": "列表-审核(split)", "role": "menuitem", "locator": {"backendNodeId": 3941, "page": "list", "split": ["审核", "反审核"]}}
+{"name": "列表-业务操作-禁用", "role": "menuitem", "locator": {"backendNodeId": 3961, "page": "list_submenu", "note": "参考能力:禁用；子菜单可见"}}
+{"name": "列表-业务操作-反禁用", "role": "menuitem", "locator": {"backendNodeId": 3964, "page": "list_submenu"}}
+{"name": "方案-保存/重置/分组查询", "role": "link", "locator": {"backendNodeId": 4433, "page": "list", "items": ["保存", "重置", "分组查询"]}}
+{"name": "选项参数-菜单 保存/初始化模板/退出", "role": "menuitem", "locator": {"backendNodeId": [28526, 28530, 28538], "page": "options_dialog"}}
+{"name": "表单工具栏-保存", "role": "menuitem", "locator": {"backendNodeId": 26988, "page": "form", "note": "参考能力:保存；未点击"}}
+{"name": "表单工具栏-提交(split:提交/撤销)", "role": "menuitem", "locator": {"backendNodeId": 27000, "page": "form", "split": ["提交", "撤销"]}}
+{"name": "表单工具栏-审核(split:审核/反审核)", "role": "menuitem", "locator": {"backendNodeId": 27012, "page": "form", "split": ["审核", "反审核"]}}
+{"name": "表单工具栏-业务操作(禁用/反禁用)", "role": "menuitem", "locator": {"backendNodeId": 27027, "page": "form", "split": ["禁用", "反禁用"]}}
+{"name": "业务员类型listbox(禁用)", "role": "listbox", "locator": {"backendNodeId": 27698, "page": "form", "state": "disabled"}}
+{"name": "创建组织/使用组织(禁用)", "role": "textbox", "locator": {"backendNodeId": [27784, 27825], "page": "form", "value": "100 上海光梭未来"}}
+{"name": "员工任岗编码(保存时自动生成)", "role": "textbox", "locator": {"backendNodeId": 27849, "page": "form", "sample": "0001_GW000093_1"}}
+---- steps ----
+C1 enter inspect | 确认登录态与当前页面（员工任岗信息列表，已选1行） | ok= True
+C2 verify click | 尝试点击表头全选checkbox(backendNodeId=6083)测试选中行数对分配可见性的影响 | ok= False
+C3 verify click | 点查看类按钮「过滤」打开过滤方案对话框并枚举 | ok= True
+C4 verify click | 点「取消」关闭过滤对话框（不改动方案） | ok= True
+C5 verify click | 点查看类按钮「刷新」重新加载列表 | ok= True
+C6 verify click | 点行链接 0001_GW000093_1 打开单据查看（查看类） | ok= True
+C7 verify click | 展开表单「选项」split子菜单并打开 员工任岗选项参数 对话框 | ok= True
+C8 verify click | 点 Close 关闭选项参数（不保存） | ok= True
+C9 verify type | 快捷过滤查询验证：员工任岗编码 包含 '0001' 回车 | ok= True
+C10 verify type | 清空快捷过滤并回车恢复原列表 | ok= True
+C11 verify click | 切到「员工任岗信息 - 查看」页签确认查看视图控件 | ok= True
+C12 verify click | 展开列表「提交」split子菜单复核子项 | ok= True

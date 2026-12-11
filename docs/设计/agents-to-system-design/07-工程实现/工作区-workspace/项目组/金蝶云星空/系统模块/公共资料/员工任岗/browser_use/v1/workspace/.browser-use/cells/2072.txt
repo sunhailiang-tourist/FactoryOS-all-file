@@ -1,0 +1,1 @@
+[{'tag': 'A', 'cls': 'kd-link k-button btn-gray btn KDButton kd-button-letterspacing kd-workbutton-notlink', 'text': '取消', 'x': 673, 'y': 495, 'vis': True}, {'tag': 'A', 'cls': 'kd-link k-button btn-gray btn KDButton kd-button-letterspacing kd-workbutton-notlink BlueButtonStyle', 'text': '确认', 'x': 757, 'y': 495, 'vis': True}]

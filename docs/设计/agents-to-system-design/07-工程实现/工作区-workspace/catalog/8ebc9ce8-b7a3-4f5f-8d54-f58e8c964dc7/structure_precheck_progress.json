@@ -1,0 +1,12 @@
+{
+  "phase": "done",
+  "unique_total": 1,
+  "unique_done": 1,
+  "leaf_total": 3,
+  "leaf_done": 3,
+  "workers": 0,
+  "message": "L1 结构预核完成",
+  "sop_ready": 1,
+  "blocked": 1,
+  "updated_at": "2026-11-06T08:27:41.031489+00:00"
+}

@@ -1,0 +1,623 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗 (BD_NEWSTAFF) 表单 + 员工任岗信息列表",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=UmRvUl9fQ0JSX19nUl9fYWVhZTIxMWVaNGNiXlphM2QzWmVdXjJaYmVkYjNlYF1eXmJjUl9fW",
+ "steps": [
+  {
+   "step_id": "S1",
+   "phase": "navigate",
+   "action": "navigate",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "返回金蝶云星空登录页，用户名已预填「孙海亮」"
+  },
+  {
+   "step_id": "S2",
+   "phase": "login",
+   "action": "fill_password",
+   "intent": "从环境变量/.env(web_password, 与 web_user=孙海亮、web_url 均匹配)读取密码填入密码框，明文不落日志",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "密码框 id=6 (textbox 密码)，填写成功"
+  },
+  {
+   "step_id": "S3",
+   "phase": "login",
+   "action": "click",
+   "intent": "点击「登录」按钮",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "首次点击弹出警告：『该帐号已登录在线，确认让对方下线』(首次登录提示『请点击忘记密码设置密码』出现过一次后消失)"
+  },
+  {
+   "step_id": "S4",
+   "phase": "login",
+   "action": "click",
+   "intent": "在『继续登录？』对话框点「确认」让对方会话下线并继续登录",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId...",
+   "note": "登录成功，进入新版主页，右上角显示 孙海亮"
+  },
+  {
+   "step_id": "S5",
+   "phase": "enter",
+   "action": "click",
+   "intent": "点击左上角「主控台菜单」图标(kd_SystemMenu)展开应用菜单",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnnept",
+   "note": "菜单含 基础管理→基础资料/公共设置… 等模块"
+  },
+  {
+   "step_id": "S6",
+   "phase": "enter",
+   "action": "click",
+   "intent": "菜单路径 基础管理→公共资料→「员工任岗」(id=4175) 打开目标业务单据",
+   "ok": true,
+   "url_after": "主控台内新开页签「员工任岗 - 新增」",
+   "note": "表单容器 data-kdformid=\"BD_NEWSTAFF\" 已确认，object_key 匹配"
+  },
+  {
+   "step_id": "S7",
+   "phase": "enter",
+   "action": "click",
+   "intent": "在表单工具栏点「列表」进入单据查询/列表页(员工任岗信息列表)",
+   "ok": true,
+   "url_after": "主控台内新开页签「员工任岗信息列表」",
+   "note": "列表加载出 16 行数据，数据状态含 暂存/创建/审核中/重新审核/已审核；列: 员工编码/员工/来源于s-HR/员工任岗编码/所属部门/就任岗位/HR职员任职/禁用状态/数据状态/负责人岗位"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "用户名",
+   "role": "textbox",
+   "locator": {
+    "ax_id": 5,
+    "css": "input[placeholder*=用户名], .kd-login input",
+    "observed_value": "孙海亮",
+    "page": "login"
+   }
+  },
+  {
+   "name": "密码",
+   "role": "textbox",
+   "locator": {
+    "ax_id": 6,
+    "css": "input[type=password]",
+    "page": "login"
+   }
+  },
+  {
+   "name": "登录",
+   "role": "button",
+   "locator": {
+    "ax_id": 22,
+    "page": "login"
+   }
+  },
+  {
+   "name": "忘记密码",
+   "role": "link",
+   "locator": {
+    "page": "login"
+   }
+  },
+  {
+   "name": "账号数据组织-上海光梭未来",
+   "role": "listbox",
+   "locator": {
+    "ax_id": 33,
+    "page": "login"
+   }
+  },
+  {
+   "name": "警告提示-继续登录？确认",
+   "role": "link",
+   "locator": {
+    "ax_id": 572,
+    "text": "确认",
+    "dialog": "该帐号已登录在线，确认让对方下线",
+    "page": "login"
+   }
+  },
+  {
+   "name": "警告提示-继续登录？取消",
+   "role": "link",
+   "locator": {
+    "ax_id": 567,
+    "text": "取消",
+    "page": "login"
+   }
+  },
+  {
+   "name": "主控台菜单",
+   "role": "button",
+   "locator": {
+    "css": "span.kd_SystemMenu[title=主控台菜单]",
+    "xy": [
+     65,
+     61
+    ],
+    "page": "console"
+   }
+  },
+  {
+   "name": "菜单项-员工任岗",
+   "role": "link",
+   "locator": {
+    "ax_id": 4175,
+    "path": "基础管理>公共资料>员工任岗",
+    "page": "console-menu"
+   }
+  },
+  {
+   "name": "菜单项-员工任岗明细",
+   "role": "link",
+   "locator": {
+    "ax_id": 4184,
+    "path": "基础管理>公共资料>员工任岗明细",
+    "page": "console-menu"
+   }
+  },
+  {
+   "name": "主页页签",
+   "role": "tab",
+   "locator": {
+    "css": ".kd-maintab",
+    "page": "console"
+   }
+  },
+  {
+   "name": "员工任岗-新增 页签",
+   "role": "tab",
+   "locator": {
+    "ax_id": 4884,
+    "name": "员工任岗 - 新增",
+    "form": "BD_NEWSTAFF",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "新增(含下拉)",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     47,
+     99
+    ],
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "保存",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     120,
+     99
+    ],
+    "page": "bill-form",
+    "ref_capability": "保存"
+   }
+  },
+  {
+   "name": "提交(含下拉)",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     176,
+     99
+    ],
+    "page": "bill-form",
+    "ref_capability": "提交"
+   }
+  },
+  {
+   "name": "审核(含下拉,新增态灰显)",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     248,
+     99
+    ],
+    "page": "bill-form",
+    "ref_capability": "审核/反审核"
+   }
+  },
+  {
+   "name": "业务操作(含下拉)",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     337,
+     99
+    ],
+    "page": "bill-form",
+    "ref_capability": "禁用/暂存等"
+   }
+  },
+  {
+   "name": "人员详细信息",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     454,
+     99
+    ],
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "列表",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     538,
+     99
+    ],
+    "page": "bill-form",
+    "ref_capability": "单据查询"
+   }
+  },
+  {
+   "name": "选项(含下拉)",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     594,
+     99
+    ],
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "退出",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     666,
+     99
+    ],
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "tab-关键信息",
+   "role": "tab",
+   "locator": {
+    "css": "span.k-link",
+    "xy": [
+     60,
+     145
+    ],
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "tab-员工信息",
+   "role": "tab",
+   "locator": {
+    "css": "span.k-link",
+    "xy": [
+     144,
+     145
+    ],
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-创建组织",
+   "role": "textbox",
+   "locator": {
+    "label": "创建组织",
+    "value": "上海光梭未来",
+    "required": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-使用组织",
+   "role": "textbox",
+   "locator": {
+    "label": "使用组织",
+    "value": "上海光梭未来",
+    "required": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-员工",
+   "role": "lookup",
+   "locator": {
+    "label": "员工",
+    "required": true,
+    "css": "带放大镜F7基础资料查找",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-所属部门",
+   "role": "lookup",
+   "locator": {
+    "label": "所属部门",
+    "required": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "label": "员工任岗编码",
+    "placeholder": "保存时自动生成",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-就任岗位",
+   "role": "lookup",
+   "locator": {
+    "label": "就任岗位",
+    "required": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "label": "是否主岗位",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-任岗开始日期",
+   "role": "datepicker",
+   "locator": {
+    "label": "任岗开始日期",
+    "value": "2026/11/17",
+    "required": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-业务员类型",
+   "role": "combobox",
+   "locator": {
+    "label": "业务员类型",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-描述",
+   "role": "textarea",
+   "locator": {
+    "label": "描述",
+    "lang_tag": "CN",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "只读员工信息(性别/移动电话/固定电话/电子邮箱/联系地址)",
+   "role": "textbox",
+   "locator": {
+    "readonly": true,
+    "auto_fill_by": "员工",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "员工任岗信息列表 页签",
+   "role": "tab",
+   "locator": {
+    "name": "员工任岗信息列表",
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "列表-过滤",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     47,
+     97
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "列表-刷新",
+   "role": "button",
+   "locator": {
+    "xy": [
+     103,
+     97
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "列表-新增(含下拉)",
+   "role": "button",
+   "locator": {
+    "xy": [
+     161,
+     97
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "列表-删除",
+   "role": "button",
+   "locator": {
+    "xy": [
+     234,
+     97
+    ],
+    "page": "bill-list",
+    "ref_capability": "删除"
+   }
+  },
+  {
+   "name": "列表-提交(含下拉)",
+   "role": "button",
+   "locator": {
+    "xy": [
+     289,
+     97
+    ],
+    "page": "bill-list",
+    "ref_capability": "提交"
+   }
+  },
+  {
+   "name": "列表-审核(含下拉)",
+   "role": "button",
+   "locator": {
+    "xy": [
+     362,
+     97
+    ],
+    "page": "bill-list",
+    "ref_capability": "审核/反审核"
+   }
+  },
+  {
+   "name": "列表-业务操作(含下拉)",
+   "role": "button",
+   "locator": {
+    "xy": [
+     437,
+     97
+    ],
+    "page": "bill-list",
+    "ref_capability": "禁用等"
+   }
+  },
+  {
+   "name": "列表-选项(含下拉)",
+   "role": "button",
+   "locator": {
+    "xy": [
+     540,
+     97
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "列表-退出",
+   "role": "button",
+   "locator": {
+    "xy": [
+     612,
+     97
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "列表-我的方案(默认方案)",
+   "role": "link",
+   "locator": {
+    "css": "默认方案",
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "快捷过滤-字段选择(员工任岗编码)",
+   "role": "combobox",
+   "locator": {
+    "css": "input.k-input.defaultQuikerRowEmptyShow",
+    "xy": [
+     126,
+     232
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "快捷过滤-操作符(包含)",
+   "role": "combobox",
+   "locator": {
+    "xy": [
+     220,
+     232
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "快捷过滤-关键字输入",
+   "role": "textbox",
+   "locator": {
+    "css": "input.k-textbox",
+    "placeholder": "请输入关键字后回车查询",
+    "xy": [
+     437,
+     232
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "快捷过滤-查询按钮",
+   "role": "button",
+   "locator": {
+    "css": "放大镜图标",
+    "xy": [
+     623,
+     232
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "分组维度(组织部门)",
+   "role": "combobox",
+   "locator": {
+    "xy": [
+     195,
+     258
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "分组查询输入+查询按钮",
+   "role": "textbox",
+   "locator": {
+    "xy": [
+     159,
+     280
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "分组树(全部/上海光梭未来/业务部BM000012/仓储部BM000013/采购部BM000014/财务部BM000016/太仓制造部BM000031/钣金生产部BM000032)",
+   "role": "tree",
+   "locator": {
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "列表网格(16行, 列: 员工编码|员工|来源于s-HR|员工任岗编码|所属部门|就任岗位|HR职员任职|禁用状态|数据状态|负责人岗位)",
+   "role": "grid",
+   "locator": {
+    "page": "bill-list",
+    "sample_row": "0001|肖启波|否|0001_GW000093_1|业务部|销售员|否|否|已审核|否"
+   }
+  }
+ ]
+}

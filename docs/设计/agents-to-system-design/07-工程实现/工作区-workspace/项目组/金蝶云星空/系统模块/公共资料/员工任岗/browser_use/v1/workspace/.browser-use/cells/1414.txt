@@ -1,0 +1,98 @@
+popup still visible: False
+[ok] click [4594] menuitem "选项 " -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhKChVUyIjISJ7IFQiI3sjKCYoeychI1R7JVImIiEnIShUJCcicyEhenMhIWJYU3MhISlzISEmJFBSJFMjUXsnflNQeyNTflB7KCBVJHsgICgmIFMgUiIoIlJzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=
+[5267] file "48e91a0c-7d5b-4eeb-bc06-4759c56b41d1-FPHOTO-EDITOR_file" (hidden)
+[1058] link "上海光梭未来"
+[1060] link "孙海亮"
+[1063] link "在线客服"
+[1065] link "帮助"
+[1067] link "消息"
+[1036] textbox
+[1037] textbox
+[1038] textbox
+[1073] tab
+[1074] tab
+[4440] tab "员工任岗 - 新增" selected
+[4688] menuitem
+[4481] menuitem "新增 "
+[4493] menuitem "保存"
+[4505] menuitem "提交 "
+[4517] menuitem "审核 "
+[4529] menuitem
+[4532] menuitem "业务操作 "
+[4553] menuitem
+[4556] menuitem "人员详细信息"
+[4590] menuitem "列表"
+[4594] menuitem "选项 "
+[4614] menuitem "退出"
+[5036] tab "关键信息" selected
+[5046] tab "员工信息"
+关键信息 业务员类型
+[5204] listbox
+[5260] generic "支持ctrl+v粘贴截图"
+创建组织
+[5290] textbox = "100" disabled
+上海光梭未来 *
+[5300] checkbox "是否主岗位" unchecked
+所属部门
+[5313] button "select"
+[5316] textbox
+* 使用组织
+[5331] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[5344] button "select"
+[5347] textbox
+* 员工任岗编码
+[5355] textbox "保存时自动生成" disabled
+任岗开始日期
+[5358] combobox = "2026/11/17" collapsed
+[5363] button "select"
+* 员工
+[5376] button "select"
+[5379] textbox
+* 员工信息 性别
+[5597] textbox disabled
+移动电话
+[5622] textbox disabled
+固定电话
+[5625] textbox disabled
+电子邮箱
+[5628] textbox disabled
+联系地址
+[5635] textbox disabled
+描述
+[5644] button "CN"
+[5649] textbox
+[1039] textbox
+[1040] textbox
+[1041] textbox
+员工任岗选项参数
+*[6159] button "Close"
+*[6226] menuitem
+*[6204] menuitem "保存"
+*[6208] menuitem "初始化模板"
+*[6216] menuitem "退出"
+*[6290] tab "公共参数" selected
+*[7348] tab "单据体选中行合计字段"
+*[7491] tab "个性化参数"
+*[6474] checkbox "隐藏电子签章" unchecked
+*[6482] checkbox "F8自动携带关键字到快捷过滤" unchecked
+*[6490] checkbox "✓ 启用自动加载/保存界面调整" checked
+*[6495] generic "保存后自动新增" focused
+*[6498] checkbox "保存后自动新增" unchecked
+*[6506] checkbox "禁止基础资料下拉列表自动显示" unchecked
+*[6514] checkbox "保存后自动提交" unchecked
+*[6522] checkbox "批量填充只填充本列为空的行" unchecked
+单据控制
+*[6534] checkbox "提交后自动审核" unchecked
+文本字段聚焦选中模式
+*[6547] listbox
+默认
+*
+*[6593] checkbox "基础资料下拉列表定位首行" unchecked
+*[6601] checkbox "启用按视图自动加载/保存界面调整" unchecked
+*[6609] checkbox "块粘贴时，基础资料字段匹配不到数据则返回失败详情" unchecked
+*[6617] checkbox "模糊查询显示最近使用记录时，当前单据单独隔离记忆" unchecked
+*[6625] checkbox "块粘贴兼容表格中异常数据导致的换行问题" unchecked
+*[6633] checkbox "表头自动换行" unchecked
+[/state]

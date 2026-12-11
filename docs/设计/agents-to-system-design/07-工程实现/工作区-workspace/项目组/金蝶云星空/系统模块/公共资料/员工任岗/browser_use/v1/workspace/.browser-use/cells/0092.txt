@@ -1,0 +1,1 @@
+{"td":{"x":325,"y":285,"w":28},"html":"<div data-role=\"checkbox\" class=\"kd-grid-celldiv kd-grid-selector \" style=\"text-align:center;\" data-field=\"SELECTED\" data-rowid=\"1\"><input type=\"checkbox\" onclick=\"return false;\" style=\"height:16px;display: inline-block;"}

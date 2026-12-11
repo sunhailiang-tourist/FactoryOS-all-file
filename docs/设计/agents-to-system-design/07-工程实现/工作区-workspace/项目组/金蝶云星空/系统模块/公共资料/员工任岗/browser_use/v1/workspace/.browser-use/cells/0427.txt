@@ -1,0 +1,4 @@
+{'text': '禁用', 'x': 334, 'y': 136, 'cls': 'k-item k-state-default kdmenuitem kdmenu', 'id': ''}
+{'text': '禁用', 'x': 334, 'y': 136, 'cls': 'k-link', 'id': ''}
+{'text': '反禁用', 'x': 334, 'y': 163, 'cls': 'k-item k-state-default kdmenuitem kdmenu', 'id': ''}
+{'text': '反禁用', 'x': 334, 'y': 163, 'cls': 'k-link', 'id': ''}

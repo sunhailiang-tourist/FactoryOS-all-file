@@ -1,0 +1,13 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:CancelAssign",
+  "capability_id": "CancelAssign",
+  "display": "撤销",
+  "job_id": "4c42a2d0-0c76-4936-8927-e7e58ea56d9e",
+  "batch_id": "batch-450555c62dd0",
+  "schedule_state": "done",
+  "round": 2,
+  "started_at": "2026-11-16T09:43:04.670570+00:00",
+  "finished_at": "2026-11-16T10:11:09.467610+00:00",
+  "result": "verified_ok"
+}

@@ -1,0 +1,28 @@
+{
+ "at233": [
+  {
+   "tag": "DIV",
+   "cls": "kd-ui-viewlocker",
+   "txt": ""
+  },
+  {
+   "tag": "DIV",
+   "cls": "kd-mouseover-el kd-menubar",
+   "txt": "过滤\n刷新\n新增\n删"
+  },
+  {
+   "tag": "DIV",
+   "cls": "kd-mouseover-el",
+   "txt": "过滤\n刷新\n新增\n删"
+  },
+  {
+   "tag": "DIV",
+   "cls": "",
+   "txt": "过滤\n刷新\n新增\n删"
+  }
+ ],
+ "delBtn": {
+  "x": 234,
+  "y": 97
+ }
+}

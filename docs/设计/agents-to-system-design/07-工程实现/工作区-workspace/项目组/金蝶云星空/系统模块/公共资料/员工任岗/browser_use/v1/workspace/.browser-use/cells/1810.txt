@@ -1,0 +1,18 @@
+[
+{
+"txt": "",
+"x": 0,
+"y": 0,
+"w": 1200,
+"h": 728,
+"parentCls": "kd-ui-blockingExtention kd-ui-blockingEx"
+},
+{
+"txt": "",
+"x": 0,
+"y": 0,
+"w": 1200,
+"h": 728,
+"parentCls": "kd-ui-blockingExtention kd-ui-blockingEx"
+}
+]

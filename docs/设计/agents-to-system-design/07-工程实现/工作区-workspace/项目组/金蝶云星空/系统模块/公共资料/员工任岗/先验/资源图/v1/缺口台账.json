@@ -1,0 +1,563 @@
+{
+  "schema": "arw.resource_map.gap_ledger.v1",
+  "updated_at": "2026-11-17T07:52:17+00:00",
+  "object_keys": {
+    "form_id": "BD_NEWSTAFF"
+  },
+  "coverage_state": "S1",
+  "ops": [
+    {
+      "op_id": "Allocate",
+      "title": "分配",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "分配",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "Audit",
+      "title": "审核",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "审核",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "required",
+      "required": true,
+      "text_only": true
+    },
+    {
+      "op_id": "BatchSave",
+      "title": "批量保存",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "批量保存",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "BillQuery",
+      "title": "单据查询(json)",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "单据查询(json)",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "CancelAllocate",
+      "title": "取消分配",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "取消分配",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "CancelAssign",
+      "title": "撤销",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "撤销",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "Delete",
+      "title": "删除",
+      "unit_ids": [
+        "u.BD_NEWSTAFF.Delete"
+      ],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "删除",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "discovered",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "required",
+      "required": true,
+      "text_only": true
+    },
+    {
+      "op_id": "DoNothing",
+      "title": "同步",
+      "unit_ids": [
+        "u.BD_NEWSTAFF.DoNothing"
+      ],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "同步",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "discovered",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "required",
+      "required": true,
+      "text_only": true
+    },
+    {
+      "op_id": "Draft",
+      "title": "暂存",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "暂存",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "Enable",
+      "title": "反禁用",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "反禁用",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "ExecuteBillQuery",
+      "title": "单据查询",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "单据查询",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "Forbid",
+      "title": "禁用",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "禁用",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "None",
+      "title": "None",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "None",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "QueryBusinessInfo",
+      "title": "元数据查询",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "元数据查询",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "Save",
+      "title": "保存",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "保存",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "required",
+      "required": true,
+      "text_only": true
+    },
+    {
+      "op_id": "ShowDetails",
+      "title": "人员详细信息",
+      "unit_ids": [
+        "u.BD_NEWSTAFF.ShowDetails"
+      ],
+      "has_op_hint": false,
+      "clickable": {
+        "text": "人员详细信息",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "discovered",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "required",
+      "required": true,
+      "text_only": true
+    },
+    {
+      "op_id": "Submit",
+      "title": "提交",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "提交",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "required",
+      "required": true,
+      "text_only": true
+    },
+    {
+      "op_id": "SwitchOrg",
+      "title": "切换组织",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "切换组织",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "UnAudit",
+      "title": "反审核",
+      "unit_ids": [
+        "u.BD_NEWSTAFF.UnAudit"
+      ],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "反审核",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "discovered",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "required",
+      "required": true,
+      "text_only": true
+    },
+    {
+      "op_id": "ValidateUser",
+      "title": "登录",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "登录",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "View",
+      "title": "查看",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "查看",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "WorkflowAudit",
+      "title": "工作流审批",
+      "unit_ids": [],
+      "has_op_hint": true,
+      "clickable": {
+        "text": "工作流审批",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": false,
+      "has_gold": false,
+      "unit_status": "unknown",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "optional",
+      "required": false,
+      "text_only": true
+    },
+    {
+      "op_id": "lookup",
+      "title": "只读查询(BD_NEWSTAFF)",
+      "unit_ids": [
+        "u.BD_NEWSTAFF.lookup"
+      ],
+      "has_op_hint": false,
+      "clickable": {
+        "text": "只读查询(BD_NEWSTAFF)",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": true,
+      "has_gold": false,
+      "unit_status": "discovered",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "required",
+      "required": true,
+      "text_only": true
+    },
+    {
+      "op_id": "main_chain",
+      "title": "单据主链",
+      "unit_ids": [
+        "u.BD_NEWSTAFF.main_chain"
+      ],
+      "has_op_hint": false,
+      "clickable": {
+        "text": "单据主链",
+        "selector": null,
+        "role": null
+      },
+      "has_har": false,
+      "has_binding": true,
+      "has_gold": false,
+      "unit_status": "discovered",
+      "block_reasons": [],
+      "next_action": "observe",
+      "reasons": [],
+      "noop": false,
+      "lane": "required",
+      "required": true,
+      "text_only": true
+    }
+  ],
+  "summary": {
+    "total": 24,
+    "ready": 0,
+    "blocked": 0,
+    "catalog_miss": false,
+    "suggested_closure": "unknown",
+    "leaf_next_hints": [],
+    "gold_samples_min": 2,
+    "clickable_constructible_ratio": 0.0,
+    "text_only_count": 24,
+    "required_total": 9,
+    "optional_total": 15
+  }
+}

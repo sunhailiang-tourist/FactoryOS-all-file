@@ -1,0 +1,2 @@
+{"found": true, "checked": false, "x": 139, "y": 290, "lbl": {"x": 148, "y": 290, "vis": true}}
+after click checked = True

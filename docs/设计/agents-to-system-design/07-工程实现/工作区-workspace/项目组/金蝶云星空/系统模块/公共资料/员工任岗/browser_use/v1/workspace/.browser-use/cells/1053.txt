@@ -1,0 +1,3 @@
+{'tag': 'DIV', 'cls': 'kd-ui-blockingExtention-item kd-ui-blockingE', 'txt': '', 'x': 0, 'y': 0, 'w': 1200, 'h': 728}
+{'tag': 'DIV', 'cls': 'kd-ui-blockingExtention-item', 'txt': '', 'x': 0, 'y': 0, 'w': 1200, 'h': 728}
+{'tag': 'IMG', 'cls': '', 'txt': '', 'x': 585, 'y': 328, 'w': 31, 'h': 31}

@@ -1,0 +1,116 @@
+{
+  "schema": "arw.reverse.offline_e2e_evidence.v1",
+  "ran_at": "2026-11-06T08:26:33.748467+00:00",
+  "note": "禁真浏览器/金蝶活库；仅 fixture + 本地 meta",
+  "tracks": {
+    "A_http_gwt": {
+      "steps": [
+        {
+          "step": "create_project",
+          "code": "ARW_OK",
+          "pid": "f76c0ee5-7a31-4d96-9855-4e2888a08850"
+        },
+        {
+          "step": "discover",
+          "code": "ARW_OK",
+          "nodes": 5
+        },
+        {
+          "step": "pick_leaf",
+          "leaf_id": "6ec98dc3-a974-4b82-abb7-defff51424f7",
+          "leaf_name": "销售订单成交价回查",
+          "form_id": "SAL_SaleOrder",
+          "gold": 3
+        },
+        {
+          "step": "structure_precheck",
+          "code": "ARW_OK",
+          "sop_ready": 1
+        },
+        {
+          "step": "promote_standby",
+          "code": "ARW_OK",
+          "lifecycle": "standby"
+        },
+        {
+          "step": "reverse_r1",
+          "code": "ARW_OK",
+          "status": "needs_human",
+          "phase": "r1_evidence_skeleton",
+          "job_id": "ca72d5a8-bb8c-4cd0-8fe6-6b72f19f693b",
+          "blockers": [
+            "structure_adapter_unavailable",
+            "manual_login_timeout",
+            "field_keys_mismatch",
+            "gold_verify_not_run"
+          ],
+          "succeeded_forbidden": true
+        },
+        {
+          "step": "adjudicate_r2",
+          "code": "ARW_OK",
+          "status": "needs_human",
+          "phase": "r2_adjudicated"
+        },
+        {
+          "step": "advance_r3",
+          "code": "ARW_OK",
+          "status": "needs_human",
+          "phase": "strategy_not_ready",
+          "capability_path": null,
+          "blockers": [
+            "field_keys_mismatch"
+          ]
+        }
+      ],
+      "verdict": "升待命→R1 needs_human→R2→advance；fixture 常见 strategy_not_ready；全程 status≠succeeded"
+    },
+    "B_r3_r5_seeded": {
+      "advance_phase": "r4_capability_draft",
+      "status": "needs_human",
+      "capability_path": "/var/folders/2q/l2zmjz7d7159_n12h9kw6lph0000gn/T/arw-b-596x8_1h/项目组/金蝶云星空-演示/系统模块/销售管理/销售订单成交价回查",
+      "GOLD_SAMPLES_MIN": 2,
+      "r5_phase": "r5_code_verified",
+      "r5_status": "needs_human",
+      "r5_succeeded_forbidden": true
+    },
+    "C_deep_chain_check": {
+      "exit": 0,
+      "tail": [
+        "=== ARW 逆向链路深度自检 ===",
+        "  OK  无配置停机（提示安装或缺 Chrome）",
+        "  OK  配置优先 PATH",
+        "  OK  mock 取证 → lookup_bd_operator-BD_Operator.har",
+        "  OK  绑定+核对通过",
+        "  OK  有包复用清单（旧路径）",
+        "  OK  错 FormId 不误绑",
+        "=== 全部通过 ==="
+      ]
+    },
+    "D_pytest_bundle": {
+      "files": [
+        "tests/test_projects_v1_hitl.py",
+        "tests/test_r3_advance_happy.py",
+        "tests/test_r5_code_live.py",
+        "tests/test_r5_live_execute_bill_query.py",
+        "tests/test_units_advance_and_r5.py",
+        "tests/test_landed_chain.py"
+      ],
+      "result": "19 passed in 466.97s"
+    },
+    "E_kingdee_live_readonly": {
+      "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+      "function_leaves": 0,
+      "sop_ready": 0,
+      "standby": 0,
+      "closed_loop_among_sop_ready": 0,
+      "recommended_first_leaf": {
+        "id": "0cfecbe3-21c2-4c74-ba01-d4155cbee716",
+        "name": "B2B对账反馈",
+        "path": "金蝶云星空/B2B电商中心/对账管理/B2B对账反馈",
+        "form_id": "ESS_FeedBackCheckAccount",
+        "verb_suggest": "lookup_b2b_feedback_check"
+      }
+    }
+  }
+}

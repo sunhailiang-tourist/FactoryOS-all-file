@@ -1,0 +1,50 @@
+{'txt': '辅助属性值批量复制', 'vis': False, 'x': 0, 'y': 0, 'cls': 'kd_consolerightmenu_link'}
+{'txt': '保存', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '保存', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '暂存', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '提交', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '提交', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '审核', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '审核', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '反审核', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '禁用', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '反禁用', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '保存保存暂存', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-split'}
+{'txt': '保存', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto'}
+{'txt': '暂存', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuite'}
+{'txt': '提交提交撤销', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-split'}
+{'txt': '提交', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto'}
+{'txt': '审核审核反审核', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-split'}
+{'txt': '审核', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto'}
+{'txt': '反审核', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuite'}
+{'txt': '业务操作禁用反禁用分配取消分配文本翻译', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-split'}
+{'txt': '禁用', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto'}
+{'txt': '反禁用', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto'}
+{'txt': '删除', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '提交', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '提交', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '审核', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '审核', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '反审核', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '禁用', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '反禁用', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-check'}
+{'txt': '删除', 'vis': True, 'x': 206, 'y': 74, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto'}
+{'txt': '提交提交', 'vis': True, 'x': 262, 'y': 74, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-split'}
+{'txt': '提交', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuite'}
+{'txt': '审核审核反审核', 'vis': True, 'x': 335, 'y': 74, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-split'}
+{'txt': '审核', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto'}
+{'txt': '反审核', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuite'}
+{'txt': '禁用', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto'}
+{'txt': '反禁用', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto'}
+{'txt': '删除分组', 'vis': False, 'x': 0, 'y': 0, 'cls': 'kdmenuitem kdmenuitem-button kd-toolbar-gridtoolba'}
+{'txt': '删除分组', 'vis': False, 'x': 0, 'y': 0, 'cls': 'kdmenuitem kdmenuitem-button kd-toolbar-gridtoolba'}
+{'txt': '禁用状态', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item'}
+{'txt': '审核人', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item'}
+{'txt': '审核日期', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item'}
+{'txt': '禁用人', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item'}
+{'txt': '禁用日期', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item'}
+{'txt': '禁用状态', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item'}
+{'txt': '审核人', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item'}
+{'txt': '审核日期', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item'}
+{'txt': '禁用人', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item'}
+{'txt': '禁用日期', 'vis': False, 'x': 0, 'y': 0, 'cls': 'k-item'}

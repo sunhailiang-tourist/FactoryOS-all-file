@@ -1,0 +1,154 @@
+{'text': '', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem-more k-first'}
+{'text': '新增新增复制保存保存暂存提交提交撤销审核', 'top': 76, 'left': 1133, 'w': 46, 'h': 46, 'visible': True, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kd-menu-item-right kd-m'}
+{'text': '新增', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox k-first kd-customiseli-sho'}
+{'text': '新增', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '复制', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '保存', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '保存', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '暂存', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '提交', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '提交', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '撤销', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '审核', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '审核', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '反审核', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '业务操作', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '禁用', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '反禁用', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '分配', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '取消分配', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '文本翻译', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '人员详细信息', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '业务查询', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '前一', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '前一', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '首张', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '后一', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '后一', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '末张', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '列表', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '选项', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '打印', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '选项', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '附件', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '流式配置', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '退出', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '新增新增复制', 'top': 76, 'left': 20, 'w': 71, 'h': 46, 'visible': True, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color'}
+{'text': '新增', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kendo-color'}
+{'text': '复制', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '保存保存暂存', 'top': 76, 'left': 93, 'w': 54, 'h': 46, 'visible': True, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color'}
+{'text': '保存', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kendo-color'}
+{'text': '暂存', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kendo-color'}
+{'text': '提交提交撤销', 'top': 76, 'left': 149, 'w': 71, 'h': 46, 'visible': True, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color'}
+{'text': '提交', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kd-menubtn-disabled'}
+{'text': '撤销', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kendo-color'}
+{'text': '审核审核反审核', 'top': 76, 'left': 221, 'w': 71, 'h': 46, 'visible': True, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kd-menubtn-disabled'}
+{'text': '审核', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kd-menubtn-disabled'}
+{'text': '反审核', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '', 'top': 93, 'left': 294, 'w': 1, 'h': 13, 'visible': True, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-separator-V'}
+{'text': '业务操作禁用反禁用分配取消分配文本翻译', 'top': 76, 'left': 296, 'w': 100, 'h': 46, 'visible': True, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color'}
+{'text': '禁用', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kd-menubtn-disabled'}
+{'text': '反禁用', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '分配', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '取消分配', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '文本翻译', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kendo-color'}
+{'text': '', 'top': 93, 'left': 397, 'w': 1, 'h': 13, 'visible': True, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-separator-V'}
+{'text': '人员详细信息', 'top': 76, 'left': 399, 'w': 111, 'h': 46, 'visible': True, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-color'}
+{'text': '业务查询', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color'}
+{'text': '前一前一首张', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kd-menubtn-disabled'}
+{'text': '前一', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kd-menubtn-disabled'}
+{'text': '首张', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '后一后一末张', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kd-menubtn-disabled'}
+{'text': '后一', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kd-menubtn-disabled'}
+{'text': '末张', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '列表', 'top': 76, 'left': 511, 'w': 54, 'h': 46, 'visible': True, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-color'}
+{'text': '选项打印选项附件流式配置', 'top': 76, 'left': 567, 'w': 71, 'h': 46, 'visible': True, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color'}
+{'text': '打印', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton k-first kendo-color'}
+{'text': '选项', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-color'}
+{'text': '附件', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '流式配置', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kendo-color'}
+{'text': '退出', 'top': 76, 'left': 639, 'w': 54, 'h': 46, 'visible': True, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-last kendo-color'}
+{'text': '', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-first kd-contextmenu-list-search-container'}
+{'text': '100上海光梭未来', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-undefined k-last'}
+{'text': '个人信息（孙海亮）', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': '上传头像', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '修改密码', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': 'undefined', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-separator-H'}
+{'text': '我的权限我的组织及角色我的功能权限我的字', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '我的组织及角色', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': '我的功能权限', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '我的字段权限', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '我的角色', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button'}
+{'text': '我的设置个性化配置我的格式和时区用户协议', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '个性化配置', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': '我的格式和时区', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '用户协议与隐私政策', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '我的过滤方案管理', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '锁定金蝶云星空', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button'}
+{'text': '我的任务我的企业需求我的冲突操作列表我的', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '我的企业需求', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': '我的冲突操作列表', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '我的登录历史', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '我的后台任务', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '我的打印任务', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button'}
+{'text': '主控台菜单显示模式全部组织当前组织', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '全部组织', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox k-first'}
+{'text': '当前组织', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox'}
+{'text': '个性主页卡片主页经典主页', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '卡片主页', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox k-first'}
+{'text': '经典主页', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox'}
+{'text': '个性主页预置主页新版主页性能看板工作流看', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '预置主页新版主页性能看板工作流看板主页应', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '新版主页', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '性能看板', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '工作流看板主页', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '应收款工作台', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '出纳初始化指引工作台', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '销售工作台', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '库存工作台', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '采购工作台', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '质量工作台', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '计划员主页', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox'}
+{'text': '卡片主页（旧）', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox'}
+{'text': '个性主题星空蓝护眼金典雅紫主题蓝活力橙', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '星空蓝', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '护眼金', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '典雅紫', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '主题蓝', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '活力橙', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox'}
+{'text': '主页右侧设置云之家工作区企业新闻', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '云之家工作区', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox k-first'}
+{'text': '企业新闻', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox'}
+{'text': '最新功能', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': 'undefined', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-separator-H'}
+{'text': '下载中心GUI客户端GUI客户端(x86', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': 'GUI客户端', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': 'GUI客户端(x86)', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': 'BOS设计器', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': 'BOS套打设计器', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '万能报表设计器', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '下载网页组件', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': 'K/3Cloud客户端(本地版)', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '金蝶云零售门店客户端(POS)', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '网络检测工具', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '金蝶云零售门店客户端(APP)', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '星空卫士', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': 'RPA机器人客户端', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': 'PLM协同平台客户端', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '设计器(x64)BOS设计器BOS套打设', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-splitbutton'}
+{'text': 'BOS设计器', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': 'BOS套打设计器', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '万能报表设计器', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button'}
+{'text': '系统设置', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item kdmenuitem kdmenuitem-button k-state-disabled'}
+{'text': '帮助', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '关于我们', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '退出登录', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-last'}
+{'text': '智能助手', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': '在线客服', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-last'}
+{'text': '帮助中心', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': '新手引导', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-last'}
+{'text': '关闭当前页签', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-first'}
+{'text': '关闭其他页签', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default'}
+{'text': '关闭右侧页签', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default'}
+{'text': '关闭左侧页签', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default'}
+{'text': '关闭所有页签', 'top': 0, 'left': 0, 'w': 0, 'h': 0, 'visible': False, 'cls': 'k-item k-state-default k-last'}

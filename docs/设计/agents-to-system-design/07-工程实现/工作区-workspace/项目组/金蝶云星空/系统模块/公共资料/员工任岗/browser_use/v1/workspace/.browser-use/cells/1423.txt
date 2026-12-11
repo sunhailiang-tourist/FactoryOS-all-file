@@ -1,0 +1,1 @@
+{'cls': 'k-group k-menu-group kd-toolbar-pop-container k-po', 'items': ['禁用(disabled:false)', '反禁用(disabled:false)', '分配(disabled:false)', '取消分配(disabled:false)', '分配日志查询(disabled:false)', '同步(disabled:false)', '批改(disabled:true)', '文本翻译(disabled:false)']}

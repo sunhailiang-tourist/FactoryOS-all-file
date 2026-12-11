@@ -1,0 +1,145 @@
+[ok] click [51991] tab "员工任岗信息列表" -> page changed
+switch to list tab 51991: 
+['0001肖启波否0001_GW000095_1仓储部仓管员否否重新审核否', 'JM01陈玲玲否JM01_GW000095_1仓储部仓管员否否已审核否']
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhUShVIlRQISF7IScnIXsjI1Une1AnUiJ7UVFRUVJRIichI1UncyEhenMhIWJYU3MhISlzISFTVVVUJyAnIXskJ1MleyNTIiR7J1MoIHsoVFUmfn4mUyYiVFBzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=
+[5575] file "abe5e5a9-7de1-45da-b081-e17e7c27b0dc-FPHOTO-EDITOR_file" (hidden)
+[539] link "上海光梭未来"
+[545] link "孙海亮"
+[546] link "在线客服"
+[547] link "帮助"
+[548] link "消息"
+[530] textbox
+[531] textbox
+[532] textbox
+[553] tab
+[1085] tab
+[4748] tab "员工任岗信息 - 修改"
+[13685] tab "员工任岗信息列表"
+[48074] tab "员工任岗信息列表"
+[51991] tab "员工任岗信息列表" selected
+[55794] tab "员工任岗信息列表"
+*[52404] menuitem
+*[52164] menuitem "过滤"
+*[52168] menuitem "刷新"
+*[52172] menuitem
+*[52175] menuitem "新增 "
+*[52191] menuitem "删除"
+*[52195] menuitem "提交 "
+*[52216] menuitem
+*[52219] menuitem "业务操作 "
+*[52261] menuitem
+*[52264] menuitem "选项 "
+*[52335] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[53327] combobox "员工任岗编码" = "员工任岗编码" collapsed
+*[53328] button "select"
+*[53415] listbox
+包含
+*[53452] textbox "请输入关键字后回车查询"
+*[53503] combobox "员工名称" = "员工名称" collapsed
+*[53504] button "select"
+*[53596] listbox
+包含
+*[53633] textbox "请输入关键字后回车查询"
+*[52696] link
+保存 重置 分组查询
+*[52790] textbox
+分组维度
+*[52801] listbox
+组织部门
+*[52817] link "查询"
+*[53934] treeitem "全部" expanded selected
+*[53942] treeitem "上海光梭未来" expanded selected
+*[53951] treeitem "业务部（BM000012）" selected
+*[53956] treeitem "仓储部（BM000013）" selected
+*[53961] treeitem "采购部（BM000014）" selected
+*[53966] treeitem "财务部（BM000016）" selected
+*[53971] treeitem "太仓制造部（BM000031）" selected
+*[53976] treeitem "钣金生产部（BM000032）" selected
+*[53093] separator = "50"
+*[54465] link "设置"
+*[54351] link
+*[54326] checkbox unchecked
+*[54470] link "设置"
+*[54355] link "员工编码"
+*[54475] link "设置"
+*[54359] link "员工"
+*[54480] link "设置"
+*[54363] link "来源于s-HR"
+*[54485] link "设置"
+*[54367] link "员工任岗编码"
+*[54490] link "设置"
+*[54371] link "所属部门"
+*[54495] link "设置"
+*[54375] link "就任岗位"
+*[54500] link "设置"
+*[54379] link "HR职员任职"
+*[54505] link "设置"
+*[54383] link "禁用状态"
+*[54510] link "设置"
+*[54387] link "数据状态"
+*[54515] link "设置"
+*[54391] link "负责人岗位"
+*[54933] checkbox unchecked
+X 否
+*[54943] link
+否 否 暂存 否
+*[54959] checkbox unchecked
+否
+*[54969] link
+否 否 暂存 否
+*[54985] checkbox unchecked
+0001 肖启波 否
+*[54995] link "0001_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[55011] checkbox checked
+0001 肖启波 否
+*[55021] link "0001_GW000095_1"
+仓储部 仓管员 否 否 重新审核 否
+*[55037] checkbox unchecked
+004 马腾 否
+*[55047] link "004_GW000096_1"
+采购部 采购员 否 否 已审核 否
+*[55063] checkbox unchecked
+005 薛桂红 否
+*[55073] link "005_GW000097_1"
+财务部 财务经理 否 否 已审核 否
+*[55089] checkbox unchecked
+006 洪忠 否
+*[55099] link "006_GW000098_1"
+财务部 财务总监 否 否 已审核 否
+*[55115] checkbox unchecked
+... 12 lines cut here (bu.state(max=30000) or js(...))
+HB001 杜成萍 否
+*[55203] link "HB001_GW000101_1"
+财务部 会计 否 否 已审核 否
+*[55219] checkbox unchecked
+JM01 陈玲玲 否
+*[55229] link "JM01_GW000095_1"
+仓储部 仓管员 否 否 已审核 否
+*[55245] checkbox unchecked
+ks1 宋连海 否
+*[55255] link "ks1_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[55271] checkbox unchecked
+KS102 陈波 否
+*[55281] link "KS102_GW000096_1"
+采购部 采购员 否 否 已审核 否
+*[55297] checkbox unchecked
+LX205 吴月 否
+*[55307] link "LX205_GW000095_1"
+仓储部 仓管员 否 否 已审核 否
+*[55485] textbox
+已选 1 行
+第
+*[52935] textbox = "1"
+1 页 / * 页
+每页显示
+*[52949] combobox = "15" collapsed
+*[52950] button "select"
+行/
+共*行
+[533] textbox
+[534] textbox
+[535] textbox
+[/state]

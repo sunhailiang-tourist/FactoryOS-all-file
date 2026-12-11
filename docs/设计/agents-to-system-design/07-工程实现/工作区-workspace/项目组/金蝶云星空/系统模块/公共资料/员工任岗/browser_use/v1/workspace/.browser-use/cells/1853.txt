@@ -1,0 +1,12 @@
+{'tag': 'DIV', 'cls': 'kd-mouseover-el HeadMenuSplitButtonStyle kd_consoleheader_bt', 'txt': '孙海亮', 'x': 1092, 'y': 12, 'w': 70, 'h': 27}
+{'tag': 'A', 'cls': 'HeadMenuSplitButtonStyle kd-button-inlineStyle', 'txt': '孙海亮', 'x': 1092, 'y': 12, 'w': 70, 'h': 27}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el HeadMenuSplitButtonStyle kd-consoleheader-bt', 'txt': '', 'x': 1056, 'y': 4, 'w': 20, 'h': 30}
+{'tag': 'A', 'cls': 'HeadMenuSplitButtonStyle', 'txt': '', 'x': 1056, 'y': 14, 'w': 20, 'h': 20}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el HeadMenuSplitButtonStyle kd-consoleheader-bt', 'txt': '', 'x': 1020, 'y': 9, 'w': 20, 'h': 25}
+{'tag': 'A', 'cls': 'HeadMenuSplitButtonStyle', 'txt': '', 'x': 1020, 'y': 14, 'w': 20, 'h': 20}
+{'tag': 'DIV', 'cls': 'kd-mouseover-el HeadMenuSplitButtonStyle kd-consoleheader-bt', 'txt': '', 'x': 984, 'y': 4, 'w': 20, 'h': 30}
+{'tag': 'A', 'cls': 'HeadMenuSplitButtonStyle', 'txt': '', 'x': 984, 'y': 14, 'w': 20, 'h': 20}
+{'tag': 'SPAN', 'cls': 'kd-fullsearch-searchicon', 'txt': '', 'x': 952, 'y': 16, 'w': 20, 'h': 20}
+{'tag': 'SPAN', 'cls': 'k-link kd-item-home', 'txt': '', 'x': 20, 'y': 46, 'w': 34, 'h': 32}
+{'tag': 'SPAN', 'cls': 'k-link kd_SystemMenu', 'txt': '', 'x': 50, 'y': 46, 'w': 31, 'h': 30}
+{'tag': 'SPAN', 'cls': 'kd-imgbtn-span-container console_icon_editcard_theme_bg', 'txt': '', 'x': 953, 'y': 96, 'w': 16, 'h': 16}

@@ -1,0 +1,157 @@
+[ok] click [15929] menuitem "返回数据 " -> page changed
+[ok] click [15929] menuitem "返回数据 " -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmYFlmZkg%2BOVlmZm5ZZmZlazo6ZzprN2FrazZnYWg3OGthbDdqOmFnazZlZGhnbWxpODZZZmZgWWZmQDpOWWZmbllmZk85RUY%2FTzc7R0RpPEw9ZEVFS2c6Sz1oR1lmZmBZZmZBOEVZZmZuWWt2WWZmenc9QHsqfSRBOSI2PkN3RENIQTpZZmZuOzZBSDpgWWZmenc9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmen1IeD5INjdBOjl7Rz45J0RMd0RFTllmZm47NkFIOmBZZmZ6fUh4Pkg2N0E6OXc6QUEoOjhJPkRDWWZmbjs2QUg6YFlmZnp6PjpBOXg%2BSDY3QTo5KD1ETHZERzk6R1lmZm47NkFIOmBZZmZ6IT5ISSZKPjhAej5BSTpHdjY4QCRBOVlmZm47NkFIOmBZZmZ6fUI8ej5BOndEQkVHOkhIWWZmbjs2QUg6YFlmZnooTkhJOkIpPkVIJ0pBOllmZm5ZZmZZZmZgWWZmeipDdUFBREwpNjdBOndEQUpCQ3VKSUR8Pjk5OkNZZmZuOzZBSDpgWWZmenc9QClEREF2Nkd6RENJITZHPDoiRDk6WWZmbjs2QUg6YFlmZnoqQ3c9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmendBREg6IScpPkVIWWZmbjs2QUg6WWt4WWt4&custparam=
+[4693] file "f9289c18-96e8-48dc-8de6-0144f8ba5978-FPHOTO-EDITOR_file" (hidden)
+[555] link "上海光梭未来"
+[557] link "孙海亮"
+[560] link "在线客服"
+[562] link "帮助"
+[564] link "消息"
+[531] textbox
+[532] textbox
+[533] textbox
+[570] tab
+[571] tab
+[3866] tab "员工任岗 - 新增" selected
+[12349] tab "员工任岗信息列表"
+[4114] menuitem
+[3907] menuitem "新增 "
+[3919] menuitem "保存"
+[3931] menuitem "提交 "
+[3943] menuitem "审核 "
+[3955] menuitem
+[3958] menuitem "业务操作 "
+[3979] menuitem
+[3982] menuitem "人员详细信息"
+[4016] menuitem "列表"
+[4020] menuitem "选项 "
+[4040] menuitem "退出"
+[4462] tab "关键信息" selected
+[4472] tab "员工信息"
+关键信息 业务员类型
+[4630] listbox
+[4686] generic "支持ctrl+v粘贴截图"
+创建组织
+[4716] textbox = "100" disabled
+上海光梭未来 *
+[4726] checkbox "是否主岗位" unchecked
+所属部门
+[4739] button "select"
+[4742] textbox = "BM000016" focused
+* 使用组织
+[4757] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[4770] button "select"
+[4773] textbox
+* 员工任岗编码
+[4781] textbox "保存时自动生成" disabled
+任岗开始日期
+[4784] combobox = "2026/11/16" collapsed
+[4789] button "select"
+* 员工
+[4802] button "select"
+[4805] textbox
+* 员工信息 性别
+[5023] textbox disabled
+移动电话
+[5048] textbox disabled
+固定电话
+[5051] textbox disabled
+电子邮箱
+[5054] textbox disabled
+联系地址
+[5061] textbox disabled
+描述
+[5070] button "CN"
+[5075] textbox
+[534] textbox
+[535] textbox
+[536] textbox
+部门列表
+[15884] button "Close"
+[16232] menuitem
+[15929] menuitem "返回数据 "
+[15959] menuitem "过滤"
+[15963] menuitem "刷新"
+[15967] menuitem
+[15970] menuitem "新增 "
+[15982] menuitem "修改"
+[16154] menuitem "退出"
+我的方案 默认方案 部门宽表默认方案 快捷过滤
+[17300] combobox "编码" = "编码" collapsed
+[17301] button "select"
+[17398] listbox
+包含
+[17435] textbox "请输入关键字后回车查询"
+[17486] combobox "名称" = "名称" collapsed
+[17487] button "select"
+[17589] listbox
+包含
+[17626] textbox "请输入关键字后回车查询"
+[16585] link
+保存 重置 分组查询
+[16679] textbox
+分组维度
+[16690] listbox
+部门分组
+[16706] link "查询"
+[16724] link "新增分组"
+[16734] link "编辑分组"
+[16743] link "删除分组"
+[16752] link "刷新"
+[18366] treeitem "全部" selected
+[16982] separator = "50"
+[18785] link "设置"
+[18452] link "编码"
+[18790] link "设置"
+[18456] link "助记码"
+[18795] link "设置"
+[18460] link "名称"
+[18800] link "设置"
+[18464] link "上级部门"
+[18805] link "设置"
+[18468] link "HR部门"
+[18810] link "设置"
+[18472] link "来源于s-HR"
+[18815] link "设置"
+[18476] link "数据状态"
+[18820] link "设置"
+[18480] link "禁用状态"
+[18825] link "设置"
+[18484] link "部门全称"
+[18516] textbox "过滤条件"
+[18541] textbox "过滤条件"
+[18566] textbox "过滤条件"
+[18591] textbox "过滤条件"
+[18616] textbox "过滤条件"
+... 11 lines cut here (bu.state(max=30000) or js(...))
+工程部 否 否 已审核 否 工程部
+[19190] link "BM000016"
+*[19193] gridcell "财务部"
+否 否 已审核 否 财务部
+[19210] link "BM000026"
+制造部 否 否 已审核 否 制造部
+[19230] link "BM000031"
+太仓制造部 否 否 已审核 否 太仓制造部
+[19250] link "BM000032"
+钣金生产部 否 否 已审核 否 钣金生产部
+[19270] link "BM000033"
+管理部 否 否 已审核 否 管理部
+[19290] link "BM000034"
+财务一部 财务部 否 否 已审核 否 财务部/财务一部
+[19310] link "BM000035"
+财务二部 财务部 否 否 已审核 否 财务部/财务二部
+[19330] link "BM000036"
+总经办 管理部 否 否 已审核 否 管理部/总经办
+[19350] link "BM000037"
+秘书处 管理部 否 否 已审核 否 管理部/秘书处
+*[21204] textbox = "财务部"
+第
+[16824] textbox = "1"
+1 页 / 1 页
+每页显示
+[16838] combobox = "200" collapsed
+[16839] button "select"
+行/
+共13行
+[/state]

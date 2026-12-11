@@ -1,0 +1,9 @@
+0 {'cls': ' k-i-close mainTabCloseButton', 'x': 207, 'y': 55, 'w': 18}
+1 {'cls': ' k-i-close mainTabCloseButton', 'x': 352, 'y': 55, 'w': 18}
+2 {'cls': ' k-i-close mainTabCloseButton', 'x': 498, 'y': 55, 'w': 18}
+3 {'cls': ' k-i-close mainTabCloseButton', 'x': 644, 'y': 55, 'w': 18}
+4 {'cls': 'k-icon k-i-arrow-s', 'x': 67, 'y': 90, 'w': 19}
+5 {'cls': 'k-icon k-i-arrow-s', 'x': 196, 'y': 90, 'w': 19}
+6 {'cls': 'k-icon k-i-arrow-s', 'x': 268, 'y': 90, 'w': 19}
+7 {'cls': 'k-icon k-i-arrow-s', 'x': 371, 'y': 90, 'w': 19}
+8 {'cls': 'k-icon k-i-arrow-s', 'x': 614, 'y': 90, 'w': 19}

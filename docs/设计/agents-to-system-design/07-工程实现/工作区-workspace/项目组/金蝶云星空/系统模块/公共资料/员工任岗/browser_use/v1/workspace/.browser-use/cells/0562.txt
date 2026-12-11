@@ -1,0 +1,1 @@
+{'rowCls': 'kd-grid-element k-grid k-widget k-reorderable', 'rowY': 227, 'cells': [{'txt': '设置\n\t\n设置\n员工', 'x': 311, 'y': 227, 'w': 865, 'h': 41}, {'txt': 'X\n\t\n\t\n否\n\t\n', 'x': 311, 'y': 268, 'w': 865, 'h': 416}, {'txt': '', 'x': 600, 'y': 364, 'w': 6, 'h': 6}]}

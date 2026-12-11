@@ -1,0 +1,4 @@
+before: {'x': 312, 'y': 408, 'w': 26, 'h': 34, 'checked': True}
+after toggle1: {'x': 312, 'y': 408, 'w': 26, 'h': 34, 'checked': True}
+after toggle2: {'x': 312, 'y': 408, 'w': 26, 'h': 34, 'checked': True}
+counter: 已选 0 行

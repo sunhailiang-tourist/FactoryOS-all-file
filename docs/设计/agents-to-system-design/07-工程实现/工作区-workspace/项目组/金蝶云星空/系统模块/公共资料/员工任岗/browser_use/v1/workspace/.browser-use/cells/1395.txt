@@ -1,0 +1,38 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/index.aspx
+金蝶云星空账号
+[542] listbox
+命名用户身份
+[669] listbox
+中文(简体)
+[546] listbox
+上海光梭未来
+[517] textbox "用户名" = "孙海亮"
+[518] textbox "密码" = "•••••••••" focused
+[534] button "登录"
+忘记密码
+[741] link "用户协议"
+|
+[743] link "隐私政策"
+[752] link "建议浏览器："
+Chrome | 建议分辨率：1280x1024以上像素 |
+[756] link "清除本地缓存"
+[/state]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/index.aspx
+金蝶云星空账号
+[542] listbox
+命名用户身份
+[669] listbox
+中文(简体)
+[546] listbox
+上海光梭未来
+[517] textbox "用户名" = "孙海亮"
+[518] textbox "密码" = "•••••••••" focused
+[534] button "登录"
+忘记密码
+[741] link "用户协议"
+|
+[743] link "隐私政策"
+[752] link "建议浏览器："
+Chrome | 建议分辨率：1280x1024以上像素 |
+[756] link "清除本地缓存"
+[/state]

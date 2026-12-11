@@ -1,0 +1,10 @@
+{
+  "rea_bin": "/opt/homebrew/bin/rea",
+  "chrome_executable": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "cdp_endpoint": "http://127.0.0.1:9222",
+  "scenario_enabled": true,
+  "prefer_connect": true,
+  "user_selector": "#user, #loginUser, input[placeholder*='用户'], input[name='user'], input[type='text']",
+  "password_selector": "#password, #loginPwd, input[placeholder*='密码'], input[type='password']",
+  "login_button_selector": "#btnLogin, button.btnlogin, button[type='submit'], .login-btn, input[type='submit']"
+}

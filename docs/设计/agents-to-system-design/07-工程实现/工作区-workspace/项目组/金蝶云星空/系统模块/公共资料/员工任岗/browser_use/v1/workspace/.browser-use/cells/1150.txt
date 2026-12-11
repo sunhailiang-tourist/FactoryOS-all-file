@@ -1,0 +1,7 @@
+{'url': 'http://58.210.201.106:8090/k3cloud', 'title': '金蝶云星空', 'w': 1200, 'h': 728, 'sx': 0, 'sy': 0, 'pw': 1200, 'ph': 728}
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud
+(nothing in the accessibility tree: the page is blank, or a popup, often in a cross-origin iframe, hides it; screenshot() to see it)
+[/state]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud
+(nothing in the accessibility tree: the page is blank, or a popup, often in a cross-origin iframe, hides it; screenshot() to see it)
+[/state]

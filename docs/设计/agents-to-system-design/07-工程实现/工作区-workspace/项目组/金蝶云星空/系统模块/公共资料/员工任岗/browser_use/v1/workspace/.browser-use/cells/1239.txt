@@ -1,0 +1,14 @@
+[533] textbox "" = None
+[534] textbox "" = None
+[535] textbox "" = None
+[530] textbox "" = None
+[531] textbox "" = None
+[532] textbox "" = None
+[4748] tab "员工任岗 - 新增  " = None
+[13685] tab "员工任岗信息列表  " = None
+[17075] tab "员工任岗信息 - 修改  " = None
+[539] link "上海光梭未来" = None
+[545] link "孙海亮" = None
+[546] link "在线客服" = None
+[547] link "帮助" = None
+[548] link "消息" = None

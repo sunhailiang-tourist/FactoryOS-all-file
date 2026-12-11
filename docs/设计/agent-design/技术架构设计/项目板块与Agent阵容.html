@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FactoryOS · 项目板块与 Agent 阵容</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Syne:wght@500;600;700&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --void: #05050a;
+      --gold: #d4b483;
+      --gold-2: #f0d9b0;
+      --ice: #9fd6e8;
+      --cyan: #6ee7f5;
+      --violet: #c4b5fd;
+      --mint: #99f6e4;
+      --mute: rgba(232, 228, 220, 0.62);
+      --line: rgba(212, 180, 131, 0.28);
+      --glass: rgba(12, 13, 20, 0.9);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      min-height: 100%;
+      background: var(--void);
+      color: #efeae2;
+      font-family: "Noto Sans SC", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    body {
+      background:
+        radial-gradient(1000px 600px at 12% -8%, rgba(196,181,253,.09), transparent 55%),
+        radial-gradient(900px 500px at 90% 0%, rgba(110,231,245,.08), transparent 50%),
+        radial-gradient(700px 480px at 50% 100%, rgba(212,180,131,.07), transparent 50%),
+        var(--void);
+    }
+    .wrap { max-width: 1320px; margin: 0 auto; padding: 48px 36px 72px; position: relative; z-index: 1; }
+    .kicker { font-family: Syne, sans-serif; font-size: 11px; letter-spacing: .38em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+    h1 { font-family: "Cormorant Garamond", serif; font-size: clamp(36px, 4.6vw, 58px); font-weight: 500; line-height: .95; margin: 10px 0 12px; }
+    h1 em { font-style: italic; color: var(--gold-2); }
+    .lede { max-width: 720px; color: var(--mute); font-weight: 300; font-size: 15px; line-height: 1.7; margin-bottom: 36px; }
+
+    h2 {
+      font-family: Syne, sans-serif;
+      font-size: 11px;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      color: var(--ice);
+      margin: 8px 0 14px;
+    }
+
+    .flow {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr;
+      gap: 10px;
+      align-items: stretch;
+      margin-bottom: 40px;
+    }
+    .arrow {
+      align-self: center;
+      color: var(--gold);
+      font-size: 18px;
+      opacity: .7;
+    }
+    .card {
+      background: var(--glass);
+      border: 1px solid rgba(255,255,255,.09);
+      border-radius: 18px;
+      padding: 16px 16px 14px;
+    }
+    .card h3 { font-family: "Cormorant Garamond", serif; font-size: 22px; font-weight: 500; }
+    .card p { font-size: 12px; color: var(--mute); line-height: 1.6; font-weight: 300; margin-top: 6px; }
+    .chip {
+      display: inline-block; margin-top: 10px; font-size: 10px; letter-spacing: .06em;
+      padding: 4px 8px; border-radius: 999px; border: 1px solid rgba(212,180,131,.35); color: var(--gold-2);
+    }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 40px; }
+    .grid-3 { display: grid; grid-template-columns: 1.1fr .9fr .9fr; gap: 18px; margin-bottom: 40px; }
+
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.06); vertical-align: top; }
+    th { color: var(--gold); font-weight: 500; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+    td { font-weight: 300; color: var(--mute); }
+    td strong { color: #efeae2; font-weight: 500; }
+
+    .window {
+      border: 1px solid rgba(110,231,245,.28);
+      border-radius: 22px;
+      padding: 22px;
+      background: linear-gradient(180deg, rgba(110,231,245,.07), rgba(12,13,20,.9));
+      margin-bottom: 40px;
+    }
+    .roles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .role { background: rgba(0,0,0,.28); border-radius: 14px; padding: 14px; border: 1px solid rgba(255,255,255,.06); }
+    .role b { display: block; font-size: 14px; margin-bottom: 4px; }
+    .face {
+      font-family: Syne, sans-serif; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--cyan);
+      margin-bottom: 6px;
+    }
+
+    .lineup {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 10px;
+    }
+    .unit {
+      min-height: 132px;
+      border-radius: 16px;
+      padding: 14px 12px;
+      border: 1px solid rgba(255,255,255,.08);
+      background: var(--glass);
+    }
+    .unit .n { font-family: Syne, sans-serif; font-size: 10px; letter-spacing: .2em; color: var(--gold); }
+    .unit h4 { font-size: 15px; margin: 8px 0 6px; font-weight: 500; }
+    .unit p { font-size: 11px; color: var(--mute); font-weight: 300; line-height: 1.5; }
+    .unit.kernel { border-color: rgba(153,246,228,.3); }
+
+    footer {
+      margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line);
+      font-size: 13px; color: var(--mute); font-weight: 300; line-height: 1.7;
+    }
+    footer b { color: var(--gold-2); font-weight: 500; }
+
+    @media (max-width: 980px) {
+      .flow, .grid-2, .grid-3, .roles, .lineup { grid-template-columns: 1fr; }
+      .arrow { transform: rotate(90deg); justify-self: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker">Plates · Lineup · Artifacts</div>
+    <h1>技术项目要哪些<em>板块</em><br />和怎样的 Agent 阵容</h1>
+    <p class="lede">意图层已经倒转栈。落地层是一条工厂流水线：肢解出技能卡，匹配出概率图，管理端冻结上架，客户端一个窗口用这张图干活。贯穿业务靠同一份产物，不是再做一套给人点的系统。</p>
+
+    <h2>01 · 技能工厂流水线</h2>
+    <div class="flow">
+      <article class="card">
+        <h3>肢解 Agent</h3>
+        <p>传统 SOP / 专家裁定 → 拆成最小技能卡。三选一：丢弃、并入已有动词、立新技能。</p>
+        <span class="chip">产物 SkillArtifact</span>
+      </article>
+      <div class="arrow">→</div>
+      <article class="card">
+        <h3>匹配 Agent</h3>
+        <p>算块与块的匹配度、顺序、依赖、冲突。低于阈值打回肢解。</p>
+        <span class="chip">产物 AffinityGraph</span>
+      </article>
+      <div class="arrow">→</div>
+      <article class="card">
+        <h3>人审货架</h3>
+        <p>冻结、定价、上下架。未 freeze 的技能，客户端调不到。</p>
+        <span class="chip">闸门 · 非聊天</span>
+      </article>
+      <div class="arrow">→</div>
+      <article class="card">
+        <h3>客户端</h3>
+        <p>一个厂务 Agent：接待判断、拼装读图、执行调 SOP。</p>
+        <span class="chip">一张脸</span>
+      </article>
+    </div>
+
+    <h2>02 · 管理端是技能工厂控制台</h2>
+    <div class="grid-2">
+      <article class="card">
+        <h3>内部运营台</h3>
+        <table>
+          <tr><th>工作区</th><th>做什么</th></tr>
+          <tr><td><strong>肢解工场</strong></td><td>看草案，专家裁定</td></tr>
+          <tr><td><strong>匹配台</strong></td><td>看概率图，设阈值，打回</td></tr>
+          <tr><td><strong>货架</strong></td><td>冻结、定价、组合包</td></tr>
+          <tr><td><strong>探针</strong></td><td>标准意图测命中对不对</td></tr>
+        </table>
+      </article>
+      <article class="card">
+        <h3>客户租户台 · 极薄</h3>
+        <p>不是 MES 模块树。管理员只看开通与账单、指定谁能确认、翻审计对账。能并进客户端窗口就不要另做一座后台。</p>
+      </article>
+    </div>
+
+    <h2>03 · 两种产物</h2>
+    <div class="grid-2">
+      <article class="card">
+        <h3>技能卡</h3>
+        <p>动词、对象、SOP 步骤、确认点、撤回、计价、状态 drafted → affinity_ready → frozen。证据只引用出处，不含厂商 DDL。这是 AI 的工具说明书，不是页面。</p>
+      </article>
+      <article class="card">
+        <h3>匹配图</h3>
+        <p>边 = 常常一起 / 有顺序 / 硬依赖 / 冲突 + 0～1 概率。匹配 Agent 不写账、不开通、不见工人。它是货架质检，也是客户端拼装的唯一说明书。</p>
+      </article>
+    </div>
+
+    <h2>04 · 客户端：一张脸，三角色</h2>
+    <div class="window">
+      <div class="face">Client · 厂务 Agent</div>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:500;">工人只进这一扇窗</h3>
+      <p style="color:var(--mute);font-weight:300;margin-top:6px;font-size:13px;">说需求、按确认键、看结果。多模态只是接待的输入。</p>
+      <div class="roles">
+        <div class="role"><b>接待</b><p style="color:var(--mute);font-size:12px;font-weight:300;margin-top:4px;">判断是开通拼装，还是干这一单。不写账。</p></div>
+        <div class="role"><b>拼装</b><p style="color:var(--mute);font-size:12px;font-weight:300;margin-top:4px;">只读冻结匹配图，按概率提案技能组合和价格。不发明技能，不绕过冲突。</p></div>
+        <div class="role"><b>执行</b><p style="color:var(--mute);font-size:12px;font-weight:300;margin-top:4px;">按技能卡 SOP 出计划，等人确认后由内核写入最小账本。</p></div>
+      </div>
+    </div>
+
+    <h2>05 · 贯穿全业务的最小阵容</h2>
+    <div class="lineup">
+      <div class="unit"><div class="n">01</div><h4>肢解</h4><p>传统软件 → 技能卡</p></div>
+      <div class="unit"><div class="n">02</div><h4>匹配</h4><p>卡与卡的概率与冲突</p></div>
+      <div class="unit"><div class="n">03</div><h4>接待</h4><p>同一扇窗听意图</p></div>
+      <div class="unit"><div class="n">04</div><h4>拼装</h4><p>读图开通、模块付费</p></div>
+      <div class="unit"><div class="n">05</div><h4>执行</h4><p>按 SOP 干活</p></div>
+      <div class="unit kernel"><div class="n">06</div><h4>内核</h4><p>确认 · 唯一写 · 审计</p></div>
+    </div>
+
+    <footer>
+      财务、质检、仓库先不要做成新的 Agent 产品，那是货架上的技能。<b>缺匹配图，拼装会乱开；缺技能卡，执行无工具；缺冻结，客户端会调到半成品；缺内核，就变成直写的龙虾。</b>
+    </footer>
+  </div>
+</body>
+</html>

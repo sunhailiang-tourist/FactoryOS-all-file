@@ -1,0 +1,105 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cCMucH19YWBwfX0mcH19fn4gIE58ISN4TSF%2BT3ggIyJ8eE1QTn54UiAjUCN8I358JE8kcH19d3B9fV9VUHB9fSZwfX0lfXt7fU97TXghInwleCB8JVJ4JU0hTngiIE98TVJSfVEkTn1wfX13cH19V1FlcH19JnB9fXx9VCFQXFMhX2RjYF0hV1RiV15kZmFYWXB9fXdwfX1YT1xwfX0mcCMucH19Mi9UVzNBNTtYUDlNVVovW1pfWFFwfX0mUk1YX1F3cH19Mi9UVzFaTU5YUVA%2FUV0%2BUV1wfX0mUk1YX1F3cH19MjVfMFVfTU5YUVAzXlVQPltjL1tcZXB9fSZSTVhfUXdwfX0yNV8wVV9NTlhRUC9RWFg%2FUU9gVVtacH19JlJNWF9Rd3B9fTIyVVFYUDBVX01OWFFQP1RbYy5bXlBRXnB9fSZSTVhfUXdwfX0yOFVfYD1hVU9XMlVYYFFeLk1PVztYUHB9fSZSTVhfUXdwfX0yNVlTMlVYUS9bWVxeUV9fcH19JlJNWF9Rd3B9fTI%2FZV9gUVlAVVxfPmFYUXB9fSZwfX1wfX13cH19MkFaLVhYW2NATU5YUS9bWGFZWi1hYFs0VVBQUVpwfX0mUk1YX1F3cH19Mi9UV0BbW1guTV4yW1pgOE1eU1E5W1BRcH19JlJNWF9Rd3B9fTJBWi9UVzFaTU5YUVA%2FUV0%2BUV1wfX0mUk1YX1F3cH19Mi9YW19ROD5AVVxfcH19JlJNWF9RcCMwcCMw&custparam=
+[879] link "上海光梭未来"
+[961] link "孙海亮"
+[967] link "在线客服"
+[970] link "帮助"
+[973] link "消息"
+[815] textbox
+[816] textbox
+[817] textbox
+[1016] tab selected
+[1024] tab
+新版主页
+[1068] link "切换方案"
+[1087] link "编辑方案"
+常用功能
+[1124] link "展开"
+暂无内容
+[1143] link "立即添加"
+人人报销
+[1185] link
+[1187] link "展开"
+取数时间：11-16 18:00 0 未还款的费用申请单 0 未还款的出差申请单 0 审核中的差旅费报销单 待办任务
+[1246] link "查看全部(0)"
+[1249] link
+[1251] link "展开"
+很抱歉，暂时没有相关数据~
+待处理监控消息
+[1290] link "查看全部(0)"
+[1293] link
+[1295] link "展开"
+很抱歉，暂时没有相关数据~
+企业新闻
+[1337] link "更多动态"
+[1340] link "展开"
+[1354] listbox
+[1355] option "用EBC，向管理要效益 未来40年，我们要靠什么？我们更应该靠管理 01-05 18:06 · Administrator"
+[1361] option "企业自建新闻指引 帮助用户快速掌握企业新闻的发布方法 01-05 18:05 · Administrator"
+热门活动
+[1389] link
+[1392] link
+外部链接
+[1427] link "展开"
+[1430] link "查看全部"
+权限管理 基础资料分配 金蝶云星空安全防护专题 玩转金蝶云星空客户端 我的成长
+[1469] link "更多>"
+很抱歉，暂时没有相关数据~ ©1993-2026 金蝶国际软件集团有限公司版权所有
+[1520] link "|"
+[1522] link "金蝶云社区"
+[1525] link "关于我们"
+[1528] link "在线体验"
+[1531] link "|"
+[1533] link "|"
+[1535] link "客服热线 4008-836-836"
+[819] textbox
+[820] textbox
+[821] textbox
+[/state]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cCMucH19YWBwfX0mcH19fn4gIE58ISN4TSF%2BT3ggIyJ8eE1QTn54UiAjUCN8I358JE8kcH19d3B9fV9VUHB9fSZwfX0lfXt7fU97TXghInwleCB8JVJ4JU0hTngiIE98TVJSfVEkTn1wfX13cH19V1FlcH19JnB9fXx9VCFQXFMhX2RjYF0hV1RiV15kZmFYWXB9fXdwfX1YT1xwfX0mcCMucH19Mi9UVzNBNTtYUDlNVVovW1pfWFFwfX0mUk1YX1F3cH19Mi9UVzFaTU5YUVA%2FUV0%2BUV1wfX0mUk1YX1F3cH19MjVfMFVfTU5YUVAzXlVQPltjL1tcZXB9fSZSTVhfUXdwfX0yNV8wVV9NTlhRUC9RWFg%2FUU9gVVtacH19JlJNWF9Rd3B9fTIyVVFYUDBVX01OWFFQP1RbYy5bXlBRXnB9fSZSTVhfUXdwfX0yOFVfYD1hVU9XMlVYYFFeLk1PVztYUHB9fSZSTVhfUXdwfX0yNVlTMlVYUS9bWVxeUV9fcH19JlJNWF9Rd3B9fTI%2FZV9gUVlAVVxfPmFYUXB9fSZwfX1wfX13cH19MkFaLVhYW2NATU5YUS9bWGFZWi1hYFs0VVBQUVpwfX0mUk1YX1F3cH19Mi9UV0BbW1guTV4yW1pgOE1eU1E5W1BRcH19JlJNWF9Rd3B9fTJBWi9UVzFaTU5YUVA%2FUV0%2BUV1wfX0mUk1YX1F3cH19Mi9YW19ROD5AVVxfcH19JlJNWF9RcCMwcCMw&custparam=
+[879] link "上海光梭未来"
+[961] link "孙海亮"
+[967] link "在线客服"
+[970] link "帮助"
+[973] link "消息"
+[815] textbox
+[816] textbox
+[817] textbox
+[1016] tab selected
+[1024] tab
+新版主页
+[1068] link "切换方案"
+[1087] link "编辑方案"
+常用功能
+[1124] link "展开"
+暂无内容
+[1143] link "立即添加"
+人人报销
+[1185] link
+[1187] link "展开"
+取数时间：11-16 18:00 0 未还款的费用申请单 0 未还款的出差申请单 0 审核中的差旅费报销单 待办任务
+[1246] link "查看全部(0)"
+[1249] link
+[1251] link "展开"
+很抱歉，暂时没有相关数据~
+待处理监控消息
+[1290] link "查看全部(0)"
+[1293] link
+[1295] link "展开"
+很抱歉，暂时没有相关数据~
+企业新闻
+[1337] link "更多动态"
+[1340] link "展开"
+[1354] listbox
+[1355] option "用EBC，向管理要效益 未来40年，我们要靠什么？我们更应该靠管理 01-05 18:06 · Administrator"
+[1361] option "企业自建新闻指引 帮助用户快速掌握企业新闻的发布方法 01-05 18:05 · Administrator"
+热门活动
+[1389] link
+[1392] link
+外部链接
+[1427] link "展开"
+[1430] link "查看全部"
+权限管理 基础资料分配 金蝶云星空安全防护专题 玩转金蝶云星空客户端 我的成长
+[1469] link "更多>"
+很抱歉，暂时没有相关数据~ ©1993-2026 金蝶国际软件集团有限公司版权所有
+[1520] link "|"
+[152

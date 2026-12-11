@@ -1,0 +1,14 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:WorkflowAudit",
+  "capability_id": "WorkflowAudit",
+  "display": "工作流审批",
+  "job_id": "12d63e97-253d-4f93-bee6-5103802ffc19",
+  "batch_id": "batch-450555c62dd0",
+  "schedule_state": "failed_no_block",
+  "round": 1,
+  "started_at": "2026-11-16T10:37:59.801252+00:00",
+  "finished_at": "2026-11-16T10:41:26.026835+00:00",
+  "result": "failed_no_block",
+  "note": "trace.status=failed; code=explore_agent_failed"
+}

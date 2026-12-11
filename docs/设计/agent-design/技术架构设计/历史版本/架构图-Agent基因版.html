@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FactoryOS · Agent 基因架构</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Syne:wght@500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --void: #05050a;
+      --ink: #0b0c12;
+      --gold: #d4b483;
+      --gold-2: #f0d9b0;
+      --ice: #9fd6e8;
+      --cyan: #6ee7f5;
+      --violet: #c4b5fd;
+      --mint: #99f6e4;
+      --mute: rgba(232, 228, 220, 0.62);
+      --line: rgba(212, 180, 131, 0.28);
+      --glass: rgba(12, 13, 20, 0.88);
+      --glass-2: rgba(16, 17, 26, 0.78);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      min-height: 100%;
+      background: var(--void);
+      color: #efeae2;
+      font-family: "Noto Sans SC", "Syne", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      overflow-x: hidden;
+      background:
+        radial-gradient(1200px 700px at 18% -10%, rgba(110, 231, 245, 0.09), transparent 55%),
+        radial-gradient(900px 600px at 92% 8%, rgba(196, 181, 253, 0.08), transparent 50%),
+        radial-gradient(800px 500px at 70% 100%, rgba(212, 180, 131, 0.08), transparent 45%),
+        var(--void);
+    }
+
+    .noise {
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      opacity: 0.18;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+    }
+
+    .mesh {
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 72px 72px;
+      mask-image: radial-gradient(ellipse at 50% 30%, black 20%, transparent 78%);
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 48px 40px 72px;
+    }
+
+    header.hero {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: end;
+      margin-bottom: 44px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .kicker {
+      font-family: "Syne", sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.38em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    h1 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(42px, 5.4vw, 72px);
+      font-weight: 500;
+      line-height: 0.92;
+      letter-spacing: -0.02em;
+      margin-top: 10px;
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--gold-2);
+    }
+
+    .lede {
+      margin-top: 14px;
+      max-width: 640px;
+      color: var(--mute);
+      font-weight: 300;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .badge {
+      text-align: right;
+      font-size: 12px;
+      color: var(--mute);
+      line-height: 1.7;
+    }
+
+    .badge strong {
+      display: block;
+      color: var(--ice);
+      font-family: "Syne", sans-serif;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      font-size: 11px;
+      text-transform: uppercase;
+    }
+
+    .stage {
+      display: grid;
+      grid-template-columns: 220px 1fr 220px;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .rail {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding-top: 118px;
+    }
+
+    .rail-card {
+      border: 1px solid rgba(255,255,255,0.08);
+      background: linear-gradient(180deg, var(--glass-2), var(--glass));
+      border-radius: 18px;
+      padding: 18px 16px;
+      backdrop-filter: blur(16px);
+    }
+
+    .rail-card.lab { border-color: rgba(196, 181, 253, 0.28); }
+    .rail-card.bloom { border-color: rgba(110, 231, 245, 0.22); }
+
+    .rail h3 {
+      font-family: "Syne", sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--violet);
+      margin-bottom: 8px;
+    }
+
+    .rail.bloom h3 { color: var(--cyan); }
+
+    .rail p {
+      font-size: 12px;
+      color: var(--mute);
+      line-height: 1.65;
+      font-weight: 300;
+    }
+
+    .rail ul {
+      margin-top: 12px;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .rail li {
+      font-size: 12px;
+      color: #efeae2;
+      padding-left: 12px;
+      position: relative;
+    }
+
+    .rail li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .rail.bloom li::before { background: var(--cyan); }
+
+    .warn {
+      margin-top: 12px;
+      font-size: 11px;
+      color: #f5c6a0;
+      letter-spacing: 0.02em;
+    }
+
+    .spine {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .spine::before {
+      content: "";
+      position: absolute;
+      left: 22px;
+      top: 86px;
+      bottom: 18px;
+      width: 1px;
+      background: linear-gradient(180deg, rgba(110,231,245,0.0), rgba(110,231,245,0.7), rgba(212,180,131,0.85), rgba(153,246,228,0.2));
+      box-shadow: 0 0 18px rgba(110, 231, 245, 0.35);
+      z-index: 0;
+    }
+
+    .pulse {
+      position: absolute;
+      left: 19px;
+      top: 90px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 16px var(--cyan);
+      animation: drop 7.5s ease-in-out infinite;
+      z-index: 2;
+    }
+
+    @keyframes drop {
+      0% { top: 92px; opacity: 0; }
+      8% { opacity: 1; }
+      92% { opacity: 1; }
+      100% { top: calc(100% - 36px); opacity: 0; }
+    }
+
+    .actors {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .actor {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(8, 9, 14, 0.72);
+      backdrop-filter: blur(12px);
+    }
+
+    .actor.right { justify-self: end; flex-direction: row-reverse; }
+
+    .orb {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-family: "Syne", sans-serif;
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      flex: none;
+    }
+
+    .actor.human .orb {
+      background: radial-gradient(circle at 30% 30%, #fff6e8, #d4b483);
+      color: #2a2116;
+    }
+
+    .actor.robot .orb {
+      background: radial-gradient(circle at 30% 30%, #e8ffff, #67e8f9 40%, #7c6ad6);
+      color: #071018;
+    }
+
+    .actor b {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .actor span {
+      display: block;
+      font-size: 11px;
+      color: var(--mute);
+      font-weight: 300;
+    }
+
+    .merge {
+      font-family: "Syne", sans-serif;
+      font-size: 10px;
+      letter-spacing: 0.28em;
+      color: var(--ice);
+      text-align: center;
+    }
+
+    .layer {
+      position: relative;
+      z-index: 1;
+      border-radius: 20px;
+      padding: 18px 22px 16px;
+      background: var(--glass);
+      border: 1px solid rgba(255,255,255,0.09);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.28);
+    }
+
+    .layer.hero-layer {
+      border-color: rgba(212, 180, 131, 0.55);
+      background:
+        linear-gradient(180deg, rgba(212,180,131,0.10), rgba(255,255,255,0.03));
+      box-shadow: 0 0 0 1px rgba(212,180,131,0.12), 0 24px 60px rgba(212, 180, 131, 0.08);
+    }
+
+    .layer.kernel {
+      border-color: rgba(153, 246, 228, 0.28);
+    }
+
+    .layer.ledger {
+      border-color: rgba(110, 231, 245, 0.22);
+      background: linear-gradient(90deg, rgba(110,231,245,0.06), rgba(255,255,255,0.03));
+    }
+
+    .layer-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .tag {
+      font-family: "Syne", sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .code {
+      font-size: 11px;
+      color: var(--mute);
+      font-weight: 300;
+    }
+
+    .layer h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 28px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+    }
+
+    .layer .desc {
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--mute);
+      font-weight: 300;
+      line-height: 1.55;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .chip {
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.1);
+      color: #efeae2;
+      background: rgba(0,0,0,0.22);
+    }
+
+    .chip.gold { border-color: rgba(212,180,131,0.4); color: var(--gold-2); }
+    .chip.ice { border-color: rgba(110,231,245,0.35); color: var(--ice); }
+    .chip.mint { border-color: rgba(153,246,228,0.35); color: var(--mint); }
+
+    .star {
+      font-family: "Syne", sans-serif;
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-2);
+      border: 1px solid rgba(212,180,131,0.45);
+      padding: 4px 8px;
+      border-radius: 999px;
+    }
+
+    footer.note {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 24px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+    }
+
+    .path {
+      font-size: 13px;
+      color: var(--mute);
+      font-weight: 300;
+      line-height: 1.8;
+    }
+
+    .path b { color: var(--gold-2); font-weight: 500; }
+
+    .strategy {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 26px;
+      line-height: 1.25;
+      color: #f6f1e8;
+    }
+
+    .strategy span {
+      display: block;
+      margin-top: 8px;
+      font-family: "Noto Sans SC", sans-serif;
+      font-size: 13px;
+      color: var(--mute);
+      font-style: normal;
+      font-weight: 300;
+    }
+
+    @media (max-width: 1080px) {
+      .stage { grid-template-columns: 1fr; }
+      .rail { padding-top: 0; flex-direction: row; }
+      .rail-card { flex: 1; }
+      header.hero { grid-template-columns: 1fr; }
+      .badge { text-align: left; }
+      footer.note { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 680px) {
+      .wrap { padding: 28px 18px 48px; }
+      .actors { grid-template-columns: 1fr; }
+      .actor.right { justify-self: start; flex-direction: row; }
+      .merge { display: none; }
+      .rail { flex-direction: column; }
+      h1 { font-size: 40px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="mesh"></div>
+
+  <div class="wrap">
+    <header class="hero">
+      <div>
+        <div class="kicker">Agent Gene · Architecture</div>
+        <h1>面向 AI 的<br />制造<em>操作系统</em></h1>
+        <p class="lede">产品首先是 Agent，不是软件。传统 ERP / MES / WMS / PLM / OA 被揉成最小技能颗粒；人只确认开通，Agent 调用 SOP、拼装企业形态。与下一代产线机器人同源同宗。</p>
+      </div>
+      <div class="badge">
+        <strong>Discussion Draft v0.1</strong>
+        未拍板 · 不替代现行锁死策略<br />
+        FactoryOS · 2026-09-18
+      </div>
+    </header>
+
+    <section class="stage">
+      <aside class="rail">
+        <article class="rail-card lab">
+          <h3>Dissection Lab</h3>
+          <p>侧翼 · 内部工场，不是客户产品。把传统软件的 SOP 经专家裁定，抽出技能，送入货架。</p>
+          <ul>
+            <li>ERP / MES / WMS / PLM / OA</li>
+            <li>专家裁定对象 · 动词 · 确认点</li>
+            <li>进入技能货架 B</li>
+          </ul>
+          <p class="warn">禁止厂商原表、原样 DDL、加前缀克隆进货架。</p>
+        </article>
+      </aside>
+
+      <div class="spine">
+        <div class="pulse"></div>
+
+        <div class="actors">
+          <div class="actor human">
+            <div class="orb">人</div>
+            <div>
+              <b>确认 / 开通</b>
+              <span>授权，而不是操作菜单</span>
+            </div>
+          </div>
+          <div class="merge">同源接口</div>
+          <div class="actor robot right">
+            <div class="orb">机</div>
+            <div>
+              <b>产线机器人</b>
+              <span>以后换执行器，不换货架</span>
+            </div>
+          </div>
+        </div>
+
+        <article class="layer">
+          <div class="layer-head">
+            <div class="tag">E · Shell</div>
+            <div class="code">web-admin / h5-worker → 收成一扇窗</div>
+          </div>
+          <h2>单一窗口</h2>
+          <p class="desc">对话、确认键、已开通技能、结果与对账。不是菜单树，不是 Studio 六步，不寄生第三方应用。</p>
+          <div class="chips">
+            <span class="chip ice">对话</span>
+            <span class="chip ice">确认</span>
+            <span class="chip ice">开通清单</span>
+            <span class="chip ice">审计可见</span>
+          </div>
+        </article>
+
+        <article class="layer">
+          <div class="layer-head">
+            <div class="tag">D · Runtime</div>
+            <div class="code">agent_orchestrator · mcp_gateway</div>
+          </div>
+          <h2>Agent Runtime</h2>
+          <p class="desc">理解意图 → 选技能 / 拼技能 → 出计划 DslPlan。只组合货架上的技能，禁止现场发明表。</p>
+          <div class="chips">
+            <span class="chip">调用 SOP</span>
+            <span class="chip">拼装形态</span>
+            <span class="chip">出计划 · 未写账</span>
+          </div>
+        </article>
+
+        <article class="layer">
+          <div class="layer-head">
+            <div class="tag">C · Authority</div>
+            <div class="code">license · rule · harness/confirm</div>
+          </div>
+          <h2>授权与计费</h2>
+          <p class="desc">未开通的技能不可调；开通才形成账单。写账本须人确认。Agent 禁止直写。</p>
+          <div class="chips">
+            <span class="chip gold">模块付费</span>
+            <span class="chip gold">默认拒绝</span>
+            <span class="chip gold">人审门</span>
+          </div>
+        </article>
+
+        <article class="layer hero-layer">
+          <div class="layer-head">
+            <div class="tag">B · Skill Catalog</div>
+            <span class="star">本版产品真源</span>
+          </div>
+          <h2>技能货架</h2>
+          <p class="desc">颗粒 = 动词 + SOP + 确认点 + 价格。架构一次覆盖全域，开卖分层。对人不可见模块树。</p>
+          <div class="chips">
+            <span class="chip gold">报工</span>
+            <span class="chip gold">确认</span>
+            <span class="chip gold">对账</span>
+            <span class="chip gold">领料</span>
+            <span class="chip gold">审批</span>
+            <span class="chip">OA</span>
+            <span class="chip">MES</span>
+            <span class="chip">WMS</span>
+            <span class="chip">PLM</span>
+          </div>
+        </article>
+
+        <article class="layer kernel">
+          <div class="layer-head">
+            <div class="tag">A · Kernel</div>
+            <div class="code">os_core 沿用 · 红线不改</div>
+          </div>
+          <h2>治理执行内核</h2>
+          <p class="desc">Graph freeze → Rule 默认拒绝 → execution 唯一写。审计、撤回、对账。这是与机器人工厂同源的手。</p>
+          <div class="chips">
+            <span class="chip mint">freeze</span>
+            <span class="chip mint">execution</span>
+            <span class="chip mint">audit</span>
+            <span class="chip mint">revert</span>
+            <span class="chip mint">对账</span>
+          </div>
+        </article>
+
+        <article class="layer ledger">
+          <div class="layer-head">
+            <div class="tag">Ledger</div>
+            <div class="code">builtin_ledger · 无系统客户主场</div>
+          </div>
+          <h2>最小自有账本</h2>
+          <p class="desc">技能执行的唯一落点。有系统客户的 API Overlay 不进本版主架构。</p>
+        </article>
+      </div>
+
+      <aside class="rail">
+        <article class="rail-card bloom">
+          <h3>Ornament</h3>
+          <p>添花 · 可换，不是本体。通用模型挂在窗口之外，不进入技能货架。</p>
+          <ul>
+            <li>通用大模型</li>
+            <li>生成与多模态感知</li>
+            <li>说 / 扫 / 拍 作为入口</li>
+          </ul>
+        </article>
+      </aside>
+    </section>
+
+    <footer class="note">
+      <p class="path">
+        写路径（不变）<br />
+        <b>人 / 机器人 → Shell → Agent 出计划 → 开通校验 → 人确认 → Rule → execution → 最小账本 → Audit</b>
+      </p>
+      <p class="strategy">
+        倒转栈，不推倒内核。
+        <span>Agent 在中间，内核当手，技能当知识。Gate 0 已把「手」做完；缺的是货架和那扇窗。</span>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,40 @@
+tabs: ['金蝶云星空']
+[
+ {
+  "tag": "A",
+  "id": "BOS_MainSystemMenuCard-effd5e7d40a74e97827f576b94f60c32_c",
+  "cls": "kd_consolerightmenu_link",
+  "title": "员工任岗",
+  "attrs": {}
+ },
+ {
+  "tag": "DIV",
+  "id": "",
+  "cls": "kd_consolerightmenu_linkcontainer",
+  "title": "",
+  "attrs": {}
+ },
+ {
+  "tag": "DIV",
+  "id": "BOS_MainSystemMenuCard-effd5e7d40a74e97827f576b94f60c32",
+  "cls": "kd_consolerightmenu_divlink",
+  "title": "",
+  "attrs": {
+   "data-itemid": "effd5e7d40a74e97827f576b94f60c32"
+  }
+ },
+ {
+  "tag": "DIV",
+  "id": "",
+  "cls": "kd_consolerightmenu_groupmenuitems",
+  "title": "",
+  "attrs": {}
+ },
+ {
+  "tag": "DIV",
+  "id": "BussinessPanel_600201",
+  "cls": "kd_consolerightmenu_groupitem",
+  "title": "",
+  "attrs": {}
+ }
+]

@@ -1,0 +1,167 @@
+马腾 row: {'x': 200, 'y': 322, 'w': 1100, 'h': 35, 'txt': '马腾 004 采购员 2024/12/31 否 已审核 否 '}
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WGp1WGVlSUhYZWVtWGVlajhrNWY3ajVgZWdnZWBnaGQ5YDVsazVgajU6aTVmbGg6ZGU6WGVlX1hlZUc9OFhlZW1YZWVkaGlsZWljZWBpY2xrYGdlNjhgNmk6ZGBqNjhra2M3aTZqaGVYZWVfWGVlPzlNWGVlbVhlZTo2O0Y8NkNLP2VOQU1CRTc4RjxDPk44N1hlZV9YZWVAN0RYZWVtWGp1WGVleXY8P3opfCNAOCE1PUJ2Q0JHQDlYZWVtOjVARzlfWGVleXY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXxHdz1HNTZAOTh6Rj04JkNLdkNETVhlZW06NUBHOV9YZWV5fEd3PUc1NkA5OHY5QEAnOTdIPUNCWGVlbTo1QEc5X1hlZXl5PTlAOHc9RzU2QDk4JzxDS3VDRjg5RlhlZW06NUBHOV9YZWV5ID1HSCVJPTc%2FeT1ASDlGdTU3PyNAOFhlZW06NUBHOV9YZWV5fEE7eT1AOXZDQURGOUdHWGVlbTo1QEc5X1hlZXknTUdIOUEoPURHJklAOVhlZW1YZWVYZWVfWGVleSlCdEBAQ0soNTZAOXZDQElBQnRJSEN7PTg4OUJYZWVtOjVARzlfWGVleXY8PyhDQ0B1NUZ5Q0JIIDVGOzkhQzg5WGVlbTo1QEc5X1hlZXkpQnY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXZAQ0c5ICYoPURHWGVlbTo1QEc5WGp3WGp3&custparam=
+[4965] file "194bbb61-295e-44bd-a166-f87c082d0e09-FPHOTO-EDITOR_file" (hidden)
+[26183] file "2bf6d7da-2147-44b6-ab6e-10ec2fc67b0b-FPHOTO-EDITOR_file" (hidden)
+[822] link "上海光梭未来"
+[824] link "孙海亮"
+[826] link "在线客服"
+[828] link "帮助"
+[830] link "消息"
+[811] textbox
+[812] textbox
+[813] textbox
+[836] tab
+[837] tab
+[4137] tab "员工任岗 - 新增"
+[5839] tab "员工任岗信息列表"
+[25348] tab "员工任岗信息 - 新增" selected
+[25605] menuitem
+[25398] menuitem "新增 "
+[25410] menuitem "保存"
+[25422] menuitem "提交 "
+[25434] menuitem "审核 "
+[25446] menuitem
+[25449] menuitem "业务操作 "
+[25470] menuitem
+[25473] menuitem "人员详细信息"
+[25507] menuitem "列表"
+[25511] menuitem "选项 "
+[25531] menuitem "退出"
+[25952] tab "关键信息" selected
+[25962] tab "员工信息"
+关键信息 业务员类型
+[26120] listbox
+[26176] generic "支持ctrl+v粘贴截图"
+创建组织
+[26206] textbox = "100" disabled
+上海光梭未来 *
+[26216] checkbox "是否主岗位" unchecked
+所属部门
+[26229] button "select"
+[26232] textbox
+* 使用组织
+[26247] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[26260] button "select"
+[26263] textbox
+* 员工任岗编码
+[26271] textbox "保存时自动生成" disabled
+任岗开始日期
+[26274] combobox = "2026/11/17" collapsed
+[26279] button "select"
+* 员工
+[26292] button "select"
+[26295] textbox
+* 员工信息 性别
+[26513] textbox disabled
+移动电话
+[26538] textbox disabled
+固定电话
+[26541] textbox disabled
+电子邮箱
+[26544] textbox disabled
+联系地址
+[26551] textbox disabled
+描述
+[26560] button "CN"
+[26565] textbox
+[814] textbox
+[815] textbox
+[816] textbox
+员工列表
+[27235] button "Close"
+[27595] menuitem
+[27280] menuitem "返回数据 "
+[27310] menuitem "过滤"
+[27314] menuitem "刷新"
+[27318] menuitem
+[27321] menuitem "新增 "
+[27333] menuitem "修改"
+[27365] menuitem
+[27517] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[28447] combobox "员工编号" = "员工编号" collapsed
+[28448] button "select"
+[28515] listbox
+包含
+[35517] textbox "请输入关键字后回车查询"
+[35568] combobox "员工姓名" = "员工姓名" collapsed
+[35569] button "select"
+[35641] listbox
+包含
+[35678] textbox "请输入关键字后回车查询"
+[27968] link
+保存 重置
+[37093] link "设置"
+[36690] link "员工姓名"
+[37098] link "设置"
+[36694] link "员工编号"
+[37103] link "设置"
+[36698] link "主任岗岗位"
+[37108] link "设置"
+[36702] link "主任岗开始日期"
+[37113] link "设置"
+[36706] link "移动电话"
+[37118] link "设置"
+[36710] link "固定电话"
+[37123] link "设置"
+[36714] link "电子邮箱"
+[37128] link "设置"
+[36718] link "来源于s-HR"
+[37133] link "设置"
+[36722] link "数据状态"
+[37138] link "设置"
+[36726] link "禁用状态"
+[37143] link "设置"
+[36730] link "联系地址"
+[36768] textbox "过滤条件"
+[36793] textbox "过滤条件"
+[36818] textbox "过滤条件"
+[36843] textbox "过滤条件"
+... 76 lines cut here (bu.state(max=30000) or js(...))
+黎光松
+[38776] link "LX211"
+生产 2026/7/1 否 已审核 否
+苏杉
+[38804] link "LX212"
+否 已审核 否
+商林豪
+[38832] link "LX213"
+生产 2026/7/1 否 已审核 否
+刘子章
+[38860] link "LX214"
+生产 2026/7/1 否 已审核 否
+周兵
+[38888] link "LX215"
+生产 2026/7/1 否 已审核 否
+施发荣
+[38916] link "LX216"
+生产 2026/7/1 否 已审核 否
+宋连彬
+[38944] link "LX217"
+仓管员 2026/7/1 否 已审核 否
+汪永福
+[38972] link "LX218"
+否 已审核 否
+卢师会
+[39000] link "LX219"
+采购员 2026/7/1 否 已审核 否
+张忠孝
+[39028] link "LX220"
+否 已审核 否
+杜成东
+[39056] link "LX221"
+否 已审核 否
+朱永军
+[39084] link "LX222"
+否 已审核 否
+第
+[28048] textbox = "1"
+1 页 / 1 页
+每页显示
+[28062] combobox = "200" collapsed
+[28063] button "select"
+行/
+共35行
+[/state]
+马腾 in form field: []

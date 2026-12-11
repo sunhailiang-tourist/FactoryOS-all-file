@@ -1,0 +1,1 @@
+{'win1': {'rect': [192, 40, 808, 641], 'display': 'block', 'vis': 'visible', 'title': '员工列表'}, 'win2': {'rect': [156, 26, 891, 679], 'display': 'block', 'vis': 'visible', 'title': '员工 - 修改'}, 'win3': {'rect': [156, 26, 891, 679], 'display': 'block', 'vis': 'visible', 'title': '员工列表'}, 'row241_in_window': True, 'row241_ancestor': 'k-window-content k-content'}

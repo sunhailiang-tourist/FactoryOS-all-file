@@ -1,0 +1,1 @@
+[{"rowRect":[311,513,28,35],"cbTag":"LABEL","cbCls":"k-checkbox-label","cbRect":[317,521,18,0],"td0HTML":"<div data-role=\"checkbox\" class=\"kd-grid-celldiv kd-grid-selector \" style=\"text-align:center;\" data-field=\"SELECTED\" data-rowid=\"8\"><input type=\"checkbox\" onclick=\"return false;\" style=\"height:16px;di"}]

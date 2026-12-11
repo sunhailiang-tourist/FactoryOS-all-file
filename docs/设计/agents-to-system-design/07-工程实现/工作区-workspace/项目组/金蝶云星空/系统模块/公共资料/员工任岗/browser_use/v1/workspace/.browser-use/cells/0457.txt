@@ -1,0 +1,2 @@
+{'row': 103, 'id': '', 'type': 'checkbox', 'disabled': False, 'checked': False, 'cls': 'k-checkbox gridCheck gridCheck', 'vis': [173, 1291, 0], 'label': False}
+{'row': 62, 'cb': None, 'html': '<tr data-uid="34ffb16f-4844-4e11-bf26-aa3bfbfb7e10" role="row" class="kd-state-selected"><td class="" style="text-align:left;" role="gridcell"><span class=" kd-grid-cellspan " style="padding-left:7px;min-height:34px;text-align:left;" data-field="FNAME" data-rowid="31">汪永福</span></td><td class="k-sta'}

@@ -1,0 +1,149 @@
+[ok] click [9744] menuitem "退出" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WGp1WGVlSUhYZWVtWGVlajhrNWY3ajVgZWdnZWBnaGQ5YDVsazVgajU6aTVmbGg6ZGU6WGVlX1hlZUc9OFhlZW1YZWVkaGlsZWljZWBpY2xrYGdlNjhgNmk6ZGBqNjhra2M3aTZqaGVYZWVfWGVlPzlNWGVlbVhlZTo2O0Y8NkNLP2VOQU1CRTc4RjxDPk44N1hlZV9YZWVAN0RYZWVtWGp1WGVleXY8P3opfCNAOCE1PUJ2Q0JHQDlYZWVtOjVARzlfWGVleXY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXxHdz1HNTZAOTh6Rj04JkNLdkNETVhlZW06NUBHOV9YZWV5fEd3PUc1NkA5OHY5QEAnOTdIPUNCWGVlbTo1QEc5X1hlZXl5PTlAOHc9RzU2QDk4JzxDS3VDRjg5RlhlZW06NUBHOV9YZWV5ID1HSCVJPTc%2FeT1ASDlGdTU3PyNAOFhlZW06NUBHOV9YZWV5fEE7eT1AOXZDQURGOUdHWGVlbTo1QEc5X1hlZXknTUdIOUEoPURHJklAOVhlZW1YZWVYZWVfWGVleSlCdEBAQ0soNTZAOXZDQElBQnRJSEN7PTg4OUJYZWVtOjVARzlfWGVleXY8PyhDQ0B1NUZ5Q0JIIDVGOzkhQzg5WGVlbTo1QEc5X1hlZXkpQnY8P3hCNTZAOTgnOUUmOUVYZWVtOjVARzlfWGVleXZAQ0c5ICYoPURHWGVlbTo1QEc5WGp3WGp3&custparam=
+[4965] file "194bbb61-295e-44bd-a166-f87c082d0e09-FPHOTO-EDITOR_file" (hidden)
+[822] link "上海光梭未来"
+[824] link "孙海亮"
+[826] link "在线客服"
+[828] link "帮助"
+[830] link "消息"
+[811] textbox
+[812] textbox
+[813] textbox
+[836] tab
+[837] tab
+[4137] tab "员工任岗 - 新增"
+[5839] tab "员工任岗信息列表" selected
+*[6139] menuitem
+*[5899] menuitem "过滤"
+*[5903] menuitem "刷新"
+*[5907] menuitem
+*[5910] menuitem "新增 "
+*[5926] menuitem "删除"
+*[5930] menuitem "提交 "
+*[5939] menuitem "审核 "
+*[5951] menuitem
+*[5954] menuitem "业务操作 "
+*[5996] menuitem
+*[5999] menuitem "选项 "
+*[6070] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[7062] combobox "员工任岗编码" = "员工任岗编码" collapsed
+*[7063] button "select"
+*[7150] listbox
+包含
+*[7187] textbox "请输入关键字后回车查询"
+*[7238] combobox "员工名称" = "员工名称" collapsed
+*[7239] button "select"
+*[7331] listbox
+包含
+*[7368] textbox "请输入关键字后回车查询"
+*[6431] link
+保存 重置 分组查询
+*[6525] textbox
+分组维度
+*[6536] listbox
+组织部门
+*[6552] link "查询"
+*[9261] treeitem "全部" expanded selected
+*[9276] treeitem "上海光梭未来" selected
+*[6828] separator = "50"
+*[8206] link "设置"
+*[8092] link
+*[8067] checkbox unchecked
+*[8211] link "设置"
+*[8096] link "员工编码"
+*[8216] link "设置"
+*[8100] link "员工"
+*[8221] link "设置"
+*[8104] link "来源于s-HR"
+*[8226] link "设置"
+*[8108] link "员工任岗编码"
+*[8231] link "设置"
+*[8112] link "所属部门"
+*[8236] link "设置"
+*[8116] link "就任岗位"
+*[8241] link "设置"
+*[8120] link "HR职员任职"
+*[8246] link "设置"
+*[8124] link "禁用状态"
+*[8251] link "设置"
+*[8128] link "数据状态"
+*[8256] link "设置"
+*[8132] link "负责人岗位"
+*[8683] checkbox unchecked
+X 否
+*[8693] link
+否 否 暂存 否
+*[8709] checkbox unchecked
+否
+*[8719] link
+否 否 暂存 否
+*[8735] checkbox checked
+0001 肖启波 否
+*[8745] link "0001_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[8761] checkbox unchecked
+0001 肖启波 否
+*[8774] link "0001_GW000095_1"
+仓储部 仓管员 否 是 审核中 否
+*[8796] checkbox unchecked
+004 马腾 否
+*[8806] link "004_GW000095_1"
+仓储部 仓管员 否 否 重新审核 否
+*[8822] checkbox unchecked
+004 马腾 否
+*[8832] link "004_GW000096_1"
+采购部 采购员 否 否 已审核 否
+*[8848] checkbox unchecked
+005 薛桂红 否
+*[8858] link "005_GW000097_1"
+财务部
+*[8861] gridcell "财务经理"
+否 否 已审核 否
+*[8874] checkbox unchecked
+006 洪忠 否
+*[8884] link "006_GW000098_1"
+财务部 财务总监 否 否 已审核 否
+*[8900] checkbox unchecked
+011 王立标 否
+*[8910] link "011_GW000096_1"
+采购部 采购员 否 否 已审核 否
+*[8926] checkbox unchecked
+019 刘子章 否
+*[8936] link "019_GW000093_1"
+业务部 销售员 否 否 创建 否
+*[8952] checkbox unchecked
+220 刘站业 否
+*[8962] link "220_GW000123_1"
+钣金生产部 生产 否 否 已审核 否
+*[8978] checkbox unchecked
+HB001 杜成萍 否
+*[8988] link "HB001_GW000101_1"
+财务部 会计 否 否 已审核 否
+*[9004] checkbox unchecked
+JM01 陈玲玲 否
+*[9014] link "JM01_GW000095_1"
+仓储部 仓管员 否 否 已审核 否
+*[9030] checkbox unchecked
+ks1 宋连海 否
+*[9040] link "ks1_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[9056] checkbox unchecked
+KS102 陈波 否
+*[9066] link "KS102_GW000096_1"
+采购部 采购员 否 否 已审核 否
+*[9516] textbox = "财务经理"
+已选 1 行
+第
+*[6670] textbox = "1"
+1 页 / * 页
+每页显示
+*[6684] combobox = "15" collapsed
+*[6685] button "select"
+行/
+共*行
+[814] textbox
+[815] textbox
+[816] textbox
+[/state]
+['[836] tab', '[837] tab', '[4137] tab "员工任岗 - 新增"', '[5839] tab "员工任岗信息列表" selected', '*[7187] textbox "请输入关键字后回车查询"', '*[7368] textbox "请输入关键字后回车查询"', '保存 重置 分组查询', '*[6552] link "查询"', '已选 1 行']

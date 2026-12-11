@@ -1,0 +1,4 @@
+web_url: http://58.210.201.106:8090/k3cloud
+web_user: 孙海亮
+has pwd: True
+secret keys: ['kind', 'url', 'username', 'password']

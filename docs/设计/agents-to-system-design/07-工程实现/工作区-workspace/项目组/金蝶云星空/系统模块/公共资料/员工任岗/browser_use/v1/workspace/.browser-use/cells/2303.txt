@@ -1,0 +1,78 @@
+{
+ "grid": [
+  {
+   "tag": "SPAN",
+   "id": "",
+   "cls": "k-link kd_SystemMenu",
+   "title": "主控台菜单"
+  },
+  {
+   "tag": "DIV",
+   "id": "4-8967-48ae-8671-fc6c43b36e27-FMAINTAB_c",
+   "cls": "k-widget k-header k-tabstrip k-floatwrap k-tabstrip-top Clou",
+   "title": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "cls": "k-tabstrip-wrapper",
+   "title": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "934-8967-48ae-8671-fc6c43b36e27-FMAINTAB",
+   "cls": "kd-mouseover-el",
+   "title": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "67-48ae-8671-fc6c43b36e27-FDEFAULTFLOW_c",
+   "cls": "",
+   "title": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "8967-48ae-8671-fc6c43b36e27-FDEFAULTFLOW",
+   "cls": "kd-mouseover-el kd-flowlayout kd-flow-bizblock",
+   "title": ""
+  }
+ ],
+ "search": [
+  {
+   "tag": "SPAN",
+   "id": "",
+   "cls": "kd-fullsearch-searchicon",
+   "title": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "8934-8967-48ae-8671-fc6c43b36e27-FSEARCH",
+   "cls": "kd-mouseover-el kdfullsearchExtend",
+   "title": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "-48ae-8671-fc6c43b36e27-FPANELHEADERLEFT",
+   "cls": "kd-mouseover-el ui_top_float_left",
+   "title": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "4-8967-48ae-8671-fc6c43b36e27-FMAINPANEL",
+   "cls": "kd-mouseover-el ui_top_mainpanel",
+   "title": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "4-8967-48ae-8671-fc6c43b36e27-FTOPMAIN_c",
+   "cls": "",
+   "title": ""
+  },
+  {
+   "tag": "DIV",
+   "id": "934-8967-48ae-8671-fc6c43b36e27-FTOPMAIN",
+   "cls": "kd-mouseover-el kd-flowlayout",
+   "title": ""
+  }
+ ]
+}

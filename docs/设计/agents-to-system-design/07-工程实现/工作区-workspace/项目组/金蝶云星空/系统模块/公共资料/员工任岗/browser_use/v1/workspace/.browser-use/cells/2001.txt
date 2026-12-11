@@ -1,0 +1,155 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=UmRvUl9fQ0JSX19nUl9fYWVhZTIxMWVaNGNiXlphM2QzWmVdXjJaYmVkYjNlYF1eXmJjUl9fWVJfX0E3MlJfX2dSX18yXl4zMTNeYVpjM2YzWmFjZS9aZS9hYVoyYF9jXjMwYWU0M2BSX19ZUl9fOTNHUl9fZ1JfXzQ6PjFISDk3Rjc%2BNUI%2FYTkvN2BeRUJHYlJfX1lSX186MT5SX19nUmRvUl9fc3A2OXQjdnw6MnovNzxwPTxBOjNSX19nNC86QTNZUl9fc3A2OXI8LzA6MzIhMz8gMz9SX19nNC86QTNZUl9fc3ZBcTdBLzA6MzJ0QDcyID1FcD0%2BR1JfX2c0LzpBM1lSX19zdkFxN0EvMDozMnAzOjohMzFCNz08Ul9fZzQvOkEzWVJfX3NzNzM6MnE3QS8wOjMyITY9RW89QDIzQFJfX2c0LzpBM1lSX19zeTdBQn5DNzE5czc6QjNAby8xOXw6MlJfX2c0LzpBM1lSX19zdjs1czc6M3A9Oz5AM0FBUl9fZzQvOkEzWVJfX3MhR0FCMzsiNz5BIEM6M1JfX2dSX19SX19ZUl9fcyM8bjo6PUUiLzA6M3A9OkM7PG5DQj11NzIyMzxSX19nNC86QTNZUl9fc3A2OSI9PTpvL0BzPTxCeS9ANTN6PTIzUl9fZzQvOkEzWVJfX3MjPHA2OXI8LzA6MzIhMz8gMz9SX19nNC86QTNZUl9fc3A6PUEzeSAiNz5BUl9fZzQvOkEzUmRxUmRx&custparam=
+[5721] file "035c97cc-8411-4b56-9caa-4b07b2f2131c-FPHOTO-EDITOR_file" (hidden)
+[753] link "上海光梭未来"
+[852] link "孙海亮"
+[1159] link "在线客服"
+[1174] link "帮助"
+[1189] link "消息"
+[1229] textbox
+[1230] textbox
+[1231] textbox
+[1251] tab
+[1358] tab
+[4884] tab "员工任岗 - 新增" selected
+[6588] tab "员工任岗信息列表"
+[5142] menuitem
+[4935] menuitem "新增 "
+[4947] menuitem "保存"
+[4959] menuitem "提交 "
+[4971] menuitem "审核 "
+[4983] menuitem
+[4986] menuitem "业务操作 "
+[5007] menuitem
+[5010] menuitem "人员详细信息"
+[5044] menuitem "列表"
+[5048] menuitem "选项 "
+[5068] menuitem "退出"
+[5490] tab "关键信息" selected
+[5500] tab "员工信息"
+关键信息 业务员类型
+[5658] listbox
+[5714] generic "支持ctrl+v粘贴截图"
+创建组织
+[5744] textbox = "100" disabled
+上海光梭未来 *
+[5754] checkbox "是否主岗位" unchecked
+所属部门
+[5767] button "select"
+[5770] textbox
+* 使用组织
+[5785] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[5798] button "select"
+[5801] textbox
+* 员工任岗编码
+[5809] textbox "保存时自动生成" disabled
+任岗开始日期
+[5812] combobox = "2026/11/17" collapsed
+[5817] button "select"
+* 员工
+[5830] button "select"
+[5833] textbox = "商林豪"
+商林豪 * 员工信息 性别
+[6051] textbox disabled
+移动电话
+[6076] textbox disabled
+固定电话
+[6079] textbox disabled
+电子邮箱
+[6082] textbox disabled
+联系地址
+[6089] textbox disabled
+描述
+[6098] button "CN"
+[6103] textbox
+[1234] textbox
+[1235] textbox
+[1236] textbox
+部门列表
+[26335] button "Close"
+*[26683] menuitem
+*[26380] menuitem "返回数据 "
+*[26410] menuitem "过滤"
+*[26414] menuitem "刷新"
+*[26418] menuitem
+*[26421] menuitem "新增 "
+*[26433] menuitem "修改"
+*[26547] menuitem
+*[26605] menuitem "退出"
+我的方案 默认方案 部门宽表默认方案 快捷过滤
+*[27531] combobox "编码" = "编码" collapsed
+*[27532] button "select"
+*[27629] listbox
+包含
+*[27666] textbox "请输入关键字后回车查询"
+*[27717] combobox "名称" = "名称" collapsed
+*[27718] button "select"
+*[27820] listbox
+包含
+*[27857] textbox "请输入关键字后回车查询"
+*[27036] link
+保存 重置 分组查询
+*[27130] textbox
+分组维度
+*[27141] listbox
+部门分组
+*[27157] link "查询"
+*[27175] link "新增分组"
+*[27185] link "编辑分组"
+*[27194] link "删除分组"
+*[27203] link "刷新"
+*[27949] treeitem "全部" selected
+*[27433] separator = "50"
+*[29047] link "设置"
+*[28714] link "编码"
+*[29052] link "设置"
+*[28718] link "助记码"
+*[29057] link "设置"
+*[28722] link "名称"
+*[29062] link "设置"
+*[28726] link "上级部门"
+*[29067] link "设置"
+*[28730] link "HR部门"
+*[29072] link "设置"
+*[28734] link "来源于s-HR"
+*[29077] link "设置"
+*[28738] link "数据状态"
+*[29082] link "设置"
+*[28742] link "禁用状态"
+*[29087] link "设置"
+*[28746] link "部门全称"
+*[28778] textbox "过滤条件"
+*[28803] textbox "过滤条件"
+... 13 lines cut here (bu.state(max=30000) or js(...))
+*[29432] link "BM000015"
+工程部 否 否 已审核 否 工程部
+*[29452] link "BM000016"
+财务部 否 否 已审核 否 财务部
+*[29472] link "BM000026"
+制造部 否 否 已审核 否 制造部
+*[29492] link "BM000031"
+太仓制造部 否 否 已审核 否 太仓制造部
+*[29512] link "BM000032"
+钣金生产部 否 否 已审核 否 钣金生产部
+*[29532] link "BM000033"
+管理部 否 否 已审核 否 管理部
+*[29552] link "BM000034"
+财务一部 财务部 否 否 已审核 否 财务部/财务一部
+*[29572] link "BM000035"
+财务二部 财务部 否 否 已审核 否 财务部/财务二部
+*[29592] link "BM000036"
+总经办 管理部 否 否 已审核 否 管理部/总经办
+*[29612] link "BM000037"
+秘书处 管理部 否 否 已审核 否 管理部/秘书处
+第
+*[27275] textbox = "1"
+1 页 / 1 页
+每页显示
+*[27289] combobox = "200" collapsed
+*[27290] button "select"
+行/
+共13行
+[/state]
+所属部门
+[5833] textbox = "商林豪"
+商林豪 * 员工信息 性别

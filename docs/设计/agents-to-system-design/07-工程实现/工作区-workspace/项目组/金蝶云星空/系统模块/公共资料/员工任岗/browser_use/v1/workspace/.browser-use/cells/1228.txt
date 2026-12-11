@@ -1,0 +1,2 @@
+kd-fluid-ct-title
+<div class="kd-fluid-ct-title"><div class="kd-fluid-box"><span class="kd-fluid-ct-title-text">关键信息</span><span class="k-icon k-arrow-normal k-i-arrow-s kd-fluid-ct-title-extbtn"></span></div></div>

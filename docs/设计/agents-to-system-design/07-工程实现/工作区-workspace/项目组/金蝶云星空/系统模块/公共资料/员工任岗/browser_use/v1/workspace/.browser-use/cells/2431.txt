@@ -1,0 +1,124 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=fC86fCoqbWx8KioyfCoqXl1aWy1eLywlLV0qKCUsMC9aJTBdMSglLi5cK10vWi1bKV5efCoqJHwqKmthXHwqKjJ8KiosWikoXllaXCUrKytaJSwtXTAlMClbMCUrXjExWiwpMVlbLC58KiokfCoqY11xfCoqMnwqKmRlXlpqaV9xYihcK3JjbG5oYWUoZWAoX3wqKiR8KipkW2h8KioyfC86fCoqPjtgYz9NQUdkXEVZYWY7Z2ZrZF18KioyXllka10kfCoqPjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPkFrPGFrWVpkXVw%2FamFcSmdvO2docXwqKjJeWWRrXSR8Kio%2BQWs8YWtZWmRdXDtdZGRLXVtsYWdmfCoqMl5ZZGtdJHwqKj4%2BYV1kXDxha1laZF1cS2BnbzpnalxdanwqKjJeWWRrXSR8Kio%2BRGFrbEltYVtjPmFkbF1qOllbY0dkXHwqKjJeWWRrXSR8Kio%2BQWVfPmFkXTtnZWhqXWtrfCoqMl5ZZGtdJHwqKj5LcWtsXWVMYWhrSm1kXXwqKjJ8Kip8KiokfCoqPk1mOWRkZ29MWVpkXTtnZG1lZjltbGdAYVxcXWZ8KioyXllka10kfCoqPjtgY0xnZ2Q6WWo%2BZ2ZsRFlqX11FZ1xdfCoqMl5ZZGtdJHwqKj5NZjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPjtkZ2tdREpMYWhrfCoqMl5ZZGtdfC88fC88&custparam=
+[45687] link "上海光梭未来"
+[45786] link "孙海亮"
+[46093] link "在线客服"
+[46108] link "帮助"
+[46123] link "消息"
+[46163] textbox
+[46164] textbox
+[46165] textbox
+[46185] tab
+[46292] tab selected
+我的
+员工服务
+财务会计
+税务管理
+成本管理
+资产管理
+管理会计
+供应链
+PLM
+电商与分销
+生产制造
+智慧车间MES
+质量管理
+流程中心
+星空云服务
+经营分析
+RPA机器人
+基础管理
+基础资料
+公共设置
+消息平台
+业务监控预警
+实施平台
+翻译平台
+移动设置
+报表秀秀
+特性集成
+系统管理
+移动应用
+*[46890] link focused
+主数据
+*[48968] link "物料"
+*[48977] link "物料列表"
+*[48986] link "供应商"
+*[48995] link "供应商列表"
+*[49004] link "客户"
+*[49013] link "客户列表"
+*[49022] link "部门"
+*[49031] link "部门列表"
+*[49040] link "员工"
+*[49049] link "员工列表"
+公共资料
+*[49066] link "币别"
+*[49075] link "费用项目"
+*[49084] link "岗位信息"
+*[49093] link "岗位信息列表"
+*[49102] link "岗位汇报关系"
+*[49111] link "岗位汇报体系"
+*[49120] link "联系对象列表"
+*[49129] link "员工任岗"
+*[49138] link "员工任岗明细"
+*[49147] link "薪资项"
+*[49156] link "薪资"
+*[49165] link "薪资汇总"
+*[49174] link "业务员列表"
+*[49183] link "业务组列表"
+*[49192] link "计量单位列表"
+*[49201] link "存货类别列表"
+*[49210] link "物料模板列表"
+*[49219] link "物料单位换算列表"
+*[49228] link "组织形态列表"
+*[49237] link "安全库存设置"
+*[49246] link "工作日历模板列表"
+*[49255] link "工作日历列表"
+*[49264] link "班制列表"
+*[49273] link "班次列表"
+*[49282] link "成本中心"
+*[49299] link "单据类型"
+*[49308] link "单据类型列表"
+*[49325] link "编码规则"
+*[49334] link "编码规则列表"
+财务会计
+*[49351] link "汇率体系"
+*[49360] link "会计日历"
+*[49369] link "会计核算体系"
+*[49378] link "银行"
+*[49387] link "银行账号"
+*[49396] link "会计政策"
+*[49405] link "其他往来单位"
+*[49414] link "现金账号"
+*[49423] link "结算方式"
+*[49432] link "差旅费类型"
+税务管理
+*[49449] link "税收制度列表"
+*[49458] link "税种列表"
+*[49467] link "税率列表"
+*[49476] link "税务规则列表"
+供应链
+*[49493] link "仓库列表"
+*[49502] link "仓位值集列表"
+辅助属性
+*[49519] link "辅助属性列表"
+*[49528] link "辅助属性值列表"
+*[49537] link "辅助属性值批量复制"
+*[49546] link "辅助属性值组合列表"
+辅助资料
+*[49563] link "辅助资料列表"
+多语言管理
+*[49580] link "多语言文本翻译"
+快递100
+*[49597] link "快递100物流公司列表"
+预置基础资料
+*[49614] link "预置基础资料1"
+*[49623] link "预置基础资料2"
+*[49632] link "预置基础资料3"
+*[49641] link "预置基础资料4"
+*[49650] link "预置基础资料5"
+[46168] textbox
+[46169] textbox
+[46170] textbox
+[/state]
+menu open: True
+target id: 49129

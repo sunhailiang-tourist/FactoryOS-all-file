@@ -1,0 +1,116 @@
+[ok] click [11865] tab "任岗信息" -> page changed
+{'vis': [{'tag': 'A', 'ph': '', 'val': '', 'txt': '', 'x': 1082, 'y': 83, 'dis': False}, {'tag': 'INPUT', 'ph': '', 'val': '肖启波', 'txt': '', 'x': 209, 'y': 196, 'dis': True}, {'tag': 'INPUT', 'ph': '', 'val': '0001', 'txt': '', 'x': 209, 'y': 171, 'dis': True}, {'tag': 'INPUT', 'ph': '', 'val': '', 'txt': '', 'x': 209, 'y': 246, 'dis': True}, {'tag': 'INPUT', 'ph': '', 'val': '', 'txt': '', 'x': 559, 'y': 221, 'dis': True}, {'tag': 'INPUT', 'ph': '', 'val': ' ', 'txt': '', 'x': 209, 'y': 221, 'dis': True}, {'tag': 'INPUT', 'ph': '', 'val': '', 'txt': '', 'x': 559, 'y': 171, 'dis': True}, {'tag': 'INPUT', 'ph': '', 'val': '', 'txt': '', 'x': 559, 'y': 246, 'dis': True}, {'tag': 'INPUT', 'ph': '', 'val': '0', 'txt': '', 'x': 559, 'y': 196, 'dis': True}, {'tag': 'A', 'ph': '', 'val': '', 'txt': '设置', 'x': 137, 'y': 306, 'dis': False}, {'tag': 'A', 'ph': '', 'val': '', 'txt': '序号', 'x': 98, 'y': 318, 'dis': False}, {'tag': 'A', 'ph': '', 'val': '', 'txt': '设置', 'x': 252, 'y': 306, 'dis': False}, {'tag': 'A', 'ph': '', 'val': '', 'txt': '所属组织', 'x': 177, 'y': 318, 'dis': False}, {'tag': 'A', 'ph': '', 'val': '', 'txt': '设置', 'x': 405, 'y': 306, 'dis': False}, {'tag': 'A', 'ph': '', 'val': '', 'txt': '部门', 'x': 329, 'y': 318, 'dis': False}, {'tag': 'A', 'ph': '', 'val': '', 'txt': '设置', 'x': 557, 'y': 306, 'dis': False}, {'tag': 'A', 'ph': '', 'val': '', 'txt': '就任岗位', 'x': 482, 'y': 318, 'dis': False}, {'tag': 'A', 'ph': '', 'val': '', 'txt': '设置', 'x': 709, 'y': 306, 'dis': False}, {'tag': 'A', 'ph': '', 'val': '', 'txt': '任岗开始日期', 'x': 634, 'y': 318, 'dis': False}, {'tag': 'A', 'ph': '', 'val': '', 'txt': '设置', 'x': 862, 'y': 306, 'dis': False}, {'tag': 'A', 'ph': '', 'val': '', 'txt': '数据状态', 'x': 786, 'y': 318, 'dis': False}, {'tag': 'A', 'ph': '', 'val': '', 'txt': '设置', 'x': 1014, 'y': 306, 'dis': False}, {'tag': 'A', 'ph': '', 'val': '', 'txt': '禁用状态', 'x': 939, 'y': 318, 'dis': False}]}
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=
+[4694] file "c96af0e5-639c-494f-a07b-7d1f4fb32077-FPHOTO-EDITOR_file" (hidden)
+[11280] file "dc0b5cdc-7979-4dbf-9f45-4c26b08d6acd-FPHOTO-EDITOR_file" (hidden)
+[552] link "上海光梭未来"
+[554] link "孙海亮"
+[557] link "在线客服"
+[559] link "帮助"
+[561] link "消息"
+[528] textbox
+[529] textbox
+[530] textbox
+[567] tab
+[568] tab
+[3857] tab "员工任岗 - 新增" selected
+[4115] menuitem
+[3908] menuitem "新增 "
+[3920] menuitem "保存"
+[3932] menuitem "提交 "
+[3944] menuitem "审核 "
+[3956] menuitem
+[3959] menuitem "业务操作 "
+[3980] menuitem
+[3983] menuitem "人员详细信息"
+[4017] menuitem "列表"
+[4021] menuitem "选项 "
+[4041] menuitem "退出"
+[4463] tab "关键信息" selected
+[4473] tab "员工信息"
+关键信息 业务员类型
+[4631] listbox
+[4687] generic "支持ctrl+v粘贴截图"
+创建组织
+[4717] textbox = "100" disabled
+上海光梭未来 *
+[4727] checkbox "是否主岗位" unchecked
+所属部门
+[4740] button "select"
+[4743] textbox
+* 使用组织
+[4758] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[4771] button "select"
+[4774] textbox
+* 员工任岗编码
+[4782] textbox "保存时自动生成" disabled
+任岗开始日期
+[4785] combobox = "2026/11/16" collapsed
+[4790] button "select"
+* 员工
+[4803] button "select"
+[4806] textbox = "肖启波"
+肖启波 * 员工信息 性别
+[5024] textbox disabled
+移动电话
+[5049] textbox disabled
+固定电话
+[5052] textbox disabled
+电子邮箱
+[5055] textbox disabled
+联系地址
+[5062] textbox disabled
+描述
+[5071] button "CN"
+[5076] textbox
+[531] textbox
+[532] textbox
+[533] textbox
+人员详细信息(公共) - 查看
+[10771] button "Close"
+[10971] menuitem
+[10832] menuitem "修改"
+[10836] menuitem "保存"
+[10875] menuitem
+[10908] menuitem "列表"
+[10912] menuitem "退出"
+姓名
+[11213] button "CN"
+[11216] textbox = "肖启波" disabled
+肖启波 * 编码
+[11222] textbox = "0001" disabled
+性别
+[11233] textbox disabled
+婚姻状况
+[11250] textbox disabled
+曾用名
+[11264] button "CN"
+[11267] textbox disabled
+[11273] generic "支持ctrl+v粘贴截图"
+出生日期
+[11296] combobox collapsed disabled
+[11301] button "select"
+参加工作日期
+[11308] combobox collapsed disabled
+[11313] button "select"
+年龄
+[11328] textbox = "0" disabled
+[11359] tab "人员详细信息"
+[11865] tab "任岗信息" selected
+*[12872] link "设置"
+*[12796] link "序号"
+*[12877] link "设置"
+*[12800] link "所属组织"
+*[12882] link "设置"
+*[12804] link "部门"
+*[12887] link "设置"
+*[12808] link "就任岗位"
+*[12892] link "设置"
+*[12812] link "任岗开始日期"
+*[12897] link "设置"
+*[12816] link "数据状态"
+*[12902] link "设置"
+*[12820] link "禁用状态"
+1 上海光梭未来 业务部 销售员 2024/12/31 已审核 否
+[/state]

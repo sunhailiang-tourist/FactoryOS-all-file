@@ -1,0 +1,324 @@
+{
+  "schema_version": "arw.cfm.explore_reference.v1",
+  "leaf_ref": {
+    "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+    "node_id": "9a6a3801-efe9-45fc-b5dc-ef4c3d24b607",
+    "project_name": "金蝶云星空",
+    "module_name": "公共资料",
+    "function_name": "员工任岗",
+    "artifact_root": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗"
+  },
+  "object_key_hint": null,
+  "real_capabilities": [
+    {
+      "capability_id": "Delete",
+      "display": "删除",
+      "role_in_flow": "hint_only",
+      "priority": "required"
+    },
+    {
+      "capability_id": "View",
+      "display": "查看",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "Draft",
+      "display": "暂存",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "Save",
+      "display": "保存",
+      "role_in_flow": "hint_only",
+      "priority": "required"
+    },
+    {
+      "capability_id": "Submit",
+      "display": "提交",
+      "role_in_flow": "hint_only",
+      "priority": "required"
+    },
+    {
+      "capability_id": "Audit",
+      "display": "审核",
+      "role_in_flow": "hint_only",
+      "priority": "required"
+    },
+    {
+      "capability_id": "UnAudit",
+      "display": "反审核",
+      "role_in_flow": "hint_only",
+      "priority": "required"
+    },
+    {
+      "capability_id": "Forbid",
+      "display": "禁用",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "Enable",
+      "display": "反禁用",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "Allocate",
+      "display": "分配",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "CancelAllocate",
+      "display": "取消分配",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "CancelAssign",
+      "display": "撤销",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "DoNothing",
+      "display": "同步",
+      "role_in_flow": "hint_only",
+      "priority": "required"
+    },
+    {
+      "capability_id": "None",
+      "display": "None",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "ValidateUser",
+      "display": "登录",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "BatchSave",
+      "display": "批量保存",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "ExecuteBillQuery",
+      "display": "单据查询",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "BillQuery",
+      "display": "单据查询(json)",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "QueryBusinessInfo",
+      "display": "元数据查询",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "WorkflowAudit",
+      "display": "工作流审批",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "SwitchOrg",
+      "display": "切换组织",
+      "role_in_flow": "hint_only",
+      "priority": "optional"
+    },
+    {
+      "capability_id": "ShowDetails",
+      "display": "人员详细信息",
+      "role_in_flow": "hint_only",
+      "priority": "required"
+    },
+    {
+      "capability_id": "lookup",
+      "display": "只读查询(BD_NEWSTAFF)",
+      "role_in_flow": "hint_only",
+      "priority": "required"
+    },
+    {
+      "capability_id": "main_chain",
+      "display": "单据主链",
+      "role_in_flow": "hint_only",
+      "priority": "required"
+    }
+  ],
+  "suggested_capabilities": [
+    {
+      "capability_id": "suggest:aefedf758da48868",
+      "display": "查询",
+      "confidence": "medium",
+      "gap_reason": "真实层未见该能力字面，说明文档出现"
+    }
+  ],
+  "insufficiency_digest": [],
+  "field_hints": [
+    "FSTAFFID",
+    "FMASTERID",
+    "FNUMBER",
+    "FPERSONID",
+    "FPOSTID",
+    "FFIRSTCARDID",
+    "FISHR",
+    "FSTARTDATE",
+    "FCREATEORGID",
+    "FUSEORGID",
+    "FCREATORID",
+    "FCREATEDATE",
+    "FMODIFIERID",
+    "FMODIFYDATE",
+    "FAUDITORID",
+    "FAUDITDATE"
+  ],
+  "open_gaps": [
+    {
+      "gap_id": "gap:Delete",
+      "capability_id": "Delete",
+      "display": "删除",
+      "priority": "required"
+    },
+    {
+      "gap_id": "gap:Save",
+      "capability_id": "Save",
+      "display": "保存",
+      "priority": "required"
+    },
+    {
+      "gap_id": "gap:Audit",
+      "capability_id": "Audit",
+      "display": "审核",
+      "priority": "required"
+    },
+    {
+      "gap_id": "gap:UnAudit",
+      "capability_id": "UnAudit",
+      "display": "反审核",
+      "priority": "required"
+    },
+    {
+      "gap_id": "gap:DoNothing",
+      "capability_id": "DoNothing",
+      "display": "同步",
+      "priority": "required"
+    },
+    {
+      "gap_id": "gap:ShowDetails",
+      "capability_id": "ShowDetails",
+      "display": "人员详细信息",
+      "priority": "required"
+    },
+    {
+      "gap_id": "gap:lookup",
+      "capability_id": "lookup",
+      "display": "只读查询(BD_NEWSTAFF)",
+      "priority": "required"
+    },
+    {
+      "gap_id": "gap:main_chain",
+      "capability_id": "main_chain",
+      "display": "单据主链",
+      "priority": "required"
+    },
+    {
+      "gap_id": "gap:Draft",
+      "capability_id": "Draft",
+      "display": "暂存",
+      "priority": "optional"
+    },
+    {
+      "gap_id": "gap:Forbid",
+      "capability_id": "Forbid",
+      "display": "禁用",
+      "priority": "optional"
+    },
+    {
+      "gap_id": "gap:Enable",
+      "capability_id": "Enable",
+      "display": "反禁用",
+      "priority": "optional"
+    },
+    {
+      "gap_id": "gap:Allocate",
+      "capability_id": "Allocate",
+      "display": "分配",
+      "priority": "optional"
+    },
+    {
+      "gap_id": "gap:CancelAllocate",
+      "capability_id": "CancelAllocate",
+      "display": "取消分配",
+      "priority": "optional"
+    },
+    {
+      "gap_id": "gap:CancelAssign",
+      "capability_id": "CancelAssign",
+      "display": "撤销",
+      "priority": "optional"
+    },
+    {
+      "gap_id": "gap:None",
+      "capability_id": "None",
+      "display": "None",
+      "priority": "optional"
+    },
+    {
+      "gap_id": "gap:BatchSave",
+      "capability_id": "BatchSave",
+      "display": "批量保存",
+      "priority": "optional"
+    },
+    {
+      "gap_id": "gap:ExecuteBillQuery",
+      "capability_id": "ExecuteBillQuery",
+      "display": "单据查询",
+      "priority": "optional"
+    },
+    {
+      "gap_id": "gap:BillQuery",
+      "capability_id": "BillQuery",
+      "display": "单据查询(json)",
+      "priority": "optional"
+    },
+    {
+      "gap_id": "gap:QueryBusinessInfo",
+      "capability_id": "QueryBusinessInfo",
+      "display": "元数据查询",
+      "priority": "optional"
+    },
+    {
+      "gap_id": "gap:WorkflowAudit",
+      "capability_id": "WorkflowAudit",
+      "display": "工作流审批",
+      "priority": "optional"
+    },
+    {
+      "gap_id": "gap:SwitchOrg",
+      "capability_id": "SwitchOrg",
+      "display": "切换组织",
+      "priority": "optional"
+    }
+  ],
+  "policy": {
+    "phases": [
+      "enter",
+      "enumerate",
+      "crud"
+    ],
+    "max_steps": 0,
+    "allow_mutations": true
+  },
+  "truncated": true,
+  "generated_at": "2026-11-17T07:50:11.459895+00:00"
+}

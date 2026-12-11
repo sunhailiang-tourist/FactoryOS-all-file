@@ -1,0 +1,964 @@
+{
+ "page_title": "金蝶云星空",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+ "steps": [
+  {
+   "step_id": "C1",
+   "phase": "enumerate",
+   "action": "verify_state",
+   "intent": "确认登录态与两个业务页签（员工任岗信息列表 / 员工任岗-新增表单）",
+   "locator": {
+    "list_tab": {
+     "backendNodeId": 3984
+    },
+    "form_tab": {
+     "backendNodeId": 2288,
+     "renamed_to": "员工任岗信息 - 新增(backendNodeId=7909)"
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "会话保持登录（孙海亮），列表页签选中，控件树完整"
+  },
+  {
+   "step_id": "C2",
+   "phase": "verify",
+   "action": "click_guard",
+   "intent": "点击列表「提交」验证未选行守卫（查看类验证，不产生数据变更）",
+   "locator": {
+    "backendNodeId": 4065,
+    "role": "menuitem",
+    "text": "提交",
+    "guard_dialog": "没有选择任何数据，请先选择数据！",
+    "confirm": {
+     "backendNodeId": 7388,
+     "text": "确定"
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "弹守卫框→点确定关闭；列表仍 已选0行，无数据变更"
+  },
+  {
+   "step_id": "C3",
+   "phase": "enumerate",
+   "action": "dump_dom_submenus",
+   "intent": "DOM 枚举列表工具栏 split 按钮子菜单（重点核对 撤销 是否在列表级）",
+   "locator": {
+    "css": "ul.k-menu li.kdmenuitem-splitbutton",
+    "page": "list",
+    "arrows_css_px": {
+     "新增": [
+      191,
+      98
+     ],
+     "提交": [
+      319,
+      98
+     ],
+     "审核": [
+      392,
+      98
+     ],
+     "业务操作": [
+      494,
+      98
+     ],
+     "选项": [
+      569,
+      98
+     ]
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "列表级：新增[新增,复制]；提交[提交]（无撤销项）；审核[审核,反审核]；业务操作[禁用,反禁用,分配,取消分配,分配日志查询,同步,批改,文本翻译]；选项[选项,打印(打印所选单据/预览所选单据),引入(引入模板设置),引出(格式设置/按列表引出数据/按引出模板引出数据/按引入模板引出数据),附件,流式配置]；右侧⚙菜单定义含 打开/删除/s-HR同步/强制更新s-HR数据/s-HR同步日志/业务查询/退出"
+  },
+  {
+   "step_id": "C4",
+   "phase": "enter",
+   "action": "click_tab",
+   "intent": "切换到表单页签 员工任岗-新增",
+   "locator": {
+    "backendNodeId": 2288,
+    "role": "tab",
+    "text": "员工任岗 - 新增",
+    "page_changed_to": "员工任岗信息 - 新增(7909)"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "表单工具栏与字段控件刷新（新 backendNodeId 见 controls_found）"
+  },
+  {
+   "step_id": "C5",
+   "phase": "verify",
+   "action": "expand_dropdown",
+   "intent": "展开表单「提交▾」验证本轮重点能力「撤销」入口",
+   "locator": {
+    "backendNodeId": 7973,
+    "role": "menuitem",
+    "text": "提交",
+    "arrow_css_px": [
+     205,
+     100
+    ],
+    "popup_items": [
+     {
+      "t": "提交",
+      "rect_css_px": [
+       150,
+       122,
+       60,
+       27
+      ]
+     },
+     {
+      "t": "撤销",
+      "rect_css_px": [
+       150,
+       149,
+       60,
+       27
+      ]
+     }
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "截图证实下拉含 提交/撤销 两项（撤销为本轮重点能力，位于表单级 提交▾ 子菜单）；未点击撤销，避免对数据产生状态变更"
+  },
+  {
+   "step_id": "C6",
+   "phase": "verify",
+   "action": "dump_dom_submenus",
+   "intent": "枚举表单「保存」split 子菜单验证「暂存」入口",
+   "locator": {
+    "css": "li.kdmenuitem-splitbutton main=保存",
+    "page": "form",
+    "subs": [
+     "保存",
+     "暂存"
+    ],
+    "arrow_rendered": false
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "保存 split 的 DOM 子菜单含 暂存（参考能力:暂存）；按钮未渲染下拉箭头，点击右缘/悬停均未展开，为避免误触发保存未强行点击；暂存入口以 DOM 证据记录"
+  },
+  {
+   "step_id": "C7",
+   "phase": "verify",
+   "action": "expand_dropdown",
+   "intent": "展开表单「审核▾」验证 审核/反审核 入口",
+   "locator": {
+    "backendNodeId": 7985,
+    "role": "menuitem",
+    "text": "审核",
+    "arrow_css_px": [
+     278,
+     100
+    ],
+    "popup_items": [
+     {
+      "t": "审核",
+      "rect_css_px": [
+       222,
+       99,
+       75,
+       27
+      ]
+     },
+     {
+      "t": "反审核",
+      "rect_css_px": [
+       222,
+       126,
+       75,
+       27
+      ]
+     }
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "下拉含 审核/反审核 两项，Escape 关闭；未点击"
+  },
+  {
+   "step_id": "C8",
+   "phase": "verify",
+   "action": "expand_dropdown",
+   "intent": "展开表单「业务操作▾」验证 禁用/反禁用 入口",
+   "locator": {
+    "backendNodeId": 8000,
+    "role": "menuitem",
+    "text": "业务操作",
+    "arrow_css_px": [
+     381,
+     100
+    ],
+    "popup_items_visible": [
+     "禁用",
+     "反禁用"
+    ],
+    "popup_items_dom_extra": [
+     "分配",
+     "取消分配",
+     "文本翻译"
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "下拉可见 禁用/反禁用（rect 可见），分配/取消分配/文本翻译 在 DOM 中（嵌套渲染）；未点击"
+  },
+  {
+   "step_id": "C9",
+   "phase": "verify",
+   "action": "expand_dropdown",
+   "intent": "展开表单「选项▾」与「新增▾」枚举",
+   "locator": {
+    "option_arrow_css_px": [
+     623,
+     100
+    ],
+    "popup_items_visible": [
+     "选项",
+     "附件",
+     "流式配置"
+    ],
+    "nested": "打印(打印所选单据/预览所选单据)",
+    "new_arrow_css_px": [
+     77,
+     100
+    ],
+    "new_popup_items": [
+     "新增",
+     "复制"
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "选项▾ 可见 选项/附件/流式配置，打印为嵌套父项；新增▾ 含 新增/复制；均未触发业务动作"
+  },
+  {
+   "step_id": "C10",
+   "phase": "verify",
+   "action": "toggle_row_select",
+   "intent": "勾选列表行 019 刘子章（数据状态=创建）并复核列表级 提交split 是否出现 撤销",
+   "locator": {
+    "backendNodeId_after_reload": 11168,
+    "row": "019_GW000093_1 业务部 销售员 创建",
+    "click_css_px": [
+     325,
+     530
+    ],
+    "div_locator": "div[data-role=checkbox].kd-grid-selector (行内 SELECTED 列)"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "勾选成功：已选 1 行；列表 提交split 仍仅 [提交]，撤销项不在列表级（表单级才有）；随后再次点击复选框取消勾选，恢复 已选 0 行"
+  },
+  {
+   "step_id": "C11",
+   "phase": "recover",
+   "action": "click_tree",
+   "intent": "（恢复操作）误触组织树「采购部」使列表过滤为共4行后，点击「全部」恢复全列表",
+   "locator": {
+    "tree_full": {
+     "backendNodeId": 6080,
+     "text": "全部"
+    },
+    "tree_node_click_css_px": [
+     150,
+     315
+    ],
+    "side_effect_observed": "过滤为 采购部 4 行"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "恢复后列表重新显示全部部门行（含 019 刘子章），已选 0 行，无数据变更"
+  },
+  {
+   "step_id": "C12",
+   "phase": "enumerate",
+   "action": "enumerate_form_fields",
+   "intent": "枚举表单主要可交互控件（字段/页签/工具栏，含禁用态）",
+   "locator": {
+    "page": "form",
+    "tab_ids": {
+     "关键信息": 8503,
+     "员工信息": 8513
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "创建组织/使用组织(禁用,值=100上海光梭未来)、员工任岗编码(禁用,保存时自动生成)、性别/电话/邮箱/地址(员工信息区,禁用联动)；可编辑: 业务员类型/是否主岗位/所属部门/就任岗位/任岗开始日期/员工/描述"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "列表页签-员工任岗信息列表",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 3984,
+    "text": "员工任岗信息列表"
+   },
+   "capability": "查看"
+  },
+  {
+   "name": "列表-过滤",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4034,
+    "text": "过滤"
+   },
+   "capability": "查看"
+  },
+  {
+   "name": "列表-刷新",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4038,
+    "text": "刷新"
+   },
+   "capability": "查看"
+  },
+  {
+   "name": "列表-新增▾(新增/复制)",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 4045,
+    "arrow_css_px": [
+     191,
+     98
+    ],
+    "subs": [
+     "新增",
+     "复制"
+    ]
+   },
+   "capability": "创建"
+  },
+  {
+   "name": "列表-删除",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4061,
+    "text": "删除"
+   },
+   "capability": "删除",
+   "note": "未点击"
+  },
+  {
+   "name": "列表-提交(split)",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 4065,
+    "arrow_css_px": [
+     319,
+     98
+    ],
+    "subs": [
+     "提交"
+    ],
+    "guard": "没有选择任何数据，请先选择数据！(backendNodeId=7388 确定)"
+   },
+   "capability": "提交",
+   "note": "列表级无撤销子项（已复核选行/未选行两种状态）"
+  },
+  {
+   "name": "列表-审核▾(审核/反审核)",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 4074,
+    "arrow_css_px": [
+     392,
+     98
+    ],
+    "subs": [
+     "审核",
+     "反审核"
+    ]
+   },
+   "capability": "审核/反审核"
+  },
+  {
+   "name": "列表-业务操作▾",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 4089,
+    "arrow_css_px": [
+     494,
+     98
+    ],
+    "subs": [
+     "禁用",
+     "反禁用",
+     "分配",
+     "取消分配",
+     "分配日志查询",
+     "同步",
+     "批改",
+     "文本翻译"
+    ]
+   },
+   "capability": "禁用"
+  },
+  {
+   "name": "列表-选项▾",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 4134,
+    "arrow_css_px": [
+     569,
+     98
+    ],
+    "subs": [
+     "选项",
+     "打印",
+     "预览",
+     "打印所选单据",
+     "预览所选单据",
+     "引入",
+     "引入模板设置",
+     "引出格式设置",
+     "按列表引出数据",
+     "按引出模板引出数据",
+     "按引入模板引出数据",
+     "附件",
+     "流式配置"
+    ]
+   }
+  },
+  {
+   "name": "列表-退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4205,
+    "text": "退出"
+   }
+  },
+  {
+   "name": "列表-⚙菜单定义(全目录)",
+   "role": "menuitem",
+   "locator": {
+    "rect_css_px": [
+     1133,
+     74,
+     46,
+     46
+    ],
+    "catalog": [
+     "返回数据",
+     "过滤",
+     "刷新",
+     "新增",
+     "复制",
+     "打开",
+     "删除",
+     "提交",
+     "审核",
+     "反审核",
+     "业务操作",
+     "禁用",
+     "反禁用",
+     "分配",
+     "取消分配",
+     "分配日志查询",
+     "同步",
+     "批改",
+     "文本翻译",
+     "s-HR同步",
+     "强制更新s-HR数据",
+     "s-HR同步日志",
+     "选项",
+     "打印",
+     "预览",
+     "引入",
+     "引出",
+     "附件",
+     "流式配置",
+     "业务查询",
+     "退出"
+    ]
+   }
+  },
+  {
+   "name": "快捷过滤-员工任岗编码",
+   "role": "combobox+textbox",
+   "locator": {
+    "backendNodeIds": [
+     5223,
+     5224,
+     5348
+    ],
+    "placeholder": "请输入关键字后回车查询"
+   },
+   "capability": "查看"
+  },
+  {
+   "name": "快捷过滤-员工名称",
+   "role": "combobox+textbox",
+   "locator": {
+    "backendNodeIds": [
+     5402,
+     5403,
+     5529
+    ]
+   }
+  },
+  {
+   "name": "方案-保存/重置/分组查询",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 4566,
+    "items": [
+     "保存",
+     "重置",
+     "分组查询"
+    ]
+   }
+  },
+  {
+   "name": "分组维度下拉",
+   "role": "combobox+listbox",
+   "locator": {
+    "backendNodeIds": [
+     4660,
+     4671
+    ],
+    "value": "组织部门"
+   }
+  },
+  {
+   "name": "查询按钮(分组查询)",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 4687,
+    "text": "查询"
+   }
+  },
+  {
+   "name": "组织树(全部/上海光梭未来/部门)",
+   "role": "tree",
+   "locator": {
+    "backendNodeIds": [
+     6080,
+     6088,
+     6097,
+     6102,
+     6107,
+     6112,
+     6117,
+     6122
+    ],
+    "note": "点击部门节点会过滤列表；「全部」恢复"
+   }
+  },
+  {
+   "name": "列头(员工编码/员工/来源于s-HR/员工任岗编码/所属部门/就任岗位/HR职员任职/禁用状态/数据状态/负责人岗位)",
+   "role": "columnheader",
+   "locator": {
+    "backendNodeIds": [
+     10408,
+     10412,
+     10416,
+     10420,
+     10424,
+     10428,
+     10432,
+     10436,
+     10440,
+     10444
+    ]
+   }
+  },
+  {
+   "name": "行复选框(019 刘子章 创建)",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 11168,
+    "css": "div[data-role=checkbox].kd-grid-selector 行SELECTED列",
+    "click_css_px": [
+     325,
+     530
+    ]
+   },
+   "state": "可勾选；勾选后 已选1行，已复原"
+  },
+  {
+   "name": "分页(第1页/每页15行)",
+   "role": "textbox+combobox",
+   "locator": {
+    "backendNodeIds": [
+     4805,
+     4819,
+     4820
+    ]
+   }
+  },
+  {
+   "name": "表头全选复选框",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 10379
+   }
+  },
+  {
+   "name": "表单页签-员工任岗信息-新增",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 7909,
+    "text": "员工任岗信息 - 新增"
+   }
+  },
+  {
+   "name": "表单-新增▾(新增/复制)",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 7949,
+    "arrow_css_px": [
+     77,
+     100
+    ],
+    "subs": [
+     "新增",
+     "复制"
+    ]
+   }
+  },
+  {
+   "name": "表单-保存(split含暂存)",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 7961,
+    "subs": [
+     "保存",
+     "暂存"
+    ],
+    "arrow_rendered": false
+   },
+   "capability": "保存/暂存",
+   "note": "暂存=参考能力:暂存入口；按钮无可见下拉箭头，本轮未点击避免误保存"
+  },
+  {
+   "name": "表单-提交▾(提交/撤销)",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 7973,
+    "arrow_css_px": [
+     205,
+     100
+    ],
+    "popup_items": [
+     {
+      "t": "提交",
+      "rect_css_px": [
+       150,
+       122,
+       60,
+       27
+      ]
+     },
+     {
+      "t": "撤销",
+      "rect_css_px": [
+       150,
+       149,
+       60,
+       27
+      ]
+     }
+    ]
+   },
+   "capability": "提交/撤销",
+   "note": "★本轮重点:撤销入口位于表单提交▾子菜单，截图证实，未点击"
+  },
+  {
+   "name": "表单-审核▾(审核/反审核)",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 7985,
+    "arrow_css_px": [
+     278,
+     100
+    ],
+    "popup_items": [
+     {
+      "t": "审核",
+      "rect_css_px": [
+       222,
+       99,
+       75,
+       27
+      ]
+     },
+     {
+      "t": "反审核",
+      "rect_css_px": [
+       222,
+       126,
+       75,
+       27
+      ]
+     }
+    ]
+   },
+   "capability": "审核/反审核"
+  },
+  {
+   "name": "表单-业务操作▾(禁用/反禁用/分配/取消分配/文本翻译)",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 8000,
+    "arrow_css_px": [
+     381,
+     100
+    ],
+    "visible": [
+     "禁用",
+     "反禁用"
+    ],
+    "dom_extra": [
+     "分配",
+     "取消分配",
+     "文本翻译"
+    ]
+   },
+   "capability": "禁用"
+  },
+  {
+   "name": "表单-人员详细信息",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 8024,
+    "text": "人员详细信息"
+   },
+   "capability": "查看"
+  },
+  {
+   "name": "表单-列表",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 8058,
+    "text": "列表"
+   }
+  },
+  {
+   "name": "表单-选项▾(打印/选项/附件/流式配置)",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 8062,
+    "arrow_css_px": [
+     623,
+     100
+    ],
+    "visible": [
+     "选项",
+     "附件",
+     "流式配置"
+    ],
+    "nested_parent": "打印"
+   },
+   "capability": "查看"
+  },
+  {
+   "name": "表单-退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 8082,
+    "text": "退出"
+   }
+  },
+  {
+   "name": "页签-关键信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 8503
+   }
+  },
+  {
+   "name": "页签-员工信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 8513
+   }
+  },
+  {
+   "name": "业务员类型",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId": 8671,
+    "page": "form"
+   },
+   "state": "可编辑下拉"
+  },
+  {
+   "name": "照片上传(支持ctrl+v粘贴截图)",
+   "role": "editor",
+   "locator": {
+    "backendNodeId": 8727,
+    "file_input_backendNodeId": 8734
+   }
+  },
+  {
+   "name": "创建组织",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 8757,
+    "value": "100 上海光梭未来"
+   },
+   "state": "disabled"
+  },
+  {
+   "name": "是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 8767
+   },
+   "state": "unchecked 可编辑"
+  },
+  {
+   "name": "所属部门(F7选择)",
+   "role": "button+textbox",
+   "locator": {
+    "backendNodeIds": [
+     8780,
+     8783
+    ]
+   },
+   "state": "可编辑"
+  },
+  {
+   "name": "使用组织",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 8798,
+    "value": "100 上海光梭未来"
+   },
+   "state": "disabled"
+  },
+  {
+   "name": "就任岗位(F7选择)",
+   "role": "button+textbox",
+   "locator": {
+    "backendNodeIds": [
+     8811,
+     8814
+    ]
+   },
+   "state": "可编辑"
+  },
+  {
+   "name": "员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 8822,
+    "placeholder": "保存时自动生成"
+   },
+   "state": "disabled",
+   "capability": "保存后自动编码"
+  },
+  {
+   "name": "任岗开始日期",
+   "role": "combobox",
+   "locator": {
+    "backendNodeIds": [
+     8825,
+     8830
+    ],
+    "value": "2026/11/16"
+   },
+   "state": "可编辑"
+  },
+  {
+   "name": "员工(F7选择)",
+   "role": "button+textbox",
+   "locator": {
+    "backendNodeIds": [
+     8843,
+     8846
+    ]
+   },
+   "state": "可编辑"
+  },
+  {
+   "name": "性别",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 9064
+   },
+   "state": "disabled(员工联动)"
+  },
+  {
+   "name": "移动电话",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 9089
+   },
+   "state": "disabled(员工联动)"
+  },
+  {
+   "name": "固定电话",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 9092
+   },
+   "state": "disabled(员工联动)"
+  },
+  {
+   "name": "电子邮箱",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 9095
+   },
+   "state": "disabled(员工联动)"
+  },
+  {
+   "name": "联系地址",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 9102
+   },
+   "state": "disabled(员工联动)"
+  },
+  {
+   "name": "描述(多语言CN)",
+   "role": "button+textbox",
+   "locator": {
+    "backendNodeIds": [
+     9111,
+     9116
+    ]
+   },
+   "state": "可编辑"
+  },
+  {
+   "name": "全局搜索(最近功能入口)",
+   "role": "icon/input",
+   "locator": {
+    "css": ".kdfullsearchExtend",
+    "input": ".kd-appplat-searchinput"
+   },
+   "capability": "导航"
+  },
+  {
+   "name": "登录用户信息",
+   "role": "link",
+   "locator": {
+    "backendNodeIds": [
+     554,
+     556
+    ],
+    "text": "上海光梭未来/孙海亮"
+   }
+  }
+ ],
+ "meta": {
+  "object_key": "BD_NEWSTAFF",
+  "module": "公共资料",
+  "function": "员工任岗",
+  "focus": "撤销",
+  "key_finding": "「撤销」入口位于 表单(新增/编辑)工具栏 提交▾ 子菜单 [提交,撤销]；列表工具栏 提交▾ 仅 [提交]（未选行与选中创建行两种状态下均复核）。本轮仅枚举与查看类点击（守卫框/下拉展开/行选择切换），未执行 撤销/删除/禁用/保存 等变更动作",
+  "mutations": "无数据增删改；仅行选择勾选后已复原、组织树过滤误触后已复原"
+ }
+}

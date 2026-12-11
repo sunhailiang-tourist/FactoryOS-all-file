@@ -1,0 +1,146 @@
+145 menu items
+{'text': '新增新增复制保存保存暂存提交提交撤销审核', 'tag': 'LI', 'parent': None, 'visible': True, 'x': 1133, 'y': 76, 'w': 46, 'h': 46, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kd-menu-item-right kd-menu-item-i'}
+{'text': '新增', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox k-first kd-customiseli-show'}
+{'text': '新增', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '复制', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '保存', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '保存', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '暂存', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '提交', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '提交', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '撤销', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '审核', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '审核', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '反审核', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '业务操作', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '禁用', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '反禁用', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '分配', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '取消分配', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '文本翻译', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '人员详细信息', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '业务查询', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '前一', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '前一', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '首张', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '后一', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '后一', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '末张', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '列表', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '选项', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '打印', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide'}
+{'text': '选项', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '附件', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '流式配置', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '退出', 'tag': 'LI', 'parent': '新增新增复制保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox kd-customiseli-show'}
+{'text': '新增新增复制', 'tag': 'LI', 'parent': None, 'visible': True, 'x': 20, 'y': 76, 'w': 71, 'h': 46, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color'}
+{'text': '新增', 'tag': 'LI', 'parent': '新增新增复制', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kendo-color'}
+{'text': '复制', 'tag': 'LI', 'parent': '新增新增复制', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '保存保存暂存', 'tag': 'LI', 'parent': None, 'visible': True, 'x': 93, 'y': 76, 'w': 54, 'h': 46, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color'}
+{'text': '保存', 'tag': 'LI', 'parent': '保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kendo-color'}
+{'text': '暂存', 'tag': 'LI', 'parent': '保存保存暂存', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kendo-color'}
+{'text': '提交提交撤销', 'tag': 'LI', 'parent': None, 'visible': True, 'x': 149, 'y': 76, 'w': 71, 'h': 46, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color'}
+{'text': '提交', 'tag': 'LI', 'parent': '提交提交撤销', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kd-menubtn-disabled'}
+{'text': '撤销', 'tag': 'LI', 'parent': '提交提交撤销', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kendo-color'}
+{'text': '审核审核反审核', 'tag': 'LI', 'parent': None, 'visible': True, 'x': 221, 'y': 76, 'w': 71, 'h': 46, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kd-menubtn-disabled'}
+{'text': '审核', 'tag': 'LI', 'parent': '审核审核反审核', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kd-menubtn-disabled'}
+{'text': '反审核', 'tag': 'LI', 'parent': '审核审核反审核', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '业务操作禁用反禁用分配取消分配文本翻译', 'tag': 'LI', 'parent': None, 'visible': True, 'x': 296, 'y': 76, 'w': 100, 'h': 46, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color'}
+{'text': '禁用', 'tag': 'LI', 'parent': '业务操作禁用反禁用分配取', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kd-menubtn-disabled'}
+{'text': '反禁用', 'tag': 'LI', 'parent': '业务操作禁用反禁用分配取', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '分配', 'tag': 'LI', 'parent': '业务操作禁用反禁用分配取', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '取消分配', 'tag': 'LI', 'parent': '业务操作禁用反禁用分配取', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '文本翻译', 'tag': 'LI', 'parent': '业务操作禁用反禁用分配取', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kendo-color'}
+{'text': '人员详细信息', 'tag': 'LI', 'parent': None, 'visible': True, 'x': 399, 'y': 76, 'w': 111, 'h': 46, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-color'}
+{'text': '业务查询', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color'}
+{'text': '前一前一首张', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kd-menubtn-disabled'}
+{'text': '前一', 'tag': 'LI', 'parent': '前一前一首张', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kd-menubtn-disabled'}
+{'text': '首张', 'tag': 'LI', 'parent': '前一前一首张', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '后一后一末张', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kd-menubtn-disabled'}
+{'text': '后一', 'tag': 'LI', 'parent': '后一后一末张', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first kd-menubtn-disabled'}
+{'text': '末张', 'tag': 'LI', 'parent': '后一后一末张', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '列表', 'tag': 'LI', 'parent': None, 'visible': True, 'x': 511, 'y': 76, 'w': 54, 'h': 46, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-color'}
+{'text': '选项打印选项附件流式配置', 'tag': 'LI', 'parent': None, 'visible': True, 'x': 567, 'y': 76, 'w': 71, 'h': 46, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color'}
+{'text': '打印', 'tag': 'LI', 'parent': '选项打印选项附件流式配置', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton k-first kendo-color'}
+{'text': '选项', 'tag': 'LI', 'parent': '选项打印选项附件流式配置', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-color'}
+{'text': '附件', 'tag': 'LI', 'parent': '选项打印选项附件流式配置', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kd-menubtn-disabled'}
+{'text': '流式配置', 'tag': 'LI', 'parent': '选项打印选项附件流式配置', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button kendo-color'}
+{'text': '退出', 'tag': 'LI', 'parent': None, 'visible': True, 'x': 639, 'y': 76, 'w': 54, 'h': 46, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-last kendo-color'}
+{'text': '100上海光梭未来', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-undefined k-last'}
+{'text': '个人信息（孙海亮）', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': '上传头像', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '修改密码', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': 'undefined', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-separator-H'}
+{'text': '我的权限我的组织及角色我的功能权限我的字', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '我的组织及角色', 'tag': 'LI', 'parent': '我的权限我的组织及角色我', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': '我的功能权限', 'tag': 'LI', 'parent': '我的权限我的组织及角色我', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '我的字段权限', 'tag': 'LI', 'parent': '我的权限我的组织及角色我', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '我的角色', 'tag': 'LI', 'parent': '我的权限我的组织及角色我', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button'}
+{'text': '我的设置个性化配置我的格式和时区用户协议', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '个性化配置', 'tag': 'LI', 'parent': '我的设置个性化配置我的格', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': '我的格式和时区', 'tag': 'LI', 'parent': '我的设置个性化配置我的格', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '用户协议与隐私政策', 'tag': 'LI', 'parent': '我的设置个性化配置我的格', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '我的过滤方案管理', 'tag': 'LI', 'parent': '我的设置个性化配置我的格', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '锁定金蝶云星空', 'tag': 'LI', 'parent': '我的设置个性化配置我的格', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button'}
+{'text': '我的任务我的企业需求我的冲突操作列表我的', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '我的企业需求', 'tag': 'LI', 'parent': '我的任务我的企业需求我的', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': '我的冲突操作列表', 'tag': 'LI', 'parent': '我的任务我的企业需求我的', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '我的登录历史', 'tag': 'LI', 'parent': '我的任务我的企业需求我的', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '我的后台任务', 'tag': 'LI', 'parent': '我的任务我的企业需求我的', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '我的打印任务', 'tag': 'LI', 'parent': '我的任务我的企业需求我的', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button'}
+{'text': '主控台菜单显示模式全部组织当前组织', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '全部组织', 'tag': 'LI', 'parent': '主控台菜单显示模式全部组', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox k-first'}
+{'text': '当前组织', 'tag': 'LI', 'parent': '主控台菜单显示模式全部组', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox'}
+{'text': '个性主页卡片主页经典主页', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '卡片主页', 'tag': 'LI', 'parent': '个性主页卡片主页经典主页', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox k-first'}
+{'text': '经典主页', 'tag': 'LI', 'parent': '个性主页卡片主页经典主页', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox'}
+{'text': '个性主页预置主页新版主页性能看板工作流看', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '预置主页新版主页性能看板工作流看板主页应', 'tag': 'LI', 'parent': '个性主页预置主页新版主页', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '新版主页', 'tag': 'LI', 'parent': '预置主页新版主页性能看板', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '性能看板', 'tag': 'LI', 'parent': '预置主页新版主页性能看板', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '工作流看板主页', 'tag': 'LI', 'parent': '预置主页新版主页性能看板', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '应收款工作台', 'tag': 'LI', 'parent': '预置主页新版主页性能看板', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '出纳初始化指引工作台', 'tag': 'LI', 'parent': '预置主页新版主页性能看板', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '销售工作台', 'tag': 'LI', 'parent': '预置主页新版主页性能看板', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '库存工作台', 'tag': 'LI', 'parent': '预置主页新版主页性能看板', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '采购工作台', 'tag': 'LI', 'parent': '预置主页新版主页性能看板', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '质量工作台', 'tag': 'LI', 'parent': '预置主页新版主页性能看板', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '计划员主页', 'tag': 'LI', 'parent': '预置主页新版主页性能看板', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox'}
+{'text': '卡片主页（旧）', 'tag': 'LI', 'parent': '个性主页预置主页新版主页', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox'}
+{'text': '个性主题星空蓝护眼金典雅紫主题蓝活力橙', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '星空蓝', 'tag': 'LI', 'parent': '个性主题星空蓝护眼金典雅', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '护眼金', 'tag': 'LI', 'parent': '个性主题星空蓝护眼金典雅', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '典雅紫', 'tag': 'LI', 'parent': '个性主题星空蓝护眼金典雅', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '主题蓝', 'tag': 'LI', 'parent': '个性主题星空蓝护眼金典雅', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox'}
+{'text': '活力橙', 'tag': 'LI', 'parent': '个性主题星空蓝护眼金典雅', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox'}
+{'text': '主页右侧设置云之家工作区企业新闻', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': '云之家工作区', 'tag': 'LI', 'parent': '主页右侧设置云之家工作区', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox k-first'}
+{'text': '企业新闻', 'tag': 'LI', 'parent': '主页右侧设置云之家工作区', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox'}
+{'text': '最新功能', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': 'undefined', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-separator-H'}
+{'text': '下载中心GUI客户端GUI客户端(x86', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton'}
+{'text': 'GUI客户端', 'tag': 'LI', 'parent': '下载中心GUI客户端GU', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': 'GUI客户端(x86)', 'tag': 'LI', 'parent': '下载中心GUI客户端GU', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': 'BOS设计器', 'tag': 'LI', 'parent': '下载中心GUI客户端GU', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': 'BOS套打设计器', 'tag': 'LI', 'parent': '下载中心GUI客户端GU', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '万能报表设计器', 'tag': 'LI', 'parent': '下载中心GUI客户端GU', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '下载网页组件', 'tag': 'LI', 'parent': '下载中心GUI客户端GU', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': 'K/3Cloud客户端(本地版)', 'tag': 'LI', 'parent': '下载中心GUI客户端GU', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '金蝶云零售门店客户端(POS)', 'tag': 'LI', 'parent': '下载中心GUI客户端GU', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '网络检测工具', 'tag': 'LI', 'parent': '下载中心GUI客户端GU', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '金蝶云零售门店客户端(APP)', 'tag': 'LI', 'parent': '下载中心GUI客户端GU', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '星空卫士', 'tag': 'LI', 'parent': '下载中心GUI客户端GU', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': 'RPA机器人客户端', 'tag': 'LI', 'parent': '下载中心GUI客户端GU', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': 'PLM协同平台客户端', 'tag': 'LI', 'parent': '下载中心GUI客户端GU', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '设计器(x64)BOS设计器BOS套打设', 'tag': 'LI', 'parent': '下载中心GUI客户端GU', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-splitbutton'}
+{'text': 'BOS设计器', 'tag': 'LI', 'parent': '设计器(x64)BOS设', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': 'BOS套打设计器', 'tag': 'LI', 'parent': '设计器(x64)BOS设', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '万能报表设计器', 'tag': 'LI', 'parent': '设计器(x64)BOS设', 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-button'}
+{'text': '系统设置', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item kdmenuitem kdmenuitem-button k-state-disabled'}
+{'text': '帮助', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '关于我们', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button'}
+{'text': '退出登录', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-last'}
+{'text': '智能助手', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': '在线客服', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-last'}
+{'text': '帮助中心', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-first'}
+{'text': '新手引导', 'tag': 'LI', 'parent': None, 'visible': False, 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-last'}

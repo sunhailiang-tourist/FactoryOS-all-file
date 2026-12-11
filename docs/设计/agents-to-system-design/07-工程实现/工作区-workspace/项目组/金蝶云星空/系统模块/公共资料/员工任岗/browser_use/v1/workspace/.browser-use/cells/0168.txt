@@ -1,0 +1,1 @@
+[{'checked': True, 'cls': 'k-checkbox gridCheck gridCheckCell gridCheckCell-t'}]

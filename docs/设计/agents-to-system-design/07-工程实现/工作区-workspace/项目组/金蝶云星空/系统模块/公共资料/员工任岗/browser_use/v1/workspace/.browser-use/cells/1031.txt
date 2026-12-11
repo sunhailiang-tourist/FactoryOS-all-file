@@ -1,0 +1,10 @@
+k-widget k-window 920
+{'tag': 'A', 'cls': 'k-window-action k-link', 'title': 'Close', 'txt': '', 'val': '', 'x': 1036, 'y': 85, 'w': 20, 'h': 20}
+{'tag': 'A', 'cls': 'kdmenuitem kdmenuitem-button kd-toolbar-', 'title': '', 'txt': '保存', 'val': '', 'x': 147, 'y': 109, 'w': 43, 'h': 28}
+{'tag': 'A', 'cls': 'kdmenuitem kdmenuitem-button kd-toolbar-', 'title': '', 'txt': '另存', 'val': '', 'x': 196, 'y': 109, 'w': 43, 'h': 28}
+{'tag': 'A', 'cls': 'kdmenuitem kdmenuitem-button kd-toolbar-', 'title': '', 'txt': '复制', 'val': '', 'x': 244, 'y': 109, 'w': 43, 'h': 28}
+{'tag': 'A', 'cls': 'kdmenuitem kdmenuitem-button kd-toolbar-', 'title': '', 'txt': '重置', 'val': '', 'x': 293, 'y': 109, 'w': 43, 'h': 28}
+{'tag': 'A', 'cls': 'kdmenuitem kdmenuitem-button kd-toolbar-', 'title': '', 'txt': '修改', 'val': '', 'x': 342, 'y': 109, 'w': 43, 'h': 28}
+{'tag': 'INPUT', 'cls': 'k-checkbox', 'title': '', 'txt': '', 'val': 'on', 'x': 164, 'y': 584, 'w': 1, 'h': 15}
+{'tag': 'A', 'cls': 'kd-link k-button btn-gray btn KDButton k', 'title': '', 'txt': '取消', 'val': '', 'x': 953, 'y': 612, 'w': 90, 'h': 23}
+{'tag': 'A', 'cls': 'kd-link k-button btn-gray btn KDButton k', 'title': '', 'txt': '确定', 'val': '', 'x': 857, 'y': 612, 'w': 90, 'h': 23}

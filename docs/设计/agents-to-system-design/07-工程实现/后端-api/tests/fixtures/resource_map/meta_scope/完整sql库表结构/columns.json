@@ -1,0 +1,17 @@
+[
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_DEMO_OBJ",
+    "COLUMN_NAME": "FID"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_DEMO_OBJ",
+    "COLUMN_NAME": "FNAME"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "t_demo_aux",
+    "COLUMN_NAME": "FAUX"
+  }
+]

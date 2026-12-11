@@ -1,0 +1,185 @@
+{
+  "samples": [
+    {
+      "raw": [
+        "0001",
+        "肖启波"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "004",
+        "马腾"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "005",
+        "薛桂红"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "006",
+        "洪忠"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "011",
+        "王立标"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "220",
+        "刘站业"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "HB001",
+        "杜成萍"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "JM01",
+        "陈玲玲"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "ks1",
+        "宋连海"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "KS102",
+        "陈波"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "LX205",
+        "吴月"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "LX207",
+        "沈宗富"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "LX208",
+        "张森"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "LX209",
+        "罗禹科"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "LX210",
+        "朱恩迪"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "LX211",
+        "黎光松"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "LX212",
+        "苏杉"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "LX213",
+        "商林豪"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "LX214",
+        "刘子章"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "LX215",
+        "周兵"
+      ],
+      "source": "har_response",
+      "formId": "BD_NEWSTAFF",
+      "fieldKeys": "FNumber,FName"
+    }
+  ],
+  "source": "auto_from_har_response"
+}

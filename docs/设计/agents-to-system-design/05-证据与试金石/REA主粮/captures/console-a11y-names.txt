@@ -1,0 +1,137 @@
+RootWebArea	金蝶云星空
+link	上海光梭未来
+link	孙海亮
+link	在线客服
+link	帮助
+link	消息
+StaticText	上海光梭未来
+InlineTextBox	上海光梭未来
+StaticText	孙海亮
+generic	新版主页 切换方案 编辑方案 常用功能 展开 暂无内容 立即添加
+InlineTextBox	孙海亮
+link	编辑方案
+link	切换方案
+StaticText	新版主页
+StaticText	编辑方案
+InlineTextBox	新版主页
+InlineTextBox	编辑方案
+StaticText	©1993-2026 金蝶国际软件集团有限公司版权所有
+InlineTextBox	©1993-2026 金蝶国际软件集团有限公司版权所有
+link	|
+link	金蝶云社区
+link	关于我们
+link	在线体验
+link	|
+link	|
+link	客服热线 4008-836-836
+StaticText	|
+StaticText	金蝶云社区
+StaticText	关于我们
+StaticText	在线体验
+StaticText	|
+StaticText	|
+StaticText	客服热线 4008-836-836
+link	更多>
+InlineTextBox	|
+InlineTextBox	金蝶云社区
+InlineTextBox	关于我们
+InlineTextBox	在线体验
+InlineTextBox	|
+InlineTextBox	|
+InlineTextBox	客服热线 4008-836-836
+StaticText	我的成长
+StaticText	更多>
+InlineTextBox	我的成长
+InlineTextBox	更多>
+StaticText	很抱歉，暂时没有相关数据~
+StaticText	热门活动
+InlineTextBox	很抱歉，暂时没有相关数据~
+InlineTextBox	热门活动
+StaticText	常用功能
+link	展开
+StaticText	外部链接
+link	展开
+link	查看全部
+StaticText	待办任务
+link	查看全部(0)
+link	展开
+StaticText	待处理监控消息
+link	查看全部(0)
+link	展开
+StaticText	企业新闻
+link	更多动态
+link	展开
+InlineTextBox	常用功能
+StaticText	展开
+InlineTextBox	外部链接
+StaticText	展开
+StaticText	查看全部
+InlineTextBox	待办任务
+StaticText	查看全部(0)
+StaticText	展开
+InlineTextBox	待处理监控消息
+StaticText	查看全部(0)
+StaticText	展开
+InlineTextBox	企业新闻
+StaticText	更多动态
+StaticText	展开
+InlineTextBox	展开
+link	展开
+StaticText	取数时间：10-11 10:00
+StaticText	未还款的费用申请单
+StaticText	未还款的出差申请单
+StaticText	审核中的差旅费报销单
+InlineTextBox	展开
+InlineTextBox	查看全部
+StaticText	权限管理
+StaticText	基础资料分配
+StaticText	金蝶云星空安全防护专题
+StaticText	玩转金蝶云星空客户端
+InlineTextBox	查看全部(0)
+InlineTextBox	展开
+StaticText	很抱歉，暂时没有相关数据~
+InlineTextBox	查看全部(0)
+InlineTextBox	展开
+StaticText	很抱歉，暂时没有相关数据~
+InlineTextBox	更多动态
+InlineTextBox	展开
+option	用EBC，向管理要效益 未来40年，我们要靠什么？我们更应该靠管理 01-05 18:06 · Administrator
+option	企业自建新闻指引 帮助用户快速掌握企业新闻的发布方法 01-05 18:05 · Administrator
+StaticText	人人报销
+StaticText	展开
+InlineTextBox	取数时间：10-11 10:00
+StaticText	0
+InlineTextBox	未还款的费用申请单
+StaticText	0
+InlineTextBox	未还款的出差申请单
+StaticText	0
+InlineTextBox	审核中的差旅费报销单
+InlineTextBox	权限管理
+InlineTextBox	基础资料分配
+InlineTextBox	金蝶云星空安全防护专题
+InlineTextBox	玩转金蝶云星空客户端
+InlineTextBox	很抱歉，暂时没有相关数据~
+InlineTextBox	很抱歉，暂时没有相关数据~
+StaticText	暂无内容
+link	立即添加
+InlineTextBox	人人报销
+InlineTextBox	展开
+InlineTextBox	0
+InlineTextBox	0
+InlineTextBox	0
+InlineTextBox	暂无内容
+StaticText	立即添加
+StaticText	用EBC，向管理要效益
+StaticText	未来40年，我们要靠什么？我们更应该靠管理
+StaticText	01-05 18:06 · Administrator
+StaticText	企业自建新闻指引
+StaticText	帮助用户快速掌握企业新闻的发布方法
+StaticText	01-05 18:05 · Administrator
+InlineTextBox	立即添加
+InlineTextBox	用EBC，向管理要效益
+InlineTextBox	未来40年，我们要靠什么？我们更应该靠管
+InlineTextBox	理
+InlineTextBox	01-05 18:06 · Administrator
+InlineTextBox	企业自建新闻指引
+InlineTextBox	帮助用户快速掌握企业新闻的发布方法
+InlineTextBox	01-05 18:05 · Administrator

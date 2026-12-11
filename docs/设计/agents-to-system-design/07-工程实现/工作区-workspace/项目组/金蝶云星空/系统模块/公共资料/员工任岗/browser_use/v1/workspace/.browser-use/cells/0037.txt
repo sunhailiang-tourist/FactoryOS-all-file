@@ -1,0 +1,72 @@
+[ok] click [21513] menuitem "业务操作 " -> page changed
+{'t': '禁用', 'x': 334, 'y': 136}
+{'t': '反禁用', 'x': 334, 'y': 163}
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkVFRWKChWVCR%2BKCIjKn4mKylVfismJiR%2BUyoiVClUKyMnUysrdiQkfXYkJGVbVnYkJCx2JCQmKSUnVSYqIn4pKSgnfiYnKiJ%2BUyVUWH4jVVUqJCknVSInIlR2JCR9diQkXVdrdiQkLHYkJGUkYGhaV14lYmNgV1dWWydqZ2Fqal9jY3YkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=
+[4586] file "e55f49a8-a5c4-4b69-84f4-af3f3f1aabe9-FPHOTO-EDITOR_file" (hidden)
+[22247] file "4ea232dd-cadc-4cc7-aeb3-74c91a936681-FPHOTO-EDITOR_file" (hidden)
+[441] link "上海光梭未来"
+[443] link "孙海亮"
+[446] link "在线客服"
+[448] link "帮助"
+[450] link "消息"
+[417] textbox
+[418] textbox
+[419] textbox
+[456] tab
+[457] tab
+[3759] tab "员工任岗 - 新增"
+[5465] tab "员工任岗信息列表"
+[21401] tab "员工任岗信息 - 修改" selected
+[21669] menuitem
+[21462] menuitem "新增 "
+[21474] menuitem "保存"
+[21486] menuitem "提交 "
+[21498] menuitem "审核 "
+[21510] menuitem
+[21513] menuitem "业务操作 "
+*[21518] menuitem "禁用"
+*[21521] menuitem "反禁用"
+[21534] menuitem
+[21537] menuitem "人员详细信息"
+[21571] menuitem "列表"
+[21575] menuitem "选项 "
+[21595] menuitem "退出"
+[22016] tab "关键信息" selected
+[22026] tab "员工信息"
+关键信息 业务员类型
+[22184] listbox disabled
+[22240] generic "支持ctrl+v粘贴截图"
+创建组织
+[22270] textbox = "100" disabled
+上海光梭未来 *
+[22280] checkbox "✓ 是否主岗位" checked disabled
+是否主岗位 所属部门
+[22296] textbox = "BM000012" disabled
+业务部 * 使用组织
+[22311] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[22327] textbox = "GW000093" disabled
+销售员 * 员工任岗编码
+[22335] textbox "保存时自动生成" = "0001_GW000093_1" disabled
+任岗开始日期
+[22338] combobox = "2024/12/31" collapsed disabled
+[22343] button "select"
+* 员工
+[22359] textbox = "肖启波" disabled
+肖启波 * 员工信息 性别
+[22577] textbox disabled
+移动电话
+[22602] textbox disabled
+固定电话
+[22605] textbox disabled
+电子邮箱
+[22608] textbox disabled
+联系地址
+[22615] textbox disabled
+描述
+[22624] button "CN"
+[22629] textbox disabled
+[420] textbox
+[421] textbox
+[422] textbox
+[/state]

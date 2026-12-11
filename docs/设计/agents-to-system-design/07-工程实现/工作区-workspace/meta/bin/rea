@@ -1,0 +1,4 @@
+#!/bin/sh
+export NPM_CONFIG_CACHE="/Users/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/meta/npm-cache"
+export npm_config_yes=true
+exec "/opt/homebrew/bin/npx" --yes --cache "/Users/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/meta/npm-cache" rea-agents@latest "$@"

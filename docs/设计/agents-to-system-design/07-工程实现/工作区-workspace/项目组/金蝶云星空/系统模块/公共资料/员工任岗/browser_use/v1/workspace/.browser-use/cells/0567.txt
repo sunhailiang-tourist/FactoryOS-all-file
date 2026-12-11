@@ -1,0 +1,130 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=UWNuUV5eQkFRXl5mUV5eYV5gXF9eYzNZZDFfYFlgYFwwWS9lXmRZXmMzY2QuZS5iMV9iUV5eWFFeXkA2MVFeXmZRXl5eXWIuMWFkMVleLzNkWWAxZGBZZWMzZFlhXDMxLmEvMzIwMWVRXl5YUV5eODJGUV5eZlFeXjA0PEU3XkQ%2FXy9DRDxAXj08ND0%2BNkVhNVFeXlhRXl45MD1RXl5mUWNuUV5ecm81OHMidXs5MXkuNjtvPDtAOTJRXl5mMy45QDJYUV5ecm81OHE7Li85MjEgMj5%2BMj5RXl5mMy45QDJYUV5ecnVAcDZALi85MjFzPzYxfjxEbzw9RlFeXmYzLjlAMlhRXl5ydUBwNkAuLzkyMW8yOTkgMjBBNjw7UV5eZjMuOUAyWFFeXnJyNjI5MXA2QC4vOTIxIDU8RG48PzEyP1FeXmYzLjlAMlhRXl5yeDZAQX1CNjA4cjY5QTI%2Fbi4wOHs5MVFeXmYzLjlAMlhRXl5ydTo0cjY5Mm88Oj0%2FMkBAUV5eZjMuOUAyWFFeXnIgRkBBMjohNj1AfkI5MlFeXmZRXl5RXl5YUV5eciI7bTk5PEQhLi85Mm88OUI6O21CQTx0NjExMjtRXl5mMy45QDJYUV5ecm81OCE8PDluLj9yPDtBeC4%2FNDJ5PDEyUV5eZjMuOUAyWFFeXnIiO281OHE7Li85MjEgMj5%2BMj5RXl5mMy45QDJYUV5ecm85PEAyeH4hNj1AUV5eZjMuOUAyUWNwUWNw&custparam=
+[2982] file "44d6fc68-4ca9-49aa-9593-63415f988e53-FPHOTO-EDITOR_file" (hidden)
+[8124] file "2154689b-7c9d-4292-9f50-d58cd8a0ee17-FPHOTO-EDITOR_file" (hidden)
+[17455] file "6fd4eb8b-2f65-4738-8712-9cdeea08888c-FPHOTO-EDITOR_file" (hidden)
+[27761] file "eed396a4-f360-4573-a635-cc046ea23858-FPHOTO-EDITOR_file" (hidden)
+[558] link "上海光梭未来"
+[560] link "孙海亮"
+[563] link "在线客服"
+[565] link "帮助"
+[567] link "消息"
+[534] textbox
+[535] textbox
+[536] textbox
+[573] tab
+[574] tab
+[2155] tab "员工任岗 - 新增"
+[3851] tab "员工任岗信息列表"
+[7279] tab "员工任岗信息 - 修改"
+[16610] tab "员工任岗信息 - 查看"
+[26920] tab "员工任岗信息 - 修改" selected
+[27183] menuitem
+[26976] menuitem "新增 "
+[26988] menuitem "保存"
+[27000] menuitem "提交 "
+[27012] menuitem "审核 "
+[27024] menuitem
+[27027] menuitem "业务操作 "
+[27048] menuitem
+[27051] menuitem "人员详细信息"
+[27085] menuitem "列表"
+[27089] menuitem "选项 "
+[27109] menuitem "退出"
+[27530] tab "关键信息" selected
+[27540] tab "员工信息"
+关键信息 业务员类型
+[27698] listbox disabled
+[27754] generic "支持ctrl+v粘贴截图"
+创建组织
+[27784] textbox = "100" disabled
+上海光梭未来 *
+[27794] checkbox "✓ 是否主岗位" checked disabled
+所属部门
+[27810] textbox = "BM000012" disabled
+业务部 * 使用组织
+[27825] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[27841] textbox = "GW000093" disabled
+销售员 * 员工任岗编码
+[27849] textbox "保存时自动生成" = "0001_GW000093_1" disabled
+任岗开始日期
+[27852] combobox = "2024/12/31" collapsed disabled
+[27857] button "select"
+* 员工
+[27873] textbox = "肖启波" disabled
+肖启波 * 员工信息 性别
+[28091] textbox disabled
+移动电话
+[28116] textbox disabled
+固定电话
+[28119] textbox disabled
+电子邮箱
+[28122] textbox disabled
+联系地址
+[28129] textbox disabled
+描述
+[28138] button "CN"
+[28143] textbox disabled
+[537] textbox
+[538] textbox
+[539] textbox
+员工任岗选项参数
+*[28481] button "Close"
+*[28548] menuitem
+*[28526] menuitem "保存"
+*[28530] menuitem "初始化模板"
+*[28538] menuitem "退出"
+*[28612] tab "公共参数" selected
+*[29670] tab "单据体选中行合计字段"
+*[29813] tab "个性化参数"
+*[28796] checkbox "隐藏电子签章" unchecked
+*[28804] checkbox "F8自动携带关键字到快捷过滤" unchecked
+*[28812] checkbox "✓ 启用自动加载/保存界面调整" checked
+*[28817] generic "保存后自动新增" focused
+*[28820] checkbox "保存后自动新增" unchecked
+*[28828] checkbox "禁止基础资料下拉列表自动显示" unchecked
+*[28836] checkbox "保存后自动提交" unchecked
+*[28844] checkbox "批量填充只填充本列为空的行" unchecked
+单据控制
+*[28856] checkbox "提交后自动审核" unchecked
+文本字段聚焦选中模式
+*[28869] listbox
+默认
+*
+*[28915] checkbox "基础资料下拉列表定位首行" unchecked
+*[28923] checkbox "启用按视图自动加载/保存界面调整" unchecked
+*[28931] checkbox "块粘贴时，基础资料字段匹配不到数据则返回失败详情" unchecked
+*[28939] checkbox "模糊查询显示最近使用记录时，当前单据单独隔离记忆" unchecked
+*[28947] checkbox "块粘贴兼容表格中异常数据导致的换行问题" unchecked
+*[28955] checkbox "表头自动换行" unchecked
+[/state]
+员工任岗选项参数
+*[28481] button "Close"
+*[28548] menuitem
+*[28526] menuitem "保存"
+*[28530] menuitem "初始化模板"
+*[28538] menuitem "退出"
+*[28612] tab "公共参数" selected
+*[29670] tab "单据体选中行合计字段"
+*[29813] tab "个性化参数"
+*[28796] checkbox "隐藏电子签章" unchecked
+*[28804] checkbox "F8自动携带关键字到快捷过滤" unchecked
+*[28812] checkbox "✓ 启用自动加载/保存界面调整" checked
+*[28817] generic "保存后自动新增" focused
+*[28820] checkbox "保存后自动新增" unchecked
+*[28828] checkbox "禁止基础资料下拉列表自动显示" unchecked
+*[28836] checkbox "保存后自动提交" unchecked
+*[28844] checkbox "批量填充只填充本列为空的行" unchecked
+单据控制
+*[28856] checkbox "提交后自动审核" unchecked
+文本字段聚焦选中模式
+*[28869] listbox
+默认
+*
+*[28915] checkbox "基础资料下拉列表定位首行" unchecked
+*[28923] checkbox "启用按视图自动加载/保存界面调整" unchecked
+*[28931] checkbox "块粘贴时，基础资料字段匹配不到数据则返回失败详情" unchecked
+*[28939] checkbox "模糊查询显示最近使用记录时，当前单据单独隔离记忆" unchecked
+*[28947] checkbox "块粘贴兼容表格中异常数据导致的换行问题" unchecked
+*[28955] checkbox "表头自动换行" unchecked
+[/state]

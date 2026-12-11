@@ -1,0 +1,15 @@
+{
+ "icons": [
+  {
+   "cls": "k-icon k-i-arrow-s kd-ui-hidde",
+   "box": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "display": "none"
+  }
+ ],
+ "linkHtml": "<span id=\"fdcca2f1-878c-476c-895f-61cebf3ab6f2-BILLMENU_TOOLBAR-tbSplitSave\" data-role=\"\" class=\"kdmenuitem-content  \" style=\"\" title=\"\">保存</span><span class=\"k-icon k-i-arrow-s kd-ui-hiddenElem\"></span>"
+}

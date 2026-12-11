@@ -1,0 +1,389 @@
+{
+ "page_title": "金蝶云星空 | 当前页签: 员工任岗 - 新增",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=fC86fCoqbWx8KioyfCoqMFpeL1oxKlslLC1aLCUsXSksJTEpLColLVwsXi0oLV0qLzAofCoqJ",
+ "controls_found": [
+  {
+   "name": "登录页-用户名",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 10,
+    "note": "预填 孙海亮"
+   }
+  },
+  {
+   "name": "登录页-密码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 11,
+    "note": "密码输入框(内容不回显)"
+   }
+  },
+  {
+   "name": "登录",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 24
+   }
+  },
+  {
+   "name": "数据中心选择",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId": 36,
+    "value": "上海光梭未来"
+   }
+  },
+  {
+   "name": "语言选择",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId": 159,
+    "value": "中文(简体)"
+   }
+  },
+  {
+   "name": "主控台菜单按钮(⊞)",
+   "role": "button",
+   "locator": {
+    "css": "span.kd_SystemMenu[title=主控台菜单]",
+    "viewport_xy": [
+     67,
+     63
+    ],
+    "note": "点按后展开功能导航菜单"
+   }
+  },
+  {
+   "name": "全局搜索图标",
+   "role": "button",
+   "locator": {
+    "css": "span.kd-fullsearch-searchicon",
+    "viewport_xy": [
+     968,
+     25
+    ]
+   }
+  },
+  {
+   "name": "菜单项-公共资料>员工任岗",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 3047,
+    "path": "基础管理 > 公共资料 > 员工任岗"
+   }
+  },
+  {
+   "name": "页签-员工任岗 - 新增",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 3756
+   }
+  },
+  {
+   "name": "工具栏-新增",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3797
+   }
+  },
+  {
+   "name": "工具栏-保存",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3809
+   }
+  },
+  {
+   "name": "工具栏-提交",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3821
+   }
+  },
+  {
+   "name": "工具栏-审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3833,
+    "note": "新增未保存态下呈灰色"
+   }
+  },
+  {
+   "name": "工具栏-业务操作",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3848
+   }
+  },
+  {
+   "name": "工具栏-人员详细信息",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3872
+   }
+  },
+  {
+   "name": "工具栏-列表",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3906
+   }
+  },
+  {
+   "name": "工具栏-选项",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3910
+   }
+  },
+  {
+   "name": "工具栏-退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3930
+   }
+  },
+  {
+   "name": "页签-关键信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 4352,
+    "state": "selected"
+   }
+  },
+  {
+   "name": "页签-员工信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 4362
+   }
+  },
+  {
+   "name": "创建组织",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4606,
+    "value": "上海光梭未来",
+    "disabled": true
+   }
+  },
+  {
+   "name": "是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 4616,
+    "state": "unchecked"
+   }
+  },
+  {
+   "name": "所属部门-选择按钮",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 4629
+   }
+  },
+  {
+   "name": "所属部门-输入框",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4632,
+    "required": true
+   }
+  },
+  {
+   "name": "使用组织",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4647,
+    "value": "上海光梭未来",
+    "disabled": true
+   }
+  },
+  {
+   "name": "就任岗位-选择按钮",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 4660
+   }
+  },
+  {
+   "name": "就任岗位-输入框",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4663,
+    "required": true
+   }
+  },
+  {
+   "name": "员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4671,
+    "placeholder": "保存时自动生成",
+    "disabled": true
+   }
+  },
+  {
+   "name": "任岗开始日期",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 4674,
+    "value": "2026/11/17",
+    "required": true
+   }
+  },
+  {
+   "name": "员工-选择按钮",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 4692
+   }
+  },
+  {
+   "name": "员工-输入框",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4695,
+    "required": true
+   }
+  },
+  {
+   "name": "业务员类型",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId": 4520
+   }
+  },
+  {
+   "name": "性别(员工信息,只读)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4913,
+    "disabled": true
+   }
+  },
+  {
+   "name": "移动电话(只读)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4938,
+    "disabled": true
+   }
+  },
+  {
+   "name": "固定电话(只读)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4941,
+    "disabled": true
+   }
+  },
+  {
+   "name": "电子邮箱(只读)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4944,
+    "disabled": true
+   }
+  },
+  {
+   "name": "联系地址(只读)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4951,
+    "disabled": true
+   }
+  },
+  {
+   "name": "描述-多语言按钮",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 4960,
+    "text": "CN"
+   }
+  },
+  {
+   "name": "描述",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4965
+   }
+  },
+  {
+   "name": "照片上传(隐藏)",
+   "role": "file",
+   "locator": {
+    "backendNodeId": 4583,
+    "note": "FPHOTO-EDITOR_file 隐藏文件输入"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "step_id": "S1",
+   "phase": "navigate",
+   "action": "new_tab",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "locator": {
+    "url": "http://58.210.201.106:8090/k3cloud"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "到达金蝶云星空登录页(数据中心:上海光梭未来,语言:中文(简体),用户名已预填孙海亮)"
+  },
+  {
+   "step_id": "S2",
+   "phase": "login",
+   "action": "type+click",
+   "intent": "填入密码并点击登录按钮完成登录(密码不在输出中回显)",
+   "locator": {
+    "textbox_password": 11,
+    "button_login": 24
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "登录成功,主页右上显示身份链接: 上海光梭未来 / 孙海亮"
+  },
+  {
+   "step_id": "S3",
+   "phase": "enter",
+   "action": "click",
+   "intent": "点击顶部主控台菜单按钮展开功能导航",
+   "locator": {
+    "css": "span.kd_SystemMenu",
+    "viewport_xy": [
+     67,
+     63
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "菜单树展开,含 我的/员工服务/财务会计/.../基础管理(基础资料、公共资料等分组);注意:截图像素坐标需按视口1200x728换算(DPR=2缩放)"
+  },
+  {
+   "step_id": "S4",
+   "phase": "enter",
+   "action": "click",
+   "intent": "点击 公共资料 > 员工任岗 进入目标功能页",
+   "locator": {
+    "backendNodeId": 3047,
+    "menu_path": "基础管理 > 公共资料 > 员工任岗"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "打开新页签「员工任岗 - 新增」(BD_NEWSTAFF 新增/编辑表单),工具栏:新增/保存/提交/审核(灰)/业务操作/人员详细信息/列表/选项/退出;表单含 关键信息+员工信息 两页签"
+  },
+  {
+   "step_id": "S5",
+   "phase": "verify",
+   "action": "read",
+   "intent": "确认目标业务页已打开并枚举控件",
+   "locator": {
+    "tab_title": "员工任岗 - 新增"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnnept",
+   "note": "bu.state()+截图确认: 页签标题「员工任岗 - 新增」选中,表单字段(创建组织/使用组织=上海光梭未来,任岗开始日期默认2026/11/17等)可见;backendNodeId 会随后续导航过期,以 name/role+菜单路径为准"
+  }
+ ]
+}

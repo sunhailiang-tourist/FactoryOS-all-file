@@ -1,0 +1,75 @@
+{
+  "ok": true,
+  "engine": "arw_github",
+  "provider": "github",
+  "source_url": "https://github.com/kingdee-nodejs/k3cloud-demo",
+  "resolved_url": "https://github.com/kingdee-nodejs/k3cloud-demo",
+  "owner": "kingdee-nodejs",
+  "repo": "k3cloud-demo",
+  "default_branch": "main",
+  "eligible_full_bundle": true,
+  "bundle_mode": "full",
+  "skip_reason": null,
+  "cache_rel_path": ".cache/github/kingdee-nodejs__k3cloud-demo",
+  "library_rel_path": "library/GitHub/kingdee-nodejs__k3cloud-demo",
+  "commit_sha": "2a5217c699a22d6c2aa30228b8e58433d66e91a7",
+  "tree": {
+    "version": 1,
+    "root": [
+      {
+        "name": ".gitignore",
+        "path": ".gitignore",
+        "type": "file",
+        "size": 263,
+        "sha": "ebfdaf1347df67f1da2c1d778b6a718062ed76be",
+        "previewable": true,
+        "language": "text"
+      },
+      {
+        "name": "package.json",
+        "path": "package.json",
+        "type": "file",
+        "size": 291,
+        "sha": "1c8bc15545023cf0e10847a5f25c36a5ca2381ea",
+        "previewable": true,
+        "language": "json"
+      },
+      {
+        "name": "README.md",
+        "path": "README.md",
+        "type": "file",
+        "size": 1451,
+        "sha": "d3a91622e97e7684968c8a0228f708eafe343ef6",
+        "previewable": true,
+        "language": "markdown"
+      },
+      {
+        "name": "test.js",
+        "path": "test.js",
+        "type": "file",
+        "size": 1364,
+        "sha": "423a43d9ac89a7e3985c2d37848f81fcee468a8c",
+        "previewable": true,
+        "language": "javascript"
+      }
+    ],
+    "file_count": 4,
+    "truncated": false
+  },
+  "files_materialized": [
+    {
+      "path": "README.md",
+      "bytes": 1451,
+      "sha256": "0f7231718e1a415d05eb06d7d36d1785287fe0e222f28df17881da576ca4ec0d"
+    }
+  ],
+  "zipball": {
+    "present": true,
+    "rel_path": ".cache/github/kingdee-nodejs__k3cloud-demo/_repo.zip",
+    "bytes": 3431,
+    "content_type": "application/zip"
+  },
+  "markdown_summary": "# kingdee-nodejs/k3cloud-demo\n\n- branch: `main`\n- commit: `2a5217c699a2`\n- files(in tree): 4\n- zip_bytes: 3431\n- description: 一个 kingdee-nodejs/k3cloud 的 Demo\n\n## README\n\n## kingdee-nodejs/k3cloud-demo\n\n## 介绍\n\n一个 [kingdee-nodejs/k3cloud](https://github.com/kingdee-nodejs/k3cloud) 的 Demo\n\n## 使用例\n\n- 1、准备\n\n  ```shell\n  $ git clone git@github.com:kingdee-nodejs/k3cloud-demo.git\n  $ cd k3cloud-demo\n  $ npm install\n  ```\n\n- 2、配置（写入 K3Cloud 服务器相关参数）\n\n  ```shell\n  $ vi test.js\n\n  ...\n  config = {\n    auth_type: 3, // 授权类型：1 用户名+密码；2 第三方授权应用ID+应用密钥；3 签名；\n    host_url: \"http||https://xxxxxxxxxxxxxxxxx/k3cloud/\", // 金蝶授权请求地址\n    acct_id: \"xxxxxxxxxx\", // 账户ID\n    username: \"xxxxxxxxxx\", // 用户名（授权类型为1时必须）\n    password: \"xxxxxxxxxx\", // 密码（授权类型为1时必须）\n    appid: \"xxxxxxxxxx\", // 应用ID（授权类型为2或3时必须）\n    appsecret: \"xxxxxxxxxx\", // 应用Secret（授权类型为2或3时必须）\n    lcid: 2052, // 账套语系，默认2052\n  };\n  ...\n  ```\n\n- 3、运行\n\n  ```shell\n  $ node test.js\n  ```\n\n- 4、确认\n  ```json\n  {\"Result\":{\"ResponseStatus\":{\"IsSuccess\":true,\"Errors\":[],\"SuccessEntitys\":[],\"SuccessMessages\":[],\"MsgCode\":0},\"NeedReturnData\":{\"Id\":\"BD_MATERIAL\",\"Name\":[{\"Key\":2052,\"Value\":\"物料\"}], ...\n  ```\n\n## 相关资料\n\n- 金蝶云星空 API 文档\n  - https://openapi.open.kingdee.com/ApiDoc\n- 金蝶云星空 Wiki\n  - https://help.open.kingdee.com\n- 金蝶云星空 社区\n  - https://vip.kingdee.com/?productId=1\n",
+  "error": null,
+  "detail": null
+}

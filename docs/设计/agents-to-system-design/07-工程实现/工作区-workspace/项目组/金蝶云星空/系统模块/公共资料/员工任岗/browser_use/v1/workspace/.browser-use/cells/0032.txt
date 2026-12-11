@@ -1,0 +1,3 @@
+{'t': '过滤\n刷新\n新增\n删除\n提交\n审核\n业务', 'x': 599, 'y': 97, 'cls': 'kd-menu k-widget k-reset k-header k-menu'}
+{'t': '禁用', 'x': 448, 'y': 134, 'cls': 'k-item k-state-default kdmenuitem kdmenu'}
+{'t': '反禁用', 'x': 448, 'y': 161, 'cls': 'k-item k-state-default kdmenuitem kdmenu'}

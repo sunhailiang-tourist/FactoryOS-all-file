@@ -1,0 +1,185 @@
+{
+ "返回数据": [
+  {
+   "txt": "返回数据",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "过滤",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "刷新",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "新增",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "新增",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "复制",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "打开",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "删除",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "提交",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "提交",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "审核",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "审核",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "反审核",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "业务操作",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "禁用",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "反禁用",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "分配",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "取消分配",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "分配日志查询",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "同步",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "批改",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "文本翻译",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "s-HR同步",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "强制更新s-HR数据",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "s-HR同步日志",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "选项",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "选项",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "打印",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "预览",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "打印",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "打印所选单据",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "预览",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "预览所选单据",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "引入",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "引入",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "引入模板设置",
+   "visible": false,
+   "disabled": false
+  },
+  {
+   "txt": "引出",
+   "visible

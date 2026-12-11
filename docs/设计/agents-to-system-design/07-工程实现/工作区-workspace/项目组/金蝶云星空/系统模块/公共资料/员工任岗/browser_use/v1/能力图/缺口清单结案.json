@@ -1,0 +1,125 @@
+{
+  "schema_version": "arw.cfm.gap_verdict.v1",
+  "batch_id": "batch-450555c62dd0",
+  "judged_at": "2026-11-16T10:41:26.033599+00:00",
+  "policy_zh": "属实=补跑后仍缺；清除=补跑后已验证；未决=跳过/失败未有效验证。结案不改 L1，不升格 AI→真实层。",
+  "summary": {
+    "confirmed_gap": 4,
+    "cleared": 4,
+    "inconclusive": 5,
+    "skipped_no_block": 5
+  },
+  "list_trustworthiness": {
+    "confirmed_rate": 0.5,
+    "note_zh": "清单属实率 = confirmed_gap / (confirmed_gap + cleared)；分母为有效判定条数"
+  },
+  "items": [
+    {
+      "gap_id": "gap:DoNothing",
+      "capability_id": "DoNothing",
+      "display": "同步",
+      "batch_state": "done",
+      "verdict": "confirmed_gap",
+      "reason_zh": "补跑已执行仍未 verified：清单该项属实（能力仍缺）"
+    },
+    {
+      "gap_id": "gap:ShowDetails",
+      "capability_id": "ShowDetails",
+      "display": "人员详细信息",
+      "batch_state": "cleared",
+      "verdict": "cleared",
+      "reason_zh": "补跑后已 verified：首轮未摸到或清单该项不应再记为开放缺口"
+    },
+    {
+      "gap_id": "gap:main_chain",
+      "capability_id": "main_chain",
+      "display": "单据主链",
+      "batch_state": "done",
+      "verdict": "confirmed_gap",
+      "reason_zh": "补跑已执行仍未 verified：清单该项属实（能力仍缺）"
+    },
+    {
+      "gap_id": "gap:Allocate",
+      "capability_id": "Allocate",
+      "display": "分配",
+      "batch_state": "cleared",
+      "verdict": "cleared",
+      "reason_zh": "补跑后已 verified：首轮未摸到或清单该项不应再记为开放缺口"
+    },
+    {
+      "gap_id": "gap:BatchSave",
+      "capability_id": "BatchSave",
+      "display": "批量保存",
+      "batch_state": "done",
+      "verdict": "confirmed_gap",
+      "reason_zh": "补跑已执行仍未 verified：清单该项属实（能力仍缺）"
+    },
+    {
+      "gap_id": "gap:BillQuery",
+      "capability_id": "BillQuery",
+      "display": "单据查询(json)",
+      "batch_state": "done",
+      "verdict": "confirmed_gap",
+      "reason_zh": "补跑已执行仍未 verified：清单该项属实（能力仍缺）"
+    },
+    {
+      "gap_id": "gap:CancelAllocate",
+      "capability_id": "CancelAllocate",
+      "display": "取消分配",
+      "batch_state": "cleared",
+      "verdict": "cleared",
+      "reason_zh": "补跑后已 verified：首轮未摸到或清单该项不应再记为开放缺口"
+    },
+    {
+      "gap_id": "gap:CancelAssign",
+      "capability_id": "CancelAssign",
+      "display": "撤销",
+      "batch_state": "cleared",
+      "verdict": "cleared",
+      "reason_zh": "补跑后已 verified：首轮未摸到或清单该项不应再记为开放缺口"
+    },
+    {
+      "gap_id": "gap:ExecuteBillQuery",
+      "capability_id": "ExecuteBillQuery",
+      "display": "单据查询",
+      "batch_state": "failed_no_block",
+      "verdict": "inconclusive",
+      "reason_zh": "未完成有效补跑（failed_no_block）：trace.status=failed; code=explore_agent_failed"
+    },
+    {
+      "gap_id": "gap:None",
+      "capability_id": "None",
+      "display": "None",
+      "batch_state": "failed_no_block",
+      "verdict": "inconclusive",
+      "reason_zh": "未完成有效补跑（failed_no_block）：trace.status=failed; code=explore_agent_failed"
+    },
+    {
+      "gap_id": "gap:QueryBusinessInfo",
+      "capability_id": "QueryBusinessInfo",
+      "display": "元数据查询",
+      "batch_state": "failed_no_block",
+      "verdict": "inconclusive",
+      "reason_zh": "未完成有效补跑（failed_no_block）：trace.status=failed; code=explore_agent_failed"
+    },
+    {
+      "gap_id": "gap:SwitchOrg",
+      "capability_id": "SwitchOrg",
+      "display": "切换组织",
+      "batch_state": "failed_no_block",
+      "verdict": "inconclusive",
+      "reason_zh": "未完成有效补跑（failed_no_block）：trace.status=failed; code=explore_agent_failed"
+    },
+    {
+      "gap_id": "gap:WorkflowAudit",
+      "capability_id": "WorkflowAudit",
+      "display": "工作流审批",
+      "batch_state": "failed_no_block",
+      "verdict": "inconclusive",
+      "reason_zh": "未完成有效补跑（failed_no_block）：trace.status=failed; code=explore_agent_failed"
+    }
+  ],
+  "stale": true,
+  "superseded_by": "batch-b6ac473304fc",
+  "stale_at": "2026-11-17T06:42:41.683885+00:00"
+}

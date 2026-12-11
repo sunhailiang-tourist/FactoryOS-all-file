@@ -1,0 +1,116 @@
+[ok] click [471] link "确认" -> navigated to http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=NEZRNEFBJSQ0QUFJNEFBP3RzcnVERkE8cHRHSDxDQ0ByPHFDR0U8RUFBcEFxc3JEP0FENEFBOzRBQSN4czRBQUk0QUFySEV1RT9xdTxERnRxPENBQkA8SERAcTx1QHRIQ0hAQD9BdXA0QUE7NEFBenQpNEFBSTRBQXh1fiopIkRwQ3cqKSF4dSoge0ElQUFEIjRBQTs0QUF7ciA0QUFJNEZRNEFBVVJ3elZkWF57c1xweH1Sfn0je3Q0QUFJdXB7I3Q7NEFBVVJ3elR9cHF7dHNidCFhdCE0QUFJdXB7I3Q7NEFBVVgjU3gjcHF7dHNWInhzYX4nUn4gKTRBQUl1cHsjdDs0QUFVWCNTeCNwcXt0c1J0e3tidHIkeH59NEFBSXVweyN0OzRBQVVVeHR7c1N4I3Bxe3RzYnd%2BJ1F%2BInN0IjRBQUl1cHsjdDs0QUFVW3gjJGAleHJ6VXh7JHQiUXByel57czRBQUl1cHsjdDs0QUFVWHx2VXh7dFJ%2BfCAidCMjNEFBSXVweyN0OzRBQVViKSMkdHxjeCAjYSV7dDRBQUk0QUE0QUE7NEFBVWR9UHt7fidjcHF7dFJ%2BeyV8fVAlJH5XeHNzdH00QUFJdXB7I3Q7NEFBVVJ3emN%2BfntRcCJVfn0kW3AidnRcfnN0NEFBSXVweyN0OzRBQVVkfVJ3elR9cHF7dHNidCFhdCE0QUFJdXB7I3Q7NEFBVVJ7fiN0W2FjeCAjNEFBSXVweyN0NEZTNEZT&custparam=
+{'url': 'http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=NEZRNEFBJSQ0QUFJNEFBP3RzcnVERkE8cHRHSDxDQ0ByPHFDR0U8RUFBcEFxc3JEP0FENEFBOzRBQSN4czRBQUk0QUFySEV1RT9xdTxERnRxPENBQkA8SERAcTx1QHRIQ0hAQD9BdXA0QUE7NEFBenQpNEFBSTRBQXh1fiopIkRwQ3cqKSF4dSoge0ElQUFEIjRBQTs0QUF7ciA0QUFJNEZRNEFBVVJ3elZkWF57c1xweH1Sfn0je3Q0QUFJdXB7I3Q7NEFBVVJ3elR9cHF7dHNidCFhdCE0QUFJdXB7I3Q7NEFBVVgjU3gjcHF7dHNWInhzYX4nUn4gKTRBQUl1cHsjdDs0QUFVWCNTeCNwcXt0c1J0e3tidHIkeH59NEFBSXVweyN0OzRBQVVVeHR7c1N4I3Bxe3RzYnd%2BJ1F%2BInN0IjRBQUl1cHsjdDs0QUFVW3gjJGAleHJ6VXh7JHQiUXByel57czRBQUl1cHsjdDs0QUFVWHx2VXh7dFJ%2BfCAidCMjNEFBSXVweyN0OzRBQVViKSMkdHxjeCAjYSV7dDRBQUk0QUE0QUE7NEFBVWR9UHt7fidjcHF7dFJ%2BeyV8fVAlJH5XeHNzdH00QUFJdXB7I3Q7NEFBVVJ3emN%2BfntRcCJVfn0kW3AidnRcfnN0NEFBSXVweyN0OzRBQVVkfVJ3elR9cHF7dHNidCFhdCE0QUFJdXB7I3Q7NEFBVVJ7fiN0W2FjeCAjNEFBSXVweyN0NEZTNEZT&custparam=', 'title': '金蝶云星空', 'w': 1200, 'h': 728, 'sx': 0, 'sy': 0, 'pw': 1200, 'ph': 728}
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=NEZRNEFBJSQ0QUFJNEFBP3RzcnVERkE8cHRHSDxDQ0ByPHFDR0U8RUFBcEFxc3JEP0FENEFBOzRBQSN4czRBQUk0QUFySEV1RT9xdTxERnRxPENBQkA8SERAcTx1QHRIQ0hAQD9BdXA0QUE7NEFBenQpNEFBSTRBQXh1fiopIkRwQ3cqKSF4dSoge0ElQUFEIjRBQTs0QUF7ciA0QUFJNEZRNEFBVVJ3elZkWF57c1xweH1Sfn0je3Q0QUFJdXB7I3Q7NEFBVVJ3elR9cHF7dHNidCFhdCE0QUFJdXB7I3Q7NEFBVVgjU3gjcHF7dHNWInhzYX4nUn4gKTRBQUl1cHsjdDs0QUFVWCNTeCNwcXt0c1J0e3tidHIkeH59NEFBSXVweyN0OzRBQVVVeHR7c1N4I3Bxe3RzYnd%2BJ1F%2BInN0IjRBQUl1cHsjdDs0QUFVW3gjJGAleHJ6VXh7JHQiUXByel57czRBQUl1cHsjdDs0QUFVWHx2VXh7dFJ%2BfCAidCMjNEFBSXVweyN0OzRBQVViKSMkdHxjeCAjYSV7dDRBQUk0QUE0QUE7NEFBVWR9UHt7fidjcHF7dFJ%2BeyV8fVAlJH5XeHNzdH00QUFJdXB7I3Q7NEFBVVJ3emN%2BfntRcCJVfn0kW3AidnRcfnN0NEFBSXVweyN0OzRBQVVkfVJ3elR9cHF7dHNidCFhdCE0QUFJdXB7I3Q7NEFBVVJ7fiN0W2FjeCAjNEFBSXVweyN0NEZTNEZT&custparam=
+*[556] link "上海光梭未来"
+*[558] link "孙海亮"
+*[561] link "在线客服"
+*[563] link "帮助"
+*[565] link "消息"
+*[532] textbox
+*[533] textbox
+*[534] textbox
+*[571] tab selected
+*[572] tab
+新版主页
+*[576] link "切换方案"
+*[545] link "编辑方案"
+常用功能
+*[581] link "展开"
+暂无内容
+*[670] link "立即添加"
+人人报销
+*[586] link
+*[587] link "展开"
+取数时间：11-17 12:00 0 未还款的费用申请单 0 未还款的出差申请单 0 审核中的差旅费报销单 待办任务
+*[605] link "查看全部(0)"
+*[607] link
+*[608] link "展开"
+很抱歉，暂时没有相关数据~
+待处理监控消息
+*[613] link "查看全部(0)"
+*[615] link
+*[616] link "展开"
+很抱歉，暂时没有相关数据~
+企业新闻
+*[626] link "更多动态"
+*[628] link "展开"
+*[1110] listbox
+*[1111] option "用EBC，向管理要效益 未来40年，我们要靠什么？我们更应该靠管理 01-05 18:06 · Administrator"
+*[1117] option "企业自建新闻指引 帮助用户快速掌握企业新闻的发布方法 01-05 18:05 · Administrator"
+热门活动
+*[1145] link
+*[1148] link
+外部链接
+*[633] link "展开"
+*[635] link "查看全部"
+权限管理 基础资料分配 金蝶云星空安全防护专题 玩转金蝶云星空客户端 我的成长
+*[640] link "更多>"
+很抱歉，暂时没有相关数据~ ©1993-2026 金蝶国际软件集团有限公司版权所有
+*[649] link "|"
+*[651] link "金蝶云社区"
+*[653] link "关于我们"
+*[655] link "在线体验"
+*[657] link "|"
+*[659] link "|"
+*[661] link "客服热线 4008-836-836"
+*[535] textbox
+*[536] textbox
+*[537] textbox
+[/state]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=NEZRNEFBJSQ0QUFJNEFBP3RzcnVERkE8cHRHSDxDQ0ByPHFDR0U8RUFBcEFxc3JEP0FENEFBOzRBQSN4czRBQUk0QUFySEV1RT9xdTxERnRxPENBQkA8SERAcTx1QHRIQ0hAQD9BdXA0QUE7NEFBenQpNEFBSTRBQXh1fiopIkRwQ3cqKSF4dSoge0ElQUFEIjRBQTs0QUF7ciA0QUFJNEZRNEFBVVJ3elZkWF57c1xweH1Sfn0je3Q0QUFJdXB7I3Q7NEFBVVJ3elR9cHF7dHNidCFhdCE0QUFJdXB7I3Q7NEFBVVgjU3gjcHF7dHNWInhzYX4nUn4gKTRBQUl1cHsjdDs0QUFVWCNTeCNwcXt0c1J0e3tidHIkeH59NEFBSXVweyN0OzRBQVVVeHR7c1N4I3Bxe3RzYnd%2BJ1F%2BInN0IjRBQUl1cHsjdDs0QUFVW3gjJGAleHJ6VXh7JHQiUXByel57czRBQUl1cHsjdDs0QUFVWHx2VXh7dFJ%2BfCAidCMjNEFBSXVweyN0OzRBQVViKSMkdHxjeCAjYSV7dDRBQUk0QUE0QUE7NEFBVWR9UHt7fidjcHF7dFJ%2BeyV8fVAlJH5XeHNzdH00QUFJdXB7I3Q7NEFBVVJ3emN%2BfntRcCJVfn0kW3AidnRcfnN0NEFBSXVweyN0OzRBQVVkfVJ3elR9cHF7dHNidCFhdCE0QUFJdXB7I3Q7NEFBVVJ7fiN0W2FjeCAjNEFBSXVweyN0NEZTNEZT&custparam=
+*[556] link "上海光梭未来"
+*[558] link "孙海亮"
+*[561] link "在线客服"
+*[563] link "帮助"
+*[565] link "消息"
+*[532] textbox
+*[533] textbox
+*[534] textbox
+*[571] tab selected
+*[572] tab
+新版主页
+*[576] link "切换方案"
+*[545] link "编辑方案"
+常用功能
+*[581] link "展开"
+暂无内容
+*[670] link "立即添加"
+人人报销
+*[586] link
+*[587] link "展开"
+取数时间：11-17 12:00 0 未还款的费用申请单 0 未还款的出差申请单 0 审核中的差旅费报销单 待办任务
+*[605] link "查看全部(0)"
+*[607] link
+*[608] link "展开"
+很抱歉，暂时没有相关数据~
+待处理监控消息
+*[613] link "查看全部(0)"
+*[615] link
+*[616] link "展开"
+很抱歉，暂时没有相关数据~
+企业新闻
+*[626] link "更多动态"
+*[628] link "展开"
+*[1110] listbox
+*[1111] option "用EBC，向管理要效益 未来40年，我们要靠什么？我们更应该靠管理 01-05 18:06 · Administrator"
+*[1117] option "企业自建新闻指引 帮助用户快速掌握企业新闻的发布方法 01-05 18:05 · Administrator"
+热门活动
+*[1145] link
+*[1148] link
+外部链接
+*[633] link "展开"
+*[635] link "查看全部"
+权限管理 基础资料分配 金蝶云星空安全防护专题 玩转金蝶云星空客户端 我的成长
+*[640] link "更多>"
+很抱歉，暂时没有相关数据~ ©1993-2026 金蝶国际软件集团有限公司版权所有
+*[649] link "|"
+*[651] link "金蝶云社区"
+*[653] link "关于我们"
+*[655] link "在线体验"
+*[657] link "|"
+*[659] link "|"
+*[661] link "客服热线 4008-836-836"
+*[535] textbox
+*[536] textbox
+*[537] textbox
+[/state]

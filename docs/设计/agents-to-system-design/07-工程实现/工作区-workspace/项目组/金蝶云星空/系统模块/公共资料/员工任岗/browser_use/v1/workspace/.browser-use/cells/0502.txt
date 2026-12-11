@@ -1,0 +1,1 @@
+{'x': 311, 'y': 268, 'w': 1028, 'has_cb': True, 'cb_checked': False, 'lab': [317, 276, 0]}

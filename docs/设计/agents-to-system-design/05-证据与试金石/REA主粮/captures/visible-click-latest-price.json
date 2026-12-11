@@ -1,0 +1,44 @@
+{
+  "prep": {
+    "ok": true,
+    "text": "最新价格查询",
+    "r1": {
+      "x": 40,
+      "y": 755,
+      "w": 175,
+      "h": 29
+    },
+    "r2": {
+      "x": 40,
+      "y": 755,
+      "w": 175,
+      "h": 29
+    },
+    "display": "block",
+    "visibility": "visible"
+  },
+  "state": {
+    "tabs": [],
+    "titles": [
+      "主控台菜单"
+    ],
+    "itemRect": {
+      "x": 40,
+      "y": 755,
+      "w": 175,
+      "h": 29
+    }
+  },
+  "delegated": {
+    "ok": true,
+    "handlerCount": 0,
+    "calls": []
+  },
+  "state3": {
+    "tabs": [],
+    "titles": [
+      "主控台菜单"
+    ]
+  },
+  "n": 1
+}

@@ -1,0 +1,131 @@
+[ok] click [4803] button "select" -> page changed
+{'fallback': []}
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=
+[4694] file "c96af0e5-639c-494f-a07b-7d1f4fb32077-FPHOTO-EDITOR_file" (hidden)
+[552] link "上海光梭未来"
+[554] link "孙海亮"
+[557] link "在线客服"
+[559] link "帮助"
+[561] link "消息"
+[528] textbox
+[529] textbox
+[530] textbox
+[567] tab
+[568] tab
+[3857] tab "员工任岗 - 新增" selected
+[13134] tab "员工任岗信息列表"
+[4115] menuitem
+[3908] menuitem "新增 "
+[3920] menuitem "保存"
+[3932] menuitem "提交 "
+[3944] menuitem "审核 "
+[3956] menuitem
+[3959] menuitem "业务操作 "
+[3980] menuitem
+[3983] menuitem "人员详细信息"
+[4017] menuitem "列表"
+[4021] menuitem "选项 "
+[4041] menuitem "退出"
+[4463] tab "关键信息" selected
+[4473] tab "员工信息"
+关键信息 业务员类型
+[4631] listbox
+[4687] generic "支持ctrl+v粘贴截图"
+创建组织
+[4717] textbox = "100" disabled
+上海光梭未来 *
+[4727] checkbox "是否主岗位" unchecked
+所属部门
+[4740] button "select"
+[4743] textbox = "BM000012"
+业务部 * 使用组织
+[4758] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[4771] button "select"
+[4774] textbox = "GW000093"
+销售员 * 员工任岗编码
+[4782] textbox "保存时自动生成" = "0001_GW000093_1" disabled
+任岗开始日期
+[4785] combobox = "2026/11/16" collapsed
+[4790] button "select"
+* 员工
+[4803] button "select"
+[4806] textbox = "肖启波"
+肖启波 * 员工信息 性别
+[5024] textbox disabled
+移动电话
+[5049] textbox disabled
+固定电话
+[5052] textbox disabled
+电子邮箱
+[5055] textbox disabled
+联系地址
+[5062] textbox disabled
+描述
+[5071] button "CN"
+[5076] textbox
+[531] textbox
+[532] textbox
+[533] textbox
+*[5774] generic "员工列表 Close 我的方案 默认方案 快捷过滤   员工编号 select 请输入关键字后回车查询   员工姓名 select 请输入关键字后回车查询 保存 重置 第 1 1 页 / 1 页" focused
+*[29347] button "Close"
+*[6141] menuitem
+*[5826] menuitem "返回数据 "
+*[5856] menuitem "过滤"
+*[5860] menuitem "刷新"
+*[5864] menuitem
+*[5867] menuitem "新增 "
+*[5879] menuitem "修改"
+*[6005] menuitem
+*[6063] menuitem "退出"
+*[6773] combobox "员工编号" = "员工编号" collapsed
+*[6774] button "select"
+*[6841] listbox
+包含
+*[29520] textbox "请输入关键字后回车查询"
+*[29571] combobox "员工姓名" = "员工姓名" collapsed
+*[29572] button "select"
+*[29644] listbox
+包含
+*[29681] textbox "请输入关键字后回车查询"
+*[6514] link
+*[30318] link "设置"
+*[29915] link "员工姓名"
+*[30323] link "设置"
+*[29919] link "员工编号"
+*[30328] link "设置"
+*[29923] link "主任岗岗位"
+*[30333] link "设置"
+*[29927] link "主任岗开始日期"
+*[30338] link "设置"
+*[29931] link "移动电话"
+*[30343] link "设置"
+*[29935] link "固定电话"
+*[30348] link "设置"
+*[29939] link "电子邮箱"
+*[30353] link "设置"
+*[29943] link "来源于s-HR"
+*[30358] link "设置"
+*[29947] link "数据状态"
+*[30363] link "设置"
+*[29951] link "禁用状态"
+*[30368] link "设置"
+*[29955] link "联系地址"
+*[29993] textbox
+*[30018] textbox
+*[30043] textbox
+*[30068] textbox
+*[30093] textbox
+*[30118] textbox
+*[30143] textbox
+*[30168] textbox
+*[30193] textbox
+*[30218] textbox
+*[30243] textbox
+*[6594] textbox = "1"
+每页显示
+*[6608] combobox = "200" collapsed
+*[6609] button "select"
+行/
+共1行
+[/state]

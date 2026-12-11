@@ -1,0 +1,2 @@
+rect: {'x': 805, 'y': 440, 'w': 56, 'h': 24}
+金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageI

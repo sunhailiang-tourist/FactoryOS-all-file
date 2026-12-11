@@ -1,0 +1,100 @@
+[ok] click [4400] button "select" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=RVdiRVJSNjVFUlJaRVJSIyIlJ1UlJ1JNVlNQVE1UJ1dYTSIkV1JNUCZXVSYlJyVSJVdWRVJSTEVSUjQqJUVSUlpFUlJRJSVXUFFYVE1WI1AkTVQmUSZNI1NSVE1XJFMnU1UmJFVYUlVFUlJMRVJSLCY6RVJSWkVSUjBTLisqLzkiVSpUVSQsLCRSUzQuUi8kLkVSUkxFUlItJDFFUlJaRVdiRVJSZmMpLGd1aW8tJW0iKi9jMC80LSZFUlJaJyItNCZMRVJSZmMpLGUvIiMtJiVzJjJyJjJFUlJaJyItNCZMRVJSZmk0ZCo0IiMtJiVnMyolcjA4YzAxOkVSUlonIi00JkxFUlJmaTRkKjQiIy0mJWMmLS1zJiQ1KjAvRVJSWiciLTQmTEVSUmZmKiYtJWQqNCIjLSYlcykwOGIwMyUmM0VSUlonIi00JkxFUlJmbCo0NXE2KiQsZiotNSYzYiIkLG8tJUVSUlonIi00JkxFUlJmaS4oZiotJmMwLjEzJjQ0RVJSWiciLTQmTEVSUmZzOjQ1Ji50KjE0cjYtJkVSUlpFUlJFUlJMRVJSZnUvYS0tMDh0IiMtJmMwLTYuL2E2NTBoKiUlJi9FUlJaJyItNCZMRVJSZmMpLHQwMC1iIjNmMC81bCIzKCZtMCUmRVJSWiciLTQmTEVSUmZ1L2MpLGUvIiMtJiVzJjJyJjJFUlJaJyItNCZMRVJSZmMtMDQmbHJ0KjE0RVJSWiciLTQmRVdkRVdk&custparam=
+[4291] file "3e8e53ba-0423-4add-9b14-c3cf0ef0c0f3-FPHOTO-EDITOR_file" (hidden)
+[1072] link "上海光梭未来"
+[1171] link "孙海亮"
+[1478] link "在线客服"
+[1493] link "帮助"
+[1508] link "消息"
+[1548] textbox
+[1549] textbox
+[1550] textbox
+[1570] tab
+[1677] tab
+[3454] tab "员工任岗 - 新增" selected
+[5166] tab "员工任岗信息列表"
+[3712] menuitem
+[3505] menuitem "新增 "
+[3517] menuitem "保存"
+[3529] menuitem "提交 "
+[3541] menuitem "审核 "
+[3553] menuitem
+[3556] menuitem "业务操作 "
+[3577] menuitem
+[3580] menuitem "人员详细信息"
+[3614] menuitem "列表"
+[3618] menuitem "选项 "
+[3638] menuitem "退出"
+[4060] tab "关键信息" selected
+[4070] tab "员工信息"
+关键信息 业务员类型
+[4228] listbox
+[4284] generic "支持ctrl+v粘贴截图"
+创建组织
+[4314] textbox = "100" disabled
+上海光梭未来 *
+[4324] checkbox "是否主岗位" unchecked
+所属部门
+[4337] button "select"
+[4340] textbox = "BM000012"
+业务部 * 使用组织
+[4355] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[4368] button "select"
+[4371] textbox = "GW000093"
+销售员 * 员工任岗编码
+[4379] textbox "保存时自动生成" disabled
+任岗开始日期
+[4382] combobox = "2026/11/16" collapsed
+[4387] button "select"
+* 员工
+[4400] button "select"
+[4403] textbox
+* 员工信息 性别
+[4621] textbox disabled
+移动电话
+[4646] textbox disabled
+固定电话
+[4649] textbox disabled
+电子邮箱
+[4652] textbox disabled
+联系地址
+[4659] textbox disabled
+描述
+[4668] button "CN"
+[4673] textbox
+[1553] textbox
+[1554] textbox
+[1555] textbox
+*[28857] generic "员工列表 Close 我的方案 默认方案 快捷过滤   员工编号 select 请输入关键字后回车查询   员工姓名 select 请输入关键字后回车查询 保存 重置 已选 0 行 第 1 1 页 / 0" focused
+*[28863] button "Close"
+*[29223] menuitem
+*[28908] menuitem "返回数据 "
+*[28938] menuitem "过滤"
+*[28942] menuitem "刷新"
+*[28946] menuitem
+*[28949] menuitem "新增 "
+*[28961] menuitem "修改"
+*[29087] menuitem
+*[29145] menuitem "退出"
+*[29855] combobox "员工编号" = "员工编号" collapsed
+*[29856] button "select"
+*[29923] listbox
+包含
+*[29960] textbox "请输入关键字后回车查询"
+*[30011] combobox "员工姓名" = "员工姓名" collapsed
+*[30012] button "select"
+*[30084] listbox
+包含
+*[30121] textbox "请输入关键字后回车查询"
+*[29596] link
+*[29812] link "设置"
+*[29788] link
+*[29784] checkbox unchecked
+*[29676] textbox = "1"
+每页显示
+*[29690] combobox = "50" collapsed
+*[29691] button "select"
+行/
+共0行
+[/state]

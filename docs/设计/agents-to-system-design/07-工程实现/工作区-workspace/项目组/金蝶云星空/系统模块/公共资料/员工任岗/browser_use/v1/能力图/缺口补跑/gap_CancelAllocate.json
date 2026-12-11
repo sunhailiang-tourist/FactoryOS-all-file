@@ -1,0 +1,13 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:CancelAllocate",
+  "capability_id": "CancelAllocate",
+  "display": "取消分配",
+  "job_id": "5420e14c-b9f8-4224-98e6-9c4df3afa7fc",
+  "batch_id": "batch-64a54013f4e8",
+  "schedule_state": "blocked",
+  "round": 2,
+  "started_at": "2026-11-17T04:19:45.558531+00:00",
+  "finished_at": "2026-11-17T04:35:46.488623+00:00",
+  "result": "still_open"
+}

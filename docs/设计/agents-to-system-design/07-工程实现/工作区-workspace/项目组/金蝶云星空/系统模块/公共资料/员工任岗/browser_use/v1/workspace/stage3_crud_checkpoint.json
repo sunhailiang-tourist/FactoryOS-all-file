@@ -1,0 +1,337 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗信息列表（BD_NEWSTAFF，公共资料/员工任岗）",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+ "controls_found": [
+  {
+   "name": "员工任岗-新增页签",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 2155,
+    "note": "保存后标题自动转「员工任岗信息-修改」"
+   }
+  },
+  {
+   "name": "员工F7按钮",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 3091,
+    "page": "form_new",
+    "verified": "点击打开员工列表lookup"
+   }
+  },
+  {
+   "name": "员工列表lookup-返回数据",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 41150,
+    "page": "employee_lookup",
+    "note": "需先点行(k-state-selected)再返回数据；点行链接会误开员工资料层"
+   }
+  },
+  {
+   "name": "员工列表lookup-过滤输入",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 42426,
+    "page": "employee_lookup",
+    "placeholder": "请输入关键字后回车查询"
+   }
+  },
+  {
+   "name": "就任岗位F7按钮",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 3059,
+    "page": "form_new",
+    "verified": "点击打开岗位信息列表lookup(共11行)"
+   }
+  },
+  {
+   "name": "岗位列表lookup-返回数据",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 46372,
+    "page": "position_lookup"
+   }
+  },
+  {
+   "name": "所属部门(自动带出)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 3031,
+    "page": "form_new",
+    "value_seen": "BM000012 业务部",
+    "note": "选择就任岗位后自动填充,可F7改"
+   }
+  },
+  {
+   "name": "是否主岗位checkbox",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 3015,
+    "page": "form_new",
+    "state": "unchecked(新增)",
+    "note": "施发荣已有主任岗故未勾"
+   }
+  },
+  {
+   "name": "任岗开始日期",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 3073,
+    "page": "form_new",
+    "value": "2026/11/16(默认当天)",
+    "selectButton": 3078
+   }
+  },
+  {
+   "name": "描述textarea",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 3364,
+    "page": "form_new",
+    "verified": "agent-e2e-crud2 → 编辑 agent-e2e-crud2-upd2 → 保存读回一致",
+    "quirk": "bu.type被面板covered时用坐标点击+DOM.focus+type_text"
+   }
+  },
+  {
+   "name": "保存按钮",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 2208,
+    "page": "form_menu",
+    "verified": "两次点击均成功(新增+编辑)"
+   }
+  },
+  {
+   "name": "员工任岗编码(自动生成)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 3070,
+    "page": "form",
+    "value_seen": "LX216_GW000093_1",
+    "rule": "员工编码_岗位编码_序号"
+   }
+  },
+  {
+   "name": "退出(页签)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 2329,
+    "page": "form_menu",
+    "verified": "关闭单据页签释放业务锁"
+   }
+  },
+  {
+   "name": "列表-删除按钮",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3928,
+    "page": "list",
+    "verified": "勾选行后点击,直接删除成功(无确认弹窗)"
+   }
+  },
+  {
+   "name": "列表-行checkbox",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 50508,
+    "page": "list",
+    "quirk": "AX节点可能hidden,需坐标点击；勾选后状态栏=已选1行"
+   }
+  },
+  {
+   "name": "列表-快捷过滤输入框",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 49517,
+    "page": "list",
+    "verified": "LX216_GW000093→共1行; 0001→共13行",
+    "quirk": "清空后过滤模型粘滞,需重置/刷新配合"
+   }
+  },
+  {
+   "name": "列表-查询",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 4554,
+    "page": "list",
+    "note": "空关键字查询返回共0行(系统行为,两轮会话复现)"
+   }
+  },
+  {
+   "name": "列表-重置",
+   "role": "link",
+   "locator": {
+    "page": "list",
+    "xy": [
+     700,
+     205
+    ],
+    "verified": "清空过滤输入"
+   }
+  },
+  {
+   "name": "列表-刷新",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3905,
+    "page": "list",
+    "verified": "按当前过滤模型重查"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "step_id": "W1",
+   "phase": "read",
+   "action": "inspect",
+   "intent": "读:确认会话与列表状态(员工任岗信息列表, 过滤0001共13行)",
+   "locator": {
+    "tab": "员工任岗信息列表 [3851]"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "孙海亮登录态有效"
+  },
+  {
+   "step_id": "W2",
+   "phase": "write",
+   "action": "click+select",
+   "intent": "写-新增:员工F7 lookup 选择 LX216 施发荣(行选中+返回数据,避开行链接误开资料层)",
+   "locator": {
+    "f7": "员工 select按钮 [3091]",
+    "lookup": "员工列表弹窗",
+    "row": "LX216行(坐标 lx+180,454)",
+    "confirm": "返回数据 [41150]"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "员工字段=施发荣 ✓；lookup共35行"
+  },
+  {
+   "step_id": "W3",
+   "phase": "write",
+   "action": "click+select",
+   "intent": "写-新增:就任岗位F7 选择 GW000093 销售员",
+   "locator": {
+    "f7": "就任岗位 select按钮 [3059]",
+    "lookup": "岗位信息列表弹窗(共11行)",
+    "row": "GW000093行(坐标 lx+200,299)",
+    "confirm": "返回数据 [46372]"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "就任岗位=GW000093 销售员 ✓；所属部门自动带出=BM000012 业务部 ✓；是否主岗位保持不勾(该员工已有主任岗 LX216_GW000123_1)"
+  },
+  {
+   "step_id": "W4",
+   "phase": "write",
+   "action": "type",
+   "intent": "写-新增:描述填 agent-e2e-crud2",
+   "locator": {
+    "textarea": "描述 [3364] ≈(525,437)"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "bu.type 首次失败(Target covered by 面板[2167])；改坐标点击+DOM.focus+type_text 成功写入"
+  },
+  {
+   "step_id": "W5",
+   "phase": "write",
+   "action": "click",
+   "intent": "写-保存:提交新增表单",
+   "locator": {
+    "menu": "保存 [2208]"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "保存成功；员工任岗编码自动生成=LX216_GW000093_1[3070]；页签[2155]转「员工任岗信息-修改」；字段转只读展示"
+  },
+  {
+   "step_id": "W6",
+   "phase": "write",
+   "action": "type+click",
+   "intent": "写-编辑:描述改为 agent-e2e-crud2-upd2 并再次保存",
+   "locator": {
+    "textarea": "描述 [3364]",
+    "keys": "DOM.focus+selectAll+type_text",
+    "menu": "保存 [2208]"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "AX显示disabled但textarea DOM editable(disabled=false)；保存后读回 textarea.value=agent-e2e-crud2-upd2 ✓"
+  },
+  {
+   "step_id": "W7",
+   "phase": "read",
+   "action": "type",
+   "intent": "读-查询:列表快捷过滤 员工任岗编码 包含 LX216_GW000093 回车",
+   "locator": {
+    "textbox": "快捷过滤输入框 [37356→49517]",
+    "op": "包含"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "共1行: LX216_GW000093_1(施发荣/业务部/销售员/数据状态=创建) —— 新增落库验证一致"
+  },
+  {
+   "step_id": "W8",
+   "phase": "write",
+   "action": "click",
+   "intent": "写-删除前置:退出单据页签释放业务锁(上轮会话曾因锁冲突删除被拒)",
+   "locator": {
+    "tab": "员工任岗信息-修改 [2155]",
+    "menu": "退出 [2329]"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "页签关闭,无脏数据提示"
+  },
+  {
+   "step_id": "W9",
+   "phase": "write",
+   "action": "click+click",
+   "intent": "写-删除:勾选 LX216 行并点删除",
+   "locator": {
+    "checkbox": "行checkbox [50508](AX hidden,坐标325,276点击成功)",
+    "menu": "删除 [3928]"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "已选1行；删除直接执行(无确认弹窗)；列表变「很抱歉,暂时没有相关数据~」共0行 —— 删除成功"
+  },
+  {
+   "step_id": "W10",
+   "phase": "read",
+   "action": "query",
+   "intent": "读-删除复核与现场恢复:清过滤(重置)后空关键字查询=共0行(系统行为,与上轮一致);0001查询恢复共13行",
+   "locator": {
+    "reset": "重置 ≈(700,205)",
+    "query": "查询 [4554]",
+    "filter": "0001 回车"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "列表中已无 LX216_GW000093_1，仅剩其主任岗 LX216_GW000123_1(钣金生产部/生产/已审核) —— 删除持久化验证 ✓；注:过滤输入模型粘滞,清空后需重置/重查"
+  },
+  {
+   "step_id": "W11",
+   "phase": "write",
+   "action": "click",
+   "intent": "清理:关闭4个遗留单据页签(004修改/006查看×2/0001修改)释放全部业务锁",
+   "locator": {
+    "tabs": [
+     7279,
+     16610,
+     26920,
+     39259
+    ],
+    "exit": "各页签 退出"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=<state-token>",
+   "note": "仅剩「员工任岗信息列表」页签；后续阶段操作 0001/004/006 不再受锁限制"
+  }
+ ]
+}

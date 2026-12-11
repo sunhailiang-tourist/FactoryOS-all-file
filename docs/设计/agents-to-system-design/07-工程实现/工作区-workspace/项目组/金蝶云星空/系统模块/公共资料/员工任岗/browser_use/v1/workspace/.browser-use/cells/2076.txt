@@ -1,0 +1,1 @@
+{'links': [{'text': '取消', 'x': 653, 'y': 495, 'coveredBy': 'DIV.kd-ui-blockingExtention-item'}, {'text': '确认', 'x': 737, 'y': 495, 'coveredBy': 'DIV.kd-ui-blockingExtention-item'}], 'masks': [{'cls': 'k-overlay', 'z': '10002', 'disp': 'block', 'w': 1200, 'h': 728}], 'dialogs': 6}

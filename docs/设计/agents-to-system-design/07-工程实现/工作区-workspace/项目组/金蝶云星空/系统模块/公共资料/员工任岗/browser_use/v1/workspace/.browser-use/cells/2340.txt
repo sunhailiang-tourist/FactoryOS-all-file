@@ -1,0 +1,103 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=fC86fCoqbWx8KioyfCoqMFpeL1oxKlslLC1aLCUsXSksJTEpLColLVwsXi0oLV0qLzAofCoqJHwqKmthXHwqKjJ8KiouWTEpKl5bWSVbLi0oJSwuWTAlWlkwKiVcWV1eLl4uKS4xXVp8KiokfCoqY11xfCoqMnwqKmRlXlpqaV9xYihcK3JjbG5oYWUoZWAoX3wqKiR8KipkW2h8KioyfC86fCoqPjtgYz9NQUdkXEVZYWY7Z2ZrZF18KioyXllka10kfCoqPjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPkFrPGFrWVpkXVw%2FamFcSmdvO2docXwqKjJeWWRrXSR8Kio%2BQWs8YWtZWmRdXDtdZGRLXVtsYWdmfCoqMl5ZZGtdJHwqKj4%2BYV1kXDxha1laZF1cS2BnbzpnalxdanwqKjJeWWRrXSR8Kio%2BRGFrbEltYVtjPmFkbF1qOllbY0dkXHwqKjJeWWRrXSR8Kio%2BQWVfPmFkXTtnZWhqXWtrfCoqMl5ZZGtdJHwqKj5LcWtsXWVMYWhrSm1kXXwqKjJ8Kip8KiokfCoqPk1mOWRkZ29MWVpkXTtnZG1lZjltbGdAYVxcXWZ8KioyXllka10kfCoqPjtgY0xnZ2Q6WWo%2BZ2ZsRFlqX11FZ1xdfCoqMl5ZZGtdJHwqKj5NZjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPjtkZ2tdREpMYWhrfCoqMl5ZZGtdfC88fC88&custparam=
+[14553] file "fdcca2f1-878c-476c-895f-61cebf3ab6f2-FPHOTO-EDITOR_file" (hidden)
+[449] link "上海光梭未来"
+[451] link "孙海亮"
+[454] link "在线客服"
+[456] link "帮助"
+[458] link "消息"
+[427] textbox
+[428] textbox
+[429] textbox
+[464] tab
+[465] tab
+*[13727] tab "员工任岗 - 新增" selected
+*[13975] menuitem
+*[13768] menuitem "新增 "
+*[13780] menuitem "保存"
+*[13792] menuitem "提交 "
+*[13804] menuitem "审核 "
+*[13816] menuitem
+*[13819] menuitem "业务操作 "
+*[13840] menuitem
+*[13843] menuitem "人员详细信息"
+*[13877] menuitem "列表"
+*[13881] menuitem "选项 "
+*[13901] menuitem "退出"
+*[14322] tab "关键信息" selected
+*[14332] tab "员工信息"
+关键信息 业务员类型
+*[14490] listbox
+*[14546] generic "支持ctrl+v粘贴截图"
+创建组织
+*[14576] textbox = "100" disabled
+上海光梭未来 *
+*[14586] checkbox "是否主岗位" unchecked
+所属部门
+*[14599] button "select"
+*[14602] textbox focused
+* 使用组织
+*[14617] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+*[14630] button "select"
+*[14633] textbox
+* 员工任岗编码
+*[14641] textbox "保存时自动生成" disabled
+任岗开始日期
+*[14644] combobox = "2026/11/17" collapsed
+*[14649] button "select"
+* 员工
+*[14662] button "select"
+*[14665] textbox
+* 员工信息 性别
+*[14883] textbox disabled
+移动电话
+*[14908] textbox disabled
+固定电话
+*[14911] textbox disabled
+电子邮箱
+*[14914] textbox disabled
+联系地址
+*[14921] textbox disabled
+描述
+*[14930] button "CN"
+*[14935] textbox
+[430] textbox
+[431] textbox
+[432] textbox
+[/state]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=fC86fCoqbWx8KioyfCoqMFpeL1oxKlslLC1aLCUsXSksJTEpLColLVwsXi0oLV0qLzAofCoqJHwqKmthXHwqKjJ8KiouWTEpKl5bWSVbLi0oJSwuWTAlWlkwKiVcWV1eLl4uKS4xXVp8KiokfCoqY11xfCoqMnwqKmRlXlpqaV9xYihcK3JjbG5oYWUoZWAoX3wqKiR8KipkW2h8KioyfC86fCoqPjtgYz9NQUdkXEVZYWY7Z2ZrZF18KioyXllka10kfCoqPjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPkFrPGFrWVpkXVw%2FamFcSmdvO2docXwqKjJeWWRrXSR8Kio%2BQWs8YWtZWmRdXDtdZGRLXVtsYWdmfCoqMl5ZZGtdJHwqKj4%2BYV1kXDxha1laZF1cS2BnbzpnalxdanwqKjJeWWRrXSR8Kio%2BRGFrbEltYVtjPmFkbF1qOllbY0dkXHwqKjJeWWRrXSR8Kio%2BQWVfPmFkXTtnZWhqXWtrfCoqMl5ZZGtdJHwqKj5LcWtsXWVMYWhrSm1kXXwqKjJ8Kip8KiokfCoqPk1mOWRkZ29MWVpkXTtnZG1lZjltbGdAYVxcXWZ8KioyXllka10kfCoqPjtgY0xnZ2Q6WWo%2BZ2ZsRFlqX11FZ1xdfCoqMl5ZZGtdJHwqKj5NZjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPjtkZ2tdREpMYWhrfCoqMl5ZZGtdfC88fC88&custparam=
+[14553] file "fdcca2f1-878c-476c-895f-61cebf3ab6f2-FPHOTO-EDITOR_file" (hidden)
+[449] link "上海光梭未来"
+[451] link "孙海亮"
+[454] link "在线客服"
+[456] link "帮助"
+[458] link "消息"
+[427] textbox
+[428] textbox
+[429] textbox
+[464] tab
+[465] tab
+*[13727] tab "员工任岗 - 新增" selected
+*[13975] menuitem
+*[13768] menuitem "新增 "
+*[13780] menuitem "保存"
+*[13792] menuitem "提交 "
+*[13804] menuitem "审核 "
+*[13816] menuitem
+*[13819] menuitem "业务操作 "
+*[13840] menuitem
+*[13843] menuitem "人员详细信息"
+*[13877] menuitem "列表"
+*[13881] menuitem "选项 "
+*[13901] menuitem "退出"
+*[14322] tab "关键信息" selected
+*[14332] tab "员工信息"
+关键信息 业务员类型
+*[14490] listbox
+*[14546] generic "支持ctrl+v粘贴截图"
+创建组织
+*[14576] textbox = "100" disabled
+上海光梭未来 *
+*[14586] checkbox "是否主岗位" unchecked
+...
+[{"txt": "员工任岗 - 新增", "sel": true}, {"txt": "", "sel": false}, {"txt": "新增", "sel": false}, {"txt": "保存", "sel": false}, {"txt": "提交", "sel": false}, {"txt": "审核", "sel": false}, {"txt": "业务操作", "sel": false}, {"txt": "人员详细信息", "sel": false}, {"txt": "列表", "sel": false}, {"txt": "选项", "sel": false}, {"txt": "退出", "sel": false}]

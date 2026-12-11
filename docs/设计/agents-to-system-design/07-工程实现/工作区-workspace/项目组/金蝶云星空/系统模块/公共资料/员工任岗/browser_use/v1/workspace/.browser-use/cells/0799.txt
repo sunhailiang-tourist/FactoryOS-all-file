@@ -1,0 +1,1 @@
+{'id': 'fc2767da-1570-4100-9ccf-42f018bed1c2-FGROUPTOOLBAR-tbAddNewGroup_overflow', 'text': '新增分组', 'x': 0, 'y': 0, 'vis': False, 'style': 'display: none;'}

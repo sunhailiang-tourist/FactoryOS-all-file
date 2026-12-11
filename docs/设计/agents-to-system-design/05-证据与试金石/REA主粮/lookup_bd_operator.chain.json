@@ -1,0 +1,8 @@
+{
+  "verb": "lookup_bd_operator",
+  "har": "har/lookup_bd_operator-BD_OPERATOR.har",
+  "gold": "captures/auto/lookup_bd_operator.gold.json",
+  "banned_form_ids": [],
+  "auto_bound": true,
+  "auto_gold_from_har": true
+}

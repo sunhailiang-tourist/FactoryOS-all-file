@@ -1,0 +1,202 @@
+== stage1_login.json ==
+{
+ "page_title": "金蝶云星空",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCN...",
+ "steps": [
+  {
+   "step_id": "S1",
+   "phase": "navigate",
+   "action": "navigate",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "登录页加载，含用户名/密码输入框"
+  },
+  {
+   "step_id": "S2",
+   "phase": "login",
+   "action": "fill",
+   "intent": "填入用户名「孙海亮」与环境变量密码（明文未输出）",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "#user 已预填孙海亮；#password 通过 fill_input 写入 9 位密码"
+  },
+  {
+   "step_id": "S3",
+   "phase": "login",
+   "action": "click",
+   "intent": "点击「登录」按钮",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "弹出「该帐号已登录在线，确认让对方下线」，点确认"
+  },
+  {
+   "step_id": "S4",
+   "phase": "enter",
+   "action": "confirm_dialog",
+   "intent": "确认踢掉旧会话继续登录",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&...",
+   "note": "登录成功，进入新版主页"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "用户名输入框",
+   "locator": {
+    "backendNodeId": 5,
+    "css": "#user",
+    "role": "textbox"
+   },
+   "value": "孙海亮"
+  },
+  {
+   "name": "密码输入框",
+   "locator": {
+    "backendNode
+== phase1_entry_login.json ==
+{
+ "page_title": "金蝶云星空 - 员工任岗 - 新增 (BD_NEWSTAFF, 公共资料/员工任岗)",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEF...",
+ "controls_found": [
+  {
+   "name": "用户名",
+   "role": "textbox",
+   "locator": {
+    "page": "login",
+    "placeholder": "用户名",
+    "backendNodeId": 5,
+    "value": "孙海亮"
+   }
+  },
+  {
+   "name": "密码",
+   "role": "textbox",
+   "locator": {
+    "page": "login",
+    "css": "input[type=password]",
+    "backendNodeId": 6,
+    "input_type": "password",
+    "observed_mask": "•••••••••"
+   }
+  },
+  {
+   "name": "登录",
+   "role": "button",
+   "locator": {
+    "page": "login",
+    "backendNodeId": 22,
+    "text": "登录"
+   }
+  },
+  {
+   "name": "语言",
+   "role": "listbox",
+   "locator": {
+    "page": "login",
+    "value": "中文(简体)"
+   }
+  },
+  {
+   "name": "数据中心/账套",
+   "role": "listbox",
+   "locator": {
+    "page": "login",
+    "value": "上海光梭未来"
+   }
+  },
+  {
+   "name": "在线会话冲突-确认",
+   "role": "link",
+   "locator": {
+    "page": "login-dialog",
+    "text": "确认",
+    "css": "a.KDButton.BlueButtonStyle",
+    "x": 737,
+    "y": 495
+   },
+   "note": "对话框「该帐号已登录在线，确认让对方下线,」"
+  },
+  {
+   "name": "在线会话冲突-取消",
+   "role": "link",
+   "locator": {
+    "page": "login-dialog",
+    "text": "取消",
+    "css": "a.KDButton.btn-gray
+== stage1_entry_login_result_v2.json ==
+{
+ "page_title": "金蝶云星空 - 员工任岗 - 新增（BD_NEWSTAFF，公共资料/员工任岗）",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=ei04eigoa2p6KCgweigoKiYqLVsrWSwjW1kqWiMqJlouIy8sWiYjLC0nKlcuK1knK1xXeigoInooKGlfWnooKDB6KChZLVwpLFxZLyMrWystIyomJ1wjWC5YKiNYWy0rLSwvWFdaLSZ6KCgieigoYVtveigoMHooKFxaJ2ApV3AnJ...",
+ "controls_found": [
+  {
+   "name": "用户名",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5,
+    "dom_id": "user",
+    "value": "孙海亮",
+    "page": "login"
+   }
+  },
+  {
+   "name": "密码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 6,
+    "dom_id": "password",
+    "secret": "***",
+    "page": "login"
+   }
+  },
+  {
+   "name": "登录",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 22,
+    "page": "login"
+   }
+  },
+  {
+   "name": "数据中心/账号(上海光梭未来)",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId": 33,
+    "page": "login"
+   }
+  },
+  {
+   "name": "语言(中文(简体))",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId": 157,
+    "page": "login"
+   }
+  },
+  {
+   "name": "主控台菜单",
+   "role": "button",
+   "locator": {
+    "css": ".kd_SystemMenu",
+    "title": "主控台菜单",
+    "click_xy": [
+     66,
+     61
+    ],
+    "page": "console"
+   }
+  },
+  {
+   "name": "公共资料 > 员工任岗",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 3131,
+    "group": "基础资料/公共资料",
+    "page": "console-menu"
+   }
+  },
+  {
+   "name": "员工任岗 - 新增",
+   "role": "tab",
+   "locator": {
+    "backendNode

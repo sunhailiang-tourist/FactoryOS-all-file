@@ -1,0 +1,13 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:DoNothing",
+  "capability_id": "DoNothing",
+  "display": "同步",
+  "job_id": "d9c617fb-11bd-4512-b04e-8dd42b5312eb",
+  "batch_id": "batch-ebc3d93e98d3",
+  "schedule_state": "running",
+  "round": 1,
+  "started_at": "2026-11-17T05:27:58.734423+00:00",
+  "finished_at": null,
+  "result": null
+}

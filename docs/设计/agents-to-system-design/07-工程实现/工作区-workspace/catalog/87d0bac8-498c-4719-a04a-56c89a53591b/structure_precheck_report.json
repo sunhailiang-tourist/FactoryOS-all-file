@@ -1,0 +1,12 @@
+{
+  "project_id": "87d0bac8-498c-4719-a04a-56c89a53591b",
+  "functions": 3879,
+  "modules": 901,
+  "sop_ready": 1332,
+  "blocked": 1611,
+  "sop_ready_leaves": 3879,
+  "mode": "restored_after_rediscover",
+  "dedupe_policy": "form_id_within_module",
+  "catalog_phase": "structure_prechecked",
+  "restored_leaves": 3879
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "TABLE_CATALOG": "x",
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "T_DEMO_OBJ",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_CATALOG": "x",
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "t_demo_aux",
+    "TABLE_TYPE": "BASE TABLE"
+  }
+]

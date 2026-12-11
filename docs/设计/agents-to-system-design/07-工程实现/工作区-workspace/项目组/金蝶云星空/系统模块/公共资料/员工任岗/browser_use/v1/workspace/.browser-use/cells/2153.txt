@@ -1,0 +1,4 @@
+REPO_ROOT: /Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/后端-api/.venv/lib/python3.14
+paths type: <class 'module'>
+paths err 'module' object is not iterable
+env file hits: ['/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/后端-api/adapters/browser_use/.env']

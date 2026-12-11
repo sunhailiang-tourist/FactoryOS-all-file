@@ -1,0 +1,3 @@
+{'x': 662, 'y': 310}
+visible filled inputs: []
+dialog still open: []

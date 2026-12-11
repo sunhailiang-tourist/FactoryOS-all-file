@@ -1,0 +1,3 @@
+checkbox cell: {'x': 325, 'y': 285}
+row selection state: {'cls': 'k-state-selected kd-state-selected', 'checked': True, 'sel': True}
+已选 1 行

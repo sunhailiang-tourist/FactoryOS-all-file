@@ -1,0 +1,233 @@
+{
+  "schema": "arw.corroboration.pack.v1",
+  "form_id": "BD_NEWSTAFF",
+  "object_keys": {
+    "form_id": "BD_NEWSTAFF"
+  },
+  "openapi": {
+    "status": "exact",
+    "candidates": [
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "删除",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.Delete"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "查看",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.View"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "暂存",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.Draft"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "保存",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.Save"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "提交",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.Submit"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "审核",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.Audit"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "反审核",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.UnAudit"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "禁用",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.Forbid"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "反禁用",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.Enable"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "分配",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.Allocate"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "取消分配",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.CancelAllocate"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "撤销",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.CancelAssign"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "同步",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.DoNothing"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "None",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.None"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "登录",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.ValidateUser"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "批量保存",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.BatchSave"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "单据查询",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.ExecuteBillQuery"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "单据查询(json)",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.BillQuery"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "元数据查询",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.QueryBusinessInfo"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "工作流审批",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.WorkflowAudit"
+        }
+      },
+      {
+        "method": "操作",
+        "path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc",
+        "summary": "切换组织",
+        "source_ref": {
+          "channel": "openapi",
+          "form_id": "BD_NEWSTAFF",
+          "id": "BD_NEWSTAFF.SwitchOrg"
+        }
+      }
+    ],
+    "reason": ""
+  },
+  "sql": {
+    "status": "miss",
+    "tables_hit": [],
+    "fields_hint": [],
+    "source_ref": {},
+    "reason": "sql_resolve_miss:BD_NEWSTAFF"
+  },
+  "rules_status": "miss",
+  "rules_excerpt": [],
+  "generated_at": "2026-11-17T07:52:17+00:00"
+}

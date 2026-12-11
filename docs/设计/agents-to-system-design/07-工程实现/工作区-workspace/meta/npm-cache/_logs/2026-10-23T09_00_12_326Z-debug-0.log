@@ -1,0 +1,223 @@
+0 verbose cli /opt/homebrew/Cellar/node@22/22.22.0/bin/node /opt/homebrew/bin/npm
+1 info using npm@10.9.4
+2 info using node@v22.22.0
+3 silly config load:file:/opt/homebrew/Cellar/node@22/22.22.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/meta/npm-cache/_npx/af752b90495482d7/node_modules/frida/build/abi-bits/.npmrc
+5 silly config load:file:/Users/aixiaoxiang/.npmrc
+6 silly config load:file:/opt/homebrew/etc/npmrc
+7 verbose title npm install node-gyp
+8 verbose argv "install" "node-gyp"
+9 verbose logfile logs-max:10 dir:/Users/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/meta/npm-cache/_logs/2026-10-23T09_00_12_326Z-
+10 verbose logfile /Users/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/meta/npm-cache/_logs/2026-10-23T09_00_12_326Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest node-gyp@*
+15 silly packumentCache full:https://registry.npmjs.org/node-gyp cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/node-gyp 2048ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/node-gyp set size:undefined disposed:false
+18 silly placeDep ROOT node-gyp@12.4.0 OK for: abi-bits@1.0.0 want: *
+19 silly fetch manifest tar@^7.5.4
+20 silly packumentCache full:https://registry.npmjs.org/tar cache-miss
+21 silly fetch manifest nopt@^9.0.0
+22 silly packumentCache full:https://registry.npmjs.org/nopt cache-miss
+23 silly fetch manifest which@^6.0.0
+24 silly packumentCache full:https://registry.npmjs.org/which cache-miss
+25 silly fetch manifest semver@^7.3.5
+26 silly packumentCache full:https://registry.npmjs.org/semver cache-miss
+27 silly fetch manifest undici@^6.25.0
+28 silly packumentCache full:https://registry.npmjs.org/undici cache-miss
+29 silly fetch manifest proc-log@^6.0.0
+30 silly packumentCache full:https://registry.npmjs.org/proc-log cache-miss
+31 silly fetch manifest env-paths@^2.2.0
+32 silly packumentCache full:https://registry.npmjs.org/env-paths cache-miss
+33 silly fetch manifest tinyglobby@^0.2.12
+34 silly packumentCache full:https://registry.npmjs.org/tinyglobby cache-miss
+35 silly fetch manifest graceful-fs@^4.2.6
+36 silly packumentCache full:https://registry.npmjs.org/graceful-fs cache-miss
+37 http cache https://registry.npmjs.org/which 15ms (cache hit)
+38 silly packumentCache full:https://registry.npmjs.org/which set size:70147 disposed:false
+39 silly fetch manifest exponential-backoff@^3.1.1
+40 silly packumentCache full:https://registry.npmjs.org/exponential-backoff cache-miss
+41 http cache https://registry.npmjs.org/semver 16ms (cache hit)
+42 silly packumentCache full:https://registry.npmjs.org/semver set size:246128 disposed:false
+43 http fetch GET 200 https://registry.npmjs.org/tar 564ms (cache miss)
+44 silly packumentCache full:https://registry.npmjs.org/tar set size:undefined disposed:false
+45 http fetch GET 200 https://registry.npmjs.org/tinyglobby 848ms (cache miss)
+46 silly packumentCache full:https://registry.npmjs.org/tinyglobby set size:undefined disposed:false
+47 http fetch GET 200 https://registry.npmjs.org/nopt 1063ms (cache miss)
+48 silly packumentCache full:https://registry.npmjs.org/nopt set size:undefined disposed:false
+49 http fetch GET 200 https://registry.npmjs.org/proc-log 1364ms (cache miss)
+50 silly packumentCache full:https://registry.npmjs.org/proc-log set size:undefined disposed:false
+51 http fetch GET 200 https://registry.npmjs.org/exponential-backoff 1477ms (cache miss)
+52 silly packumentCache full:https://registry.npmjs.org/exponential-backoff set size:undefined disposed:false
+53 http fetch GET 200 https://registry.npmjs.org/env-paths 1593ms (cache miss)
+54 silly packumentCache full:https://registry.npmjs.org/env-paths set size:undefined disposed:false
+55 http fetch GET 200 https://registry.npmjs.org/undici 2843ms (cache miss)
+56 silly packumentCache full:https://registry.npmjs.org/undici set size:undefined disposed:false
+57 http fetch GET 200 https://registry.npmjs.org/graceful-fs 3418ms (cache miss)
+58 silly packumentCache full:https://registry.npmjs.org/graceful-fs set size:undefined disposed:false
+59 silly placeDep ROOT env-paths@2.2.1 OK for: node-gyp@12.4.0 want: ^2.2.0
+60 silly placeDep ROOT exponential-backoff@3.1.3 OK for: node-gyp@12.4.0 want: ^3.1.1
+61 silly placeDep ROOT graceful-fs@4.2.11 OK for: node-gyp@12.4.0 want: ^4.2.6
+62 silly placeDep ROOT nopt@9.0.0 OK for: node-gyp@12.4.0 want: ^9.0.0
+63 silly placeDep ROOT proc-log@6.1.0 OK for: node-gyp@12.4.0 want: ^6.0.0
+64 silly placeDep ROOT semver@7.8.5 OK for: node-gyp@12.4.0 want: ^7.3.5
+65 silly placeDep ROOT tar@7.5.22 OK for: node-gyp@12.4.0 want: ^7.5.4
+66 silly placeDep ROOT tinyglobby@0.2.17 OK for: node-gyp@12.4.0 want: ^0.2.12
+67 silly placeDep ROOT undici@6.29.1 OK for: node-gyp@12.4.0 want: ^6.25.0
+68 silly placeDep ROOT which@6.0.1 OK for: node-gyp@12.4.0 want: ^6.0.0
+69 silly fetch manifest abbrev@^4.0.0
+70 silly packumentCache full:https://registry.npmjs.org/abbrev cache-miss
+71 silly fetch manifest chownr@^3.0.0
+72 silly packumentCache full:https://registry.npmjs.org/chownr cache-miss
+73 silly fetch manifest yallist@^5.0.0
+74 silly packumentCache full:https://registry.npmjs.org/yallist cache-miss
+75 silly fetch manifest minipass@^7.1.2
+76 silly packumentCache full:https://registry.npmjs.org/minipass cache-miss
+77 silly fetch manifest minizlib@^3.1.0
+78 silly packumentCache full:https://registry.npmjs.org/minizlib cache-miss
+79 silly fetch manifest @isaacs/fs-minipass@^4.0.0
+80 silly packumentCache full:https://registry.npmjs.org/@isaacs%2ffs-minipass cache-miss
+81 silly fetch manifest fdir@^6.5.0
+82 silly packumentCache full:https://registry.npmjs.org/fdir cache-miss
+83 silly fetch manifest picomatch@^4.0.4
+84 silly packumentCache full:https://registry.npmjs.org/picomatch cache-miss
+85 silly fetch manifest isexe@^4.0.0
+86 silly packumentCache full:https://registry.npmjs.org/isexe cache-miss
+87 http cache https://registry.npmjs.org/chownr 6ms (cache hit)
+88 silly packumentCache full:https://registry.npmjs.org/chownr set size:22157 disposed:false
+89 http cache https://registry.npmjs.org/isexe 7ms (cache hit)
+90 silly packumentCache full:https://registry.npmjs.org/isexe set size:31756 disposed:false
+91 http cache https://registry.npmjs.org/minipass 8ms (cache hit)
+92 silly packumentCache full:https://registry.npmjs.org/minipass set size:276925 disposed:false
+93 http fetch GET 200 https://registry.npmjs.org/abbrev 206ms (cache miss)
+94 silly packumentCache full:https://registry.npmjs.org/abbrev set size:undefined disposed:false
+95 http fetch GET 200 https://registry.npmjs.org/minizlib 245ms (cache miss)
+96 silly packumentCache full:https://registry.npmjs.org/minizlib set size:undefined disposed:false
+97 http fetch GET 200 https://registry.npmjs.org/yallist 245ms (cache miss)
+98 silly packumentCache full:https://registry.npmjs.org/yallist set size:undefined disposed:false
+99 http fetch GET 200 https://registry.npmjs.org/@isaacs%2ffs-minipass 266ms (cache miss)
+100 silly packumentCache full:https://registry.npmjs.org/@isaacs%2ffs-minipass set size:undefined disposed:false
+101 http fetch GET 200 https://registry.npmjs.org/picomatch 480ms (cache miss)
+102 silly packumentCache full:https://registry.npmjs.org/picomatch set size:undefined disposed:false
+103 http fetch GET 200 https://registry.npmjs.org/fdir 985ms (cache miss)
+104 silly packumentCache full:https://registry.npmjs.org/fdir set size:undefined disposed:false
+105 silly placeDep ROOT abbrev@4.0.0 OK for: nopt@9.0.0 want: ^4.0.0
+106 silly placeDep ROOT @isaacs/fs-minipass@4.0.1 OK for: tar@7.5.22 want: ^4.0.0
+107 silly placeDep ROOT chownr@3.0.0 OK for: tar@7.5.22 want: ^3.0.0
+108 silly placeDep ROOT minipass@7.1.3 OK for: tar@7.5.22 want: ^7.1.2
+109 silly placeDep ROOT minizlib@3.1.0 OK for: tar@7.5.22 want: ^3.1.0
+110 silly placeDep ROOT yallist@5.0.0 OK for: tar@7.5.22 want: ^5.0.0
+111 silly fetch manifest minipass@^7.0.4
+112 silly packumentCache full:https://registry.npmjs.org/minipass cache-hit
+113 silly placeDep ROOT fdir@6.5.0 OK for: tinyglobby@0.2.17 want: ^6.5.0
+114 silly placeDep ROOT picomatch@4.0.7 OK for: tinyglobby@0.2.17 want: ^4.0.4
+115 silly placeDep ROOT isexe@4.0.0 OK for: which@6.0.1 want: ^4.0.0
+116 silly reify moves {}
+117 silly audit bulk request {
+117 silly audit   'node-gyp': [ '12.4.0' ],
+117 silly audit   'env-paths': [ '2.2.1' ],
+117 silly audit   'exponential-backoff': [ '3.1.3' ],
+117 silly audit   'graceful-fs': [ '4.2.11' ],
+117 silly audit   nopt: [ '9.0.0' ],
+117 silly audit   'proc-log': [ '6.1.0' ],
+117 silly audit   semver: [ '7.8.5' ],
+117 silly audit   tar: [ '7.5.22' ],
+117 silly audit   tinyglobby: [ '0.2.17' ],
+117 silly audit   undici: [ '6.29.1' ],
+117 silly audit   which: [ '6.0.1' ],
+117 silly audit   abbrev: [ '4.0.0' ],
+117 silly audit   '@isaacs/fs-minipass': [ '4.0.1' ],
+117 silly audit   chownr: [ '3.0.0' ],
+117 silly audit   minipass: [ '7.1.3' ],
+117 silly audit   minizlib: [ '3.1.0' ],
+117 silly audit   yallist: [ '5.0.0' ],
+117 silly audit   fdir: [ '6.5.0' ],
+117 silly audit   picomatch: [ '4.0.7' ],
+117 silly audit   isexe: [ '4.0.0' ]
+117 silly audit }
+118 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz 0ms (cache hit)
+119 http cache isexe@https://registry.npmjs.org/isexe/-/isexe-4.0.0.tgz 0ms (cache hit)
+120 http cache yallist@https://registry.npmjs.org/yallist/-/yallist-5.0.0.tgz 0ms (cache hit)
+121 http cache minipass@https://registry.npmjs.org/minipass/-/minipass-7.1.3.tgz 0ms (cache hit)
+122 http cache fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 0ms (cache hit)
+123 http cache minizlib@https://registry.npmjs.org/minizlib/-/minizlib-3.1.0.tgz 0ms (cache hit)
+124 http cache abbrev@https://registry.npmjs.org/abbrev/-/abbrev-4.0.0.tgz 0ms (cache hit)
+125 http cache @isaacs/fs-minipass@https://registry.npmjs.org/@isaacs/fs-minipass/-/fs-minipass-4.0.1.tgz 0ms (cache hit)
+126 http cache undici@https://registry.npmjs.org/undici/-/undici-6.29.1.tgz 0ms (cache hit)
+127 http cache chownr@https://registry.npmjs.org/chownr/-/chownr-3.0.0.tgz 0ms (cache hit)
+128 http cache tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz 0ms (cache hit)
+129 http cache which@https://registry.npmjs.org/which/-/which-6.0.1.tgz 0ms (cache hit)
+130 http cache nopt@https://registry.npmjs.org/nopt/-/nopt-9.0.0.tgz 0ms (cache hit)
+131 http cache semver@https://registry.npmjs.org/semver/-/semver-7.8.5.tgz 0ms (cache hit)
+132 http cache tar@https://registry.npmjs.org/tar/-/tar-7.5.22.tgz 0ms (cache hit)
+133 http cache graceful-fs@https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz 0ms (cache hit)
+134 http cache proc-log@https://registry.npmjs.org/proc-log/-/proc-log-6.1.0.tgz 0ms (cache hit)
+135 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz. Extracting by manifest.
+136 silly tarball no local data for isexe@https://registry.npmjs.org/isexe/-/isexe-4.0.0.tgz. Extracting by manifest.
+137 silly tarball no local data for yallist@https://registry.npmjs.org/yallist/-/yallist-5.0.0.tgz. Extracting by manifest.
+138 http cache exponential-backoff@https://registry.npmjs.org/exponential-backoff/-/exponential-backoff-3.1.3.tgz 0ms (cache hit)
+139 http cache node-gyp@https://registry.npmjs.org/node-gyp/-/node-gyp-12.4.0.tgz 0ms (cache hit)
+140 silly tarball no local data for fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz. Extracting by manifest.
+141 silly tarball no local data for minizlib@https://registry.npmjs.org/minizlib/-/minizlib-3.1.0.tgz. Extracting by manifest.
+142 silly tarball no local data for abbrev@https://registry.npmjs.org/abbrev/-/abbrev-4.0.0.tgz. Extracting by manifest.
+143 silly tarball no local data for @isaacs/fs-minipass@https://registry.npmjs.org/@isaacs/fs-minipass/-/fs-minipass-4.0.1.tgz. Extracting by manifest.
+144 silly tarball no local data for undici@https://registry.npmjs.org/undici/-/undici-6.29.1.tgz. Extracting by manifest.
+145 silly tarball no local data for chownr@https://registry.npmjs.org/chownr/-/chownr-3.0.0.tgz. Extracting by manifest.
+146 silly tarball no local data for tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz. Extracting by manifest.
+147 silly tarball no local data for which@https://registry.npmjs.org/which/-/which-6.0.1.tgz. Extracting by manifest.
+148 silly tarball no local data for nopt@https://registry.npmjs.org/nopt/-/nopt-9.0.0.tgz. Extracting by manifest.
+149 silly tarball no local data for tar@https://registry.npmjs.org/tar/-/tar-7.5.22.tgz. Extracting by manifest.
+150 silly tarball no local data for graceful-fs@https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz. Extracting by manifest.
+151 silly tarball no local data for proc-log@https://registry.npmjs.org/proc-log/-/proc-log-6.1.0.tgz. Extracting by manifest.
+152 http cache env-paths@https://registry.npmjs.org/env-paths/-/env-paths-2.2.1.tgz 0ms (cache hit)
+153 silly tarball no local data for exponential-backoff@https://registry.npmjs.org/exponential-backoff/-/exponential-backoff-3.1.3.tgz. Extracting by manifest.
+154 silly tarball no local data for node-gyp@https://registry.npmjs.org/node-gyp/-/node-gyp-12.4.0.tgz. Extracting by manifest.
+155 silly tarball no local data for env-paths@https://registry.npmjs.org/env-paths/-/env-paths-2.2.1.tgz. Extracting by manifest.
+156 http fetch GET 200 https://registry.npmjs.org/yallist/-/yallist-5.0.0.tgz 228ms (cache miss)
+157 http fetch GET 200 https://registry.npmjs.org/abbrev/-/abbrev-4.0.0.tgz 225ms (cache miss)
+158 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 287ms
+159 silly audit report {}
+160 http fetch GET 200 https://registry.npmjs.org/@isaacs/fs-minipass/-/fs-minipass-4.0.1.tgz 292ms (cache miss)
+161 http fetch GET 200 https://registry.npmjs.org/minizlib/-/minizlib-3.1.0.tgz 499ms (cache miss)
+162 http fetch GET 200 https://registry.npmjs.org/proc-log/-/proc-log-6.1.0.tgz 507ms (cache miss)
+163 http fetch GET 200 https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 513ms (cache miss)
+164 http fetch GET 200 https://registry.npmjs.org/exponential-backoff/-/exponential-backoff-3.1.3.tgz 515ms (cache miss)
+165 http fetch GET 200 https://registry.npmjs.org/env-paths/-/env-paths-2.2.1.tgz 586ms (cache miss)
+166 http fetch GET 200 https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz 920ms (cache miss)
+167 http fetch GET 200 https://registry.npmjs.org/isexe/-/isexe-4.0.0.tgz 920ms (cache miss)
+168 http fetch GET 200 https://registry.npmjs.org/chownr/-/chownr-3.0.0.tgz 1108ms (cache miss)
+169 http fetch GET 200 https://registry.npmjs.org/which/-/which-6.0.1.tgz 1315ms (cache miss)
+170 http fetch GET 200 https://registry.npmjs.org/nopt/-/nopt-9.0.0.tgz 1554ms (cache miss)
+171 http fetch GET 200 https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz 1626ms (cache miss)
+172 http fetch GET 200 https://registry.npmjs.org/undici/-/undici-6.29.1.tgz 2351ms (cache miss)
+173 http fetch GET 200 https://registry.npmjs.org/node-gyp/-/node-gyp-12.4.0.tgz 2935ms (cache miss)
+174 http fetch GET 200 https://registry.npmjs.org/tar/-/tar-7.5.22.tgz 3137ms (cache miss)
+175 http fetch GET 200 https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz 3899ms (cache miss)
+176 silly ADD node_modules/isexe
+177 silly ADD node_modules/picomatch
+178 silly ADD node_modules/fdir
+179 silly ADD node_modules/yallist
+180 silly ADD node_modules/minizlib
+181 silly ADD node_modules/minipass
+182 silly ADD node_modules/chownr
+183 silly ADD node_modules/@isaacs/fs-minipass
+184 silly ADD node_modules/abbrev
+185 silly ADD node_modules/which
+186 silly ADD node_modules/undici
+187 silly ADD node_modules/tinyglobby
+188 silly ADD node_modules/tar
+189 silly ADD node_modules/semver
+190 silly ADD node_modules/proc-log
+191 silly ADD node_modules/nopt
+192 silly ADD node_modules/graceful-fs
+193 silly ADD node_modules/exponential-backoff
+194 silly ADD node_modules/env-paths
+195 silly ADD node_modules/node-gyp
+196 verbose cwd /Users/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/meta/npm-cache/_npx/af752b90495482d7/node_modules/frida/build/abi-bits
+197 verbose os Darwin 25.3.0
+198 verbose node v22.22.0
+199 verbose npm  v10.9.4
+200 verbose exit 0
+201 info ok

@@ -1,0 +1,2502 @@
+[
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_API_WHITEIPSET",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_ComBrand",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_ComBrand_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_ComBrandGroup",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_ComBrandGroup_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_FLEXSITEMDETAILV",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_GoodsType",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_GoodsType_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_KTMDELETELOG",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_MATERIAL",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_MATERIALAUXPTYENTRY",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_RETAILSERIALLIST",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_SHOPPE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_SHOPPE_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_SHOPPEENTRY",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_SpecialAttributeEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BD_TRANTABLE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BOS_METADATACONTROL",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BS_MutiBranch",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_BS_MutiOrg",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_CARDTYPE_MATERIAL",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_Credit_Adjust",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_Credit_AdjustEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_Credit_Archives",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_Credit_Archives_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_Credit_Refound",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_Cus_MaterialGroup",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_EC_INVOICE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_ElecTaxNo_ActionFlow",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_Group_BranchSet",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_Group_Materials",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_HW_BranchType",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_HW_BranchType_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_HW_CCPQueue",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_HW_MaterialSource",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_HW_MaterialSource_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_HW_OpenProductInfo",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_HW_ParamsConfigTable",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_HW_PAYMENT",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_HW_REFUND",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_HW_RFIDQueue",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_Import_BaseDataLog",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_INITGUIDEBASICDATA",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_INITGUIDEBASICDATA_l",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_JJ_CustomerFrom",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_JJ_CustomerFrom_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_Abnormity",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AboardBranchSet",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AboardPayList",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AboardPayList_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AboardPayListEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AboardSloganEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AppBargain",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AppBargain_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AppBargainBranch",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AppBargainEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AppConfig",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AppConfig_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AppGroupEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AppGroupUseShop",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AppPicEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AppUseShop",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AssembleBill",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AssemblePEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AssemblePEntry_LK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AssembleSEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_Assistants",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AssistantsCustomer",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AssistantsEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AssistantsProm",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AssistMaterial",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AutoRequest",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AutoRequestBranch",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AUTOREQUESTSEPB",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AuxPropBarcode",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_AuxPropBarcodeH",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BankInfo",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BarCode",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BarcodeAdjust",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BarcodeAdjustEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BARGAINTASK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BARGAINTASKAMOUNT",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BARGAINTASKDETAIL",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BbranchInventory",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_Branch",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BRANCH_GRANT",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_Branch_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BranchAllowRt",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BranchImage",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BranchOrg",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BranchPayMode",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BranchPrintConfig",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BranchPrintConfig_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BranchSaler",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BranchStock",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BranchSupply",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_BranchSupplyStock",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_CommodityEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_ComTypeToCode",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_ConsumeData",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_ConsumeEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_ConsumeSettle",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_DADACITY",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_DADAORDERFLOW",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_DataReady",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_DepositBill",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_DepositBillEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_DepositBillEntry_LK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_DepositCustomer",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_DepositProm",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_DepositSerialEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_DepositSettleEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_DOUYINSHOP",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_DOUYINSHOP_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_EventMarketAllot",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_EventMarketApply",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_EventMarketConfig",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_EventMarketGroup",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_EventMarketMsgLog",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_EventMarketOrg",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_EventMarketProduct",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_EventMarketRecord",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_EventMarketTicket",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_GOODSIMGIMP",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_GOODSIMGIMPENTRY",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_GroupBooking",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_GroupBooking_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_GROUPBUYTASK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_GROUPBUYTASKDETAIL",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_HOLIDAYS",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_HOLIDAYS_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_HTMLPAGETOKEN",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_IDEALSTOCKMAP",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_IncrementData",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_IncrementSyncLog",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_INStock_Delete",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_INStockEntry_Delete",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_INSTOCKRFID",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_InventoryLock",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_InventoryLock_LK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_InventoryLockEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_LabelDefine",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_LabelDefine_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_LabelDefineEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_LateNewsBranch",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_LatestNews",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_LatestNews_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_LatestNewsOrg",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_MainMaterial",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_MaterialAccessory",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_MaterialAccessory_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_MiniAppAd",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_MiniAppAd_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_MOBILEUPDATE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_Moments",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_MomentsImgEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_MomentsProEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_OrderBillNoNum",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_OTHERINSTOCKRFID",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_OtherOutStockRFID",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_Payment",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PaymentEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PaymentSubEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PayMode",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PayMode_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PettyCash",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PettyCashEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_POSControlMode",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_POSDBCheck",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_POSDelivery",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_POSDeliveryEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_POSKEYGOODS",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_POSKEYODS",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_POSPointsExchange",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_POSPointsExchangeEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_POSReceive",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_POSReceiveEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_POSStoreCheck",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_POSStoreCheckEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_POSStoreRequest",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_POSStoreRequestEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PostageExArea",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PostageTmpl",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PostageTmpl_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PostageTmplBranch",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PREPUBLISHNUMLOCK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PRODUCTDETAIL",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PRODUCTIMGS",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PUR_MRB_Delete",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PUR_MRBentry_Delete",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_PurBackStockRFID",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_QYWXUSERAUTHRECORDE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RefoundFinE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RequestOrgs",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_ReservePlanEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_Retail",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_Retail_BK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RETAIL_UUID",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailAddressEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailBillNoNum",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailCustomer",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailCustomer_BK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailEntry_BK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailEntry_LK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailFinE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailFinE_BK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailInvoice",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailInvoice_BK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailProm",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailProm_BK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RETAILREFUND",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailSalesman",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailSalesman_BK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailSerail",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RetailSerail_BK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_ReturnProfitWay",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_ReturnProfitWay_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RFID",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RFID_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RFIDImport",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RFIDImportEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RFIDJsonData",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RFIDStoreCheckLog",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RFIDTRACE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RPMode",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RPMode_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RPModeEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RPModeEntry_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RPModeObjectType",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RPModeOdebasise",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RPPOLICY",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RPPOLICYEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RPPOLICYSALEORG",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_RPPOLICYSUPPLIER",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SaleAllotBill",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SaleAllotData",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SaleAllotMaterial",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SaleAllotPlan",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SaleAllotUnit",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SaleUnitInfo",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SaleUnitInfo_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SECKILLORDER",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SECKILLPROCESS",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SERIALNO",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SerialRecord",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_Shift",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_ShiftEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_ShopBegin",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_ShopFinish",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SINGLESETTLELOG",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SMALLAPPCODEPARAM",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SMALLAPPEXTDLL",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SMALLAPPLAYOUT",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SMALLAPPLIC",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SMALLAPPLICATION",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SMALLAPPLICPARAMS",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SMALLAPPPAGEPATH",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SMALLAPPSYSTEMPARAM",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SMALLAPPVERSION",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SMALLAPPVERSIONFLOW",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SMALLAPPWEIXINPARAMS",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SMARTAPPVERSION",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SMARTAPPVERSIONFLOW",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_SPUVIPRESERVEENTRY",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_STKCOUNTGAINRFID",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StkGainRFIDSubEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StkLossRFIDSubEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_STKTRANSFERRFID",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreCheck",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreCheckEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreCheckEntry_LK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreCheckSerial",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreReceipt",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreReceiptE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreReceiptE_LK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreReceiptSerial",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreReqForecast",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreReqForecastE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreRequest",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreRequestEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreRequestEntry_LK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreShip",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreShipEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreShipEntry_LK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_StoreShipSerial",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_T_Abnormity",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_T_AbnormityEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_T_CashierFaceValue",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_T_CashierFaceValue_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_T_RPSERIAL",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_T_RPSTATEMENT",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_T_RPSTATEMENTENTRY",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_THIRDAPITOKENPARAMS",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_THIRDCOUPON",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_THIRDCOUPON_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_THIRDCOUPONACTION",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_THIRDCOUPONENTRY",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_THIRDCOUPONHOLIDAYS",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_THIRDCOUPONOPTLOG",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_TicketFeeMatch",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_TicketFeeMatch_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_Ticketpack",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_Ticketpack_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_TicketpackEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_TRANSFERNOTICE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_TRANSFERNOTICEEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_VIPMARKET",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_VIPMARKET_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_VIPMARKETRECORD",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_LS_WEIXINMSGTEMPLATE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_Material_GroupSet",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_MSMQINVOKE_LOCK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_AdjPrice",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_AdjPriceEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_AdjPriceOrg",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_ChangePromE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_ChannelEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_EffectiveSectionEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_GiftPromEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_ICVIPPoints",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_ICVIPPointsEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_ICVIPPointsMaterial",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_ICVIPPointsStyBranch",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_ICVIPPointsStySpe",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_ICVIPPointsVIPEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_ICVIPTreePoints",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_OtherPromE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromBranchE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromCondition",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromDisType",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromDisType_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromEffect",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromEffectEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromEffectH",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromHead",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromHeadOrg",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromLimitQty",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromPloy",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromPloy_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromPolicy",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromPolicy_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromPolicyEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromScheme",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromScheme_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromSectionDiscEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromVIPEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromWay",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_PromWay_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PP_TreePromE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_PushDataConfig",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RequestAllotData",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RequestManage",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RequestManageDetail",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RequestManageEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RequestManageEntry_LK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RequestStockDetail",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RetailSettleAdj",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RetailSettleAdjEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RFIDNumberModify",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RFIDStatusAdj",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_CashExtract",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_CashExtractE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_Cashier",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_Cashier_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_CashierBranchEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_CashierEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_CashierGrp",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_CashierGrp_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_CashierGrpE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_CashierLoan",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_CashierLoanE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_CashierOper",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_CashierOper_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_CashierQueryEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_POS",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_POS_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_POSEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_POSModel",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RSM_POSModel_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_BankTypeFeeToCustomer",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_Catalog",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_COLUMN",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_DBOBJECT",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_DefPackGoods",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_DefPackGoods_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_ECodeTypeMaterial",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_EDiscCode_Action",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_EDiscCodeInfo",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_EDiscCodeInfo_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_EDiscCodeType",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_EDiscCodeType_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_ElectronicTaxNoInfo",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_KTMDELETELOG",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_PackGoodsEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_PackMaterial",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_PackMaterial_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_PackMaterialEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_ScaleTransmit",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_ScaleTransmit_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_ScaleTransmitEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_SMSQUEUE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_STOCKYUEUE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_SYSPARA",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketDateAdj",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketDateAdjEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsInfo",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsInfo_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsPresentLog",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsPublish",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsPublishEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsPublishSettle",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsReceive",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsReceiveEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsReturn",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsReturnEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsReturnSettle",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsType",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsType_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsTypeBranch",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsTypeMaterial",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketsTypeShoppe",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TicketSyncLog",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_RT_TRANS_QUEUE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_SmallProgramAction",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_AccountRefund",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_AccountRefundEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_AppRoomCache",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_AutoGiveRuleEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_BarCodePrintBill",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_BarCodePrintEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_BigDataParaSet",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_BigScreenConfig",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_BigScreenConfig_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_BigScreenEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_BigScreenExceptEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_BigScreenImageEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_BigScreenTreeEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_Book_Material",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_BranchLabelEdit",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_BranchLabelEdit_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_BranchLabelEditEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_BranchPayConfig",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_BranchPayConfig_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_BranchReqPkgRange",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_BranchRequestPkg",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_BranchRequestPkgE",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_BranchSalePlan",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_BranchSalePlanEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_BranchSalesForecast",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_CardActionOffline",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_CashCenter",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_CashCenterEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_CommodityParamScheme",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_CommodityParamScheme_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_ConsumeInfo_HN",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_DepositUseAmtFlow",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_EmpWeChatInfos",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_ETaxTicketToCode",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_ETaxTicketToCode_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_FrequencyChange",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_FrequencyChangeEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_GroupBookEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_HorzBigScreenConfig",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_HorzBigScreenConfig_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_HorzScreenExceptEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_HorzScreenSubEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_HorzScreenTabEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_HorzScreenTreeEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_HOTSALERANKCONFIG",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_ICItemCardPrice",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_ICItemCatalog",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_ICItemCatalogHead",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_ICItemToKCCSet",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_ICItemToKCCSetEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_ICItemToKCCSetFields",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_IDS_RESULT",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_AccountBalance",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_AliPayConfig",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_CheckRecordEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_ComplaintRegister",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_PickingEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_PickingList",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_PosType",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_PosType_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_ReceiptDiffCallBack",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_ReceiptDiffEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_ReceiptDiffEntry_LK",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_SaleInvoiceApplied",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_SaleInvoiceEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_StockCheckRecord",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_LS_WxPayConfig",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_MaterialEvaluate",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_MaterialLabelDefine",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_t_MaterialLabelDefine_L",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_MaterialParamEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_MaterialServiceEntry",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_ObjectTransferLog",
+    "TABLE_TYPE": "BASE TABLE"
+  },
+  {
+    "TABLE_SCHEMA": "dbo",
+    "TABLE_NAME": "CMK_T_Offering",
+    "TABLE_TYPE": "BASE TABLE"
+  }
+]

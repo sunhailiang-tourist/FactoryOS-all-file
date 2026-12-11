@@ -1,0 +1,2 @@
+final LX218 rows: []
+filter cleared, rows count: 0

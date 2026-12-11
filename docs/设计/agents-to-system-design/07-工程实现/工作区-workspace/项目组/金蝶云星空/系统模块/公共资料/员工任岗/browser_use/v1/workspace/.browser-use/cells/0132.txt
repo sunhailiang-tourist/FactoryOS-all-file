@@ -1,0 +1,12 @@
+[{'cls': 'k-animation-container', 'txt': '搜索“员工任岗”\n共2项\nYGRG员工任岗\n基础管理>基础资料>公共资料\nYGRGMX员工任岗明细\n基础管理>基础资料>'},
+ {'cls': 'k-popup k-group k-reset kdfullsearchpopextend k-state-border',
+  'txt': '搜索“员工任岗”\n共2项\nYGRG员工任岗\n基础管理>基础资料>公共资料\nYGRGMX员工任岗明细\n基础管理>基础资料>'},
+ {'cls': '', 'txt': '搜索“员工任岗”\n共2项\nYGRG员工任岗\n基础管理>基础资料>公共资料\nYGRGMX员工任岗明细\n基础管理>基础资料>'},
+ {'cls': 'kd-fullSearchList-header', 'txt': '搜索“员工任岗”\n共2项'},
+ {'cls': 'kd-fullSearchList-header-searchresult-container', 'txt': '搜索“员工任岗”\n共2项'},
+ {'cls': 'k-listview k-selectable kd-fullsearch-selectable',
+  'txt': 'YGRG员工任岗\n基础管理>基础资料>公共资料\nYGRGMX员工任岗明细\n基础管理>基础资料>公共资料'},
+ {'cls': 'kd-fullsearch-item-container k-state-focused', 'txt': 'YGRG员工任岗\n基础管理>基础资料>公共资料'},
+ {'cls': 'kd-fullsearch-item-headertitle', 'txt': 'YGRG员工任岗'},
+ {'cls': 'kd-fullsearch-item-container', 'txt': 'YGRGMX员工任岗明细\n基础管理>基础资料>公共资料'},
+ {'cls': 'kd-fullsearch-item-headertitle', 'txt': 'YGRGMX员工任岗明细'}]

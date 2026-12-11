@@ -1,0 +1,10 @@
+data/*.sqlite
+data/*.sqlite-*
+data/uploads/
+node_modules/
+server/node_modules/
+web/node_modules/
+web/dist/
+.DS_Store
+.env
+*.log

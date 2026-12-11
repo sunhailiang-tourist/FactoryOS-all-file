@@ -1,0 +1,1207 @@
+{
+  "fetched_at_utc": "2026-10-16T08:01:46.053094+00:00",
+  "exact_repos": [
+    {
+      "full_name": "morluto/rea",
+      "stars": 278763,
+      "forks": 70257,
+      "watchers": 963,
+      "open_issues": 1056,
+      "updated_at": "2026-10-16T08:00:09Z",
+      "pushed_at": "2026-10-16T07:58:14Z",
+      "created_at": "2026-04-14T00:51:32Z",
+      "language": "TypeScript",
+      "license": "MIT",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "binary-analysis",
+        "claude-code",
+        "cli",
+        "codex",
+        "cordis",
+        "decompiler",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin",
+        "ghidra",
+        "hopper",
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "rea",
+        "reverse-engineering",
+        "static-analysis",
+        "touhou"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "schemacrawler/SchemaCrawler",
+      "stars": 1839,
+      "forks": 209,
+      "watchers": 43,
+      "open_issues": 0,
+      "updated_at": "2026-10-15T23:36:53Z",
+      "pushed_at": "2026-10-15T23:48:46Z",
+      "created_at": "2015-07-18T03:54:56Z",
+      "language": "Java",
+      "license": "NOASSERTION",
+      "description": "Free database schema discovery and comprehension tool",
+      "topics": [
+        "database",
+        "database-diagrams",
+        "database-document",
+        "database-documentation",
+        "database-schema",
+        "documentation",
+        "driver",
+        "e-r-diagram",
+        "entity-relationship-diagram",
+        "er-diagram",
+        "java",
+        "jdbc",
+        "metadata-extraction",
+        "reverse-engineering",
+        "schema",
+        "schemacrawler",
+        "schemaspy"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "schemaspy/schemaspy",
+      "stars": 3732,
+      "forks": 357,
+      "watchers": 49,
+      "open_issues": 303,
+      "updated_at": "2026-10-13T04:32:48Z",
+      "pushed_at": "2026-03-05T20:31:40Z",
+      "created_at": "2016-07-25T05:30:58Z",
+      "language": "HTML",
+      "license": "LGPL-3.0",
+      "description": "Database documentation built easy",
+      "topics": [
+        "data-dictionary",
+        "database",
+        "database-diagrams",
+        "database-documentation",
+        "database-schemas",
+        "documentation",
+        "entity-relationship-diagram",
+        "er-diagram",
+        "java",
+        "reverse-engineering",
+        "schema",
+        "schemaspy"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "geo-mena/atlas-mcp",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "updated_at": "2026-04-19T17:53:05Z",
+      "pushed_at": "2026-04-19T17:53:01Z",
+      "created_at": "2026-04-18T21:16:06Z",
+      "language": "TypeScript",
+      "license": "MIT",
+      "description": "",
+      "topics": [],
+      "archived": false
+    },
+    {
+      "full_name": "jastfkjg/AgentBridge",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 1,
+      "updated_at": "2026-07-26T06:42:01Z",
+      "pushed_at": "2026-07-26T06:41:58Z",
+      "created_at": "2026-05-09T10:35:39Z",
+      "language": "Python",
+      "license": "MIT",
+      "description": "AgentBridge helps existing products add an AI assistant quickly.",
+      "topics": [
+        "agent-framework",
+        "agent-integration",
+        "ai",
+        "ai-agent",
+        "ai-assistant",
+        "mcp",
+        "skills"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "yucai0302/legacy2mcp",
+      "stars": 3,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "updated_at": "2026-10-10T06:27:05Z",
+      "pushed_at": "2026-10-10T06:27:01Z",
+      "created_at": "2026-08-28T03:25:02Z",
+      "language": "Python",
+      "license": "MIT",
+      "description": "Turn legacy business systems into MCP / Tools that AI can call — an Agent Skill for Claude Code / Codex / OpenCode / CodeBuddy / Cursor / Trae",
+      "topics": [],
+      "archived": false
+    },
+    {
+      "full_name": "NationalSecurityAgency/ghidra",
+      "stars": 89095,
+      "forks": 9951,
+      "watchers": 1185,
+      "open_issues": 2113,
+      "updated_at": "2026-10-16T07:59:13Z",
+      "pushed_at": "2026-10-15T12:02:03Z",
+      "created_at": "2019-03-01T03:27:48Z",
+      "language": "Java",
+      "license": "Apache-2.0",
+      "description": "Ghidra is a software reverse engineering (SRE) framework",
+      "topics": [
+        "disassembler",
+        "reverse-engineering",
+        "software-analysis"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "radareorg/radare2",
+      "stars": 25060,
+      "forks": 3363,
+      "watchers": 490,
+      "open_issues": 785,
+      "updated_at": "2026-10-16T07:04:56Z",
+      "pushed_at": "2026-10-16T07:04:50Z",
+      "created_at": "2012-07-03T07:42:26Z",
+      "language": "C",
+      "license": "NOASSERTION",
+      "description": "UNIX-like reverse engineering framework and command-line toolset",
+      "topics": [
+        "binary-analysis",
+        "c",
+        "commandline",
+        "disassembler",
+        "forensics",
+        "hacktoberfest",
+        "malware-analysis",
+        "radare2",
+        "reverse-engineering",
+        "security"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "rizinorg/rizin",
+      "stars": 3975,
+      "forks": 641,
+      "watchers": 47,
+      "open_issues": 613,
+      "updated_at": "2026-10-16T06:27:29Z",
+      "pushed_at": "2026-10-15T18:49:35Z",
+      "created_at": "2020-09-30T09:15:56Z",
+      "language": "C",
+      "license": "LGPL-3.0",
+      "description": "UNIX-like reverse engineering framework and command-line toolset.",
+      "topics": [
+        "debugging",
+        "exploitation",
+        "program-analysis",
+        "reverse-engineering",
+        "security"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "mandiant/capa",
+      "stars": 6247,
+      "forks": 734,
+      "watchers": 86,
+      "open_issues": 306,
+      "updated_at": "2026-10-16T00:23:02Z",
+      "pushed_at": "2026-10-15T10:00:24Z",
+      "created_at": "2020-06-16T21:24:57Z",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "description": "The FLARE team's open-source tool to identify capabilities in executable files.",
+      "topics": [
+        "binary-analysis",
+        "gsoc-2026",
+        "malware-analysis",
+        "reverse-engineering",
+        "threat-intelligence"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "angr/angr",
+      "stars": 9189,
+      "forks": 1202,
+      "watchers": 175,
+      "open_issues": 763,
+      "updated_at": "2026-10-16T04:42:56Z",
+      "pushed_at": "2026-10-16T07:07:13Z",
+      "created_at": "2015-08-06T21:46:55Z",
+      "language": "Python",
+      "license": "BSD-2-Clause",
+      "description": "A powerful and user-friendly binary analysis platform!",
+      "topics": [
+        "analysis",
+        "angr",
+        "binary"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "pwndbg/pwndbg",
+      "stars": 11063,
+      "forks": 1292,
+      "watchers": 129,
+      "open_issues": 237,
+      "updated_at": "2026-10-16T01:55:09Z",
+      "pushed_at": "2026-10-12T17:50:08Z",
+      "created_at": "2015-02-22T21:35:19Z",
+      "language": "Python",
+      "license": "MIT",
+      "description": "Exploit Development and Reverse Engineering with GDB & LLDB Made Easy",
+      "topics": [
+        "binary-ninja",
+        "capture-the-flag",
+        "ctf",
+        "debugging",
+        "disassembler",
+        "exploit-development",
+        "gdb",
+        "gef",
+        "hacking-tool",
+        "ida-pro",
+        "linux",
+        "lldb",
+        "low-level",
+        "malware-analysis",
+        "pwnable",
+        "pwndbg",
+        "python",
+        "reverse-engineering"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "mrexodia/ida-pro-mcp",
+      "stars": 12932,
+      "forks": 1574,
+      "watchers": 63,
+      "open_issues": 58,
+      "updated_at": "2026-10-16T07:39:53Z",
+      "pushed_at": "2026-09-26T15:42:10Z",
+      "created_at": "2025-03-25T22:23:41Z",
+      "language": "Python",
+      "license": "MIT",
+      "description": "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.",
+      "topics": [
+        "ai",
+        "aiagent",
+        "binary-analysis",
+        "ida-plugin",
+        "ida-pro",
+        "mcp",
+        "mcp-server",
+        "modelcontextprotocol",
+        "reverse-engineering"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "browser-use/browser-use",
+      "stars": 118148,
+      "forks": 13103,
+      "watchers": 483,
+      "open_issues": 558,
+      "updated_at": "2026-10-16T07:58:19Z",
+      "pushed_at": "2026-10-16T06:10:05Z",
+      "created_at": "2024-10-31T16:00:56Z",
+      "language": "Python",
+      "license": "MIT",
+      "description": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.",
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "browser-agent",
+        "browser-automation",
+        "browser-use",
+        "cdp",
+        "cloud-browser",
+        "computer-use",
+        "headless-browser",
+        "llm",
+        "mcp",
+        "playwright",
+        "python",
+        "remote-browser",
+        "stealth-browser",
+        "web-automation",
+        "web-scraping"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "microsoft/playwright-mcp",
+      "stars": 38220,
+      "forks": 3262,
+      "watchers": 154,
+      "open_issues": 1,
+      "updated_at": "2026-10-16T07:53:24Z",
+      "pushed_at": "2026-10-08T17:51:59Z",
+      "created_at": "2025-03-21T17:48:36Z",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "description": "Playwright MCP server",
+      "topics": [
+        "mcp",
+        "playwright"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "modelcontextprotocol/servers",
+      "stars": 91302,
+      "forks": 11794,
+      "watchers": 634,
+      "open_issues": 478,
+      "updated_at": "2026-10-16T06:59:52Z",
+      "pushed_at": "2026-10-13T05:54:47Z",
+      "created_at": "2024-11-19T01:10:17Z",
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "description": "Model Context Protocol Servers",
+      "topics": [],
+      "archived": false
+    },
+    {
+      "full_name": "executeautomation/mcp-playwright",
+      "stars": 5666,
+      "forks": 539,
+      "watchers": 33,
+      "open_issues": 42,
+      "updated_at": "2026-10-14T22:19:23Z",
+      "pushed_at": "2025-12-13T04:28:38Z",
+      "created_at": "2024-12-03T18:43:20Z",
+      "language": "TypeScript",
+      "license": "MIT",
+      "description": "Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and More 🔌",
+      "topics": [],
+      "archived": false
+    },
+    {
+      "full_name": "github/github-mcp-server",
+      "stars": 33658,
+      "forks": 5195,
+      "watchers": 407,
+      "open_issues": 378,
+      "updated_at": "2026-10-16T07:16:18Z",
+      "pushed_at": "2026-10-15T21:16:40Z",
+      "created_at": "2025-03-04T16:42:04Z",
+      "language": "Go",
+      "license": "MIT",
+      "description": "GitHub's official MCP Server",
+      "topics": [
+        "github",
+        "mcp",
+        "mcp-server"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "punkpeye/awesome-mcp-servers",
+      "stars": 96433,
+      "forks": 17739,
+      "watchers": 50,
+      "open_issues": 2983,
+      "updated_at": "2026-10-16T07:50:39Z",
+      "pushed_at": "2026-10-15T06:32:19Z",
+      "created_at": "2024-11-30T04:49:10Z",
+      "language": null,
+      "license": "MIT",
+      "description": "A collection of MCP servers.",
+      "topics": [
+        "ai",
+        "mcp"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "langchain-ai/langchain",
+      "stars": 147909,
+      "forks": 24824,
+      "watchers": 924,
+      "open_issues": 650,
+      "updated_at": "2026-10-16T07:56:40Z",
+      "pushed_at": "2026-10-15T20:15:17Z",
+      "created_at": "2022-10-17T02:58:36Z",
+      "language": "Python",
+      "license": "MIT",
+      "description": "The agent engineering platform.",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "deepagents",
+        "enterprise",
+        "framework",
+        "gemini",
+        "generative-ai",
+        "langchain",
+        "langgraph",
+        "llm",
+        "multiagent",
+        "open-source",
+        "openai",
+        "pydantic",
+        "python",
+        "rag",
+        "typescript"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "Significant-Gravitas/AutoGPT",
+      "stars": 187607,
+      "forks": 45920,
+      "watchers": 1539,
+      "open_issues": 686,
+      "updated_at": "2026-10-16T07:52:16Z",
+      "pushed_at": "2026-10-16T07:54:16Z",
+      "created_at": "2023-03-16T09:21:07Z",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai",
+        "artificial-intelligence",
+        "autonomous-agents",
+        "claude",
+        "gpt",
+        "llama-api",
+        "llm",
+        "openai",
+        "python"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "BerriAI/litellm",
+      "stars": 61361,
+      "forks": 12401,
+      "watchers": 239,
+      "open_issues": 5493,
+      "updated_at": "2026-10-16T08:00:55Z",
+      "pushed_at": "2026-10-16T08:01:08Z",
+      "created_at": "2023-07-27T00:09:52Z",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and l",
+      "topics": [
+        "ai-gateway",
+        "anthropic",
+        "azure-openai",
+        "bedrock",
+        "gateway",
+        "langchain",
+        "litellm",
+        "llm",
+        "llm-gateway",
+        "llmops",
+        "mcp-gateway",
+        "openai",
+        "openai-proxy",
+        "rust",
+        "rust-ai",
+        "vertex-ai"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "openai/openai-agents-python",
+      "stars": 30073,
+      "forks": 4905,
+      "watchers": 231,
+      "open_issues": 7,
+      "updated_at": "2026-10-16T07:58:38Z",
+      "pushed_at": "2026-10-15T02:22:26Z",
+      "created_at": "2025-03-11T03:42:36Z",
+      "language": "Python",
+      "license": "MIT",
+      "description": "A lightweight, powerful framework for multi-agent workflows",
+      "topics": [
+        "agents",
+        "ai",
+        "framework",
+        "harness",
+        "llm",
+        "openai",
+        "python"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "anthropics/claude-code",
+      "stars": 151136,
+      "forks": 26746,
+      "watchers": 911,
+      "open_issues": 15109,
+      "updated_at": "2026-10-16T07:58:39Z",
+      "pushed_at": "2026-10-15T19:22:05Z",
+      "created_at": "2025-02-22T17:41:21Z",
+      "language": "TypeScript",
+      "license": null,
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining c",
+      "topics": [],
+      "archived": false
+    },
+    {
+      "full_name": "OpenHands/OpenHands",
+      "stars": 91026,
+      "forks": 12067,
+      "watchers": 497,
+      "open_issues": 1026,
+      "updated_at": "2026-10-16T07:57:25Z",
+      "pushed_at": "2026-10-16T07:24:41Z",
+      "created_at": "2024-03-13T03:33:31Z",
+      "language": "TypeScript",
+      "license": "MIT",
+      "description": "🙌 OpenHands: AI-Driven Development",
+      "topics": [
+        "agent",
+        "artificial-intelligence",
+        "chatgpt",
+        "claude-ai",
+        "cli",
+        "developer-tools",
+        "gpt",
+        "llm",
+        "openai"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "Cinnamon/kotaemon",
+      "stars": 25806,
+      "forks": 2165,
+      "watchers": 130,
+      "open_issues": 262,
+      "updated_at": "2026-10-15T22:29:08Z",
+      "pushed_at": "2026-07-14T16:53:59Z",
+      "created_at": "2024-03-25T08:16:42Z",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "description": "An open-source RAG-based tool for chatting with your documents.",
+      "topics": [
+        "chatbot",
+        "llms",
+        "open-source",
+        "rag"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "microsoft/semantic-kernel",
+      "stars": 28667,
+      "forks": 4827,
+      "watchers": 307,
+      "open_issues": 369,
+      "updated_at": "2026-10-16T07:50:10Z",
+      "pushed_at": "2026-10-15T18:02:10Z",
+      "created_at": "2023-02-27T17:39:42Z",
+      "language": "C#",
+      "license": "MIT",
+      "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "llm",
+        "openai",
+        "sdk"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "crewAIInc/crewAI",
+      "stars": 59757,
+      "forks": 8748,
+      "watchers": 398,
+      "open_issues": 729,
+      "updated_at": "2026-10-16T07:49:15Z",
+      "pushed_at": "2026-10-16T03:41:58Z",
+      "created_at": "2023-10-27T03:26:59Z",
+      "language": "Python",
+      "license": "MIT",
+      "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tac",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "aiagentframework",
+        "llms"
+      ],
+      "archived": false
+    },
+    {
+      "full_name": "assafelovic/gpt-researcher",
+      "stars": 30124,
+      "forks": 4141,
+      "watchers": 176,
+      "open_issues": 37,
+      "updated_at": "2026-10-16T07:48:54Z",
+      "pushed_at": "2026-10-10T22:03:53Z",
+      "created_at": "2023-05-12T10:33:54Z",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
+      "topics": [
+        "agent",
+        "ai",
+        "automation",
+        "deepresearch",
+        "llms",
+        "mcp",
+        "mcp-server",
+        "python",
+        "research",
+        "search",
+        "webscraping"
+      ],
+      "archived": false
+    }
+  ],
+  "searches": {
+    "reverse engineer MCP": {
+      "total": 199,
+      "items": [
+        {
+          "stars": 278786,
+          "full_name": "morluto/rea",
+          "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+          "pushed_at": "2026-10-16T07:58:14Z"
+        },
+        {
+          "stars": 1373,
+          "full_name": "kalil0321/reverse-api-engineer",
+          "description": "The agent that turns websites into APIs!",
+          "pushed_at": "2026-09-23T21:15:42Z"
+        },
+        {
+          "stars": 875,
+          "full_name": "cyberkaida/reverse-engineering-assistant",
+          "description": "MCP server for reverse engineering tasks in Ghidra 👩‍💻",
+          "pushed_at": "2026-10-13T04:13:00Z"
+        },
+        {
+          "stars": 581,
+          "full_name": "morluto/awesome-reverse-engineering",
+          "description": "Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and ",
+          "pushed_at": "2026-10-15T02:18:56Z"
+        },
+        {
+          "stars": 362,
+          "full_name": "SammySnake-d/fast-context-mcp",
+          "description": "AI-driven semantic code search as an MCP tool — powered by Windsurf's reverse-engineered SWE-grep pr",
+          "pushed_at": "2026-09-18T11:23:17Z"
+        },
+        {
+          "stars": 249,
+          "full_name": "noemica-io/open-claude-in-chrome",
+          "description": "Claude in Chrome, reverse-engineered and open-source. No domain blocklist. Any Chromium browser. Sam",
+          "pushed_at": "2026-09-22T18:45:30Z"
+        },
+        {
+          "stars": 131,
+          "full_name": "thebriangao/totem",
+          "description": "Model Context Protocol server giving Claude (or any MCP client) full read + write access to your Who",
+          "pushed_at": "2026-09-16T00:45:26Z"
+        },
+        {
+          "stars": 130,
+          "full_name": "thebabush/mcp-job-security",
+          "description": "LLVM Pass to save Reverse Engineers from Automation",
+          "pushed_at": "2026-06-09T21:34:23Z"
+        },
+        {
+          "stars": 73,
+          "full_name": "bivex/ILSpy-Mcp",
+          "description": "🔓 UNLEASH ILSpy'S POWER. Reverse-engineer DOTNET code at GOD SPEED. AI-assisted debugging that THINK",
+          "pushed_at": "2026-08-10T18:56:44Z"
+        },
+        {
+          "stars": 55,
+          "full_name": "ringozzt/rea-research",
+          "description": "REA (Reverse Engineer Anything) 深度技术调研：让 AI coding agent 无源码逆向软件的 MCP 工具链",
+          "pushed_at": "2026-10-15T03:52:35Z"
+        }
+      ]
+    },
+    "Reverse Engineer Anything": {
+      "total": 166,
+      "items": [
+        {
+          "stars": 278786,
+          "full_name": "morluto/rea",
+          "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+          "pushed_at": "2026-10-16T07:58:14Z"
+        },
+        {
+          "stars": 544,
+          "full_name": "NabilRFG12/Reverse-Engineer-anything",
+          "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+          "pushed_at": "2026-10-08T22:33:35Z"
+        },
+        {
+          "stars": 214,
+          "full_name": "danderfer/Comp_Sci_Sem_2",
+          "description": "According to all known laws of aviation, there is no way that a bee should be able to fly. Its wings",
+          "pushed_at": "2023-04-03T17:47:53Z"
+        },
+        {
+          "stars": 73,
+          "full_name": "bivex/ILSpy-Mcp",
+          "description": "🔓 UNLEASH ILSpy'S POWER. Reverse-engineer DOTNET code at GOD SPEED. AI-assisted debugging that THINK",
+          "pushed_at": "2026-08-10T18:56:44Z"
+        },
+        {
+          "stars": 55,
+          "full_name": "ringozzt/rea-research",
+          "description": "REA (Reverse Engineer Anything) 深度技术调研：让 AI coding agent 无源码逆向软件的 MCP 工具链",
+          "pushed_at": "2026-10-15T03:52:35Z"
+        },
+        {
+          "stars": 25,
+          "full_name": "valorisa/Reverse-Engineer-Anything",
+          "description": "Guide pédagogique non officiel en français sur REA (Reverse Engineer Anything) : analyser des applic",
+          "pushed_at": "2026-10-09T19:49:26Z"
+        },
+        {
+          "stars": 25,
+          "full_name": "Fanqi89/dsh-rea",
+          "description": "REA (Reverse Engineer Anything) MCP bridge for DeepSeek Harness — 接入 REA 逆向工具的 DSH 插件",
+          "pushed_at": "2026-10-13T08:54:03Z"
+        },
+        {
+          "stars": 20,
+          "full_name": "Berkanktk/BeReal-Fetcher",
+          "description": "Reverse engineered BeReal to see and scrape data without posting anything.",
+          "pushed_at": "2023-03-08T17:09:17Z"
+        },
+        {
+          "stars": 19,
+          "full_name": "whyliuxing/reverse-engineering-journal",
+          "description": "anything I find interesting regarding reverse engineering",
+          "pushed_at": "2017-05-07T09:58:51Z"
+        },
+        {
+          "stars": 13,
+          "full_name": "hyichao/Reverse-Engineering-Tool",
+          "description": "This repo keeps some useful tools for reverse engineering of iOS. It currently includes: class-dump,",
+          "pushed_at": "2016-09-24T09:02:12Z"
+        }
+      ]
+    },
+    "legacy system MCP": {
+      "total": 38,
+      "items": [
+        {
+          "stars": 90,
+          "full_name": "abrinsmead/mindpilot-mcp",
+          "description": "See through your agent's eyes. Visualize legacy code, architect new systems, understand everything.",
+          "pushed_at": "2026-07-05T06:04:54Z"
+        },
+        {
+          "stars": 4,
+          "full_name": "sup3rus3r/omnex",
+          "description": "Omnex is not a search tool. It is the memory substrate for the agentic era — the data layer that sit",
+          "pushed_at": "2026-03-30T10:38:27Z"
+        },
+        {
+          "stars": 3,
+          "full_name": "yucai0302/legacy2mcp",
+          "description": "Turn legacy business systems into MCP / Tools that AI can call — an Agent Skill for Claude Code / Co",
+          "pushed_at": "2026-10-10T06:27:01Z"
+        },
+        {
+          "stars": 2,
+          "full_name": "agentico-dev/app",
+          "description": "Use MCP to integrate AI agents with legacy and enterprise systems",
+          "pushed_at": "2025-05-21T22:43:29Z"
+        },
+        {
+          "stars": 2,
+          "full_name": "rashidazarang/agent-orchestra",
+          "description": "Agent Orchestra connects and orchestrates systems across different protocols - from legacy SOAP serv",
+          "pushed_at": "2025-09-09T22:06:10Z"
+        },
+        {
+          "stars": 1,
+          "full_name": "MCPAppsBuilders/mcp-legacy",
+          "description": "The only project to close the gap between AI and legacy systems",
+          "pushed_at": "2026-04-01T11:36:14Z"
+        },
+        {
+          "stars": 1,
+          "full_name": "MattCarpenter-Workato/workato-integration-quest",
+          "description": "A Workato-themed text-based RPG implemented as a Python MCP (Model Context Protocol) server. Battle ",
+          "pushed_at": "2026-01-07T01:54:53Z"
+        },
+        {
+          "stars": 1,
+          "full_name": "gAmUssA/SynergyBridge-MCP",
+          "description": "Satirical MCP server simulating enterprise legacy systems. 12 tools covering WebSphere, COBOL, mainf",
+          "pushed_at": "2026-04-29T20:27:41Z"
+        },
+        {
+          "stars": 1,
+          "full_name": "B-A-M-N/FlockParser-legacy",
+          "description": "Legacy version of FlockParser PDF processing system",
+          "pushed_at": "2025-10-25T14:24:57Z"
+        },
+        {
+          "stars": 1,
+          "full_name": "nmdra/ERPBridge",
+          "description": "Middleware for bridging legacy ERP systems with Agentic AI using the Model Context Protocol (MCP).",
+          "pushed_at": "2026-10-16T00:23:15Z"
+        }
+      ]
+    },
+    "OpenAPI MCP server": {
+      "total": 1174,
+      "items": [
+        {
+          "stars": 20672,
+          "full_name": "Evil0ctal/Douyin_TikTok_Download_API",
+          "description": "🚀 抖音、TikTok 数据采集与无水印视频下载 API，自托管，支持 MCP 调用与 Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no",
+          "pushed_at": "2026-10-02T00:45:24Z"
+        },
+        {
+          "stars": 4402,
+          "full_name": "open-webui/mcpo",
+          "description": "A simple, secure MCP-to-OpenAPI proxy server",
+          "pushed_at": "2026-05-17T20:40:30Z"
+        },
+        {
+          "stars": 3257,
+          "full_name": "cortex-docs/cortex",
+          "description": "Cortex - Generates interactive API documentation, typed SDKs, and MCP servers from OpenAPI, AsyncAPI",
+          "pushed_at": "2026-10-06T05:58:39Z"
+        },
+        {
+          "stars": 2417,
+          "full_name": "knowsuchagency/mcp2cli",
+          "description": "Turn any MCP, OpenAPI, or GraphQL server into a CLI — at runtime, with zero codegen",
+          "pushed_at": "2026-10-12T06:15:17Z"
+        },
+        {
+          "stars": 1081,
+          "full_name": "open-webui/openapi-servers",
+          "description": "OpenAPI Tool Servers",
+          "pushed_at": "2025-09-25T20:35:01Z"
+        },
+        {
+          "stars": 904,
+          "full_name": "janwilmake/openapi-mcp-server",
+          "description": "Allow AI to wade through complex OpenAPIs using Simple Language",
+          "pushed_at": "2026-07-07T15:21:11Z"
+        },
+        {
+          "stars": 640,
+          "full_name": "harsha-iiiv/openapi-mcp-generator",
+          "description": "A tool that converts OpenAPI specifications to MCP server",
+          "pushed_at": "2026-09-26T23:54:07Z"
+        },
+        {
+          "stars": 625,
+          "full_name": "automation-ai-labs/mcp-link",
+          "description": "Convert Any OpenAPI V3 API to MCP Server",
+          "pushed_at": "2025-04-03T15:48:57Z"
+        },
+        {
+          "stars": 622,
+          "full_name": "sandiiarov/skill-creator",
+          "description": "Turn any MCP server, OpenAPI spec, or GraphQL endpoint into a CLI at runtime.",
+          "pushed_at": "2026-06-03T00:23:19Z"
+        },
+        {
+          "stars": 452,
+          "full_name": "speakeasy-api/speakeasy",
+          "description": "Build APIs your users love ❤️ with Speakeasy. ✨ Polished and type-safe SDKs. 🌐 Terraform providers, ",
+          "pushed_at": "2026-10-11T15:11:27Z"
+        }
+      ]
+    },
+    "database schema reverse engineering": {
+      "total": 24,
+      "items": [
+        {
+          "stars": 51,
+          "full_name": "janmotl/linkifier",
+          "description": "Database reverse engineering",
+          "pushed_at": "2023-11-01T14:50:37Z"
+        },
+        {
+          "stars": 15,
+          "full_name": "ekhaled/f3-cortex-model-generator",
+          "description": "Generates F3 Cortex models by reverse engineering existing database schema",
+          "pushed_at": "2022-03-09T15:41:16Z"
+        },
+        {
+          "stars": 5,
+          "full_name": "erdonline/erdonline",
+          "description": "Open-source database modeling: versioned ER diagrams, reverse engineering, sync & collaboration. Git",
+          "pushed_at": "2026-08-30T15:22:50Z"
+        },
+        {
+          "stars": 3,
+          "full_name": "qiyangduan/schemaindex",
+          "description": "SchemaIndex is designed for data scientists to index and search metadata more efficiently. ",
+          "pushed_at": "2021-09-01T04:25:19Z"
+        },
+        {
+          "stars": 2,
+          "full_name": "kanelai/oracle-db-reverse-engineering",
+          "description": "A collection of scripts to reverse-engineer Oracle Database schema",
+          "pushed_at": "2018-04-18T15:25:33Z"
+        },
+        {
+          "stars": 1,
+          "full_name": "Merve40/hibernatetools-reverse-engineering",
+          "description": "Demo Project for reverse engineering database schema using HibernateTools with Gradle & Ant",
+          "pushed_at": "2018-07-14T15:46:08Z"
+        },
+        {
+          "stars": 1,
+          "full_name": "eprofos/reverse-engineering-bundle",
+          "description": "Advanced Symfony bundle for database reverse engineering - Automatically generates Doctrine entities",
+          "pushed_at": "2025-07-07T09:51:28Z"
+        },
+        {
+          "stars": 1,
+          "full_name": "gchem1se/reversing-whatsapp-sqlite-2024",
+          "description": "This repository documents my process of trying a reverse-engineering of the database schema and key ",
+          "pushed_at": "2024-11-14T20:10:09Z"
+        },
+        {
+          "stars": 1,
+          "full_name": "abdulrhmanibrahim/MDS",
+          "description": "The amount of data we produce every day is truly overwhelming. However, that pace is only accelerati",
+          "pushed_at": "2019-07-07T08:38:29Z"
+        },
+        {
+          "stars": 1,
+          "full_name": "VarunKesarwani/VarunKesarwani",
+          "description": "run Gupta  Senior Technical Lead · Enterprise Solution Architect  C# / .NET · Distributed Systems · ",
+          "pushed_at": "2026-10-09T20:57:23Z"
+        }
+      ]
+    },
+    "agent tool ERP": {
+      "total": 93,
+      "items": [
+        {
+          "stars": 49,
+          "full_name": "orbiteus/orbiteus",
+          "description": "🔘 Full-Stack Development Framework for AI Agents. Build custom ERP, CRM & Business Tools in days not",
+          "pushed_at": "2026-06-07T14:16:36Z"
+        },
+        {
+          "stars": 10,
+          "full_name": "nuwaira-org/erpnext-cli",
+          "description": "Erpnext CLI tool optimized for agentic AI",
+          "pushed_at": "2026-07-04T10:32:44Z"
+        },
+        {
+          "stars": 7,
+          "full_name": "Edison0621/AiNativeERP",
+          "description": "开源 AI-Native ERP 参考实现：自然语言驱动企业运营，7 领域 Agent + 28+ 受控 Tool + RAG 知识库，.NET 10 + React，带完整治理链路与 Demo 数据",
+          "pushed_at": "2026-07-13T06:00:39Z"
+        },
+        {
+          "stars": 6,
+          "full_name": "pantalytics/pan_ai_pro",
+          "description": "Use Claude (Anthropic) as your Odoo 19 AI provider — agents, tool calling, RAG, and web search.",
+          "pushed_at": "2026-10-13T18:05:50Z"
+        },
+        {
+          "stars": 5,
+          "full_name": "jonalemndi2/ALdia",
+          "description": "Open-source business engine for AI agents. Invoicing, payments, inventory, checks and cash as permis",
+          "pushed_at": "2026-10-15T13:25:21Z"
+        },
+        {
+          "stars": 4,
+          "full_name": "hrishi2814/ERP-AI-agent",
+          "description": "An intelligent AI agent designed to streamline Dolibarr ERP operations. It automates invoice process",
+          "pushed_at": "2026-07-25T09:25:40Z"
+        },
+        {
+          "stars": 4,
+          "full_name": "hhdhh/atlas-mercator",
+          "description": "Multi-agent control plane for cross-border e-commerce: LangChain + Claude ReAct workflows, RAG, and ",
+          "pushed_at": "2026-06-10T06:25:18Z"
+        },
+        {
+          "stars": 3,
+          "full_name": "alimbenhelal-pro/ALM-XPP-MCP",
+          "description": "npx launcher for the ALM XPP MCP server - a Dynamics 365 Finance & Operations AI agent with 90 tools",
+          "pushed_at": "2026-09-04T08:23:52Z"
+        },
+        {
+          "stars": 2,
+          "full_name": "Zeetech-soft-solution/erp-ai-agent",
+          "description": "Open-source enterprise AI agent: LLM tool-calling engine, permissions, RAG and a Python analytics en",
+          "pushed_at": "2026-10-09T17:05:09Z"
+        },
+        {
+          "stars": 2,
+          "full_name": "Mananp96/Enterprise-Monitoring-Agent-ERP",
+          "description": "“Enterprise Monitoring Agent” is a ERP based Web Application for small and medium companies that nee",
+          "pushed_at": "2020-02-01T08:31:27Z"
+        }
+      ]
+    },
+    "WSDL MCP": {
+      "total": 19,
+      "items": [
+        {
+          "stars": 16,
+          "full_name": "apache/axis-axis2-c-core",
+          "description": "Apache Axis2/C - JSON/REST and SOAP web services framework in C. Runs as an Apache httpd module, sta",
+          "pushed_at": "2026-10-16T01:41:06Z"
+        },
+        {
+          "stars": 4,
+          "full_name": "bvenkata/legacy2mcp",
+          "description": "legacy2mcp: turn a legacy SOAP/WSDL service, database, or REST API into a safe, typed, audit-logged ",
+          "pushed_at": "2026-10-14T20:58:24Z"
+        },
+        {
+          "stars": 2,
+          "full_name": "gabrielbauman/anyapi-mcp",
+          "description": "One MCP server for all the APIs your model needs (OpenAPI, GraphQL, SOAP/WSDL, atproto). Sandboxed c",
+          "pushed_at": "2026-06-06T20:55:32Z"
+        },
+        {
+          "stars": 2,
+          "full_name": "webdevsamran/api-verity-lab",
+          "description": "API contract governance in one tool: breaking-change rules, runtime drift detection, schema-driven f",
+          "pushed_at": "2026-10-14T18:15:58Z"
+        },
+        {
+          "stars": 1,
+          "full_name": "faizbawa/mcp-polarion",
+          "description": "MCP server for Polarion ALM — 42 tools for full CRUD via pylero (SOAP/WSDL SDK)",
+          "pushed_at": "2026-04-24T13:07:28Z"
+        },
+        {
+          "stars": 1,
+          "full_name": "SonAIengine/api-to-tools",
+          "description": "Universal library that converts any API (OpenAPI, WSDL/SOAP, GraphQL, gRPC) into LLM-callable tool d",
+          "pushed_at": "2026-04-12T18:16:04Z"
+        },
+        {
+          "stars": 1,
+          "full_name": "vamsiramakrishnan/anvil",
+          "description": "Anvil turns API specifications — OpenAPI, Swagger, SOAP/WSDL, gRPC (protobuf), and GraphQL — into pr",
+          "pushed_at": "2026-10-12T11:16:01Z"
+        },
+        {
+          "stars": 1,
+          "full_name": "wirebench/wirebench",
+          "description": "Open-source desktop workbench for SOAP, REST, GraphQL, gRPC and WebSocket APIs — WSDL, OpenAPI and .",
+          "pushed_at": "2026-10-16T07:53:52Z"
+        },
+        {
+          "stars": 0,
+          "full_name": "oleksiigolikov/wsdl-mcp",
+          "description": "",
+          "pushed_at": "2025-06-21T04:41:54Z"
+        },
+        {
+          "stars": 0,
+          "full_name": "higeshogun/wsdl-to-mcp",
+          "description": "",
+          "pushed_at": "2026-03-10T13:09:38Z"
+        }
+      ]
+    },
+    "decompile MCP": {
+      "total": 93,
+      "items": [
+        {
+          "stars": 408,
+          "full_name": "i12bp8/decomp.wtf",
+          "description": "What The Function: your AI agent decompiles games you own into C that compiles to the exact same byt",
+          "pushed_at": "2026-10-15T20:39:36Z"
+        },
+        {
+          "stars": 237,
+          "full_name": "Marcelektro/MCP-919",
+          "description": "Fully working & decompiled MCP for Minecraft 1.8.9 ",
+          "pushed_at": "2021-07-16T14:34:55Z"
+        },
+        {
+          "stars": 121,
+          "full_name": "pardeike/DecompilerServer",
+          "description": "A powerful MCP (Model Context Protocol) server for decompiling and analyzing .NET assemblies, with s",
+          "pushed_at": "2026-10-01T11:23:21Z"
+        },
+        {
+          "stars": 76,
+          "full_name": "xiaoyeuzixi/revlab",
+          "description": "REVLab - Windows PE reverse engineering workflow platform (static analysis, unpacking, disassembly, ",
+          "pushed_at": "2026-09-03T00:21:42Z"
+        },
+        {
+          "stars": 75,
+          "full_name": "RuoJi6/java-decompile-mcp",
+          "description": "",
+          "pushed_at": "2026-01-23T10:40:02Z"
+        },
+        {
+          "stars": 73,
+          "full_name": "bivex/ILSpy-Mcp",
+          "description": "🔓 UNLEASH ILSpy'S POWER. Reverse-engineer DOTNET code at GOD SPEED. AI-assisted debugging that THINK",
+          "pushed_at": "2026-08-10T18:56:44Z"
+        },
+        {
+          "stars": 68,
+          "full_name": "ZeroedInOnTech/1.8.8",
+          "description": "Pre-Decompiled MCP Builds",
+          "pushed_at": "2017-11-18T04:07:24Z"
+        },
+        {
+          "stars": 41,
+          "full_name": "oldminecraftcommunity/MCPE-0.8.1",
+          "description": "Decompiled MCPE 0.8.1",
+          "pushed_at": "2026-10-14T10:59:01Z"
+        },
+        {
+          "stars": 41,
+          "full_name": "sniperrich/RecafMCP",
+          "description": "Use MCP to control Recaf4.0 to achieve methods like decompile/rename",
+          "pushed_at": "2026-05-21T13:35:21Z"
+        },
+        {
+          "stars": 31,
+          "full_name": "SubmitGame/awesome-ai-game-dev-tools",
+          "description": "Open-source AI tools for making games, and for decompiling, remixing and mashing up games you own. 1",
+          "pushed_at": "2026-10-16T03:50:11Z"
+        }
+      ]
+    }
+  }
+}

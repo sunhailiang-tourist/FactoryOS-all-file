@@ -1,0 +1,13 @@
+{'t': '返回数据过滤刷新新增', 'x': 1133, 'w': 46, 'sub': [{'cls': 'kdmenuitem-content kdmenui', 'x': 1156, 'y': 97}]}
+{'t': '过滤', 'x': 20, 'w': 54, 'sub': [{'cls': 'kdmenuitem-content ', 'x': 47, 'y': 97}]}
+{'t': '刷新', 'x': 76, 'w': 54, 'sub': [{'cls': 'kdmenuitem-content ', 'x': 103, 'y': 97}]}
+{'t': '', 'x': 132, 'w': 1, 'sub': []}
+{'t': '新增新增复制', 'x': 134, 'w': 71, 'sub': [{'cls': 'kdmenuitem-content  ', 'x': 161, 'y': 97}, {'cls': 'k-icon k-i-arrow-s', 'x': 191, 'y': 98}]}
+{'t': '删除', 'x': 206, 'w': 54, 'sub': [{'cls': 'kdmenuitem-content ', 'x': 234, 'y': 97}]}
+{'t': '提交提交', 'x': 262, 'w': 71, 'sub': [{'cls': 'kdmenuitem-content  ', 'x': 289, 'y': 97}, {'cls': 'k-icon k-i-arrow-s', 'x': 319, 'y': 98}]}
+{'t': '审核审核反审核', 'x': 335, 'w': 71, 'sub': [{'cls': 'kdmenuitem-content  ', 'x': 362, 'y': 97}, {'cls': 'k-icon k-i-arrow-s', 'x': 392, 'y': 98}]}
+{'t': '', 'x': 407, 'w': 1, 'sub': []}
+{'t': '业务操作禁用反禁用分', 'x': 410, 'w': 100, 'sub': [{'cls': 'kdmenuitem-content  ', 'x': 451, 'y': 97}, {'cls': 'k-icon k-i-arrow-s', 'x': 494, 'y': 98}]}
+{'t': '', 'x': 510, 'w': 1, 'sub': []}
+{'t': '选项选项打印预览打印', 'x': 513, 'w': 71, 'sub': [{'cls': 'kdmenuitem-content  ', 'x': 540, 'y': 97}, {'cls': 'k-icon k-i-arrow-s', 'x': 569, 'y': 98}]}
+{'t': '退出', 'x': 585, 'w': 54, 'sub': [{'cls': 'kdmenuitem-content ', 'x': 612, 'y': 97}]}

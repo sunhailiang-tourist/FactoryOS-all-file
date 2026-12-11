@@ -1,0 +1,13 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:BatchSave",
+  "capability_id": "BatchSave",
+  "display": "批量保存",
+  "job_id": "74342829-9716-43c4-b49e-378ba1e591b4",
+  "batch_id": "batch-64a54013f4e8",
+  "schedule_state": "blocked",
+  "round": 2,
+  "started_at": "2026-11-17T03:23:58.243567+00:00",
+  "finished_at": "2026-11-17T03:50:48.480324+00:00",
+  "result": "still_open"
+}

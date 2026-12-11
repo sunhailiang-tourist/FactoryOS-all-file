@@ -1,0 +1,62 @@
+{
+  "btns": [
+    {
+      "t": "查找",
+      "id": "b63615bb-f0e7-4019-9861-e4d8d7bc9edf-FBUTTONSEARCH",
+      "cls": "kd-mouseover-el",
+      "x": 546.5,
+      "y": 220.5,
+      "w": 169,
+      "h": 21
+    },
+    {
+      "t": "查找",
+      "id": "b63615bb-f0e7-4019-9861-e4d8d7bc9edf-FBUTTONSEARCH_c",
+      "cls": "kd-link k-button btn-gray btn KDButton kd-button-letterspacing kd-workbutton-not",
+      "x": 546.5,
+      "y": 220.5,
+      "w": 169,
+      "h": 21
+    }
+  ],
+  "target": {
+    "t": "查找",
+    "id": "b63615bb-f0e7-4019-9861-e4d8d7bc9edf-FBUTTONSEARCH",
+    "cls": "kd-mouseover-el",
+    "x": 546.5,
+    "y": 220.5,
+    "w": 169,
+    "h": 21
+  },
+  "summary": [
+    {
+      "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+      "method": "POST",
+      "status": 200,
+      "postDec": {
+        "ap0": "service500",
+        "ap1": "b63615bb-f0e7-4019-9861-e4d8d7bc9edf",
+        "ap2": "ButtonClick",
+        "ap3": "%5B%22FBUTTONSEARCH%22%2C%22click%22%2C%5B%7B%22_GetMessage_%22%3Atrue%7D%2C%7B%22FSALEPRICEDETAILENTITY%22%3A%7B%22fieldKey%22%3A%22FSeq%22%2C%22row%22%3A-1%2C%22selRows%22%3A%22%22%2C%22isClientNewRow%22%3Afalse%2C%22clientNewRows%22%3A%22%22%7D%7D%5D%5D",
+        "nonce": "",
+        "v": "�",
+        "format": "",
+        "sign": "",
+        "timestamp": "�M��]>�D��~u�mu",
+        "useragent": "(1�0�Fd�",
+        "clientinfo": "%7B%22ipAddress%22%3A%22a71bb93d-9c6b-4ab3-bc9a-06cc695f2829%22%2C%22macAddress%22%3A%22a71bb93d-9c6b-4ab3-bc9a-06cc695f2829%22%2C%22hostName%22%3A%22a71bb93d-9c6b-4ab3-bc9a-06cc695f2829%22%2C%22IsDefaultInfo%22%3Afalse%2C%22IpAddress%22%3A%22a71bb93d-9c6b-4ab3-bc9a-06cc695f2829%22%2C%22MacAddress%2",
+        "forminfo": "%7B%22scope%22%3A%22SAL_QueryLatestPrice%22%7D"
+      },
+      "bodyHead": "[{\"actionname\":\"UpdateControlStates\",\"params\":[{\"key\":\"FSALEPRICEDETAILENTITY\",\"data\":{\"rowcount\":0,\"rows\":[],\"pagerows\":200,\"pageindex\":1,\"isSplitPage\":true,\"currencyfmtinfo\":{\"NumType\":\"C\",\"NDSeparator\":\".\",\"NGSeparator\":\",\",\"CNPattern\":2,\"CPPattern\":0,\"NSign\":\"-\",\"FieldMap\":{},\"ValueMap\":{}},\"numfmtinfo\":{\"NDSeparator\":\".\",\"NGSeparator\":\",\",\"NNPattern\":1,\"NSign\":\"-\"}},\"disabled\":false,\"visible\":true,\"fieldCellstates\":[],\"fieldstates\":[{\"disabled\":true,\"visible\":true,\"key\":\"FPRICELISTNUMBER\"},{\"disabled\":true,\"visible\":true,\"key\":\"FPRICELISTNAME\"},{\"disabled\":true,\"visible\":true,\"lookup\":{\"editable\":false,\"columns\":[{\"dataIndex\":\"FNumber\",\"header\":\"代码\",\"colIndex\":0,\"width\":150},{\"dataIndex\":\"FName\",\"colIndex\":1,\"header\":\"名称\",\"width\":300}],\"width\":600,\"height\":500},\"cloudcontacts\":false,\"",
+      "bodyLen": 5251
+    },
+    {
+      "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/images/ui_loading.gif",
+      "method": "GET",
+      "status": 200,
+      "postDec": {},
+      "bodyHead": "GIF89a\u001f\u0000\u001f\u0000�\u0000\u0000���\u0000\u0000\u0000�����Ҽ����������ܸ����������ت�����������������������666&&&PPP���ppp���VVV���hhhFFF������HHH222\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000!�\u000bNETSCAPE2.0\u0003\u0001\u0000\u0000\u0000!�\u001aCreated with ajaxload.info\u0000!�\u0004\t\n\u0000\u0000\u0000,\u0000\u0000\u0000\u0000\u001f\u0000\u001f\u0000\u0000\u0006�@�pH\u0014\f\b\u0005\u0003�b�$\u001eĨtx@$�W@e��8>S���-k�\\�'<\\0�f4\u001a�`\u0003\u001a�\u001b\n/\u001a\u0000yXg{\u0015w\u000bQ\no\t�X\u000e\u000f\n\u0010\u0000\u0002\u0017\u0019\u001ah�\f\nDd�\t\u0011\u0012a\u001b\u0006\u001d�e\u0004Ty\u0000�vky\u0007BVe\u0011\u0013vC\u0013\u0011p\b�y��C\u0012yFp\u000e�Q\u000epGpP�C\u000fpHp�ͫpIp��\u0000\u0010pJ��\u0006���e\u0006\u0005��\n֝X��ϧ\u0003���e\u0003\u0002���p\u0002\u0000�X����%䀪ia6�\u001a�'_S$�jt\u0005�\u0010EY�<��M��z\u0019\u0013h��*AY\u001a ��\u0007�I8�ظq���J6c\u0004����N\u0015\u000f8/\u0011��f\u0004�\u0012s\u0004��\t\u0002\u0000!�\u0004\t\n\u0000\u0000\u0000,\u0000\u0000\u0000\u0000\u001f\u0000\u001f\u0000\u0000\u0006�@�pH\u0014\f\b\u0005\u0003�P \f\u0004Ĩtx@$�W\u0000��8L�\n�\u0016�\u001d'\b��p�0g�\t�B\rh�\u0013ew����f\u0000!\fQ\nmx[\u000e\u000f\n\u0010\u0000\u0010\n\u000f\u000e[\u0000\u0015\u0015 \u001eDbd\t\u0011\u0012j\u0012\u0011x��\u0018\u001fB\u0007�iti��\u000eBV[\u0011\u0013tC\u001e\u001d�\u0015\u001c\u0000\u0002f��C\u0006�\u0015\u000f\u0003c��C\u001b\u001a�gc\u000f�D\u0019�\u0018\u0005c��\u0000\u0017�\u0016\u0006c�ټ�\u0014���[��\u0010cL��\ncM��\u000fcN��[O��\u0012fPba��lB�-\bN���ƌ\u0017!��t�\u0014\n\u0010\u0001\"��`Q��\u0011$}\u001a\u0019`\u0013�\u0007�\u0018��\u001a̙b\u0007\u000eJ,{԰q\tG\u000eÈ�ܠ�V��\f.�x",
+      "bodyLen": 2547
+    }
+  ]
+}

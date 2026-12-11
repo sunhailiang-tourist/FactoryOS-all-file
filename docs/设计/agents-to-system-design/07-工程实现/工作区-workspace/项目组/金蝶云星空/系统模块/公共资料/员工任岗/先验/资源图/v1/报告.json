@@ -1,0 +1,40 @@
+{
+  "schema": "arw.resource_map.report.v1",
+  "updated_at": "2026-11-12T01:28:51+00:00",
+  "source_fingerprint": "7c9c46060cf81a98cb1fc6918205892dbb215786bd0abfb3d08736f326e69956",
+  "autofill": [
+    {
+      "step": "P-1a",
+      "skipped": true,
+      "reason": "autofill_skipped|manifest_present"
+    },
+    {
+      "step": "P-1b",
+      "skipped": true,
+      "reason": "autofill_skipped|openapi_already_hit"
+    }
+  ],
+  "promote_stats": {
+    "proposed": 27,
+    "validated": 27,
+    "rejected": 0,
+    "unresolved": 0
+  },
+  "contradictions": [],
+  "reasons": [
+    "autofill_skipped|manifest_present",
+    "autofill_skipped|openapi_already_hit",
+    "pack_ok"
+  ],
+  "coverage": {
+    "state": "S1",
+    "aligned": true,
+    "display": "已对齐",
+    "channels_hit": [
+      "openapi",
+      "sql_schema"
+    ],
+    "channels_miss": [],
+    "missing_hint": ""
+  }
+}

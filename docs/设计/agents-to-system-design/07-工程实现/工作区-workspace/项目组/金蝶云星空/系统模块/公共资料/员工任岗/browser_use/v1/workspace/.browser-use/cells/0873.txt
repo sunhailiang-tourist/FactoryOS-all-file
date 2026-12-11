@@ -1,0 +1,20 @@
+s1 | navigate | navigate | 打开系统入口 http://58.210.201.106:8090/k3cloud
+   locator: {"url": "http://58.210.201.106:8090/k3cloud", "method": "new_tab/goto"}
+   note: 渲染金蝶云星空登录页：用户名/密码/登录/语言(中文简体)/数据中心(上海光梭未来)；用户名默认已填「孙海亮」
+
+s2 | login | login | 以孙海亮登录（密码读自 .env web_password，注入 os.environ['JINDIE_PASSWORD']/['ARW_WEB_PASSWORD']，未在输出中回显）
+   locator: {"username": "textbox[placeholder=用户名] 值=孙海亮", "password": "textbox 密码(已填充)", "submit": "button 登录"}
+   note: 点击登录后弹窗「该帐号已登录在线，确认让对方下线」→点「确认」(id=466)后进入新版主页控制台；登录态有效
+
+s3 | enter | open_form_via_global_search | 全局搜索「员工任岗」并打开功能（公共资料>员工任岗, BD_NEWSTAFF）
+   locator: {"search_icon": ".kdfullsearchExtend/.kd-fullsearch-searchicon 中心≈(962,22) css px", "search_input": "input.kd-appplat-searchinput placeholder=请输入内容进行搜索", "result_item": ".kd-fullsearch-item-container 文本=YGRG员工任岗 基础管理>基础资料>公共资料 (共2项，另一项=YGRGMX员工任岗明细)"}
+   note: 点击搜索结果打开页内页签「员工任岗 - 新增」(BD_NEWSTAFF 新增表单)
+
+s4 | enter | switch_to_list | 从新增表单切到 BD_NEWSTAFF 列表业务页
+   locator: {"menuitem": "menuitem 列表 (backendNodeId≈2363/15872 同区)"}
+   note: 页签「员工任岗信息列表」加载成功：工具栏 过滤/刷新/新增/删除/提交/审核/业务操作/选项/退出；列 员工编码/员工/来源于s-HR/员工任岗编码/所属部门/就任岗位/HR职员任职/禁用状态/数据状态/负责人岗位；行状态观察到 暂存/创建/已审核；分页15行/页
+
+s5 | other | verify_controls | 枚举下拉与对话框控件，验证删除/暂存/保存/提交/审核/禁用入口存在性
+   locator: {"business_ops": "业务操作▾ 含 禁用、反禁用", "filter_dialog": "过滤→方案对话框(保存/另存/复制/重置/修改；条件/高级/排序/显示隐藏列；取消/确定)", "empty_select_guard": "提交(未选行)弹「没有选择任何数据，请先选择数据！」→确定关闭"}
+   note: 提交/审核 的子菜单（如 反审核）未能在本轮可靠展开捕获，留待业务操作阶段验证；本轮无任何数据增删改
+

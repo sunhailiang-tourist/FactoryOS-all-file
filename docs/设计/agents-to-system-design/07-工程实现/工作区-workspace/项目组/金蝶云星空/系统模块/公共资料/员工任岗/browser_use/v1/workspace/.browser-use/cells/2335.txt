@@ -1,0 +1,4 @@
+active tab: 员工任岗 - 新增
+hover 业务操作▾: []
+hover 审核▾: [{"txt": "禁用", "disabled": false, "popupX": 296, "popupY": 121, "itemY": 122}, {"txt": "反禁用", "disabled": false, "popupX": 296, "popupY": 121, "itemY": 149}]
+hover 提交▾: [{"txt": "禁用", "disabled": false, "popupX": 296, "popupY": 121, "itemY": 122}, {"txt": "反禁用", "disabled": false, "popupX": 296, "popupY": 121, "itemY": 149}]

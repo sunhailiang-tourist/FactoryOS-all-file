@@ -1,0 +1,2 @@
+{'vis': {'性别': False, '移动电话': False, '固定电话': False, '电子邮箱': False, '联系地址': False, '描述': False, '是否主岗位': True}, 'active': ['k-item k-state-default contentHeadEL kd_sortable k::员工任岗 - 新增', 'k-item k-state-default contentHeadEL k-tab-on-top ::员工信息', 'kd-maintabRightDiv-expander-icon::']}
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/.browser-use/screenshots/0057.jpg

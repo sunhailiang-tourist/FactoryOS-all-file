@@ -1,0 +1,108 @@
+{
+  "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+  "node_id": "9a6a3801-efe9-45fc-b5dc-ef4c3d24b607",
+  "name": "员工任岗",
+  "path": "金蝶云星空/基础资料/公共资料/员工任岗",
+  "verb": "BD_NEWSTAFF",
+  "form_id": "BD_NEWSTAFF",
+  "confuse_with": "有 FormId；是否独立闭环请业务裁定后勾选",
+  "provenance": {
+    "source": "sql:T_META_CONSOLEDETAIL:BD_NEWSTAFF",
+    "confidence": "catalog_metadata",
+    "candidate_closed_loop": false,
+    "note": "candidates≠truth；须人工升待命"
+  },
+  "probe": {},
+  "reconcile": {},
+  "lifecycle": "standby",
+  "promoted_by": "actor_it",
+  "business_flow": {
+    "schema": "arw.business_flow.v1",
+    "shape": "linear",
+    "classify_kind": "bill",
+    "coverage": "full",
+    "status": "verified",
+    "nodes": [
+      {
+        "id": "op:Save",
+        "title": "保存",
+        "description": "FormOperation:Save",
+        "origin": "system_ops",
+        "evidence_refs": [
+          "xml:FormOperation:Save"
+        ]
+      },
+      {
+        "id": "op:Submit",
+        "title": "提交",
+        "description": "FormOperation:Submit",
+        "origin": "system_ops",
+        "evidence_refs": [
+          "xml:FormOperation:Submit"
+        ]
+      },
+      {
+        "id": "op:Audit",
+        "title": "审核",
+        "description": "FormOperation:Audit",
+        "origin": "system_ops",
+        "evidence_refs": [
+          "xml:FormOperation:Audit"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "op:Save",
+        "to": "op:Submit",
+        "kind": "sequence",
+        "origin": "system_rule",
+        "evidence_refs": [
+          "rule:bill_lifecycle:Save->Submit"
+        ]
+      },
+      {
+        "from": "op:Submit",
+        "to": "op:Audit",
+        "kind": "sequence",
+        "origin": "system_rule",
+        "evidence_refs": [
+          "rule:bill_lifecycle:Submit->Audit"
+        ]
+      }
+    ],
+    "side_ops": [
+      {
+        "id": "Delete",
+        "name": "删除"
+      },
+      {
+        "id": "UnAudit",
+        "name": "反审核"
+      },
+      {
+        "id": "ShowDetails",
+        "name": "人员详细信息"
+      },
+      {
+        "id": "DoNothing",
+        "name": "同步"
+      }
+    ],
+    "verify": {
+      "engine": "deterministic_v1",
+      "last_result": "pass",
+      "reasons": [],
+      "checked_at": "2026-11-05T08:04:50.672559+00:00"
+    },
+    "sources_used": [
+      "objecttype_xml",
+      "bill_lifecycle_rules"
+    ],
+    "sources_absent": [
+      "convert_rules",
+      "bf_process",
+      "har_event_log"
+    ]
+  }
+}

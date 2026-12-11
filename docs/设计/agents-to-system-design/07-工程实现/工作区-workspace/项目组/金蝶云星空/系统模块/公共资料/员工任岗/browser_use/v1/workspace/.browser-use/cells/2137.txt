@@ -1,0 +1,99 @@
+no dialog
+[ok] click [6745] menuitem "刷新" -> page changed
+
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=
+[761] link "上海光梭未来"
+[860] link "孙海亮"
+[1167] link "在线客服"
+[1182] link "帮助"
+[1197] link "消息"
+[1237] textbox
+[1238] textbox
+[1239] textbox
+[1259] tab
+[1378] tab
+[6681] tab "员工任岗信息列表" selected
+[6981] menuitem
+[6741] menuitem "过滤"
+[6745] menuitem "刷新"
+[6749] menuitem
+[6752] menuitem "新增 "
+[6768] menuitem "删除"
+[6772] menuitem "提交 "
+[6781] menuitem "审核 "
+[6793] menuitem
+[6796] menuitem "业务操作 "
+[6838] menuitem
+[6841] menuitem "选项 "
+[6912] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[7904] combobox "员工任岗编码" = "员工任岗编码" collapsed
+[7905] button "select"
+[7992] listbox
+包含
+*[28522] textbox "请输入关键字后回车查询" = "021_GW000101_1"
+*[28573] combobox "员工名称" = "员工名称" collapsed
+*[28574] button "select"
+*[28666] listbox
+包含
+*[28703] textbox "请输入关键字后回车查询"
+[7273] link
+保存 重置 分组查询
+[7367] textbox
+分组维度
+[7378] listbox
+组织部门
+[7394] link "查询"
+[8286] treeitem "全部" expanded selected
+[8294] treeitem "上海光梭未来" expanded selected
+[8303] treeitem "业务部（BM000012）" selected
+[8308] treeitem "仓储部（BM000013）" selected
+[8313] treeitem "采购部（BM000014）" selected
+[8318] treeitem "财务部（BM000016）" selected
+[8323] treeitem "太仓制造部（BM000031）" selected
+[8328] treeitem "钣金生产部（BM000032）" selected
+[7670] separator = "50"
+[28281] link "设置"
+[28167] link
+[28142] checkbox unchecked
+[28286] link "设置"
+[28171] link "员工编码"
+[28291] link "设置"
+[28175] link "员工"
+[28296] link "设置"
+[28179] link "来源于s-HR"
+[28301] link "设置"
+[28183] link "员工任岗编码"
+[28306] link "设置"
+[28187] link "所属部门"
+[28311] link "设置"
+[28191] link "就任岗位"
+[28316] link "设置"
+[28195] link "HR职员任职"
+[28321] link "设置"
+[28199] link "禁用状态"
+[28326] link "设置"
+[28203] link "数据状态"
+[28331] link "设置"
+[28207] link "负责人岗位"
+很抱歉，暂时没有相关数据~
+已选 0 行
+第
+[7512] textbox = "0"
+0 页 / 0 页
+每页显示
+[7526] combobox = "15" collapsed
+[7527] button "select"
+行/
+共0行
+[1242] textbox
+[1243] textbox
+[1244] textbox
+[/state]
+empty list msg: True
+sed
+[7527] button "select"
+行/
+共0行
+[1242] text
+record still in list? True

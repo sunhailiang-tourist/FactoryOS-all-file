@@ -1,0 +1,2 @@
+[{"i": 0, "box": [19, 77, 1160, 48], "display": "block", "z": "5", "parent": "kd-mouseover-el kd-menubar"}, {"i": 1, "box": [19, 124, 1159, 108], "display": "block", "z": "5", "parent": "kd-mouseover-el kd-filter-quic"}]
+{"dialogs": [], "confirm": false}

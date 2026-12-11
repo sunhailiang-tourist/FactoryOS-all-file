@@ -1,0 +1,10 @@
+分配日志查询 ## <input type="checkbox" checked="true" data-checked="true" class="k-checkbox kd_Enter2tab" id="I_13f35699-4b70-4727-8dfb-
+同步 ## <input type="checkbox" checked="true" data-checked="true" class="k-checkbox kd_Enter2tab" id="I_13f35699-4b70-4727-8dfb-
+s-HR同步 ## <input type="checkbox" checked="true" data-checked="true" class="k-checkbox kd_Enter2tab" id="I_13f35699-4b70-4727-8dfb-
+s-HR同步日志 ## <input type="checkbox" checked="true" data-checked="true" class="k-checkbox kd_Enter2tab" id="I_13f35699-4b70-4727-8dfb-
+业务查询 ## <input type="checkbox" checked="true" data-checked="true" class="k-checkbox kd_Enter2tab" id="I_13f35699-4b70-4727-8dfb-
+分配日志查询 ## 分配日志查询
+同步 ## 同步
+s-HR同步 ## s-HR同步
+s-HR同步日志 ## s-HR同步日志
+业务查询 ## 业务查询

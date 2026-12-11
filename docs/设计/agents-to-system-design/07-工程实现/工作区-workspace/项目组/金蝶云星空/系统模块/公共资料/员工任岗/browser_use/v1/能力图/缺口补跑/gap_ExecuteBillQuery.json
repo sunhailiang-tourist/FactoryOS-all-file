@@ -1,0 +1,13 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:ExecuteBillQuery",
+  "capability_id": "ExecuteBillQuery",
+  "display": "单据查询",
+  "job_id": "fc106f5f-e8f4-41fc-a374-27bb4d5d91e6",
+  "batch_id": "batch-64a54013f4e8",
+  "schedule_state": "running",
+  "round": 1,
+  "started_at": "2026-11-17T04:35:46.584299+00:00",
+  "finished_at": null,
+  "result": null
+}

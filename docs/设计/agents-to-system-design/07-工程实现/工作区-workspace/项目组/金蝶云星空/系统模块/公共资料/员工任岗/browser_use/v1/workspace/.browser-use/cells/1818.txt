@@ -1,0 +1,2 @@
+viewlockers: [{"txt": "", "x": 19, "y": 77, "w": 1160, "h": 48, "parent": "kd-mouseover-el kd-menubar"}]
+{"del": {"x": 206, "y": 74, "w": 54, "h": 46}, "hitNow": "SPAN.kdmenuitem-content "}

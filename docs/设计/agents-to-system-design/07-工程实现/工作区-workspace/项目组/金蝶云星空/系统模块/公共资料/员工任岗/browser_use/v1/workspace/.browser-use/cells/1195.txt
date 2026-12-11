@@ -1,0 +1,6 @@
+533 pos 4 4 placeholder: None
+534 pos 10 4 placeholder: None
+535 pos 18 4 placeholder: None
+530 pos 4 50 placeholder: None
+531 pos 10 50 placeholder: None
+532 pos 18 50 placeholder: None

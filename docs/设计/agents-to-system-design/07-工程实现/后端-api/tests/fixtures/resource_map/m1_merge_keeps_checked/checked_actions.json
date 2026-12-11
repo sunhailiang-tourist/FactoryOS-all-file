@@ -1,0 +1,9 @@
+{
+  "parallel_actions": [
+    {
+      "id": "PRECHECKED",
+      "title": "预核",
+      "selector": "css"
+    }
+  ]
+}

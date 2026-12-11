@@ -1,0 +1,28 @@
+{'item': '新增', 'carets': []}
+{'item': '新增', 'carets': []}
+{'item': '新增', 'carets': []}
+{'item': '新增', 'carets': []}
+{'item': '保存', 'carets': []}
+{'item': '保存', 'carets': []}
+{'item': '保存', 'carets': []}
+{'item': '保存', 'carets': []}
+{'item': '提交', 'carets': []}
+{'item': '提交', 'carets': []}
+{'item': '提交', 'carets': []}
+{'item': '提交', 'carets': []}
+{'item': '审核', 'carets': []}
+{'item': '审核', 'carets': []}
+{'item': '审核', 'carets': []}
+{'item': '审核', 'carets': []}
+{'item': '新增', 'carets': [{'cls': 'k-icon k-i-arrow-s', 'x': 77, 'y': 100}]}
+{'item': '新增', 'carets': []}
+{'item': '新增', 'carets': []}
+{'item': '保存', 'carets': []}
+{'item': '保存', 'carets': []}
+{'item': '保存', 'carets': []}
+{'item': '提交', 'carets': [{'cls': 'k-icon k-i-arrow-s', 'x': 205, 'y': 100}]}
+{'item': '提交', 'carets': []}
+{'item': '提交', 'carets': []}
+{'item': '审核', 'carets': [{'cls': 'k-icon k-i-arrow-s', 'x': 278, 'y': 100}]}
+{'item': '审核', 'carets': []}
+{'item': '审核', 'carets': []}

@@ -1,0 +1,24 @@
+- document:
+  - text: 金蝶云星空账号
+  - listbox: 命名用户身份
+  - listbox: 中文(简体)
+  - listbox: 上海光梭未来
+  - textbox "用户名":
+    - text: sun h
+    - listbox
+  - textbox "密码"
+  - button "登录"
+  - text: 忘记密码
+  - paragraph:
+    - link "用户协议":
+      - /url: https://cloud.kingdee.com/passport/#/policy-agree/client-kd
+    - text: "|"
+    - link "隐私政策":
+      - /url: https://cloud.kingdee.com/passport/#/policy-agree/privacy-policy
+  - paragraph:
+    - link "建议浏览器：":
+      - /url: http://58.210.201.106:8090/k3cloud/help/browserrecommend.htm
+    - text: Chrome| 建议分辨率：1280x1024以上像素 |
+    - link "清除本地缓存":
+      - /url: "#"
+  - text: 无数据

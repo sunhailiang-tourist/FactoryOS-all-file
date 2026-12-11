@@ -1,0 +1,111 @@
+[ok] click [3131] link "员工任岗" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=ei04eigoa2p6KCgweigoKiYqLVsrWSwjW1kqWiMqJlouIy8sWiYjLC0nKlcuK1knK1xXeigoInooKGlfWnooKDB6KChZLVwpLFxZLyMrWystIyomJ1wjWC5YKiNYWy0rLSwvWFdaLSZ6KCgieigoYVtveigoMHooKFxaJ2ApV3AnJ2NkWG1dW15ZXnBraipwJ3ooKCJ6KChiWWZ6KCgwei04eigoPDleYT1LP0ViWkNXX2Q5ZWRpYlt6KCgwXFdiaVsieigoPDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPD9pOl9pV1hiW1o9aF9aSGVtOWVmb3ooKDBcV2JpWyJ6KCg8P2k6X2lXWGJbWjlbYmJJW1lqX2VkeigoMFxXYmlbInooKDw8X1tiWjpfaVdYYltaSV5lbThlaFpbaHooKDBcV2JpWyJ6KCg8Ql9pakdrX1lhPF9ialtoOFdZYUViWnooKDBcV2JpWyJ6KCg8P2NdPF9iWzllY2ZoW2lpeigoMFxXYmlbInooKDxJb2lqW2NKX2ZpSGtiW3ooKDB6KCh6KCgieigoPEtkN2JiZW1KV1hiWzllYmtjZDdramU%2BX1paW2R6KCgwXFdiaVsieigoPDleYUplZWI4V2g8ZWRqQldoXVtDZVpbeigoMFxXYmlbInooKDxLZDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPDliZWlbQkhKX2ZpeigoMFxXYmlbei06ei06&custparam=
+[4667] file "2f2ee539-f851-49ce-a01b-88d4bfbe753c-FPHOTO-EDITOR_file" (hidden)
+[541] link "上海光梭未来"
+[543] link "孙海亮"
+[546] link "在线客服"
+[548] link "帮助"
+[550] link "消息"
+[517] textbox
+[518] textbox
+[519] textbox
+[556] tab
+[557] tab
+*[3840] tab "员工任岗 - 新增" selected
+*[4088] menuitem
+*[3881] menuitem "新增 "
+*[3893] menuitem "保存"
+*[3905] menuitem "提交 "
+*[3917] menuitem "审核 "
+*[3929] menuitem
+*[3932] menuitem "业务操作 "
+*[3953] menuitem
+*[3956] menuitem "人员详细信息"
+*[3990] menuitem "列表"
+*[3994] menuitem "选项 "
+*[4014] menuitem "退出"
+*[4436] tab "关键信息" selected
+*[4446] tab "员工信息"
+关键信息 业务员类型
+*[4604] listbox
+*[4660] generic "支持ctrl+v粘贴截图"
+创建组织
+*[4690] textbox = "100" disabled
+上海光梭未来 *
+*[4700] checkbox "是否主岗位" unchecked
+所属部门
+*[4713] button "select"
+*[4716] textbox focused
+* 使用组织
+*[4731] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+*[4744] button "select"
+*[4747] textbox
+* 员工任岗编码
+*[4755] textbox "保存时自动生成" disabled
+任岗开始日期
+*[4758] combobox = "2026/11/17" collapsed
+*[4763] button "select"
+* 员工
+*[4776] button "select"
+*[4779] textbox
+* 员工信息 性别
+*[4997] textbox disabled
+移动电话
+*[5022] textbox disabled
+固定电话
+*[5025] textbox disabled
+电子邮箱
+*[5028] textbox disabled
+联系地址
+*[5035] textbox disabled
+描述
+*[5044] button "CN"
+*[5049] textbox
+[520] textbox
+[521] textbox
+[522] textbox
+[/state]
+form ids: ['BOS_HtmlConsole', 'BOS_HtmlConsoleMain', 'BOS_INFOFLOWLAYOUTPANEL_SMARTCARD', 'BAS_HTML5SMARTCOMMFUNCARD', 'BAS_H5SMARTDATAVIEWCARD', 'BOS_Html5SmartAgencyTaskCard', 'BOS_Html5SmartWarnMessageCard', 'BOS_Html5SmartNewsCard', 'BOS_H5SmartKDCloudCommunityAct', 'BOS_Html5ExtandLinkCard', 'BOS_Html5SmartCloudCommunityElite', 'BOS_HtmlConsoleMainFooter', 'BOS_MainSystemMenuCard', 'BD_NEWSTAFF']
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=ei04eigoa2p6KCgweigoKiYqLVsrWSwjW1kqWiMqJlouIy8sWiYjLC0nKlcuK1knK1xXeigoInooKGlfWnooKDB6KChZLVwpLFxZLyMrWystIyomJ1wjWC5YKiNYWy0rLSwvWFdaLSZ6KCgieigoYVtveigoMHooKFxaJ2ApV3AnJ2NkWG1dW15ZXnBraipwJ3ooKCJ6KChiWWZ6KCgwei04eigoPDleYT1LP0ViWkNXX2Q5ZWRpYlt6KCgwXFdiaVsieigoPDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPD9pOl9pV1hiW1o9aF9aSGVtOWVmb3ooKDBcV2JpWyJ6KCg8P2k6X2lXWGJbWjlbYmJJW1lqX2VkeigoMFxXYmlbInooKDw8X1tiWjpfaVdYYltaSV5lbThlaFpbaHooKDBcV2JpWyJ6KCg8Ql9pakdrX1lhPF9ialtoOFdZYUViWnooKDBcV2JpWyJ6KCg8P2NdPF9iWzllY2ZoW2lpeigoMFxXYmlbInooKDxJb2lqW2NKX2ZpSGtiW3ooKDB6KCh6KCgieigoPEtkN2JiZW1KV1hiWzllYmtjZDdramU%2BX1paW2R6KCgwXFdiaVsieigoPDleYUplZWI4V2g8ZWRqQldoXVtDZVpbeigoMFxXYmlbInooKDxLZDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPDliZWlbQkhKX2ZpeigoMFxXYmlbei06ei06&custparam=
+[4667] file "2f2ee539-f851-49ce-a01b-88d4bfbe753c-FPHOTO-EDITOR_file" (hidden)
+[541] link "上海光梭未来"
+[543] link "孙海亮"
+[546] link "在线客服"
+[548] link "帮助"
+[550] link "消息"
+[517] textbox
+[518] textbox
+[519] textbox
+[556] tab
+[557] tab
+*[3840] tab "员工任岗 - 新增" selected
+*[4088] menuitem
+*[3881] menuitem "新增 "
+*[3893] menuitem "保存"
+*[3905] menuitem "提交 "
+*[3917] menuitem "审核 "
+*[3929] menuitem
+*[3932] menuitem "业务操作 "
+*[3953] menuitem
+*[3956] menuitem "人员详细信息"
+*[3990] menuitem "列表"
+*[3994] menuitem "选项 "
+*[4014] menuitem "退出"
+*[4436] tab "关键信息" selected
+*[4446] tab "员工信息"
+关键信息 业务员类型
+*[4604] listbox
+*[4660] generic "支持ctrl+v粘贴截图"
+创建组织
+*[4690] textbox = "100" disabled
+上海光梭未来 *
+*[4700] checkbox "是否主岗位" unchecked
+所属部门
+*[4713] button "select"
+*[4716] textbox focused
+* 使用组织
+*[4731] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+...
+URL: http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formT

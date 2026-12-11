@@ -1,0 +1,90 @@
+auto-closed: click [49225] button "确定" failed: Error: Target detached
+open windows: []
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhKChVUyIjISJ7IFQiI3sjKCYoeychI1R7JVImIiEnIShUJCcicyEhenMhIWJYU3MhISlzISEmJFBSJFMjUXsnflNQeyNTflB7KCBVJHsgICgmIFMgUiIoIlJzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=
+[17258] file "ef0e34e8-a53f-45d7-988f-dde9f795e298-FPHOTO-EDITOR_file" (hidden)
+[1058] link "上海光梭未来"
+[1060] link "孙海亮"
+[1063] link "在线客服"
+[1065] link "帮助"
+[1067] link "消息"
+[1036] textbox
+[1037] textbox
+[1038] textbox
+[1073] tab
+[1074] tab
+[12985] tab "员工任岗信息列表" selected
+[16408] tab "员工任岗信息 - 修改"
+[13275] menuitem
+[13035] menuitem "过滤"
+[13039] menuitem "刷新"
+[13043] menuitem
+[13046] menuitem "新增 "
+[13062] menuitem "删除"
+[13066] menuitem "提交 "
+[13075] menuitem "审核 "
+[13087] menuitem
+[13090] menuitem "业务操作 "
+[13132] menuitem
+[13135] menuitem "选项 "
+[13206] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[14277] combobox "员工任岗编码" = "员工任岗编码" collapsed
+[14278] button "select"
+[14365] listbox
+包含
+[48880] textbox "请输入关键字后回车查询"
+[48931] combobox "员工名称" = "员工名称" collapsed
+[48932] button "select"
+[49024] listbox
+包含
+[49061] textbox "请输入关键字后回车查询" = "苏杉"
+[13567] link
+保存 重置 分组查询
+[13661] textbox
+分组维度
+[13672] listbox
+组织部门
+[13688] link "查询"
+[44520] treeitem "全部" expanded selected
+[44535] treeitem "上海光梭未来" selected
+[13964] separator = "50"
+[49760] link "设置"
+[49646] link
+[49621] checkbox unchecked
+[49765] link "设置"
+[49650] link "员工编码"
+[49770] link "设置"
+[49654] link "员工"
+[49775] link "设置"
+[49658] link "来源于s-HR"
+[49780] link "设置"
+[49662] link "员工任岗编码"
+[49785] link "设置"
+[49666] link "所属部门"
+[49790] link "设置"
+[49670] link "就任岗位"
+[49795] link "设置"
+[49674] link "HR职员任职"
+[49800] link "设置"
+[49678] link "禁用状态"
+[49805] link "设置"
+[49682] link "数据状态"
+[49810] link "设置"
+[49686] link "负责人岗位"
+[49878] checkbox unchecked
+LX212 苏杉 否
+[49888] link "LX212_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+已选 0 行
+第
+[13806] textbox = "1"
+1 页 / 1 页
+每页显示
+[13820] combobox = "15" collapsed
+[13821] button "select"
+行/
+共1行
+[1039] textbox
+[1040] textbox
+[1041] textbox
+[/state]

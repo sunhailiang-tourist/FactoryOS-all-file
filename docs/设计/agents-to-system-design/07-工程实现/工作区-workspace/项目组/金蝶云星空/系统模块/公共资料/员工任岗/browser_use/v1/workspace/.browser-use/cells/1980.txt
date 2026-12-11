@@ -1,0 +1,5 @@
+新增 → [{"txt": "新增", "has_sub": false, "sub": []}, {"txt": "复制", "has_sub": false, "sub": []}]
+提交 → [{"txt": "提交", "has_sub": false, "sub": []}]
+审核 → [{"txt": "审核", "has_sub": false, "sub": []}, {"txt": "反审核", "has_sub": false, "sub": []}]
+业务操作 → [{"txt": "禁用", "has_sub": false, "sub": []}, {"txt": "反禁用", "has_sub": false, "sub": []}, {"txt": "分配", "has_sub": false, "sub": []}, {"txt": "取消分配", "has_sub": false, "sub": []}, {"txt": "分配日志查询", "has_sub": false, "sub": []}, {"txt": "同步", "has_sub": false, "sub": []}, {"txt": "批改", "has_sub": false, "sub": []}, {"txt": "文本翻译", "has_sub": false, "sub": []}]
+选项 → [{"txt": "选项", "has_sub": false, "sub": []}, {"txt": "打印", "has_sub": false, "sub": []}, {"txt": "预览", "has_sub": false, "sub": []}, {"txt": "打印", "has_sub": true, "sub": ["打印所选单据"]}, {"txt": "预览", "has_sub": true, "sub": ["预览所选单据"]}, {"txt": "引入", "has_sub": true, "sub": ["引入", "引入模板设置"]}, {"txt": "引出", "has_sub": true, "sub": ["引出格式设置", "按列表引出数据", "按引出模板引出数据", "按引入模板引出数据"]}, {"txt": "附件", "has_sub": false, "sub": []}, {"txt": "流式配置", "has_sub": false, "sub": []}]

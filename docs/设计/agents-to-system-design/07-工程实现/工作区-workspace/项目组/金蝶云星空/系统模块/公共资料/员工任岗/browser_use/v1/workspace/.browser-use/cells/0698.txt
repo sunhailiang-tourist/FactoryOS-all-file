@@ -1,0 +1,9 @@
+edit input checkbox id=dc6991d6-65db-4f41-8247-95ea2acd8530_checkbox        label=label:       val=on
+DIS  input text     id=f9289c18-96e8-48dc-8de6-0144f8ba5978-FSTAFFNUMBER-ED label=员工任岗编码       val=
+edit input text     id=f9289c18-96e8-48dc-8de6-0144f8ba5978-FSTARTDATE-EDIT label=             val=2026/11/16
+DIS  input text     id=f9289c18-96e8-48dc-8de6-0144f8ba5978-FPGENDER-EDITOR label=性别           val=
+DIS  input text     id=f9289c18-96e8-48dc-8de6-0144f8ba5978-FPMOBILE-EDITOR label=移动电话         val=
+DIS  input text     id=f9289c18-96e8-48dc-8de6-0144f8ba5978-FPTEL-EDITOR_c  label=固定电话         val=
+DIS  input text     id=f9289c18-96e8-48dc-8de6-0144f8ba5978-FPEMAIL-EDITOR_ label=电子邮箱         val=
+DIS  textarea textarea id=1794820240804_textarea                               label=联系地址         val=
+visible fields: 8

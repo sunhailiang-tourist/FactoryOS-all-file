@@ -1,0 +1,6 @@
+5
+{'tag': 'SPAN', 'type': '', 'id': '', 'cls': 'k-widget k-dropdown k-header', 'val': '', 'disabled': False, 'label_guess': '业务员类型'}
+{'tag': 'INPUT', 'type': 'checkbox', 'id': 'd6-4212-84b8-b7a97353a9a6_checkbox', 'cls': 'k-checkbox', 'val': 'false', 'disabled': False, 'label_guess': '是否主岗位'}
+{'tag': 'INPUT', 'type': 'text', 'id': '2-5c4af61e839f-FSTARTDATE-EDITOR_c', 'cls': 'k-input', 'val': '2026/11/16', 'disabled': False, 'label_guess': '任岗开始日期'}
+{'tag': 'TEXTAREA', 'type': 'textarea', 'id': '1794816233904_textarea', 'cls': 'k-textbox k-state-disabled', 'val': '', 'disabled': True, 'label_guess': '联系地址'}
+{'tag': 'TEXTAREA', 'type': 'textarea', 'id': '', 'cls': 'k-input', 'val': '', 'disabled': False, 'label_guess': 'CN'}

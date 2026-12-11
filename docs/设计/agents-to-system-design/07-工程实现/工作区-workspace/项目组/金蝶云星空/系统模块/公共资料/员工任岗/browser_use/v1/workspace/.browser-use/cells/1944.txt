@@ -1,0 +1,38 @@
+[ok] click [22] button "登录" -> page changed
+
+200 http://58.210.201.106:8090/k3cloud
+200 http://58.210.201.106:8090/k3cloud/HTML5/content/themes/kdcss.min.css?ver=9.0.553.12
+200 http://58.210.201.106:8090/k3cloud/HTML5/content/themes/kdcss.standard.min.css?ver=9.0.553.12
+200 http://58.210.201.106:8090/k3cloud/HTML5/content/themes/kd.ui.login.css?ver=9.0.553.12
+200 http://58.210.201.106:8090/k3cloud/HTML5/script/require-min.js
+200 http://58.210.201.106:8090/k3cloud/HTML5/script/kdUtils.min.js?ver=9.0.553.12
+200 http://58.210.201.106:8090/k3cloud/HTML5/script/thirdpart/forgeRSA/forge.min.js?ver=9.0.553.12
+200 http://58.210.201.106:8090/k3cloud/js/ca/topca.js?ver=9.0.553.12
+200 http://58.210.201.106:8090/k3cloud/HTML5/Content/themes/images/cloud_loading_galaxy.gif
+200 http://58.210.201.106:8090/k3cloud/HTML5/Script/kd/global/KDRes_2052.js?ver=9.0.553.12
+200 http://58.210.201.106:8090/k3cloud/HTML5/script/kdformjsloader_slogin.min.js?ver=9.0.553.12
+200 http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/jquery/jquery.min.js?ver=9.0.553.12
+200 http://58.210.201.106:8090/k3cloud/html5/script/LangRes/MlResource_2052.js?ver=9.0.553.12
+200 http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.virtuallist.min.js?ver=9.0.553.12
+200 http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.dateinput.min.js?ver=9.0.553.12
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud
+金蝶云星空账号
+[29] listbox
+命名用户身份
+[184] listbox
+中文(简体)
+[33] listbox
+上海光梭未来
+[5] textbox "用户名" = "孙海亮"
+[6] textbox "密码" = "•••••••••"
+[22] button "登录"
+忘记密码
+[56] link "用户协议"
+|
+[59] link "隐私政策"
+[62] link "建议浏览器："
+Chrome | 建议分辨率：1280x1024以上像素 |
+[69] link "清除本地缓存"
+*[533] generic "警告提示 Close" focused
+*[538] button "Close"
+[/state]

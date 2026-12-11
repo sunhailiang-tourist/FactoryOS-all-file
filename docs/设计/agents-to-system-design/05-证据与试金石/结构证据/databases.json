@@ -1,0 +1,134 @@
+[
+  {
+    "name": "AIS20231017094506",
+    "database_id": 8,
+    "create_date": "2023-10-17T09:57:45.043000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "AIS20231017094506Log",
+    "database_id": 7,
+    "create_date": "2023-10-17T09:57:28.360000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "AIS20231019100724Log",
+    "database_id": 9,
+    "create_date": "2023-10-19T10:09:17.523000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "AIS20231124101131",
+    "database_id": 14,
+    "create_date": "2023-11-24T10:14:14.387000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "AIS20231124101131Log",
+    "database_id": 13,
+    "create_date": "2023-11-24T10:13:53.753000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "AIS20231124102615Log",
+    "database_id": 15,
+    "create_date": "2023-11-24T10:27:59.697000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "AIS20240124114349",
+    "database_id": 12,
+    "create_date": "2024-01-24T11:45:00.500000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "AIS20240411102811demo",
+    "database_id": 16,
+    "create_date": "2024-04-11T10:29:04.117000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "AIS20250103091546",
+    "database_id": 18,
+    "create_date": "2025-01-03T09:27:34.517000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "AIS20250103091546Log",
+    "database_id": 17,
+    "create_date": "2025-01-03T09:27:16.290000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "AIS20250114131935",
+    "database_id": 20,
+    "create_date": "2025-01-14T13:34:14.203000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "AIS20250114131935Log",
+    "database_id": 19,
+    "create_date": "2025-01-14T13:33:57.217000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "AIS20260911155836",
+    "database_id": 21,
+    "create_date": "2026-09-11T16:00:45.830000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "AIS20260911155836Log",
+    "database_id": 10,
+    "create_date": "2026-09-11T16:00:24.567000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "AIS20260911171055",
+    "database_id": 22,
+    "create_date": "2026-09-11T17:15:10.550000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "K3DBConfiger20231017175734",
+    "database_id": 6,
+    "create_date": "2023-10-17T09:18:57.160000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "K3DBConfiger202310174730969",
+    "database_id": 5,
+    "create_date": "2023-10-17T09:13:32.653000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "LXWMS",
+    "database_id": 11,
+    "create_date": "2023-11-18T14:14:07.367000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "master",
+    "database_id": 1,
+    "create_date": "2003-04-08T09:13:36.390000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "model",
+    "database_id": 3,
+    "create_date": "2003-04-08T09:13:36.390000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "msdb",
+    "database_id": 4,
+    "create_date": "2016-04-30T00:46:38.773000",
+    "state_desc": "ONLINE"
+  },
+  {
+    "name": "tempdb",
+    "database_id": 2,
+    "create_date": "2026-09-23T16:18:36.383000",
+    "state_desc": "ONLINE"
+  }
+]

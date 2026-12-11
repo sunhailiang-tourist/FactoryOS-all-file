@@ -1,0 +1,1 @@
+{'tag': 'A', 'type': '', 'cls': 'k-window-action k-link', 'txt': '', 'val': '', 'ph': '', 'x': 990, 'y': 60, 'w': 20}

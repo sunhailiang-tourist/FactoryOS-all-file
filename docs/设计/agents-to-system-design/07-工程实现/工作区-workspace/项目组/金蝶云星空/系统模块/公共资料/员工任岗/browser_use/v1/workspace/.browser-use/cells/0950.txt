@@ -1,0 +1,2 @@
+{"jq":true,"kendo":true,"hasMenu":false}
+after menu.open: [{"groupDisplay":"none","animDisplay":"none","animRect":[0,0,0,0]}]

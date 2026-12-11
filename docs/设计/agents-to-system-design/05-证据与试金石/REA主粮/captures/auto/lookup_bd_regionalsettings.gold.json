@@ -1,0 +1,446 @@
+{
+  "formId": "BD_RegionalSettings",
+  "endpoint": "/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+  "fieldKeys": "FNumber,FName",
+  "rows": [
+    {
+      "raw": [
+        "QYGS01_SYS",
+        "中文（简体，中文）"
+      ],
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "QYGS02_SYS",
+        "中文（繁体，香港特别行政区）"
+      ],
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "QYGS03_SYS",
+        "中文（繁体，澳门特别行政区）"
+      ],
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "QYGS04_SYS",
+        "中文（繁体，台湾）"
+      ],
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "QYGS05_SYS",
+        "中文（简体，新加坡）"
+      ],
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+        "pageId": "4600cf26-aabe-4cfe-be92-2a329cf7fc6f",
+        "billTitle": "常用功能卡片",
+        "serviceName": "service100",
+        "formid": "BAS_HTML5SMARTCOMMFUNCARD",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "638272612071027547",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BAS_HTML5SMARTCOMMFUNCARD&paramtype=url&paramdata=%5bnull%2c%27af890067-2ce6-4979-ba65-ea2a21f3f90f%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=638272612071027547",
+        "xtype": "kdform",
+        "width": 430,
+        "height": 240,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_3",
+          "CacheId": "4600cf26-aabe-4cfe-be92-2a329cf7fc6f",
+          "FromPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+        "pageId": "d1873084-4905-4759-b38b-0a3bf19bc0a7",
+        "billTitle": "卡片基类",
+        "serviceName": "service100",
+        "formid": "BAS_H5SMARTDATAVIEWCARD",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "638289255014779011",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BAS_H5SMARTDATAVIEWCARD&paramtype=url&paramdata=%5bnull%2c%27af890067-2ce6-4979-ba65-ea2a21f3f90f%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=638289255014779011",
+        "xtype": "kdform",
+        "width": 430,
+        "height": 240,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_2",
+          "CacheId": "d1873084-4905-4759-b38b-0a3bf19bc0a7",
+          "FromPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+        "pageId": "5896d5c9-dd75-4cf4-9b75-3cd040e78f4d",
+        "billTitle": "待办消息卡片",
+        "serviceName": "service100",
+        "formid": "BOS_Html5SmartAgencyTaskCard",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "638271747120492876",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BOS_Html5SmartAgencyTaskCard&paramtype=url&paramdata=%5bnull%2c%27af890067-2ce6-4979-ba65-ea2a21f3f90f%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=638271747120492876",
+        "xtype": "kdform",
+        "width": 430,
+        "height": 240,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_20",
+          "CacheId": "5896d5c9-dd75-4cf4-9b75-3cd040e78f4d",
+          "FromPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+        "pageId": "793d9b3d-ed9b-40cc-a736-d2568acd2fcb",
+        "billTitle": "Html5智能监控消息卡片（新）",
+        "serviceName": "service100",
+        "formid": "BOS_Html5SmartWarnMessageCard",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "638271746408102240",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BOS_Html5SmartWarnMessageCard&paramtype=url&paramdata=%5bnull%2c%27af890067-2ce6-4979-ba65-ea2a21f3f90f%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=638271746408102240",
+        "xtype": "kdform",
+        "width": 430,
+        "height": 240,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_5",
+          "CacheId": "793d9b3d-ed9b-40cc-a736-d2568acd2fcb",
+          "FromPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+        "pageId": "cbc0f46b-7c28-42fd-b9cf-0d66d37f68c1",
+        "billTitle": "企业新闻卡片",
+        "serviceName": "service100",
+        "formid": "BOS_Html5SmartNewsCard",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "638290254074756731",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BOS_Html5SmartNewsCard&paramtype=url&paramdata=%5bnull%2c%27af890067-2ce6-4979-ba65-ea2a21f3f90f%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=638290254074756731",
+        "xtype": "kdform",
+        "width": 430,
+        "height": 240,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_6",
+          "CacheId": "cbc0f46b-7c28-42fd-b9cf-0d66d37f68c1",
+          "FromPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+        "pageId": "21c3afd0-4504-401e-835b-a4251ca0fb71",
+        "billTitle": "热门活动卡片",
+        "serviceName": "service100",
+        "formid": "BOS_H5SmartKDCloudCommunityAct",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "637908513107677538",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BOS_H5SmartKDCloudCommunityAct&paramtype=url&paramdata=%5bnull%2c%27af890067-2ce6-4979-ba65-ea2a21f3f90f%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=637908513107677538",
+        "xtype": "kdform",
+        "width": 430,
+        "height": 270,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_1",
+          "CacheId": "21c3afd0-4504-401e-835b-a4251ca0fb71",
+          "FromPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+        "pageId": "a89d7265-cfe1-4044-b692-38ecc1bf1095",
+        "billTitle": "Html5外部链接卡片",
+        "serviceName": "service100",
+        "formid": "BOS_Html5ExtandLinkCard",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "638291867528985041",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BOS_Html5ExtandLinkCard&paramtype=url&paramdata=%5bnull%2c%27af890067-2ce6-4979-ba65-ea2a21f3f90f%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=638291867528985041",
+        "xtype": "kdform",
+        "width": 437,
+        "height": 240,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_4",
+          "CacheId": "a89d7265-cfe1-4044-b692-38ecc1bf1095",
+          "FromPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "serviceUrl": "Service.aspx",
+        "parentPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+        "pageId": "283acfc8-45ab-4a90-a096-2081871e40f8",
+        "billTitle": "我的成长",
+        "serviceName": "service100",
+        "formid": "BOS_Html5SmartCloudCommunityElite",
+        "dbid": "6aa3b518b2ba8b",
+        "lcid": 2052,
+        "layoutID": null,
+        "version": "637775830823825535",
+        "loadUrl": "Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=BOS_Html5SmartCloudCommunityElite&paramtype=url&paramdata=%5bnull%2c%27af890067-2ce6-4979-ba65-ea2a21f3f90f%27%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=637775830823825535",
+        "xtype": "kdform",
+        "width": 430,
+        "height": 270,
+        "noBusy": true,
+        "initcontrolstates": [],
+        "showmaxbutton": true,
+        "ishideprogressindicator": true,
+        "resizable": true,
+        "titlevisible": true,
+        "IsGrandTitle": false,
+        "consoledetailid": null,
+        "SubSysId": null,
+        "TopClassId": null,
+        "openstyle": {
+          "ShowType": 3,
+          "OpenType": 0,
+          "TagetKey": "H5CARD_7",
+          "CacheId": "283acfc8-45ab-4a90-a096-2081871e40f8",
+          "FromPageId": "af890067-2ce6-4979-ba65-ea2a21f3f90f",
+          "InlineStyleCss": null,
+          "FormTheme": null
+        }
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "store": [
+          "5",
+          "10",
+          "15",
+          "20"
+        ]
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "EnableTipsContent": false
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "id": "menubar",
+        "xtype": "kdtoolbar",
+        "bardata": {
+          "items": null
+        }
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "key": "RELOADDATA",
+        "eventName": "ReloadData",
+        "delay": 300,
+        "data": null
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "height": 240.0
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "key": "tbWorkflowchart",
+        "visible": false
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": {
+        "key": "FNAVIBAR",
+        "ItemStyleType": 0,
+        "disabled": false,
+        "visible": true
+      },
+      "source": "har_response",
+      "formId": "BD_RegionalSettings",
+      "fieldKeys": "FNumber,FName"
+    }
+  ],
+  "source": "auto_from_har_response",
+  "har": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/05-证据与试金石/REA主粮/har/lookup_bd_regionalsettings-BD_RegionalSettings.har"
+}

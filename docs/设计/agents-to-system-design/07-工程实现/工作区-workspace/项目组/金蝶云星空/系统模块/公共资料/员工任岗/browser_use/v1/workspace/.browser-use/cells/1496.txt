@@ -1,0 +1,25 @@
+[ok] type [1925] textbox "密码" = "gswl2026@" -> page changed
+[ok] click [1938] button "登录" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/index.aspx
+金蝶云星空账号
+[1944] listbox
+命名用户身份
+[2073] listbox
+中文(简体)
+[1952] listbox
+上海光梭未来
+[1924] textbox "用户名" = "孙海亮"
+[1925] textbox "密码" = "•••••••••"
+[1938] button "登录"
+忘记密码
+[2145] link "用户协议"
+|
+[2147] link "隐私政策"
+[2156] link "建议浏览器："
+Chrome | 建议分辨率：1280x1024以上像素 |
+[2160] link "清除本地缓存"
+*[2346] generic "警告提示 Close 继续登录？ 取消 确认 该帐号已登录在线，确认让对方下线," focused
+*[2351] button "Close"
+*[2381] link "取消"
+*[2387] link "确认"
+[/state]

@@ -1,0 +1,40 @@
+{'tag': 'DIV', 'id': 'MainPanel', 'cls': 'mainpanel', 'title': '', 'txt': '上海光梭未来\n孙海亮\n新版主页\n编辑方案\n常用功能\n展开\n暂', 'x': 0, 'y': 0, 'w': 1200, 'h': 728}
+{'tag': 'DIV', 'id': '', 'cls': 'ui-form wform kdform kd-flowlayout', 'title': '', 'txt': '上海光梭未来\n孙海亮\n新版主页\n编辑方案\n常用功能\n展开\n暂', 'x': 0, 'y': 0, 'w': 1200, 'h': 728}
+{'tag': 'DIV', 'id': 'MainPageId-BILLCONTROLS', 'cls': 'kd-mouseover-el kd-flowlayout kd_bill_RootPanel', 'title': '', 'txt': '上海光梭未来\n孙海亮\n新版主页\n编辑方案\n常用功能\n展开\n暂', 'x': 0, 'y': 0, 'w': 1200, 'h': 728}
+{'tag': 'DIV', 'id': 'MainPageId-BILLCONTROLS_c', 'cls': '', 'title': '', 'txt': '上海光梭未来\n孙海亮\n新版主页\n编辑方案\n常用功能\n展开\n暂', 'x': 0, 'y': 0, 'w': 1200, 'h': 728}
+{'tag': 'DIV', 'id': 'MainPageId-FDEFAULT', 'cls': 'kd-mouseover-el kd-flowlayout kd-flow-bizblock', 'title': '', 'txt': '上海光梭未来\n孙海亮\n新版主页\n编辑方案\n常用功能\n展开\n暂', 'x': 0, 'y': 0, 'w': 1200, 'h': 728}
+{'tag': 'DIV', 'id': 'MainPageId-FDEFAULT_c', 'cls': '', 'title': '', 'txt': '上海光梭未来\n孙海亮\n新版主页\n编辑方案\n常用功能\n展开\n暂', 'x': 0, 'y': 0, 'w': 1200, 'h': 728}
+{'tag': 'DIV', 'id': '', 'cls': 'ui-form wform kdform', 'title': '', 'txt': '上海光梭未来\n孙海亮\n新版主页\n编辑方案\n常用功能\n展开\n暂', 'x': 0, 'y': 0, 'w': 1200, 'h': 728}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-BILLCONTROLS', 'cls': 'kd-mouseover-el kd-flowlayout kd_bill_RootPanel', 'title': '', 'txt': '上海光梭未来\n孙海亮\n新版主页\n编辑方案\n常用功能\n展开\n暂', 'x': 0, 'y': 0, 'w': 1200, 'h': 728}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-BILLCONTROLS_c', 'cls': '', 'title': '', 'txt': '上海光梭未来\n孙海亮\n新版主页\n编辑方案\n常用功能\n展开\n暂', 'x': 0, 'y': 0, 'w': 1200, 'h': 728}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FDEFAULTFLOW', 'cls': 'kd-mouseover-el kd-flowlayout kd-flow-bizblock', 'title': '', 'txt': '上海光梭未来\n孙海亮\n新版主页\n编辑方案\n常用功能\n展开\n暂', 'x': 0, 'y': 0, 'w': 1200, 'h': 728}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FTOPDEFAULT', 'cls': 'kd-mouseover-el kd-flowlayout cloudHeader', 'title': '', 'txt': '上海光梭未来\n孙海亮', 'x': 0, 'y': 0, 'w': 1200, 'h': 48}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FTOPLEFT', 'cls': 'kd-mouseover-el kd-flowlayout', 'title': '', 'txt': '', 'x': 0, 'y': 0, 'w': 16, 'h': 1}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FTOPMAIN', 'cls': 'kd-mouseover-el kd-flowlayout', 'title': '', 'txt': '上海光梭未来\n孙海亮', 'x': 16, 'y': 0, 'w': 1146, 'h': 48}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FTOPMAIN_c', 'cls': '', 'title': '', 'txt': '上海光梭未来\n孙海亮', 'x': 16, 'y': 0, 'w': 1146, 'h': 48}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FMAINPANEL', 'cls': 'kd-mouseover-el ui_top_mainpanel', 'title': '', 'txt': '上海光梭未来\n孙海亮', 'x': 16, 'y': 0, 'w': 1146, 'h': 48}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FIMGLOGO', 'cls': 'kd_top_k3cloudlogo_img', 'title': '', 'txt': '', 'x': 16, 'y': 2, 'w': 174, 'h': 40}
+{'tag': 'IMG', 'id': '', 'cls': '', 'title': '', 'txt': '', 'x': 16, 'y': 2, 'w': 174, 'h': 40}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FBTNDATACENTER', 'cls': 'kd-mouseover-el HeadMenuSplitButtonStyle kd_top_k3cloud_left', 'title': '', 'txt': '上海光梭未来', 'x': 213, 'y': 13, 'w': 84, 'h': 25}
+{'tag': 'A', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FBTNDATACENTER-FBTNDATACENTER', 'cls': 'HeadMenuSplitButtonStyle', 'title': '数据中心:上海光梭未来', 'txt': '上海光梭未来', 'x': 213, 'y': 13, 'w': 84, 'h': 20}
+{'tag': 'DIV', 'id': '', 'cls': 'kd-container-receiveBrowerAutoSavePasswordControl', 'title': '', 'txt': '', 'x': 0, 'y': 46, 'w': 30, 'h': 10}
+{'tag': 'DIV', 'id': '', 'cls': 'k-tabstrip-wrapper', 'title': '', 'txt': '新版主页\n编辑方案\n常用功能\n展开\n暂无内容\n立即添加\n人人', 'x': 0, 'y': 46, 'w': 1200, 'h': 680}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FMAINTAB_c', 'cls': 'k-widget k-header k-tabstrip k-floatwrap k-tabstrip-top Clou', 'title': '', 'txt': '新版主页\n编辑方案\n常用功能\n展开\n暂无内容\n立即添加\n人人', 'x': 0, 'y': 46, 'w': 1200, 'h': 680}
+{'tag': 'SPAN', 'id': '', 'cls': 'k-link kd-item-home', 'title': '主页', 'txt': '', 'x': 20, 'y': 46, 'w': 34, 'h': 32}
+{'tag': 'DIV', 'id': '', 'cls': 'extendLeftDiv', 'title': '', 'txt': '', 'x': 0, 'y': 46, 'w': 20, 'h': 30}
+{'tag': 'SPAN', 'id': '', 'cls': 'k-link kd_SystemMenu', 'title': '主控台菜单', 'txt': '', 'x': 50, 'y': 46, 'w': 31, 'h': 30}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FMAINTAB_c-1', 'cls': 'k-content k-state-active', 'title': '', 'txt': '新版主页\n编辑方案\n常用功能\n展开\n暂无内容\n立即添加\n人人', 'x': 0, 'y': 76, 'w': 1200, 'h': 650}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FTAB_P0_c', 'cls': '', 'title': '', 'txt': '新版主页\n编辑方案\n常用功能\n展开\n暂无内容\n立即添加\n人人', 'x': 0, 'y': 76, 'w': 1200, 'h': 1700}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FTAB_P0', 'cls': '', 'title': '', 'txt': '新版主页\n编辑方案\n常用功能\n展开\n暂无内容\n立即添加\n人人', 'x': 0, 'y': 76, 'w': 1200, 'h': 1700}
+{'tag': 'DIV', 'id': '', 'cls': '', 'title': '', 'txt': '新版主页\n编辑方案\n常用功能\n展开\n暂无内容\n立即添加\n人人', 'x': 0, 'y': 76, 'w': 1200, 'h': 1700}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FMAINDEFAULT', 'cls': 'kd-mouseover-el kd-flowlayout', 'title': '', 'txt': '新版主页\n编辑方案\n常用功能\n展开\n暂无内容\n立即添加\n人人', 'x': 0, 'y': 76, 'w': 1200, 'h': 1700}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FMAINDEFAULT_c', 'cls': '', 'title': '', 'txt': '新版主页\n编辑方案\n常用功能\n展开\n暂无内容\n立即添加\n人人', 'x': 0, 'y': 76, 'w': 1200, 'h': 1700}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FMAIN', 'cls': 'kd-mouseover-el kd-flowlayout', 'title': '', 'txt': '新版主页\n编辑方案\n常用功能\n展开\n暂无内容\n立即添加\n人人', 'x': 0, 'y': 76, 'w': 1200, 'h': 1700}
+{'tag': 'DIV', 'id': '663506b2-9c97-4a11-928a-e6d2be905915-FMAIN_c', 'cls': '', 'title': '', 'txt': '新版主页\n编辑方案\n常用功能\n展开\n暂无内容\n立即添加\n人人', 'x': 0, 'y': 76, 'w': 1200, 'h': 1700}
+{'tag': 'DIV', 'id': '', 'cls': 'ui-form wform kdform', 'title': '', 'txt': '新版主页\n编辑方案\n常用功能\n展开\n暂无内容\n立即添加\n人人', 'x': 0, 'y': 76, 'w': 1200, 'h': 1700}
+{'tag': 'DIV', 'id': '5faaf080-3b2b-437b-b3d1-41ac23e070c6-BILLCONTROLS', 'cls': 'kd-mouseover-el kd-flowlayout kd_bill_RootPanel', 'title': '', 'txt': '新版主页\n编辑方案\n常用功能\n展开\n暂无内容\n立即添加\n人人', 'x': 0, 'y': 76, 'w': 1200, 'h': 1700}
+{'tag': 'DIV', 'id': '5faaf080-3b2b-437b-b3d1-41ac23e070c6-BILLCONTROLS_c', 'cls': '', 'title': '', 'txt': '新版主页\n编辑方案\n常用功能\n展开\n暂无内容\n立即添加\n人人', 'x': 0, 'y': 76, 'w': 1200, 'h': 1700}
+{'tag': 'DIV', 'id': '5faaf080-3b2b-437b-b3d1-41ac23e070c6-FFLOWLAYOUT', 'cls': 'kd-mouseover-el kd-flowlayout kd-flow-bizblock kd-mainconsol', 'title': '', 'txt': '新版主页\n编辑方案\n常用功能\n展开\n暂无内容\n立即添加\n人人', 'x': 0, 'y': 76, 'w': 1200, 'h': 1700}
+{'tag': 'DIV', 'id': '5faaf080-3b2b-437b-b3d1-41ac23e070c6-FPANELCONTAINER', 'cls': 'kd-mouseover-el kd-mainconsole-operateContainer-external-pan', 'title': '', 'txt': '新版主页\n编辑方案', 'x': 0, 'y': 76, 'w': 1180, 'h': 40}
+{'tag': 'DIV', 'id': '5faaf080-3b2b-437b-b3d1-41ac23e070c6-FPANEL1', 'cls': 'kd-mouseover-el', 'title': '', 'txt': '新版主页\n编辑方案', 'x': 40, 'y': 76, 'w': 1004, 'h': 40}
+{'tag': 'DIV', 'id': '', 'cls': '', 'title': '', 'txt': '新版主页\n编辑方案', 'x': 160, 'y': 76, 'w': 884, 'h': 40}

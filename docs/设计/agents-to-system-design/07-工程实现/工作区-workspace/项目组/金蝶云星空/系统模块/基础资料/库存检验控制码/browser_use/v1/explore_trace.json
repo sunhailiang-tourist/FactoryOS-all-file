@@ -1,0 +1,35 @@
+{
+  "schema_version": "bu.explore.v1",
+  "job_id": "609f43f4-f3f1-4b58-a946-4c626279a9d0",
+  "leaf_ref": {
+    "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+    "node_id": "565dc142-5278-4bdc-be8a-540b06ee88d7",
+    "project_name": "金蝶云星空",
+    "module_name": "基础资料",
+    "function_name": "库存检验控制码",
+    "artifact_root": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/基础资料/库存检验控制码"
+  },
+  "status": "failed",
+  "error_code": "explore_agent_failed",
+  "success": false,
+  "browser": {
+    "cdp_url": "http://127.0.0.1:9222",
+    "attached": true
+  },
+  "phases": [
+    {
+      "name": "enter",
+      "ok": false,
+      "agent_status": "failed"
+    }
+  ],
+  "controls_found": [],
+  "steps": [],
+  "workspace_ref": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/基础资料/库存检验控制码/browser_use/v1/workspace",
+  "metrics": {
+    "steps_total": 0,
+    "mutations": 0,
+    "cost_usd": 0.0
+  },
+  "note": "ModelRateLimitError: status_code: 429, model_name: glm-5.3-flash, body: {'code': '1310', 'message': '您已达到每周/每月使用上限，您的限额将在 2026-11-19 22:14:37 重置。'}（已切换备用 Key 1 次仍失败）"
+}

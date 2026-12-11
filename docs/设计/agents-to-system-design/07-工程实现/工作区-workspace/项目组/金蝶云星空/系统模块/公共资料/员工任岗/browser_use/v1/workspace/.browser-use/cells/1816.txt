@@ -1,0 +1,5 @@
+jquery click dispatched on li; handlers bound: 
+{
+ "wins": [],
+ "rowPresent": "still-present"
+}

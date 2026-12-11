@@ -1,0 +1,1 @@
+{"wins":[],"active":"BODY.kdmainformbg","blocking":[{"rect":[0,0,1200,728],"display":"block","z":"10099","opacity":"1","pointer":"auto"}]}

@@ -1,0 +1,2 @@
+{'i': 62, 'w': 1100, 'h': 35, 'has_cb': False, 'txt': '汪永福LX218否已审核否', 'cls': 'kd-state-selected'}
+{'i': 103, 'w': 1128, 'h': 35, 'has_cb': True, 'txt': '汪永福LX218否已审核否', 'cls': ''}

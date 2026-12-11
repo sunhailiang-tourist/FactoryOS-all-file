@@ -1,0 +1,16 @@
+693
+{'nodeId': '513', 'ignored': False, 'role': {'type': 'internalRole', 'value': 'RootWebArea'}, 'name': {'type': 'computedString', 'value': '金蝶云星空', 'sources': [{'type': 'relatedElement', 'attribute': 'aria-labelledby'}, {'type': 'attribute', 'attribute': 'aria-label'}, {'type': 'attribute', 'attribute': 'aria-label', 'superseded': True}, {'type': 'relatedElement', 'value': {'type': 'computedString', 'value': '金蝶云星空'}, 'nativeSource': 'title'}]}, 'backendDOMNodeId': 513}
+{'nodeId': '560', 'ignored': True, 'role': {'type': 'role', 'value': 'none'}, 'backendDOMNodeId': 560}
+{'nodeId': '536', 'ignored': False, 'role': {'type': 'role', 'value': 'generic'}, 'name': {'type': 'computedString', 'value': '', 'sources': [{'type': 'relatedElement', 'attribute': 'aria-labelledby'}, {'type': 'attribute', 'attribute': 'aria-label'}]}, 'backendDOMNodeId': 536}
+{'nodeId': '514', 'ignored': False, 'role': {'type': 'role', 'value': 'form'}, 'name': {'type': 'computedString', 'value': '', 'sources': [{'type': 'relatedElement', 'attribute': 'aria-labelledby'}, {'type': 'attribute', 'attribute': 'aria-label'}, {'type': 'attribute', 'attribute': 'title'}]}, 'backendDOMNodeId': 514}
+{'nodeId': '523', 'ignored': True, 'role': {'type': 'role', 'value': 'none'}, 'backendDOMNodeId': 523}
+{'nodeId': '999', 'ignored': True, 'role': {'type': 'role', 'value': 'none'}, 'backendDOMNodeId': 999}
+{'nodeId': '761', 'ignored': True, 'role': {'type': 'role', 'value': 'none'}, 'backendDOMNodeId': 761}
+{'nodeId': '762', 'ignored': True, 'role': {'type': 'role', 'value': 'none'}, 'backendDOMNodeId': 762}
+{'nodeId': '524', 'ignored': True, 'role': {'type': 'role', 'value': 'none'}, 'backendDOMNodeId': 524}
+{'nodeId': '1000', 'ignored': True, 'role': {'type': 'role', 'value': 'none'}, 'backendDOMNodeId': 1000}
+{'nodeId': '767', 'ignored': True, 'role': {'type': 'role', 'value': 'none'}, 'backendDOMNodeId': 767}
+{'nodeId': '768', 'ignored': True, 'role': {'type': 'role', 'value': 'none'}, 'backendDOMNodeId': 768}
+{'nodeId': '1336', 'ignored': True, 'role': {'type': 'role', 'value': 'none'}, 'backendDOMNodeId': 1336}
+{'nodeId': '1335', 'ignored': True, 'role': {'type': 'role', 'value': 'none'}, 'backendDOMNodeId': 1335}
+{'nodeId': '795', 'ignored': True, 'role': {'type': 'role', 'value': 'none'}, 'backendDOMNodeId': 795}

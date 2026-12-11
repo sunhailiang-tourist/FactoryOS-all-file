@@ -1,0 +1,81 @@
+215:     if api_key:
+216:         os.environ.setdefault("***, api_key)
+217:         os.environ.setdefault("***, "***)
+218: 
+219:     # 备用 Key 池（限流切换）：BAK_API_KEY / BAK_API_KEY_2… 或 BAK_API_KEYS=a,b,c
+220:     # 仅写入专用环境变量名列表，不覆盖主 OPENAI_API_KEY
+221:     pool = llm_api_keys_from_dotenv(raw)
+222:     if pool:
+223:         os.environ.setdefault("***, ",".join(pool))
+224: 
+225:     # 目标站（金蝶等）：JINDIE_* 或通用 TARGET_*
+226:     site_url = (
+227:         raw.get("***)
+228:         or raw.get("***)
+229:         or raw.get("***)
+230:         or ""
+231:     ).strip()
+232:     site_user = (
+233:         raw.get("***)
+234:         or raw.get("***)
+235:         or raw.get("***)
+236:         or ""
+237:     ).strip()
+238:     site_pass = (
+239:         raw.get("***)
+240:         or raw.get("***)
+241:         or raw.get("***)
+242:         or ""
+243:     ).strip()
+244:     if site_url:
+245:         os.environ.setdefault("***, site_url)
+246:         os.environ.setdefault("***, site_url)
+247:     if site_user:
+248:         os.environ.setdefault("***, site_user)
+249:         os.environ.setdefault("***, site_user)
+250:     if site_pass:
+251:         os.environ.setdefault("***, site_pass)
+252:         os.environ.setdefault("***, site_pass)
+253: 
+254:     # 默认开；仅当 .env 写 ENABLED=0/false 时写入关闭
+255:     enabled_raw = (
+256:         raw.get("***)
+257:         or raw.get("***)
+258:         or "1"
+259:     ).strip().lower()
+260:     os.environ.setdefault(
+261:         "***,
+262:         "0"***0", "false", "no", "off"} else "1",
+263:     )
+264: 
+...
+330:     """
+331:     load_adapter_dotenv()
+332:     url = (
+333:         os.environ.get("***)
+334:         or os.environ.get("***)
+335:         or os.environ.get("***)
+336:         or ""
+337:     ).strip() or None
+338:     username = (
+339:         os.environ.get("***)
+340:         or os.environ.get("***)
+341:         or os.environ.get("***)
+342:         or ""
+343:     ).strip() or None
+344:     password = (
+345:         os.environ.get("***)
+346:         or os.environ.get("***)
+347:         or os.environ.get("***)
+348:         or ""
+349:     ).strip() or None
+350:     return {"***: url, "***: username, "***: password}
+351: 
+352: 
+353: def feature_enabled() -> bool:
+354:     """
+355:     功能：总开关是否打开。
+356: 
+357:     业务含义：**默认开**；仅 ARW_BROWSER_EXPLORE_ENABLED=0（或 .env ENABLED=0）关闭。
+358:     返回：True=允许 start / 叶逆向介入。
+359:     """

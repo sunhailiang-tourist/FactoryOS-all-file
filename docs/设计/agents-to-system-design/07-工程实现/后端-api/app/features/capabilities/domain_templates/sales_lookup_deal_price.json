@@ -1,0 +1,49 @@
+{
+  "capability_id": "sales.lookup_deal_price",
+  "version": "0.1.0",
+  "title": "销售订单历史成交价回查",
+  "business_verb": "按客户与物料回查历史成交含税/未税价",
+  "domain": "sales",
+  "system_layer": "erp",
+  "fidelity": "F1",
+  "risk_class": "R0_read",
+  "owner": "biz",
+  "steward": "it",
+  "approvers": ["biz"],
+  "status": "draft",
+  "org_scope": { "description": "销售组织内只读" },
+  "master_data_refs": ["customer", "material"],
+  "doc_status_filter": "FDOCUMENTSTATUS=C 且未作废",
+  "uom": { "applies": true, "rule": "订单行单位" },
+  "currency": { "applies": true, "rule": "订单币别" },
+  "tax": { "applies": true, "rule": "FTAXPRICE/FPRICE" },
+  "lot_serial": { "applies": false },
+  "exceptions": [{ "code": "NO_MATCH", "behavior": "返回空列表" }],
+  "effective_dating": { "applies": true, "field": "FDATE" },
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "customer_number": { "type": "string" },
+      "material_number": { "type": "string" },
+      "qty": { "type": "number" }
+    },
+    "required": ["customer_number", "material_number"]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "ftaxprice": { "type": "number" },
+      "fprice": { "type": "number" },
+      "fbillno": { "type": "string" },
+      "fdate": { "type": "string" }
+    }
+  },
+  "tool_description": "按客户编号与物料编号查询销售订单历史成交价，返回未税价与含税价及单据号日期，只读。",
+  "errors": [{ "code": "NOT_FOUND", "when": "无匹配订单行" }],
+  "idempotency": { "supported": true, "key_fields": ["customer_number", "material_number", "qty"] },
+  "pagination": { "supported": true, "default_limit": 10, "max_limit": 50 },
+  "limits": { "timeout_ms": 8000, "max_rows": 50 },
+  "eval_suite_ref": "eval/sales.lookup_deal_price",
+  "evidence_refs": ["evidence/schema", "evidence/sql"],
+  "mcp_tool_name": "arw.sales.lookup_deal_price"
+}

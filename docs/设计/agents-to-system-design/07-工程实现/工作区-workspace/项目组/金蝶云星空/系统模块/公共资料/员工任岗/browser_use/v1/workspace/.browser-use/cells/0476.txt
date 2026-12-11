@@ -1,0 +1,7 @@
+round 0 windows: [{'title': '员工列表', 'close': True}, {'title': '员工 - 修改', 'close': True}, {'title': '员工列表', 'close': True}]
+  closed: {'closed_title': '员工列表', 'btn': [1021, 31]}
+round 1 windows: [{'title': '员工列表', 'close': True}, {'title': '员工 - 修改', 'close': True}]
+  closed: {'closed_title': '员工 - 修改', 'btn': [1021, 31]}
+round 2 windows: [{'title': '员工列表', 'close': True}]
+  closed: {'closed_title': '员工列表', 'btn': [975, 45]}
+round 3 windows: []

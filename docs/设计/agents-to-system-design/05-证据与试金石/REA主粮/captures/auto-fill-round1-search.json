@@ -1,0 +1,126 @@
+{
+  "cand": {
+    "material_number": "101-100027",
+    "material_name": "立式加工中心",
+    "customer_number": "CSR0273",
+    "customer_name": "无锡叄陆拾科技有限公司",
+    "expect_price": 194690.265487,
+    "expect_tax_price": 220000,
+    "order_date": "2026-09-12T00:00:00",
+    "bill_no": "KSLX1260914002"
+  },
+  "expect_price": 194690.265487,
+  "expect_tax_price": 220000,
+  "observed_prices": [],
+  "match_price": false,
+  "match_tax": false,
+  "summaries": [
+    {
+      "ap2": "ButtonClick",
+      "ap3": "%5B%22FBUTTONSEARCH%22%2C%22click%22%2C%5B%7B%22_GetMessage_%22%3Atrue%7D%2C%7B%22FSALEPRICEDETAILENTITY%22%3A%7B%22fieldKey%22%3A%22FSeq%22%2C%22row%22%3A-1%2C%22selRows%22%3A%22%22%2C%22isClientNewR",
+      "rowcount": "0",
+      "prices": [],
+      "numbers": [],
+      "names": [],
+      "bodyLen": 5251,
+      "bodyHead": "[{\"actionname\":\"UpdateControlStates\",\"params\":[{\"key\":\"FSALEPRICEDETAILENTITY\",\"data\":{\"rowcount\":0,\"rows\":[],\"pagerows\":200,\"pageindex\":1,\"isSplitPage\":true,\"currencyfmtinfo\":{\"NumType\":\"C\",\"NDSeparator\":\".\",\"NGSeparator\":\",\",\"CNPattern\":2,\"CPPattern\":0,\"NSign\":\"-\",\"FieldMap\":{},\"ValueMap\":{}},\"numfmtinfo\":{\"NDSeparator\":\".\",\"NGSeparator\":\",\",\"NNPattern\":1,\"NSign\":\"-\"}},\"disabled\":false,\"visible\":true,\"fieldCellstates\":[],\"fieldstates\":[{\"disabled\":true,\"visible\":true,\"key\":\"FPRICELISTNUMBER\"},{\"disabled\":true,\"visible\":true,\"key\":\"FPRICELISTNAME\"},{\"disabled\":true,\"visible\":true,\"lookup\":{\"editable\":false,\"columns\":[{\"dataIndex\":\"FNumber\",\"header\":\"代码\",\"colIndex\":0,\"width\":150},{\"dataIndex\":\"FName\",\"colIndex\":1,\"header\":\"名称\",\"width\":300}],\"width\":600,\"height\":500},\"cloudcontacts\":false,\"key\":\"FCURRENCYID\"},{\"disabled\":true,\"visible\":false,\"lookup\":{\"editable\":false,\"columns\":[{\"dataIndex\":\"FNumber\",\"header\":\"代码\",\"colIndex\":0,\"width\":150},{\"dataIndex\":\"FName\",\"colIndex\":1,\"header\":\"名称\",\"width\":300}],\"width\":600,\"height\":500},\"cloudcontacts\":false,\"key\":\"FMAPID\"},{\"disabled\":true,\"visible\":false,\"key\":\"FMAPNAME\"},{\"disabled\":true,\"visible\":true,\"lookup\":{\"editable\":false,\"columns\":"
+    },
+    {
+      "ap2": "ButtonClick",
+      "ap3": "%5B%22FBUTTONSEARCH%22%2C%22click%22%2C%5B%7B%22_GetMessage_%22%3Afalse%7D%2C%7B%22FSALEPRICEDETAILENTITY%22%3A%7B%22fieldKey%22%3A%22FSeq%22%2C%22row%22%3A-1%2C%22selRows%22%3A%22%22%2C%22isClientNew",
+      "rowcount": "0",
+      "prices": [],
+      "numbers": [],
+      "names": [],
+      "bodyLen": 5251,
+      "bodyHead": "[{\"actionname\":\"UpdateControlStates\",\"params\":[{\"key\":\"FSALEPRICEDETAILENTITY\",\"data\":{\"rowcount\":0,\"rows\":[],\"pagerows\":200,\"pageindex\":1,\"isSplitPage\":true,\"currencyfmtinfo\":{\"NumType\":\"C\",\"NDSeparator\":\".\",\"NGSeparator\":\",\",\"CNPattern\":2,\"CPPattern\":0,\"NSign\":\"-\",\"FieldMap\":{},\"ValueMap\":{}},\"numfmtinfo\":{\"NDSeparator\":\".\",\"NGSeparator\":\",\",\"NNPattern\":1,\"NSign\":\"-\"}},\"disabled\":false,\"visible\":true,\"fieldCellstates\":[],\"fieldstates\":[{\"disabled\":true,\"visible\":true,\"key\":\"FPRICELISTNUMBER\"},{\"disabled\":true,\"visible\":true,\"key\":\"FPRICELISTNAME\"},{\"disabled\":true,\"visible\":true,\"lookup\":{\"editable\":false,\"columns\":[{\"dataIndex\":\"FNumber\",\"header\":\"代码\",\"colIndex\":0,\"width\":150},{\"dataIndex\":\"FName\",\"colIndex\":1,\"header\":\"名称\",\"width\":300}],\"width\":600,\"height\":500},\"cloudcontacts\":false,\"key\":\"FCURRENCYID\"},{\"disabled\":true,\"visible\":false,\"lookup\":{\"editable\":false,\"columns\":[{\"dataIndex\":\"FNumber\",\"header\":\"代码\",\"colIndex\":0,\"width\":150},{\"dataIndex\":\"FName\",\"colIndex\":1,\"header\":\"名称\",\"width\":300}],\"width\":600,\"height\":500},\"cloudcontacts\":false,\"key\":\"FMAPID\"},{\"disabled\":true,\"visible\":false,\"key\":\"FMAPNAME\"},{\"disabled\":true,\"visible\":true,\"lookup\":{\"editable\":false,\"columns\":"
+    }
+  ],
+  "grid": [
+    "101-100027立式加工中心",
+    "CSR0273无锡叄陆拾科技有限公司"
+  ],
+  "ui": {
+    "formCount": 2,
+    "inputs": [
+      {
+        "id": "",
+        "val": "100",
+        "y": 379.5
+      },
+      {
+        "id": "",
+        "val": "0",
+        "y": 983.5
+      },
+      {
+        "id": "",
+        "val": "200",
+        "y": 981.125
+      },
+      {
+        "id": "",
+        "val": "100",
+        "y": 379.5
+      },
+      {
+        "id": "",
+        "val": "CSR0273",
+        "y": 379.5
+      },
+      {
+        "id": "",
+        "val": "101-100027",
+        "y": 403.5
+      },
+      {
+        "id": "",
+        "val": "0",
+        "y": 983.5
+      },
+      {
+        "id": "",
+        "val": "200",
+        "y": 981.125
+      }
+    ],
+    "btns": [
+      {
+        "id": "8d41c47e-60f3-426a-a4a1-047c66103e2a-FBUTTONSEARCH",
+        "t": "查找",
+        "x": 1305.5,
+        "y": 463,
+        "w": 169,
+        "h": 21,
+        "vis": true
+      },
+      {
+        "id": "8d41c47e-60f3-426a-a4a1-047c66103e2a-FBUTTONSEARCH_c",
+        "t": "查找",
+        "x": 1305.5,
+        "y": 463,
+        "w": 169,
+        "h": 21,
+        "vis": true
+      },
+      {
+        "id": "4e409793-2b06-4adb-a714-2b2e12dc1676-FBUTTONSEARCH",
+        "t": "查找",
+        "x": 1305.5,
+        "y": 463,
+        "w": 169,
+        "h": 21,
+        "vis": true
+      },
+      {
+        "id": "4e409793-2b06-4adb-a714-2b2e12dc1676-FBUTTONSEARCH_c",
+        "t": "查找",
+        "x": 1305.5,
+        "y": 463,
+        "w": 169,
+        "h": 21,
+        "vis": true
+      }
+    ]
+  }
+}

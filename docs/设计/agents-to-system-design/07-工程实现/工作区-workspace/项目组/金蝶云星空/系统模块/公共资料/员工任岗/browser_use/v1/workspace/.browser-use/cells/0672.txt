@@ -1,0 +1,27 @@
+total 712
+drwxr-xr-x@ 25 sunhailiang  staff    800 Nov 16 17:08 .
+drwxr-xr-x@  7 sunhailiang  staff    224 Nov 16 17:09 ..
+drwxr-xr-x@  6 sunhailiang  staff    192 Nov 16 17:09 .browser-use
+drwxr-xr-x@  2 sunhailiang  staff     64 Nov 16 14:21 downloads
+-rw-r--r--@  1 sunhailiang  staff  11208 Nov 16 14:56 phase1_navigation.json
+-rw-r--r--@  1 sunhailiang  staff  14189 Nov 16 15:04 phase2_controls.json
+-rw-r--r--@  1 sunhailiang  staff   9301 Nov 16 15:16 phase3_crud.json
+-rw-r--r--@  1 sunhailiang  staff   8106 Nov 16 16:05 stage1_enter_target.json
+-rw-r--r--@  1 sunhailiang  staff  13043 Nov 16 16:40 stage1_entry_checkpoint.json
+-rw-r--r--@  1 sunhailiang  staff  17360 Nov 16 14:26 stage1_entry_result.json
+-rw-r--r--@  1 sunhailiang  staff  13043 Nov 16 16:40 stage1_entry_result_v2.json
+-rw-r--r--@  1 sunhailiang  staff   2624 Nov 16 15:18 stage1_login.json
+-rw-r--r--@  1 sunhailiang  staff  17998 Nov 16 16:13 stage2_controls.json
+-rw-r--r--@  1 sunhailiang  staff  21452 Nov 16 16:45 stage2_controls_checkpoint.json
+-rw-r--r--@  1 sunhailiang  staff  17702 Nov 16 17:02 stage2_controls_enum_result.json
+-rw-r--r--@  1 sunhailiang  staff  35237 Nov 16 14:34 stage2_controls_result.json
+-rw-r--r--@  1 sunhailiang  staff  21452 Nov 16 16:45 stage2_controls_result_v2.json
+-rw-r--r--@  1 sunhailiang  staff   9864 Nov 16 15:20 stage2_enter_bd_newstaff.json
+-rw-r--r--@  1 sunhailiang  staff  22358 Nov 16 15:27 stage3_controls.json
+-rw-r--r--@  1 sunhailiang  staff  14092 Nov 16 16:29 stage3_crud_chain.json
+-rw-r--r--@  1 sunhailiang  staff  10570 Nov 16 16:53 stage3_crud_checkpoint.json
+-rw-r--r--@  1 sunhailiang  staff  13408 Nov 16 17:08 stage3_crud_result.json
+-rw-r--r--@  1 sunhailiang  staff  10570 Nov 16 16:53 stage3_crud_result_v2.json
+-rw-r--r--@  1 sunhailiang  staff  22363 Nov 16 16:01 stage4_crud.json
+-rw-r--r--@  1 sunhailiang  staff  10216 Nov 16 16:57 stage_entry_login_result.json
+

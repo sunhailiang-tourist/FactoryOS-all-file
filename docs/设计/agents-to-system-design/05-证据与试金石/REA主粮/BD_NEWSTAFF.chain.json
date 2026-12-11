@@ -1,0 +1,8 @@
+{
+  "verb": "BD_NEWSTAFF",
+  "har": "har/BD_NEWSTAFF-BD_NEWSTAFF.har",
+  "gold": "captures/auto/BD_NEWSTAFF.gold.json",
+  "banned_form_ids": [],
+  "auto_bound": true,
+  "auto_gold_from_har": true
+}

@@ -1,0 +1,140 @@
+{
+  "cand": {
+    "material_number": "101-100027",
+    "material_name": "立式加工中心",
+    "customer_number": "CSR0273",
+    "customer_name": "无锡叄陆拾科技有限公司",
+    "expect_price": 194690.265487,
+    "expect_tax_price": 220000,
+    "order_date": "2026-09-12T00:00:00",
+    "bill_no": "KSLX1260914002"
+  },
+  "open": {
+    "ok": true,
+    "web": {
+      "formID": "SAL_SaleOrder",
+      "width": 800,
+      "height": 600,
+      "formType": "list",
+      "listfilterstringfromclient": "FBILLNO='KSLX1260914002'",
+      "Caption": "销售订单列表",
+      "isLookup": false,
+      "isshowmodel": false,
+      "titlevisible": true,
+      "InlineStyleCss": {}
+    }
+  },
+  "st": {
+    "titles": [
+      "主控台菜单",
+      "最新价格查询",
+      "最新价格查询",
+      "销售订单 - 新增",
+      "销售订单 - 新增",
+      "销售订单列表 - 新增"
+    ],
+    "kdforms": [
+      "BOS_HtmlConsole",
+      "BOS_HtmlConsoleMain",
+      "BOS_INFOFLOWLAYOUTPANEL_SMARTCARD",
+      "BAS_HTML5SMARTCOMMFUNCARD",
+      "BAS_H5SMARTDATAVIEWCARD",
+      "BOS_Html5ExtandLinkCard",
+      "BOS_Html5SmartAgencyTaskCard",
+      "BOS_Html5SmartWarnMessageCard",
+      "BOS_Html5SmartNewsCard",
+      "BOS_Html5SmartCloudCommunityElite",
+      "BOS_H5SmartKDCloudCommunityAct",
+      "BOS_HtmlConsoleMainFooter",
+      "BOS_MainSystemMenuCard",
+      "SAL_QueryLatestPrice",
+      "SAL_SaleOrder"
+    ],
+    "hasBill": false,
+    "gridRows": [
+      "101-100027立式加工中心",
+      "CSR0273无锡叄陆拾科技有限公司",
+      "1",
+      "1 0.0000000000 ¥0.00 2026/10/21 08:58:05 上海光梭未来 上海光梭未来 业务组织 上海光梭未来",
+      "12026/10/21 08:58:052026/10/21 08:58:05"
+    ]
+  },
+  "api": [
+    {
+      "url": "/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+      "status": 200,
+      "text": "[[{\"Result\":{\"ResponseStatus\":{\"ErrorCode\":500,\"IsSuccess\":false,\"Errors\":[{\"FieldName\":null,\"Message\":\"元数据中标识为FSaleOrderEntry_FMaterialId的字段不存在\",\"DIndex\":0}],\"SuccessEntitys\":[],\"SuccessMessages\":[],\"MsgCode\":9}}}]]"
+    },
+    {
+      "url": "../Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+      "status": 200,
+      "text": "[[{\"Result\":{\"ResponseStatus\":{\"ErrorCode\":500,\"IsSuccess\":false,\"Errors\":[{\"FieldName\":null,\"Message\":\"元数据中标识为FSaleOrderEntry_FMaterialId的字段不存在\",\"DIndex\":0}],\"SuccessEntitys\":[],\"SuccessMessages\":[],\"MsgCode\":9}}}]]"
+    },
+    {
+      "url": "/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+      "status": 200,
+      "text": "[[{\"Result\":{\"ResponseStatus\":{\"ErrorCode\":500,\"IsSuccess\":false,\"Errors\":[{\"FieldName\":null,\"Message\":\"元数据中标识为FSaleOrderEntry_FMaterialId的字段不存在\",\"DIndex\":0}],\"SuccessEntitys\":[],\"SuccessMessages\":[],\"MsgCode\":9}}}]]"
+    },
+    {
+      "shape": "flat",
+      "status": 200,
+      "text": "[[{\"Result\":{\"ResponseStatus\":{\"ErrorCode\":500,\"IsSuccess\":false,\"Errors\":[{\"FieldName\":null,\"Message\":\"接口参数data不能为空。\",\"DIndex\":0}],\"SuccessEntitys\":[],\"SuccessMessages\":[],\"MsgCode\":8}}}]]"
+    }
+  ],
+  "summaries": [
+    {
+      "url": "/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+      "ap2": "GetDynamicFormConfig",
+      "formTypeHint": true,
+      "prices": [],
+      "tax": [],
+      "hasBill": false,
+      "hasMat": false,
+      "bodyLen": 449,
+      "head": "[{\"params\":[{\"errorTitle\":\"无法将类型为“System.Boolean”的对象强制转换为类型“System.String”。\",\"errorInfo\":\"[{\\\"operation\\\":\\\"SAL_SaleOrder.GetDynamicFormConfig\\\"}]\\r\\n发生时间：\\t2026-10-21 09:00:58\\r\\n错误编号：\\tb8ea5e05b47749248f5d4a1dc5ef5213\\r\\n错误信息：\\t无法将类型为“System.Boolean”的对象强制转换为类型“System.String”。\\r\\n\",\"errorType\":\"NormalException\",\"BizTipsNumber\":null,\"CommunitySolutionCode\":\"2C2951EF9AB1DB0767672E2FB4B8AC80\",\"HasGu"
+    },
+    {
+      "url": "/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+      "formTypeHint": false,
+      "prices": [],
+      "tax": [],
+      "hasBill": false,
+      "hasMat": false,
+      "bodyLen": 216,
+      "head": "[[{\"Result\":{\"ResponseStatus\":{\"ErrorCode\":500,\"IsSuccess\":false,\"Errors\":[{\"FieldName\":null,\"Message\":\"元数据中标识为FSaleOrderEntry_FMaterialId的字段不存在\",\"DIndex\":0}],\"SuccessEntitys\":[],\"SuccessMessages\":[],\"MsgCode\":9}}}]]"
+    },
+    {
+      "url": "/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+      "formTypeHint": false,
+      "prices": [],
+      "tax": [],
+      "hasBill": false,
+      "hasMat": false,
+      "bodyLen": 216,
+      "head": "[[{\"Result\":{\"ResponseStatus\":{\"ErrorCode\":500,\"IsSuccess\":false,\"Errors\":[{\"FieldName\":null,\"Message\":\"元数据中标识为FSaleOrderEntry_FMaterialId的字段不存在\",\"DIndex\":0}],\"SuccessEntitys\":[],\"SuccessMessages\":[],\"MsgCode\":9}}}]]"
+    },
+    {
+      "url": "/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+      "formTypeHint": false,
+      "prices": [],
+      "tax": [],
+      "hasBill": false,
+      "hasMat": false,
+      "bodyLen": 216,
+      "head": "[[{\"Result\":{\"ResponseStatus\":{\"ErrorCode\":500,\"IsSuccess\":false,\"Errors\":[{\"FieldName\":null,\"Message\":\"元数据中标识为FSaleOrderEntry_FMaterialId的字段不存在\",\"DIndex\":0}],\"SuccessEntitys\":[],\"SuccessMessages\":[],\"MsgCode\":9}}}]]"
+    },
+    {
+      "url": "/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+      "formTypeHint": false,
+      "prices": [],
+      "tax": [],
+      "hasBill": false,
+      "hasMat": false,
+      "bodyLen": 189,
+      "head": "[[{\"Result\":{\"ResponseStatus\":{\"ErrorCode\":500,\"IsSuccess\":false,\"Errors\":[{\"FieldName\":null,\"Message\":\"接口参数data不能为空。\",\"DIndex\":0}],\"SuccessEntitys\":[],\"SuccessMessages\":[],\"MsgCode\":8}}}]]"
+    }
+  ],
+  "match_price": false,
+  "match_tax": false,
+  "observed_prices": []
+}

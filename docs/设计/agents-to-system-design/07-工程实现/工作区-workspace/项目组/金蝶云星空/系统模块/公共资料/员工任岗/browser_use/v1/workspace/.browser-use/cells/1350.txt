@@ -1,0 +1,2 @@
+[{'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-separ', 't': ''}, {'tag': 'UL', 'cls': 'kd-menu k-widget k-reset k-header k-menu k-menu-ho', 't': '返回数据过滤刷新新增'}, {'tag': 'DIV', 'cls': 'kd-mouseover-el kd-menubar', 't': '返回数据过滤刷新新增'}, {'tag': 'DIV', 'cls': 'kd-mouseover-el', 't': '返回数据过滤刷新新增'}]
+toolbar labels: ['(blank)', '(blank)', '返回数据', '过滤', '刷新', '(blank)', '新增', '打开', '删除', '提交', '审核', '(blank)', '业务操作', 's-HR同步', '(blank)', '选项', '业务查询', '退出']

@@ -1,0 +1,1 @@
+[{"t":"DIV","c":"kd-mouseover-el kd-infoflow-panel kd-smartcard-flowinfopanelcontainer ","title":"","id":"6bcbc4af0b-FINFOPANELCONTAINER","x":36,"y":116,"w":1124,"h":1594},{"t":"DIV","c":"","title":"","id":"cbc4af0b-FINFOPANELCONTAINER_c","x":36,"y":116,"w":1124,"h":1594}]

@@ -1,0 +1,3 @@
+web_url = http://58.210.201.106:8090/k3cloud
+web_user = 孙海亮
+pw len: 9 | all same char: False

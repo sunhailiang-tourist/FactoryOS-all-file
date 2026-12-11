@@ -1,0 +1,2 @@
+{'name': '列表-行复选框', 'role': 'checkbox', 'locator': {'page': 'list', 'css': 'tr 内 input[type=checkbox]，视觉由样式标签绘制', 'note': 'click_at_xy(332,355) 勾选 0001 肖启波 -> 已选 1 行，再次点击取消'}}
+ok

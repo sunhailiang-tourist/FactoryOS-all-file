@@ -1,0 +1,120 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhUShVIlRQISF7IScnIXsjI1Une1AnUiJ7UVFRUVJRIichI1UncyEhenMhIWJYU3MhISlzISFTVVVUJyAnIXskJ1MleyNTIiR7J1MoIHsoVFUmfn4mUyYiVFBzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=
+[539] link "上海光梭未来"
+[545] link "孙海亮"
+[546] link "在线客服"
+[547] link "帮助"
+[548] link "消息"
+[530] textbox
+[531] textbox
+[532] textbox
+[553] tab selected
+*[1085] tab
+新版主页
+*[1472] link "切换方案"
+*[1505] link "编辑方案"
+常用功能
+*[1912] link "展开"
+暂无内容
+*[2601] link "立即添加"
+人人报销
+*[1971] link
+*[1974] link "展开"
+取数时间：11-17 08:00 0 未还款的费用申请单 0 未还款的出差申请单 0 审核中的差旅费报销单 待办任务
+*[2044] link "查看全部(0)"
+*[2051] link
+*[2054] link "展开"
+很抱歉，暂时没有相关数据~
+待处理监控消息
+*[2114] link "查看全部(0)"
+*[2121] link
+*[2124] link "展开"
+很抱歉，暂时没有相关数据~
+企业新闻
+*[2189] link "更多动态"
+*[2196] link "展开"
+*[2466] listbox
+*[2475] option "用EBC，向管理要效益 未来40年，我们要靠什么？我们更应该靠管理 01-05 18:06 · Administrator"
+*[2481] option "企业自建新闻指引 帮助用户快速掌握企业新闻的发布方法 01-05 18:05 · Administrator"
+热门活动
+*[2503] link
+*[2515] link
+外部链接
+*[2280] link "展开"
+*[2287] link "查看全部"
+权限管理 基础资料分配 金蝶云星空安全防护专题 玩转金蝶云星空客户端 我的成长
+*[2365] link "更多>"
+很抱歉，暂时没有相关数据~ ©1993-2026 金蝶国际软件集团有限公司版权所有
+*[1700] link "|"
+*[1706] link "金蝶云社区"
+*[1713] link "关于我们"
+*[1720] link "在线体验"
+*[1727] link "|"
+*[1733] link "|"
+*[1739] link "客服热线 4008-836-836"
+[533] textbox
+[534] textbox
+[535] textbox
+孙海亮, 早上好!
+*[1115] link
+效率是做好工作的灵魂。 您今天第1个登录系统！ 上次： 11月16日18:40:21
+[/state]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhUShVIlRQISF7IScnIXsjI1Une1AnUiJ7UVFRUVJRIichI1UncyEhenMhIWJYU3MhISlzISFTVVVUJyAnIXskJ1MleyNTIiR7J1MoIHsoVFUmfn4mUyYiVFBzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=
+[539] link "上海光梭未来"
+[545] link "孙海亮"
+[546] link "在线客服"
+[547] link "帮助"
+[548] link "消息"
+[530] textbox
+[531] textbox
+[532] textbox
+[553] tab selected
+*[1085] tab
+新版主页
+*[1472] link "切换方案"
+*[1505] link "编辑方案"
+常用功能
+*[1912] link "展开"
+暂无内容
+*[2601] link "立即添加"
+人人报销
+*[1971] link
+*[1974] link "展开"
+取数时间：11-17 08:00 0 未还款的费用申请单 0 未还款的出差申请单 0 审核中的差旅费报销单 待办任务
+*[2044] link "查看全部(0)"
+*[2051] link
+*[2054] link "展开"
+很抱歉，暂时没有相关数据~
+待处理监控消息
+*[2114] link "查看全部(0)"
+*[2121] link
+*[2124] link "展开"
+很抱歉，暂时没有相关数据~
+企业新闻
+*[2189] link "更多动态"
+*[2196] link "展开"
+*[2466] listbox
+*[2475] option "用EBC，向管理要效益 未来40年，我们要靠什么？我们更应该靠管理 01-05 18:06 · Administrator"
+*[2481] option "企业自建新闻指引 帮助用户快速掌握企业新闻的发布方法 01-05 18:05 · Administrator"
+热门活动
+*[2503] link
+*[2515] link
+外部链接
+*[2280] link "展开"
+*[2287] link "查看全部"
+权限管理 基础资料分配 金蝶云星空安全防护专题 玩转金蝶云星空客户端 我的成长
+*[2365] link "更多>"
+很抱歉，暂时没有相关数据~ ©1993-2026 金蝶国际软件集团有限公司版权所有
+*[1700] link "|"
+*[1706] link "金蝶云社区"
+*[1713] link "关于我们"
+*[1720] link "在线体验"
+*[1727] link "|"
+*[1733] link "|"
+*[1739] link "客服热线 4008-836-836"
+[533] textbox
+[534] textbox
+[535] textbox
+孙海亮, 早上好!
+*[1115] link
+效率是做好工作的灵魂。 您今天第1个登录系统！ 上次： 11月16日18:40:21
+[/state]

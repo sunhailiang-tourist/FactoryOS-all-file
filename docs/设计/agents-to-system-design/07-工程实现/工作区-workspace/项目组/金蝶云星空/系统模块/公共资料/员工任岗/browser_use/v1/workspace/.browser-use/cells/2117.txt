@@ -1,0 +1,133 @@
+[ok] click [5678] button "select" -> page changed
+
+{'target': {'cells': 7, 'x': 927, 'y': 440}, 'btn': {'x': 237, 'y': 89}}
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=
+[5601] file "f12039bb-5df9-4301-b541-099a5fdd7d35-FPHOTO-EDITOR_file" (hidden)
+[761] link "上海光梭未来"
+[860] link "孙海亮"
+[1167] link "在线客服"
+[1182] link "帮助"
+[1197] link "消息"
+[1237] textbox
+[1238] textbox
+[1239] textbox
+[1259] tab
+[1378] tab
+[4764] tab "员工任岗信息 - 新增" selected
+[6681] tab "员工任岗信息列表"
+[5022] menuitem
+[4815] menuitem "新增 "
+[4827] menuitem "保存"
+[4839] menuitem "提交 "
+[4851] menuitem "审核 "
+[4863] menuitem
+[4866] menuitem "业务操作 "
+[4887] menuitem
+[4890] menuitem "人员详细信息"
+[4924] menuitem "列表"
+[4928] menuitem "选项 "
+[4948] menuitem "退出"
+[5370] tab "关键信息" selected
+[5380] tab "员工信息"
+关键信息 业务员类型
+[5538] listbox
+[5594] generic "支持ctrl+v粘贴截图"
+创建组织
+[5624] textbox = "100" disabled
+上海光梭未来 *
+[5634] checkbox "✓ 是否主岗位" checked
+所属部门
+[5647] button "select"
+[5650] textbox = "BM000016"
+财务部 * 使用组织
+[5665] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[5678] button "select"
+[5681] textbox
+* 员工任岗编码
+[5689] textbox "保存时自动生成" disabled
+任岗开始日期
+[5692] combobox = "2026/11/17" collapsed
+[5697] button "select"
+* 员工
+[5710] button "select"
+[5713] textbox = "甘伟元"
+甘伟元 * 员工信息 性别
+[5931] textbox disabled
+移动电话
+[5956] textbox disabled
+固定电话
+[5959] textbox disabled
+电子邮箱
+[5962] textbox disabled
+联系地址
+[5969] textbox disabled
+描述
+[5978] button "CN"
+[5983] textbox
+[1242] textbox
+[1243] textbox
+[1244] textbox
+*[19140] generic "岗位信息列表 Close 我的方案 默认方案 快捷过滤   编码 select 请输入关键字后回车查询   名称 select 请输入关键字后回车查询 保存 重置 第 1 1 页 / 1 页 第一页" focused
+*[25168] button "Close"
+*[19437] menuitem
+*[19191] menuitem "返回数据"
+*[19195] menuitem "过滤"
+*[19199] menuitem "刷新"
+*[19203] menuitem
+*[19206] menuitem "新增 "
+*[19218] menuitem "打开"
+*[19226] menuitem "提交"
+*[19292] menuitem "选项 "
+*[19363] menuitem "查看汇报关系"
+*[19367] menuitem "退出"
+*[20168] combobox "编码" = "编码" collapsed
+*[20169] button "select"
+*[20232] listbox
+包含
+*[20269] textbox "请输入关键字后回车查询"
+*[20323] combobox "名称" = "名称" collapsed
+*[20324] button "select"
+*[20389] listbox
+包含
+*[20426] textbox "请输入关键字后回车查询"
+*[19725] link
+*[21305] link "设置"
+*[21042] link "编码"
+*[21310] link "设置"
+*[21046] link "助记码"
+*[21315] link "设置"
+*[21050] link "名称"
+*[21320] link "设置"
+*[21054] link "所属部门"
+*[21325] link "设置"
+*[21058] link "数据状态"
+*[21330] link "设置"
+*[21062] link "禁用状态"
+*[21335] link "设置"
+*[21066] link "部门全称"
+*[21092] textbox "过滤条件"
+*[21117] textbox "过滤条件"
+*[21142] textbox "过滤条件"
+*[21167] textbox "过滤条件"
+*[21179] button "clear"
+*[21192] textbox "过滤条件"
+*[21217] textbox "过滤条件"
+*[21242] textbox "过滤条件"
+*[21444] link "GW000097"
+财务经理 财务部 已审核 否 财务部
+*[21460] link "GW000098"
+财务总监 财务部 已审核 否 财务部
+*[21476] link "GW000099"
+成本会计 财务部 已审核 否 财务部
+*[21492] link "GW000100"
+总账会计 财务部 已审核 否 财务部
+*[21508] link "GW000101"
+会计 财务部 已审核 否 财务部
+*[19805] textbox = "1"
+每页显示
+*[19819] combobox = "30" collapsed
+*[19820] button "select"
+行/
+共5行
+[/state]

@@ -1,0 +1,431 @@
+{
+ "page_title": "金蝶云星空",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=",
+ "steps": [
+  {
+   "step_id": "E1",
+   "phase": "other",
+   "action": "enumerate",
+   "intent": "枚举单据页工具栏与表单控件（bu.state + DOM 深挖，含各下拉项与禁用状态）",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=",
+   "note": "工具栏9组：新增(新增/复制*)、保存(保存/暂存)、提交(提交*/撤销)、审核(审核*、反审核*)、业务操作(禁用*、反禁用*、分配*、取消分配*、文本翻译)、人员详细信息、列表、选项(选项/附件/流式配置/打印隐藏)、退出；*=新单状态置灰"
+  },
+  {
+   "step_id": "E2",
+   "phase": "other",
+   "action": "click_view",
+   "intent": "空单状态点击「人员详细信息」验证行为",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=",
+   "note": "按钮仅高亮为选中态，无面板/无弹窗（新单未选员工时无内容展示，已通过 DOM 确认无新增可见元素）"
+  },
+  {
+   "step_id": "E3",
+   "phase": "other",
+   "action": "click_view",
+   "intent": "点击「员工」F7 select 按钮打开查找弹窗",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=",
+   "note": "弹出「员工列表」查找弹窗：快捷过滤(员工编号/员工姓名/关键字回车查询/保存/重置/页大小)、35行员工、列为员工姓名/编号/主任岗岗位/主任岗开始日期/移动电话/固定电话/电子邮箱/来源于s-HR/数据状态/禁用状态/联系地址"
+  },
+  {
+   "step_id": "E4",
+   "phase": "other",
+   "action": "dblclick_row",
+   "intent": "双击首行「肖启波(0001)」带回员工",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=",
+   "note": "弹窗关闭，员工字段=肖启波"
+  },
+  {
+   "step_id": "E5",
+   "phase": "other",
+   "action": "click_view",
+   "intent": "再次点击「人员详细信息」验证查看弹窗",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=",
+   "note": "打开「人员详细信息(公共) - 查看」弹窗：工具栏(修改/保存/列表/退出/Close)，头部姓名=肖启波、编码=0001、性别/婚姻状况/曾用名/出生日期/参加工作日期/年龄均只读禁用"
+  },
+  {
+   "step_id": "E6",
+   "phase": "other",
+   "action": "click_view",
+   "intent": "查看弹窗内切换「任岗信息」页签",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=",
+   "note": "表格列：序号/所属组织/部门/就任岗位/任岗开始日期/数据状态/禁用状态；数据行：1 上海光梭未来 业务部 销售员 2024/12/31 已审核 否；另「人员详细信息」页签含基本信息(国籍/民族/籍贯/出生地/身高0/血型/最高学历等全部只读)与证件信息(新增行/删除行/设置，列：序号/是否有效/国家地区*/证件类型*/证件号码*/是否主证件/生效日期/失效日期/描述)"
+  },
+  {
+   "step_id": "E7",
+   "phase": "other",
+   "action": "click",
+   "intent": "点击 Close 关闭查看弹窗",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=",
+   "note": "弹窗关闭回到单据页"
+  },
+  {
+   "step_id": "E8",
+   "phase": "other",
+   "action": "click_view",
+   "intent": "点击「列表」进入员工任岗列表页",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=",
+   "note": "新 tab「员工任岗信息列表」：过滤/刷新/新增(新增/复制)/删除/提交/审核(审核/反审核)/业务操作(禁用/反禁用/分配/取消分配/分配日志查询/同步/批改置灰/文本翻译/s-HR同步/强制更新s-HR数据/s-HR同步日志)/选项(选项/打印/预览/打印所选单据/预览所选单据/引入/引入模板设置/引出格式设置/按列表引出数据/按引出模板引出数据/按引入模板引出数据/附件/流式配置)/退出"
+  },
+  {
+   "step_id": "E9",
+   "phase": "other",
+   "action": "enumerate",
+   "intent": "枚举列表页数据与分页",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=",
+   "note": "15行/页，观察到的单据状态覆盖：暂存×2、创建(019刘子章)×1、已审核×12；快捷过滤字段=员工任岗编码+包含；分组维度=组织部门（树：上海光梭未来→业务部/仓储部/采购部/财务部/太仓制造部/钣金生产部）"
+  },
+  {
+   "step_id": "E10",
+   "phase": "other",
+   "action": "click",
+   "intent": "切回「员工任岗 - 新增」单据页确认状态保持",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=",
+   "note": "员工字段仍=肖启波，工具栏/表单控件齐全"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "工具栏-新增(split: 新增/复制)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3908,
+    "css": "#c96af0e5-639c-494f-a07b-7d1f4fb32077-BILLMENU_TOOLBAR-tbSplitNew",
+    "dropdown": [
+     "新增",
+     "复制(置灰)"
+    ]
+   }
+  },
+  {
+   "name": "工具栏-保存(split: 保存/暂存)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3920,
+    "css": "#...-BILLMENU_TOOLBAR-tbSplitSave",
+    "dropdown": [
+     "保存",
+     "暂存"
+    ]
+   },
+   "note": "暂存=kd-customiseli-hide，位于保存下拉"
+  },
+  {
+   "name": "工具栏-提交(split: 提交/撤销)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3932,
+    "css": "#...-BILLMENU_TOOLBAR-tbSplitSubmit",
+    "dropdown": [
+     "提交(置灰)",
+     "撤销"
+    ]
+   }
+  },
+  {
+   "name": "工具栏-审核(split: 审核/反审核)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3944,
+    "css": "#...-BILLMENU_TOOLBAR-tbSplitAudit",
+    "dropdown": [
+     "审核(置灰)",
+     "反审核(置灰)"
+    ]
+   },
+   "note": "新单状态整组禁用，列表页可用"
+  },
+  {
+   "name": "工具栏-业务操作(split: 禁用/反禁用/分配/取消分配/文本翻译)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3959,
+    "css": "#...-BILLMENU_TOOLBAR-tbSplitBussinessOpt",
+    "dropdown": [
+     "禁用(置灰)",
+     "反禁用(置灰)",
+     "分配(置灰)",
+     "取消分配(置灰)",
+     "文本翻译"
+    ]
+   }
+  },
+  {
+   "name": "工具栏-人员详细信息",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 3983,
+    "css": "#...-BILLMENU_TOOLBAR-tbDetails",
+    "xy": [
+     454,
+     99
+    ]
+   },
+   "note": "本轮重点验证：打开人员查看弹窗"
+  },
+  {
+   "name": "工具栏-列表",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4017,
+    "css": "#...-BILLMENU_TOOLBAR-tbCallList",
+    "xy": [
+     538,
+     99
+    ]
+   }
+  },
+  {
+   "name": "工具栏-选项(split: 选项/附件/流式配置)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4021,
+    "css": "#...-BILLMENU_TOOLBAR-tbSplitPara",
+    "dropdown": [
+     "选项",
+     "附件",
+     "流式配置",
+     "打印(隐藏)"
+    ]
+   }
+  },
+  {
+   "name": "工具栏-退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4041,
+    "css": "#...-BILLMENU_TOOLBAR-tbClose"
+   }
+  },
+  {
+   "name": "页签-关键信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 4463
+   },
+   "note": "selected"
+  },
+  {
+   "name": "页签-员工信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 4473
+   }
+  },
+  {
+   "name": "业务员类型",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId": 4631
+   }
+  },
+  {
+   "name": "员工-F7选择按钮",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 4803
+   },
+   "note": "打开员工列表弹窗；输入框4806，本次已选=肖启波"
+  },
+  {
+   "name": "所属部门-F7选择按钮",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 4740
+   },
+   "note": "输入框4743"
+  },
+  {
+   "name": "就任岗位-F7选择按钮",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 4771
+   },
+   "note": "输入框4774"
+  },
+  {
+   "name": "员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4782
+   },
+   "note": "保存时自动生成，disabled"
+  },
+  {
+   "name": "是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 4727
+   },
+   "note": "unchecked"
+  },
+  {
+   "name": "任岗开始日期",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 4785,
+    "select按钮": 4790
+   },
+   "note": "=2026/11/16"
+  },
+  {
+   "name": "创建组织/使用组织",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": [
+     4717,
+     4758
+    ]
+   },
+   "note": "=上海光梭未来，disabled"
+  },
+  {
+   "name": "员工信息只读字段(性别/移动电话/固定电话/电子邮箱/联系地址)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": [
+     5024,
+     5049,
+     5052,
+     5055,
+     5062
+    ]
+   },
+   "note": "disabled，待保存后随员工带出"
+  },
+  {
+   "name": "描述",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5076,
+    "CN按钮": 5071
+   }
+  },
+  {
+   "name": "员工照片上传(隐藏 file input)",
+   "role": "file",
+   "locator": {
+    "backendNodeId": 4694,
+    "css": "[id*=FPHOTO-EDITOR_file]"
+   },
+   "note": "hidden"
+  },
+  {
+   "name": "右侧折叠面板按钮«",
+   "role": "button",
+   "locator": {
+    "xy": [
+     1990,
+     318
+    ]
+   },
+   "note": "截图坐标，视口≈(1166,186)"
+  },
+  {
+   "name": "弹窗-员工列表",
+   "role": "dialog",
+   "locator": {
+    "backendNodeId": 5774,
+    "Close": 5780
+   },
+   "note": "快捷过滤(员工编号/员工姓名/关键字/保存/重置/页大小1与50)，35行员工，双击行带回"
+  },
+  {
+   "name": "弹窗-人员详细信息(公共) - 查看",
+   "role": "dialog",
+   "locator": {
+    "Close": 10771
+   },
+   "note": "工具栏：修改10832/保存10836/列表10908/退出10912；姓名CN 11213+11216(肖启波,禁用)；编码11222(0001,禁用)；性别11233/婚姻状况11250/曾用名11264+11267(禁用)；出生日期11296/参加工作日期11308(combobox,禁用)；年龄11328(=0,禁用)"
+  },
+  {
+   "name": "弹窗页签-人员详细信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 11359
+   },
+   "note": "selected；基本信息全只读：国籍11551/民族11499/籍贯11534+11537/出生地11609+11612/移动电话11556/固定电话11504/电子邮箱11511/身高11597(=0)/血型11567/最高学历11522/联系地址11578+11583；证件信息：新增行11642/删除行11650/设置12683，列头 序号12598/是否有效12693/国家地区12602/证件类型12607/证件号码12612/是否主证件12713/生效日期12617/失效日期12621/描述12625"
+  },
+  {
+   "name": "弹窗页签-任岗信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 11865
+   },
+   "note": "列：序号12796/所属组织12800/部门12804/就任岗位12808/任岗开始日期12812/数据状态12816/禁用状态12820；数据行：上海光梭未来/业务部/销售员/2024/12/31/已审核/否"
+  },
+  {
+   "name": "列表tab-员工任岗信息列表",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 13134
+   },
+   "note": "工具栏：过滤/刷新/新增(新增/复制)/删除/提交/审核(审核/反审核)/业务操作(禁用/反禁用/分配/取消分配/分配日志查询/同步/批改*置灰/文本翻译/s-HR同步/强制更新s-HR数据/s-HR同步日志)/选项(选项/打印/预览/打印所选单据/预览所选单据/引入/引入模板设置/引出格式设置/按列表引出数据/按引出模板引出数据/按引入模板引出数据/附件/流式配置)/退出；参考能力中的删除/查看(打开)/暂存状态/提交/审核/反审核/禁用在此页均存在且可选行后可用"
+  },
+  {
+   "name": "列表-快捷过滤",
+   "role": "group",
+   "locator": {
+    "fields": [
+     "员工任岗编码",
+     "包含",
+     "关键字输入(回车查询)",
+     "保存",
+     "重置",
+     "查询"
+    ]
+   }
+  },
+  {
+   "name": "列表-分组维度/分组查询",
+   "role": "group",
+   "locator": {
+    "fields": [
+     "组织部门下拉",
+     "分组查询输入",
+     "查询按钮"
+    ],
+    "树": [
+     "全部",
+     "上海光梭未来",
+     "业务部(BM000012)",
+     "仓储部(BM000013)",
+     "采购部(BM000014)",
+     "财务部(BM000016)",
+     "太仓制造部(BM000031)",
+     "钣金生产部(BM000032)"
+    ]
+   }
+  },
+  {
+   "name": "列表-数据网格",
+   "role": "grid",
+   "locator": {
+    "columns": [
+     "复选框",
+     "员工编码",
+     "员工",
+     "来源于s-HR",
+     "员工任岗编码",
+     "所属部门",
+     "就任岗位",
+     "HR职员任职",
+     "禁用状态",
+     "数据状态"
+    ],
+    "行数": "第1页15行",
+    "pager": "已选0行/第1页/每页15行"
+   },
+   "note": "状态分布：暂存×2、创建×1(019刘子章)、已审核×12"
+  }
+ ]
+}

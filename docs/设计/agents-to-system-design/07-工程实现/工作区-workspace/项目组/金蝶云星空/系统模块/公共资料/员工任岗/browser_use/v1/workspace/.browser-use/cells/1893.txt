@@ -1,0 +1,6 @@
+{'label': '所属部门', 'lx': 364, 'ly': 230, 'icons': [{'cls': 'k-icon k-i-search', 'x': 610, 'y': 240}]}
+{'label': '所属部门', 'lx': 400, 'ly': 230, 'icons': []}
+{'label': '就任岗位', 'lx': 364, 'ly': 255, 'icons': [{'cls': 'k-icon k-i-search', 'x': 610, 'y': 265}]}
+{'label': '就任岗位', 'lx': 400, 'ly': 255, 'icons': []}
+{'label': '员工', 'lx': 39, 'ly': 232, 'icons': [{'cls': 'k-icon k-i-search', 'x': 295, 'y': 242}]}
+{'label': '员工', 'lx': 109, 'ly': 232, 'icons': []}

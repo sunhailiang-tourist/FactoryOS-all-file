@@ -1,0 +1,114 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=RVdiRVJSNjVFUlJaRVJSIyIlJ1UlJ1JNVlNQVE1UJ1dYTSIkV1JNUCZXVSYlJyVSJVdWRVJSTEVSUjQqJUVSUlpFUlJRJSVXUFFYVE1WI1AkTVQmUSZNI1NSVE1XJFMnU1UmJFVYUlVFUlJMRVJSLCY6RVJSWkVSUjBTLisqLzkiVSpUVSQsLCRSUzQuUi8kLkVSUkxFUlItJDFFUlJaRVdiRVJSZmMpLGd1aW8tJW0iKi9jMC80LSZFUlJaJyItNCZMRVJSZmMpLGUvIiMtJiVzJjJyJjJFUlJaJyItNCZMRVJSZmk0ZCo0IiMtJiVnMyolcjA4YzAxOkVSUlonIi00JkxFUlJmaTRkKjQiIy0mJWMmLS1zJiQ1KjAvRVJSWiciLTQmTEVSUmZmKiYtJWQqNCIjLSYlcykwOGIwMyUmM0VSUlonIi00JkxFUlJmbCo0NXE2KiQsZiotNSYzYiIkLG8tJUVSUlonIi00JkxFUlJmaS4oZiotJmMwLjEzJjQ0RVJSWiciLTQmTEVSUmZzOjQ1Ji50KjE0cjYtJkVSUlpFUlJFUlJMRVJSZnUvYS0tMDh0IiMtJmMwLTYuL2E2NTBoKiUlJi9FUlJaJyItNCZMRVJSZmMpLHQwMC1iIjNmMC81bCIzKCZtMCUmRVJSWiciLTQmTEVSUmZ1L2MpLGUvIiMtJiVzJjJyJjJFUlJaJyItNCZMRVJSZmMtMDQmbHJ0KjE0RVJSWiciLTQmRVdkRVdk&custparam=
+[1072] link "上海光梭未来"
+[1171] link "孙海亮"
+[1478] link "在线客服"
+[1493] link "帮助"
+[1508] link "消息"
+[1548] textbox
+[1549] textbox
+[1550] textbox
+[1570] tab selected
+[1677] tab
+新版主页
+[2055] link "切换方案"
+[2088] link "编辑方案"
+常用功能
+[2488] link "展开"
+暂无内容
+[3170] link "立即添加"
+人人报销
+[2555] link
+[2558] link "展开"
+取数时间：11-16 18:00 0 未还款的费用申请单 0 未还款的出差申请单 0 审核中的差旅费报销单 待办任务
+[2684] link "查看全部(0)"
+[2691] link
+[2694] link "展开"
+很抱歉，暂时没有相关数据~
+待处理监控消息
+[2761] link "查看全部(0)"
+[2768] link
+[2771] link "展开"
+很抱歉，暂时没有相关数据~
+企业新闻
+[2853] link "更多动态"
+[2860] link "展开"
+[2887] listbox
+[2896] option "用EBC，向管理要效益 未来40年，我们要靠什么？我们更应该靠管理 01-05 18:06 · Administrator"
+[2902] option "企业自建新闻指引 帮助用户快速掌握企业新闻的发布方法 01-05 18:05 · Administrator"
+热门活动
+[2947] link
+[2959] link
+外部链接
+[3011] link "展开"
+[3018] link "查看全部"
+权限管理 基础资料分配 金蝶云星空安全防护专题 玩转金蝶云星空客户端 我的成长
+[3123] link "更多>"
+很抱歉，暂时没有相关数据~ ©1993-2026 金蝶国际软件集团有限公司版权所有
+[2392] link "|"
+[2398] link "金蝶云社区"
+[2405] link "关于我们"
+[2412] link "在线体验"
+[2419] link "|"
+[2425] link "|"
+[2431] link "客服热线 4008-836-836"
+[1553] textbox
+[1554] textbox
+[1555] textbox
+[/state]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=RVdiRVJSNjVFUlJaRVJSIyIlJ1UlJ1JNVlNQVE1UJ1dYTSIkV1JNUCZXVSYlJyVSJVdWRVJSTEVSUjQqJUVSUlpFUlJRJSVXUFFYVE1WI1AkTVQmUSZNI1NSVE1XJFMnU1UmJFVYUlVFUlJMRVJSLCY6RVJSWkVSUjBTLisqLzkiVSpUVSQsLCRSUzQuUi8kLkVSUkxFUlItJDFFUlJaRVdiRVJSZmMpLGd1aW8tJW0iKi9jMC80LSZFUlJaJyItNCZMRVJSZmMpLGUvIiMtJiVzJjJyJjJFUlJaJyItNCZMRVJSZmk0ZCo0IiMtJiVnMyolcjA4YzAxOkVSUlonIi00JkxFUlJmaTRkKjQiIy0mJWMmLS1zJiQ1KjAvRVJSWiciLTQmTEVSUmZmKiYtJWQqNCIjLSYlcykwOGIwMyUmM0VSUlonIi00JkxFUlJmbCo0NXE2KiQsZiotNSYzYiIkLG8tJUVSUlonIi00JkxFUlJmaS4oZiotJmMwLjEzJjQ0RVJSWiciLTQmTEVSUmZzOjQ1Ji50KjE0cjYtJkVSUlpFUlJFUlJMRVJSZnUvYS0tMDh0IiMtJmMwLTYuL2E2NTBoKiUlJi9FUlJaJyItNCZMRVJSZmMpLHQwMC1iIjNmMC81bCIzKCZtMCUmRVJSWiciLTQmTEVSUmZ1L2MpLGUvIiMtJiVzJjJyJjJFUlJaJyItNCZMRVJSZmMtMDQmbHJ0KjE0RVJSWiciLTQmRVdkRVdk&custparam=
+[1072] link "上海光梭未来"
+[1171] link "孙海亮"
+[1478] link "在线客服"
+[1493] link "帮助"
+[1508] link "消息"
+[1548] textbox
+[1549] textbox
+[1550] textbox
+[1570] tab selected
+[1677] tab
+新版主页
+[2055] link "切换方案"
+[2088] link "编辑方案"
+常用功能
+[2488] link "展开"
+暂无内容
+[3170] link "立即添加"
+人人报销
+[2555] link
+[2558] link "展开"
+取数时间：11-16 18:00 0 未还款的费用申请单 0 未还款的出差申请单 0 审核中的差旅费报销单 待办任务
+[2684] link "查看全部(0)"
+[2691] link
+[2694] link "展开"
+很抱歉，暂时没有相关数据~
+待处理监控消息
+[2761] link "查看全部(0)"
+[2768] link
+[2771] link "展开"
+很抱歉，暂时没有相关数据~
+企业新闻
+[2853] link "更多动态"
+[2860] link "展开"
+[2887] listbox
+[2896] option "用EBC，向管理要效益 未来40年，我们要靠什么？我们更应该靠管理 01-05 18:06 · Administrator"
+[2902] option "企业自建新闻指引 帮助用户快速掌握企业新闻的发布方法 01-05 18:05 · Administrator"
+热门活动
+[2947] link
+[2959] link
+外部链接
+[3011] link "展开"
+[3018] link "查看全部"
+权限管理 基础资料分配 金蝶云星空安全防护专题 玩转金蝶云星空客户端 我的成长
+[3123] link "更多>"
+很抱歉，暂时没有相关数据~ ©1993-2026 金蝶国际软件集团有限公司版权所有
+[2392] link "|"
+[2398] link "金蝶云社区"
+[2405] link "关于我们"
+[2412] link "在线体验"
+[2419] link "|"
+[2425] link "|"
+[2431] link "客服热线 4008-836-836"
+[1553] textbox
+[1554] textbox
+[1555] textbox
+[/state]

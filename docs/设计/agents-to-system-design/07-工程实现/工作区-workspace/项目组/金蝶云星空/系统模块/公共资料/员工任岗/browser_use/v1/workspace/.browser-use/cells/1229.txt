@@ -1,0 +1,5 @@
+{'text': '关键信息', 'arrowCls': 'k-icon k-arrow-normal k-i-arrow-s kd-fluid-ct-title-extbtn', 'y': 162}
+{'text': '角色信息', 'arrowCls': 'k-icon k-arrow-normal k-i-arrow-s kd-fluid-ct-title-extbtn', 'y': 0}
+{'text': '其他', 'arrowCls': 'k-icon k-arrow-normal k-i-arrow-s kd-fluid-ct-title-extbtn', 'y': 0}
+{'text': '员工信息', 'arrowCls': 'k-icon k-arrow-normal k-i-arrow-s kd-fluid-ct-title-extbtn kd-fluid-ct-title-extbtn-90deg', 'y': 349.1875}
+{'text': '任岗信息', 'arrowCls': 'k-icon k-arrow-normal k-i-arrow-s kd-fluid-ct-title-extbtn', 'y': 0}

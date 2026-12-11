@@ -1,0 +1,538 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗(BD_NEWSTAFF) 员工任岗信息列表",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...",
+ "steps": [
+  {
+   "step_id": "S1",
+   "phase": "navigate",
+   "action": "navigate",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "ok": true,
+   "locator": {
+    "kind": "url",
+    "url": "http://58.210.201.106:8090/k3cloud"
+   },
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "登录页加载成功(title=金蝶云星空)；帐套下拉默认上海光梭未来，语言=中文(简体)，身份=命名用户身份"
+  },
+  {
+   "step_id": "S2",
+   "phase": "login",
+   "action": "fill",
+   "intent": "确认用户名=孙海亮",
+   "ok": true,
+   "locator": {
+    "role": "textbox",
+    "name": "用户名",
+    "backendNodeId": 291
+   },
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "进入登录页时用户名已预填为孙海亮，保持不变"
+  },
+  {
+   "step_id": "S3",
+   "phase": "login",
+   "action": "fill",
+   "intent": "读取密码(优先JINDIE_PASSWORD/ARW_WEB_PASSWORD，进程环境未注入，改从项目.env的web_password读入变量)并填入密码框，不输出明文",
+   "ok": true,
+   "locator": {
+    "role": "textbox",
+    "name": "密码",
+    "backendNodeId": 301
+   },
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "DOM.focus+type_text注入；state确认密码框显示9个掩码点，与取到的密码长度一致；明文仅存在于本地变量，未打印"
+  },
+  {
+   "step_id": "S4",
+   "phase": "login",
+   "action": "click",
+   "intent": "点击登录按钮",
+   "ok": true,
+   "locator": {
+    "role": "button",
+    "name": "登录",
+    "backendNodeId": 320
+   },
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "点击后页面无跳转，弹出警告提示对话框：『该帐号已登录在线，确认让对方下线？』"
+  },
+  {
+   "step_id": "S5",
+   "phase": "login",
+   "action": "click",
+   "intent": "对话框点『确认』挤下线并继续登录",
+   "ok": true,
+   "locator": {
+    "role": "link",
+    "name": "确认",
+    "backendNodeId": 772,
+    "dialog": "警告提示-继续登录？"
+   },
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...",
+   "note": "登录成功，重定向到html5主控台；右上角显示 孙海亮，组织=上海光梭未来"
+  },
+  {
+   "step_id": "S6",
+   "phase": "enter",
+   "action": "click",
+   "intent": "点顶栏搜索图标打开应用搜索面板",
+   "ok": true,
+   "locator": {
+    "role": "button",
+    "name": "搜索",
+    "css": ".kd-fullsearch-searchicon",
+    "viewport_xy": [
+     962,
+     26
+    ]
+   },
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...",
+   "note": "出现textbox『请输入内容进行搜索』(backendNodeId=1521)及最近搜索历史"
+  },
+  {
+   "step_id": "S7",
+   "phase": "enter",
+   "action": "click",
+   "intent": "点搜索历史『YGRG员工任岗 基础管理>基础资料>公共资料』进入目标功能(公共资料/员工任岗, object_key=BD_NEWSTAFF)",
+   "ok": true,
+   "locator": {
+    "role": "option",
+    "name": "YGRG员工任岗 基础管理>基础资料>公共资料",
+    "backendNodeId": 3370
+   },
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...",
+   "note": "新开页签『员工任岗 - 新增』(backendNodeId=3454)，工具栏：新增/保存/提交/审核/业务操作/人员详细信息/列表/选项/退出；表单字段：创建组织(100 上海光梭未来,disabled)、是否主岗位checkbox、所属部门select、使用组织(disabled)、就任岗位select、员工任岗编码(保存时自动生成,disabled)、任岗开始日期combobox=2026/11/16、员工select、性别/电话/邮箱/地址/描述"
+  },
+  {
+   "step_id": "S8",
+   "phase": "enter",
+   "action": "click",
+   "intent": "点菜单『列表』进入单据查询列表页",
+   "ok": true,
+   "locator": {
+    "role": "menuitem",
+    "name": "列表",
+    "backendNodeId": 3614,
+    "parent_tab": "员工任岗 - 新增"
+   },
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...",
+   "note": "页签『员工任岗信息列表』(backendNodeId=5166)打开；工具栏：过滤/刷新/新增/删除/提交/审核/业务操作/选项/退出；快捷过滤：字段combobox(员工任岗编码)+匹配方式(包含)+关键字textbox、员工名称组合；分组维度=组织部门；分组树：全部/上海光梭未来；初始共0行"
+  },
+  {
+   "step_id": "S9",
+   "phase": "other",
+   "action": "click",
+   "intent": "点『查询』执行单据查询验证列表可读",
+   "ok": true,
+   "locator": {
+    "role": "link",
+    "name": "查询",
+    "backendNodeId": 5879
+   },
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...",
+   "note": "列表返回数据：列=员工编码/员工/来源于s-HR/员工任岗编码/所属部门/就任岗位/HR职员任职/禁用状态/数据状态/负责人岗位；样例：0001肖启波(0001_GW000093_1,业务部销售员,已审核)、004马腾(采购部采购员,已审核)、019刘子章(业务部销售员,创建)、X/(暂存)等；每页15行"
+  },
+  {
+   "step_id": "S10",
+   "phase": "other",
+   "action": "read",
+   "intent": "截图留证：登录后主页/员工任岗新增表单/列表查询结果",
+   "ok": true,
+   "locator": {
+    "kind": "screenshot",
+    "paths": [
+     ".browser-use/screenshots/0044.jpg",
+     ".browser-use/screenshots/0045.jpg"
+    ]
+   },
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=...",
+   "note": "0045.jpg 显示员工任岗信息列表带数据行与完整工具栏"
+  }
+ ],
+ "controls_found": [
+  {
+   "role": "textbox",
+   "name": "用户名",
+   "locator": {
+    "backendNodeId": 291,
+    "page": "login",
+    "value": "孙海亮"
+   }
+  },
+  {
+   "role": "textbox",
+   "name": "密码",
+   "locator": {
+    "backendNodeId": 301,
+    "page": "login",
+    "masked": true
+   }
+  },
+  {
+   "role": "button",
+   "name": "登录",
+   "locator": {
+    "backendNodeId": 320,
+    "page": "login"
+   }
+  },
+  {
+   "role": "link",
+   "name": "确认",
+   "locator": {
+    "backendNodeId": 772,
+    "page": "login-dialog 警告提示：该帐号已登录在线，确认让对方下线？",
+    "peer": [
+     "取消(766)",
+     "Close(726)"
+    ]
+   }
+  },
+  {
+   "role": "textbox",
+   "name": "请输入内容进行搜索",
+   "locator": {
+    "backendNodeId": 1521,
+    "page": "console-header-search"
+   }
+  },
+  {
+   "role": "option",
+   "name": "YGRG员工任岗 基础管理>基础资料>公共资料",
+   "locator": {
+    "backendNodeId": 3370,
+    "page": "search-history"
+   }
+  },
+  {
+   "role": "tab",
+   "name": "员工任岗 - 新增",
+   "locator": {
+    "backendNodeId": 3454,
+    "page": "bd_newstaff-form",
+    "object_key": "BD_NEWSTAFF"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "新增",
+   "locator": {
+    "backendNodeId": 3505,
+    "page": "bd_newstaff-form"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "保存",
+   "locator": {
+    "backendNodeId": 3517,
+    "page": "bd_newstaff-form",
+    "capability": "保存"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "提交",
+   "locator": {
+    "backendNodeId": 3529,
+    "page": "bd_newstaff-form",
+    "capability": "提交"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "审核",
+   "locator": {
+    "backendNodeId": 3541,
+    "page": "bd_newstaff-form",
+    "capability": "审核"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "业务操作",
+   "locator": {
+    "backendNodeId": 3556,
+    "page": "bd_newstaff-form"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "人员详细信息",
+   "locator": {
+    "backendNodeId": 3580,
+    "page": "bd_newstaff-form"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "列表",
+   "locator": {
+    "backendNodeId": 3614,
+    "page": "bd_newstaff-form",
+    "capability": "查看(列表)"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "选项",
+   "locator": {
+    "backendNodeId": 3618,
+    "page": "bd_newstaff-form"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "退出",
+   "locator": {
+    "backendNodeId": 3638,
+    "page": "bd_newstaff-form"
+   }
+  },
+  {
+   "role": "tab",
+   "name": "关键信息",
+   "locator": {
+    "backendNodeId": 4060,
+    "page": "bd_newstaff-form",
+    "state": "selected"
+   }
+  },
+  {
+   "role": "tab",
+   "name": "员工信息",
+   "locator": {
+    "backendNodeId": 4070,
+    "page": "bd_newstaff-form"
+   }
+  },
+  {
+   "role": "textbox",
+   "name": "创建组织",
+   "locator": {
+    "backendNodeId": 4314,
+    "page": "bd_newstaff-form",
+    "value": "100 上海光梭未来",
+    "disabled": true
+   }
+  },
+  {
+   "role": "checkbox",
+   "name": "是否主岗位",
+   "locator": {
+    "backendNodeId": 4324,
+    "page": "bd_newstaff-form",
+    "state": "unchecked"
+   }
+  },
+  {
+   "role": "button",
+   "name": "所属部门-select",
+   "locator": {
+    "backendNodeId": 4337,
+    "page": "bd_newstaff-form"
+   }
+  },
+  {
+   "role": "textbox",
+   "name": "使用组织",
+   "locator": {
+    "backendNodeId": 4355,
+    "page": "bd_newstaff-form",
+    "value": "100 上海光梭未来",
+    "disabled": true
+   }
+  },
+  {
+   "role": "button",
+   "name": "就任岗位-select",
+   "locator": {
+    "backendNodeId": 4368,
+    "page": "bd_newstaff-form"
+   }
+  },
+  {
+   "role": "textbox",
+   "name": "员工任岗编码",
+   "locator": {
+    "backendNodeId": 4379,
+    "page": "bd_newstaff-form",
+    "placeholder": "保存时自动生成",
+    "disabled": true
+   }
+  },
+  {
+   "role": "combobox",
+   "name": "任岗开始日期",
+   "locator": {
+    "backendNodeId": 4382,
+    "page": "bd_newstaff-form",
+    "value": "2026/11/16"
+   }
+  },
+  {
+   "role": "button",
+   "name": "员工-select",
+   "locator": {
+    "backendNodeId": 4400,
+    "page": "bd_newstaff-form"
+   }
+  },
+  {
+   "role": "tab",
+   "name": "员工任岗信息列表",
+   "locator": {
+    "backendNodeId": 5166,
+    "page": "bd_newstaff-list",
+    "state": "selected"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "过滤",
+   "locator": {
+    "backendNodeId": 5226,
+    "page": "bd_newstaff-list"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "刷新",
+   "locator": {
+    "backendNodeId": 5230,
+    "page": "bd_newstaff-list"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "新增",
+   "locator": {
+    "backendNodeId": 5237,
+    "page": "bd_newstaff-list",
+    "capability": "暂存/保存入口"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "删除",
+   "locator": {
+    "backendNodeId": 5253,
+    "page": "bd_newstaff-list",
+    "capability": "删除"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "提交",
+   "locator": {
+    "backendNodeId": 5257,
+    "page": "bd_newstaff-list",
+    "capability": "提交"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "审核",
+   "locator": {
+    "backendNodeId": 5266,
+    "page": "bd_newstaff-list",
+    "capability": "审核/反审核(业务操作)"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "业务操作",
+   "locator": {
+    "backendNodeId": 5281,
+    "page": "bd_newstaff-list",
+    "capability": "禁用等扩展操作入口"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "选项",
+   "locator": {
+    "backendNodeId": 5326,
+    "page": "bd_newstaff-list"
+   }
+  },
+  {
+   "role": "menuitem",
+   "name": "退出",
+   "locator": {
+    "backendNodeId": 5397,
+    "page": "bd_newstaff-list"
+   }
+  },
+  {
+   "role": "combobox",
+   "name": "快捷过滤-员工任岗编码",
+   "locator": {
+    "backendNodeId": 6389,
+    "page": "bd_newstaff-list"
+   }
+  },
+  {
+   "role": "textbox",
+   "name": "快捷过滤-关键字",
+   "locator": {
+    "backendNodeId": 6514,
+    "page": "bd_newstaff-list",
+    "placeholder": "请输入关键字后回车查询"
+   }
+  },
+  {
+   "role": "combobox",
+   "name": "快捷过滤-员工名称",
+   "locator": {
+    "backendNodeId": 6565,
+    "page": "bd_newstaff-list"
+   }
+  },
+  {
+   "role": "link",
+   "name": "查询",
+   "locator": {
+    "backendNodeId": 5879,
+    "page": "bd_newstaff-list",
+    "verified": "点击后返回数据行"
+   }
+  },
+  {
+   "role": "treeitem",
+   "name": "全部",
+   "locator": {
+    "backendNodeId": 6771,
+    "page": "bd_newstaff-list-group-tree",
+    "state": "expanded selected"
+   }
+  },
+  {
+   "role": "treeitem",
+   "name": "上海光梭未来",
+   "locator": {
+    "backendNodeId": 6779,
+    "page": "bd_newstaff-list-group-tree"
+   }
+  },
+  {
+   "role": "checkbox",
+   "name": "全选行",
+   "locator": {
+    "backendNodeId": 7394,
+    "page": "bd_newstaff-list",
+    "state": "unchecked"
+   }
+  },
+  {
+   "role": "combobox",
+   "name": "每页显示行数",
+   "locator": {
+    "backendNodeId": 6011,
+    "page": "bd_newstaff-list",
+    "value": "15"
+   }
+  }
+ ]
+}

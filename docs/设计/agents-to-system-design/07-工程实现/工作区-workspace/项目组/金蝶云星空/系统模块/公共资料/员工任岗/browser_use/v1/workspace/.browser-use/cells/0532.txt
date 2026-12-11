@@ -1,0 +1,18 @@
+17
+{'t': '员工任岗 - 新增', 'title': '', 'aria': '', 'cls': 'k-item k-state-default contentHeadEL kd_sortable', 'x': 83, 'y': 46}
+{'t': '员工任岗信息列表', 'title': '', 'aria': '', 'cls': 'k-item k-state-default k-last contentHeadEL kd_sor', 'x': 229, 'y': 46}
+{'t': '', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-split', 'x': 1133, 'y': 74}
+{'t': '过滤', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto', 'x': 20, 'y': 74}
+{'t': '刷新', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto', 'x': 76, 'y': 74}
+{'t': '', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-separ', 'x': 132, 'y': 91}
+{'t': '新增', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-split', 'x': 134, 'y': 74}
+{'t': '删除', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto', 'x': 206, 'y': 74}
+{'t': '提交', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-split', 'x': 262, 'y': 74}
+{'t': '审核', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-split', 'x': 335, 'y': 74}
+{'t': '', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-separ', 'x': 407, 'y': 91}
+{'t': '业务操作 禁用 反禁用', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-split', 'x': 410, 'y': 74}
+{'t': '禁用', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto', 'x': 411, 'y': 120}
+{'t': '反禁用', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto', 'x': 411, 'y': 147}
+{'t': '', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-separ', 'x': 510, 'y': 91}
+{'t': '选项', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-split', 'x': 513, 'y': 74}
+{'t': '退出', 'title': '', 'aria': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-butto', 'x': 585, 'y': 74}

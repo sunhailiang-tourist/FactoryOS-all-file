@@ -1,0 +1,2 @@
+{'x': 81, 'y': 205}
+confirm dialog still present: True

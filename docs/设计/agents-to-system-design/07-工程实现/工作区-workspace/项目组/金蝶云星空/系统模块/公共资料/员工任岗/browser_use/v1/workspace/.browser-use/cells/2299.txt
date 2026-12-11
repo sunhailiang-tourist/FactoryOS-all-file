@@ -1,0 +1,65 @@
+[
+ [
+  {
+   "tag": "DIV",
+   "cls": "kd-mouseover-el",
+   "id": "c0d14e3b-9d68-4ee8-a22b-68d55fc5a88b-FPANEL1",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "cls": "kd-mouseover-el kd-mainconsole-operateContainer-external-pan",
+   "id": "c0d14e3b-9d68-4ee8-a22b-68d55fc5a88b-FPANELCONTAINER",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "cls": "",
+   "id": "c0d14e3b-9d68-4ee8-a22b-68d55fc5a88b-FFLOWLAYOUT_c",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "cls": "kd-mouseover-el kd-flowlayout kd-flow-bizblock kd-mainconsol",
+   "id": "c0d14e3b-9d68-4ee8-a22b-68d55fc5a88b-FFLOWLAYOUT",
+   "title": "",
+   "tip": ""
+  }
+ ],
+ [
+  {
+   "tag": "DIV",
+   "cls": "kd-mouseover-el",
+   "id": "c0d14e3b-9d68-4ee8-a22b-68d55fc5a88b-FPANEL1",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "cls": "kd-mouseover-el kd-mainconsole-operateContainer-external-pan",
+   "id": "c0d14e3b-9d68-4ee8-a22b-68d55fc5a88b-FPANELCONTAINER",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "cls": "",
+   "id": "c0d14e3b-9d68-4ee8-a22b-68d55fc5a88b-FFLOWLAYOUT_c",
+   "title": "",
+   "tip": ""
+  },
+  {
+   "tag": "DIV",
+   "cls": "kd-mouseover-el kd-flowlayout kd-flow-bizblock kd-mainconsol",
+   "id": "c0d14e3b-9d68-4ee8-a22b-68d55fc5a88b-FFLOWLAYOUT",
+   "title": "",
+   "tip": ""
+  }
+ ],
+ [],
+ [],
+ []
+]

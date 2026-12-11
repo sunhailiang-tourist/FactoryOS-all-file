@@ -1,0 +1,164 @@
+[ok] click [37144] button "select" -> page changed
+[{'t': 'LX218', 'x': 350, 'y': 1355}]
+返回数据: [{'x': 251, 'y': 94}]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cSQvcX5%2BYmFxfn4ncX5%2BflAkISQhUn55UFIkUnkhJCJOeSUiJX15TiZ8ICVPISUjTiFTcX5%2BeHF%2BfmBWUXF%2Bfidxfn4kfFJSfE9QUHlSJlNSeSEgUiV5JU8mIHl8IVJQU1EhJiJOJCJxfn54cX5%2BWFJmcX5%2BJ3F%2BflpfVWZ8VFVgXWJZXX1TVVJkW2JgYFFeUHF%2Bfnhxfn5ZUF1xfn4ncSQvcX5%2BMzBVWDRCNjxZUTpOVlswXFtgWVJxfn4nU05ZYFJ4cX5%2BMzBVWDJbTk9ZUlFAUl4%2FUl5xfn4nU05ZYFJ4cX5%2BMzZgMVZgTk9ZUlE0X1ZRP1xkMFxdZnF%2BfidTTllgUnhxfn4zNmAxVmBOT1lSUTBSWVlAUlBhVlxbcX5%2BJ1NOWWBSeHF%2BfjMzVlJZUTFWYE5PWVJRQFVcZC9cX1FSX3F%2BfidTTllgUnhxfn4zOVZgYT5iVlBYM1ZZYVJfL05QWDxZUXF%2BfidTTllgUnhxfn4zNlpUM1ZZUjBcWl1fUmBgcX5%2BJ1NOWWBSeHF%2BfjNAZmBhUlpBVl1gP2JZUnF%2Bfidxfn5xfn54cX5%2BM0JbLllZXGRBTk9ZUjBcWWJaWy5iYVw1VlFRUltxfn4nU05ZYFJ4cX5%2BMzBVWEFcXFkvTl8zXFthOU5fVFI6XFFScX5%2BJ1NOWWBSeHF%2BfjNCWzBVWDJbTk9ZUlFAUl4%2FUl5xfn4nU05ZYFJ4cX5%2BMzBZXGBSOT9BVl1gcX5%2BJ1NOWWBScSQxcSQx&custparam=
+[15322] file "d2d17ce5-2749-42ba-b64e-4ce0dcc7849f-FPHOTO-EDITOR_file" (hidden)
+[37035] file "3a0f2b2b-a461-4b75-9a99-2a79ad1ef4a8-FPHOTO-EDITOR_file" (hidden)
+[2470] link "上海光梭未来"
+[2472] link "孙海亮"
+[2475] link "在线客服"
+[2477] link "帮助"
+[2479] link "消息"
+[2447] textbox
+[2448] textbox
+[2449] textbox
+[2485] tab
+[2486] tab
+[11057] tab "员工任岗信息列表"
+[14476] tab "员工任岗信息 - 修改"
+[36210] tab "员工任岗信息 - 新增" selected
+[36457] menuitem
+[36250] menuitem "新增 "
+[36262] menuitem "保存"
+[36274] menuitem "提交 "
+[36286] menuitem "审核 "
+[36298] menuitem
+[36301] menuitem "业务操作 "
+[36322] menuitem
+[36325] menuitem "人员详细信息"
+[36359] menuitem "列表"
+[36363] menuitem "选项 "
+[36383] menuitem "退出"
+[36804] tab "关键信息" selected
+[36814] tab "员工信息"
+关键信息 业务员类型
+[36972] listbox
+[37028] generic "支持ctrl+v粘贴截图"
+创建组织
+[37058] textbox = "100" disabled
+上海光梭未来 *
+[37068] checkbox "是否主岗位" unchecked
+所属部门
+[37081] button "select"
+[37084] textbox
+* 使用组织
+[37099] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[37112] button "select"
+[37115] textbox
+* 员工任岗编码
+[37123] textbox "保存时自动生成" disabled
+任岗开始日期
+[37126] combobox = "2026/11/17" collapsed
+[37131] button "select"
+* 员工
+[37144] button "select"
+[37147] textbox
+* 员工信息 性别
+[37365] textbox disabled
+移动电话
+[37390] textbox disabled
+固定电话
+[37393] textbox disabled
+电子邮箱
+[37396] textbox disabled
+联系地址
+[37403] textbox disabled
+描述
+[37412] button "CN"
+[37417] textbox
+[2450] textbox
+[2451] textbox
+[2452] textbox
+员工列表
+*[38092] button "Close"
+*[38452] menuitem
+*[38137] menuitem "返回数据 "
+*[38167] menuitem "过滤"
+*[38171] menuitem "刷新"
+*[38175] menuitem
+*[38178] menuitem "新增 "
+*[38190] menuitem "修改"
+*[38374] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[39300] combobox "员工编号" = "员工编号" collapsed
+*[39301] button "select"
+*[39368] listbox
+包含
+*[39405] textbox "请输入关键字后回车查询"
+*[39459] combobox "员工姓名" = "员工姓名" collapsed
+*[39460] button "select"
+*[39529] listbox
+包含
+*[39566] textbox "请输入关键字后回车查询"
+*[38825] link
+保存 重置
+*[40800] link "设置"
+*[40397] link "员工姓名"
+*[40805] link "设置"
+*[40401] link "员工编号"
+*[40810] link "设置"
+*[40405] link "主任岗岗位"
+*[40815] link "设置"
+*[40409] link "主任岗开始日期"
+*[40820] link "设置"
+*[40413] link "移动电话"
+*[40825] link "设置"
+*[40417] link "固定电话"
+*[40830] link "设置"
+*[40421] link "电子邮箱"
+*[40835] link "设置"
+*[40425] link "来源于s-HR"
+*[40840] link "设置"
+*[40429] link "数据状态"
+*[40845] link "设置"
+*[40433] link "禁用状态"
+*[40850] link "设置"
+*[40437] link "联系地址"
+*[40475] textbox "过滤条件"
+*[40500] textbox "过滤条件"
+... 79 lines cut here (bu.state(max=30000) or js(...))
+*[42483] link "LX211"
+生产 2026/7/1 否 已审核 否
+苏杉
+*[42511] link "LX212"
+否 已审核 否
+商林豪
+*[42539] link "LX213"
+生产 2026/7/1 否 已审核 否
+刘子章
+*[42567] link "LX214"
+生产 2026/7/1 否 已审核 否
+周兵
+*[42595] link "LX215"
+生产 2026/7/1 否 已审核 否
+施发荣
+*[42623] link "LX216"
+生产 2026/7/1 否 已审核 否
+宋连彬
+*[42651] link "LX217"
+仓管员 2026/7/1 否 已审核 否
+汪永福
+*[42679] link "LX218"
+否 已审核 否
+卢师会
+*[42707] link "LX219"
+采购员 2026/7/1 否 已审核 否
+张忠孝
+*[42735] link "LX220"
+否 已审核 否
+杜成东
+*[42763] link "LX221"
+否 已审核 否
+朱永军
+*[42791] link "LX222"
+否 已审核 否
+第
+*[38905] textbox = "1"
+1 页 / 1 页
+每页显示
+*[38919] combobox = "200" collapsed
+*[38920] button "select"
+行/
+共35行
+[/state]

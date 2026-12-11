@@ -1,0 +1,2 @@
+S5 navigate click | 点击顶部「主控台菜单」宫格图标，展开功能菜单 | {"css": "span.kd_SystemMenu", "title": "主控台菜单", "xy": [66, 61]} | ok True | note: 菜单展开出现：我的/员工服务/…/基础管理（基础资料、公共设置…）及主数据/公共资料等分组
+S6 enter click | 点击 基础管理→基础资料→公共资料 分组下的「员工任岗」进入目标功能 | {"bu_id": 3148, "role": "link", "name": "员工任岗"} | ok True | note: 新页签「员工任岗 - 新增」打开；js 验证容器 data-kdformid="BD_NEWSTAFF"，与 object_key 一致

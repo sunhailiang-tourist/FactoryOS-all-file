@@ -1,0 +1,191 @@
+=== stage1_entry_result.json
+page_title. = 金蝶云星空
+page_url. = http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmY...
+steps.0.step_id. = S1
+steps.0.phase. = navigate
+steps.0.action. = navigate
+steps.0.intent. = 打开系统入口 http://58.210.201.106:8090/k3cloud
+steps.0.url_after. = http://58.210.201.106:8090/k3cloud
+steps.0.note. = new_tab 打开，加载出金蝶云星空登录页（用户名/密码输入框、登录按钮、语言与账套 listbox）
+steps.1.step_id. = S2
+steps.1.phase. = login
+steps.1.action. = fill
+steps.1.intent. = 确认/填入用户名「孙海亮」
+steps.1.url_after. = http://58.210.201.106:8090/k3cloud
+steps.1.note. = [8] textbox "用户" 预填「孙海亮」
+steps.2.step_id. = S3
+steps.2.phase. = login
+steps.2.action. = fill_secret
+steps.2.intent. = 从环境变量 JINDIE_PASSWORD/ARW_WEB_PASSWORD(映射自 agents-to-system-design/.env web_password, web_user=孙海亮) 读取密码填入 [9] 密码框；明文未写入输出
+steps.2.url_after. = http://58.210.201.106:8090/k3cloud
+steps.2.note. = 密码 9 位，掩码显示；无验证码输入框
+steps.3.step_id. = S4
+steps.3.phase. = login
+steps.3.action. = click
+steps.3.intent. = 点击 [25] button "登录"
+steps.3.url_after. = http://58.210.201.106:8090/k3cloud
+steps.3.note. = 出现警告提示「该帐号已登录在线，确认让对方下线」
+steps.4.step_id. = S5
+steps.4.phase. = login
+steps.4.action. = confirm_dialog
+steps.4.intent. = 点击 [468] link "确认" 踢掉旧在线会话
+steps.4.url_after. = http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmY...
+steps.4.note. = 登录成功，进入新版主页（BOS_HtmlConsole MainPageId），右上角显示「孙海亮」，账套=上海光梭未来
+controls_found.0.name. = 用户名输入框
+controls_found.0.role. = textbox
+controls_found.0.locator.css. = #user
+controls_found.0.locator.value. = 孙海亮
+controls_found.1.name. = 密码输入框
+controls_found.1.role. = textbox
+controls_found.1.locator.css. = #password
+controls_found.1.locator.type. = password
+controls_found.1.locator.value. = •••••••••
+controls_found.2.name. = 登录按钮
+controls_found.2.role. = button
+controls_found.3.name. = 在线会话冲突确认「确认」
+controls_found.3.role. = link
+controls_found.3.note. = 该帐号已登录在线，确认让对方下线
+controls_found.4.name. = 应用九宫格菜单图标
+controls_found.4.role. = button
+controls_found.4.note. = 顶部左侧应用图标，展开功能菜单
+=== stage_entry_login_result.json
+page_title. = 金蝶云星空 - 员工任岗 - 新增（BD_NEWSTAFF，公共资料/员工任岗）
+page_url. = http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=JjhDJjMzdnUmMzM7JjMzOTVkNTI0ZzkuMmUxMS41NWc4LjpjYmMuN2Q5OGNmNzliOjVkJjMzL...
+steps.0.step_id. = s1
+steps.0.phase. = navigate
+steps.0.action. = navigate
+steps.0.intent. = 打开系统入口 http://58.210.201.106:8090/k3cloud
+steps.0.locator.url. = http://58.210.201.106:8090/k3cloud
+steps.0.locator.method. = goto_url
+steps.0.url_after. = http://58.210.201.106:8090/k3cloud
+steps.0.note. = 渲染金蝶云星空登录页：用户名(预填 孙海亮)/密码/登录/语言 中文(简体)/数据中心 上海光梭未来
+steps.1.step_id. = s2
+steps.1.phase. = login
+steps.1.action. = type
+steps.1.intent. = 确认用户名框为「孙海亮」(预填，无需修改)
+steps.1.locator.role. = textbox
+steps.1.locator.name. = 用户名
+steps.1.locator.placeholder. = 用户名
+steps.1.url_after. = http://58.210.201.106:8090/k3cloud
+steps.1.note. = value=孙海亮
+steps.2.step_id. = s3
+steps.2.phase. = login
+steps.2.action. = type
+steps.2.intent. = 密码框填入密码（env JINDIE_PASSWORD/ARW_WEB_PASSWORD 未设置，改从项目 .env：agents-to-system-design/.env 的 web_password 读取；web_url=本入口、web_user=孙海亮 匹配）
+steps.2.locator.role. = textbox
+steps.2.locator.name. = 密码
+steps.2.locator.css. = input[type=password]
+steps.2.url_after. = http://58.210.201.106:8090/k3cloud
+steps.2.note. = 长度9，掩码显示•••••••••；注意：bu.type 助手在动作回显行把密码明文打印了一次（工具缺陷，已 report_issue）；后续不再输出
+steps.3.step_id. = s4
+steps.3.phase. = login
+steps.3.action. = click
+steps.3.intent. = 点击「登录」提交登录
+steps.3.locator.role. = button
+steps.3.locator.name. = 登录
+steps.3.url_after. = http://58.210.201.106:8090/k3cloud
+steps.3.note. = 弹出警告对话框：「该帐号已登录在线，确认让对方下线」
+steps.4.step_id. = s5
+steps.4.phase. = login
+steps.4.action. = click
+steps.4.intent. = 在已在线警告框点击「确认」挤掉旧会话，继续登录
+steps.4.locator.role. = link
+steps.4.locator.name. = 确认
+steps.4.url_after. = http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnnept…
+steps.4.note. = 登录成功，进入主控台主页（mobileform），顶栏显示 上海光梭未来 / 孙海亮
+controls_found.0.name. = 用户名
+controls_found.0.role. = textbox
+controls_found.0.locator.placeholder. = 用户名
+controls_found.0.locator.page. = login
+controls_found.0.locator.value. = 孙海亮
+controls_found.1.name. = 密码
+controls_found.1.role. = textbox
+controls_found.1.locator.placeholder. = 密码
+controls_found.1.locator.css. = input[type=password]
+controls_found.1.locator.page. = login
+controls_found.2.name. = 登录
+controls_found.2.role. = button
+controls_found.2.locator.text. = 登录
+controls_found.2.locator.page. = login
+controls_found.3.name. = 语言
+controls_found.3.role. = listbox
+controls_found.3.locator.value. = 中文(简体)
+controls_found.3.locator.page. = login
+controls_found.4.name. = 数据中心
+controls_found.4.role. = listbox
+controls_found.4.locator.value. = 上海光梭未来
+controls_found.4.locator.page. = login
+=== phase_entry_login.json
+page_title. = 金蝶云星空 - 员工任岗 - 新增 (BD_NEWSTAFF)
+page_url. = http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId
+steps.0.step_id. = S1
+steps.0.phase. = navigate
+steps.0.action. = navigate
+steps.0.intent. = 打开系统入口 http://58.210.201.106:8090/k3cloud
+steps.0.locator.url. = http://58.210.201.106:8090/k3cloud
+steps.0.locator.method. = goto_url
+steps.0.url_after. = http://58.210.201.106:8090/k3cloud
+steps.0.note. = 页面加载为金蝶云星空登录页（金蝶云星空账号/命名用户身份/中文(简体)/上海光梭未来），用户名框已预填「孙海亮」
+steps.1.step_id. = S2
+steps.1.phase. = login
+steps.1.action. = fill_password_and_click_login
+steps.1.intent. = 登录：用户名「孙海亮」，密码从环境变量 JINDIE_PASSWORD/ARW_WEB_PASSWORD（.env web_password，9位，未输出明文）填入密码框，点击登录按钮
+steps.1.locator.username.role. = textbox
+steps.1.locator.username.name. = 用户名
+steps.1.locator.password => <masked, len={'role': 'textbox', 'name': '密码', 'id': 6, 'input_type': 'password'}>
+steps.1.locator.submit.role. = button
+steps.1.locator.submit.name. = 登录
+steps.1.locator.env_keys.0. = JINDIE_PASSWORD
+steps.1.locator.env_keys.1. = ARW_WEB_PASSWORD
+steps.1.locator.env_keys.2. = .env:web_password
+steps.1.locator.password_echoed => <masked, len=False>
+steps.1.url_after. = http://58.210.201.106:8090/k3cloud
+steps.1.note. = 密码以 json 字符串经 Runtime.evaluate 注入 password 输入框（value 长度校验=9），全程未打印明文；点击登录后弹出提示「该帐号已登录在线，确认让对方下线」
+steps.2.step_id. = S3
+steps.2.phase. = login
+steps.2.action. = confirm_dialog
+steps.2.intent. = 处理「帐号已在线」对话框，点击「确认」让对方下线并完成登录
+steps.2.locator.dialog. = 该帐号已登录在线，确认让对方下线
+steps.2.locator.button.role. = link
+steps.2.locator.button.name. = 确认
+steps.2.locator.cancel.role. = link
+steps.2.locator.cancel.name. = 取消
+steps.2.url_after. = http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId
+steps.2.note. = 登录成功，进入新版主页（BOS_HtmlConsole），右上角显示已登录用户「孙海亮」
+steps.3.step_id. = S4
+steps.3.phase. = enter
+steps.3.action. = open_console_menu
+steps.3.intent. = 点击左上角「主控台菜单」宫格按钮，展开功能菜单树
+steps.3.locator.role. = button
+steps.3.locator.title. = 主控台菜单
+steps.3.locator.css. = span.kd_SystemMenu
+steps.3.url_after. = http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId
+steps.3.note. = 菜单列出域模块：我的/员工服务/财务会计/.../基础管理；「基础管理」下含「基础资料」子系统
+steps.4.step_id. = S5
+steps.4.phase. = enter
+steps.4.action. = expand_group_basic_data
+steps.4.intent. = 展开「基础资料」子系统（公共资料功能分组所在）
+steps.4.locator.role. = menuitem
+steps.4.locator.title. = 基础资料
+steps.4.locator.css. = div[title='基础资料']
+steps.4.locator.method. = js click (元素在视口外)
+steps.4.url_after. = http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId
+steps.4.note. = 展开后公共资料分组（BussinessPanel_600201）内可见：物料/供应商/客户/部门/员工/岗位信息/岗位汇报关系/员工任岗/员工任岗明细/薪资项 等
+controls_found.0.role. = textbox
+controls_found.0.name. = 用户名
+controls_found.0.page. = login
+controls_found.0.value_observed. = 孙海亮
+controls_found.1.role. = textbox
+controls_found.1.name. = 密码
+controls_found.1.page. = login
+controls_found.1.input_type. = password
+controls_found.2.role. = button
+controls_found.2.name. = 登录
+controls_found.2.page. = login
+controls_found.3.role. = link
+controls_found.3.name. = 确认
+controls_found.3.page. = login-dialog
+controls_found.3.context. = 该帐号已登录在线，确认让对方下线
+controls_found.4.role. = link
+controls_found.4.name. = 取消
+controls_found.4.page. = login-dialog

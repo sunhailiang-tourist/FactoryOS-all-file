@@ -1,0 +1,20 @@
+{
+ "at600_350": [
+  {
+   "tag": "IMG",
+   "cls": "",
+   "txt": ""
+  },
+  {
+   "tag": "DIV",
+   "cls": "kd-ui-blockingExtention-item",
+   "txt": ""
+  },
+  {
+   "tag": "DIV",
+   "cls": "kd-ui-blockingExtention-item kd-ui-blockingExtention-bg",
+   "txt": ""
+  }
+ ],
+ "iframes": []
+}

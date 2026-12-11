@@ -1,0 +1,12 @@
+('http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=fC86fCoqbWx8KioyfCoqMFpeL1oxKlslLC1aLCUsXSksJTEpLColLVwsXi0oLV0qLzAofCoqJHwqKmthXHwqKjJ8KiouWTEpKl5bWSVbLi0oJSwuWTAlWlkwKiVcWV1eLl4uKS4xXVp8KiokfCoqY11xfCoqMnwqKmRlXlpqaV9xYihcK3JjbG5oYWUoZWAoX3wqKiR8KipkW2h8KioyfC86fCoqPjtgYz9NQUdkXEVZYWY7Z2ZrZF18KioyXllka10kfCoqPjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPkFrPGFrWVpkXVw%2FamFcSmdvO2docXwqKjJeWWRrXSR8Kio%2BQWs8YWtZWmRdXDtdZGRLXVtsYWdmfCoqMl5ZZGtdJHwqKj4%2BYV1kXDxha1laZF1cS2BnbzpnalxdanwqKjJeWWRrXSR8Kio%2BRGFrbEltYVtjPmFkbF1qOllbY0dkXHwqKjJeWWRrXSR8Kio%2BQWVfPmFkXTtnZWhqXWtrfCoqMl5ZZGtdJHwqKj5LcWtsXWVMYWhrSm1kXXwqKjJ8Kip8KiokfCoqPk1mOWRkZ29MWVpkXTtnZG1lZjltbGdAYVxcXWZ8KioyXllka10kfCoqPjtgY0xnZ2Q6WWo%2BZ2ZsRFlqX11FZ1xdfCoqMl5ZZGtdJHwqKj5NZjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPjtkZ2tdREpMYWhrfCoqMl5ZZGtdfC88fC88&custparam=',
+ {'title': '金蝶云星空', 'user_hint': ['上海光梭未来', '孙海亮']},
+ [{'ph': '请输入内容进行搜索', 'id': '', 'name': '', 'vis': False},
+  {'ph': '', 'id': '', 'name': '', 'vis': True},
+  {'ph': '', 'id': '', 'name': '', 'vis': True},
+  {'ph': '', 'id': '', 'name': '', 'vis': True},
+  {'ph': '最少输入6位密码', 'id': '', 'name': '', 'vis': False},
+  {'ph': '再次输入解锁密码', 'id': '', 'name': '', 'vis': False},
+  {'ph': '输入组织编码或名称', 'id': '', 'name': '', 'vis': False},
+  {'ph': '', 'id': '', 'name': '', 'vis': True},
+  {'ph': '', 'id': '', 'name': '', 'vis': True},
+  {'ph': '', 'id': '', 'name': '', 'vis': True}])

@@ -1,0 +1,1 @@
+[{"cls":"k-window-action k-link","x":1031,"y":41},{"cls":"k-icon k-i-close","x":1031,"y":41}]

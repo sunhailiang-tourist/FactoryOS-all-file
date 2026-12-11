@@ -1,0 +1,2 @@
+web_user: 孙海亮
+JINDIE_PASSWORD now set: True len: 9

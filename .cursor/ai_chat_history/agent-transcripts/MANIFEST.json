@@ -1,0 +1,2053 @@
+{
+  "packed_at": "2026-12-11T13:08:00+08:00",
+  "purpose": "换机器后用本目录原文还原各项目 Agent 对话，继续干活。原文未删改。",
+  "excluded": [
+    "node_modules、.venv、安装包、浏览器配置目录",
+    "Cursor 本机同步用的 sqlite（不是对话正文）",
+    "Factory-simple 与上级目录里克隆 erpnext 的对话（不是 FactoryOS 子项目）"
+  ],
+  "files": [
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "03b1d5a6-b4c9-4e9b-98c9-bbdbbc8c0dfc",
+      "path": "FactoryOS/03b1d5a6-b4c9-4e9b-98c9-bbdbbc8c0dfc/03b1d5a6-b4c9-4e9b-98c9-bbdbbc8c0dfc.jsonl",
+      "bytes": 4863,
+      "mtime": "2026-07-23T08:54:44",
+      "sha256": "190f95c7c44b9c087e0727dc30ca6f75e0230c120972ee7ff5695124957fa93e",
+      "title": "\\n【dev模式启动】\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "0415c097-a5b5-4f1d-bf2c-37d1a070a8c2",
+      "path": "FactoryOS/0415c097-a5b5-4f1d-bf2c-37d1a070a8c2/subagents/0ff8c89e-31f6-4e5a-a197-cf0382928444.jsonl",
+      "bytes": 41661,
+      "mtime": "2026-07-13T15:44:38",
+      "sha256": "7df7d96ba887d72c96e1b682920d4ad107bef93cf82ea4a361ce7d9c01ab39e0",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "0415c097-a5b5-4f1d-bf2c-37d1a070a8c2",
+      "path": "FactoryOS/0415c097-a5b5-4f1d-bf2c-37d1a070a8c2/subagents/1c61933d-4482-4d62-9c48-748529296771.jsonl",
+      "bytes": 27796,
+      "mtime": "2026-07-13T15:44:36",
+      "sha256": "4e96275c30dcfb97d260bffd1b95780cb3522c9a14d955a383de5118a620043a",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "0415c097-a5b5-4f1d-bf2c-37d1a070a8c2",
+      "path": "FactoryOS/0415c097-a5b5-4f1d-bf2c-37d1a070a8c2/subagents/d1e78b6d-d592-4aef-9e2e-350104a00d6e.jsonl",
+      "bytes": 47124,
+      "mtime": "2026-07-13T15:48:26",
+      "sha256": "2a190d155d67847b60eade1ca8ee34431b92157026bf80668d1e1006667cc04f",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "07b66f2a-8049-4455-9c34-6fe12071e8b7",
+      "path": "FactoryOS/07b66f2a-8049-4455-9c34-6fe12071e8b7/07b66f2a-8049-4455-9c34-6fe12071e8b7.jsonl",
+      "bytes": 77527,
+      "mtime": "2026-11-19T17:49:58",
+      "sha256": "9e092c17e351d592feb1262a911a84068ef1db1ebf2254ac8c50baea5fc215fc",
+      "title": "\\n现在你是一个nlp专家，你现在先去NLP热度最高的技术论坛去获取NLP落地的技术方案，尤其是制造业，工业Agent的NLP技术方案。然后去github去查通用NLP方案，选择星数最高热度最高的通用方案，然后去查星数最高的制造业工业的nlp方案。最后去看下有没有金蝶“灵基”agent的方案。按照这几条路径去真实的查找"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "0b3ba568-6f61-4156-836f-82e78dc71d61",
+      "path": "FactoryOS/0b3ba568-6f61-4156-836f-82e78dc71d61/0b3ba568-6f61-4156-836f-82e78dc71d61.jsonl",
+      "bytes": 26207,
+      "mtime": "2026-11-03T11:49:49",
+      "sha256": "7cf324b9be74a127c2d47c90088b23d6917d6e0529435587d1aee0aa1be6321c",
+      "title": "\\nAudit the CURRENT (post-fix) Prior Desk implementation under FactoryOS for acceptance against landing docs. Read these files completely (no sampling):\\n\\nBack"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "17f9deab-53d4-4829-bf7f-d4b00109b1d3",
+      "path": "FactoryOS/17f9deab-53d4-4829-bf7f-d4b00109b1d3/17f9deab-53d4-4829-bf7f-d4b00109b1d3.jsonl",
+      "bytes": 318046,
+      "mtime": "2026-07-07T16:35:24",
+      "sha256": "46379bdb60d025ee79972b2dc7315052f601af6c9304b5c0fa9537c02809a105",
+      "title": "\\n这张图 我是给对AI 认知模糊或者没有AI开发经验人做科普和讲解，在这个图内容讲解完之后我要真正带着他们现场用AI Coding当前就设计出一个React Native的技术架构。争取让他们知道我在说什么，是什么，怎么做，然后直接上手做。争取一天就能感知到AI的能力到实践入门，如果你从这个角度去审视这张图属于什么水"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "1a6cbe66-d139-46f5-bfdd-dfb9b1299205",
+      "path": "FactoryOS/1a6cbe66-d139-46f5-bfdd-dfb9b1299205/1a6cbe66-d139-46f5-bfdd-dfb9b1299205.jsonl",
+      "bytes": 2559767,
+      "mtime": "2026-08-24T11:57:21",
+      "sha256": "e9472dd142ac982ff485a8da537d051bdd80bc53f0aa76b9f0fe64180d6e2500",
+      "title": "\\n@docs/ 你现在去充分阅读这个文件夹中的文件，如果发现是文件夹就递归阅读所有的文件，每份文件都全篇阅读，然后做综合分析。你帮我确认一下当初在系统设计的时候有没有“双向验证”如果有的话“双向验证”具体指的是什么功能？要验证什么？ 绝对门禁：全量阅读，充分分析，不得抽检，不得随机，不得敷衍。\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "1a6cbe66-d139-46f5-bfdd-dfb9b1299205",
+      "path": "FactoryOS/1a6cbe66-d139-46f5-bfdd-dfb9b1299205/subagents/18540ed7-76bf-433c-9957-e443cfecbb70.jsonl",
+      "bytes": 33281,
+      "mtime": "2026-08-11T16:52:20",
+      "sha256": "ad2f4c9d34a3f8b3684024d2b904b0c00f2a65a8ecd8be04ab139961fd06ee00",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "1a6cbe66-d139-46f5-bfdd-dfb9b1299205",
+      "path": "FactoryOS/1a6cbe66-d139-46f5-bfdd-dfb9b1299205/subagents/2374c000-516f-4852-9741-b0893cf8a3ef.jsonl",
+      "bytes": 30959,
+      "mtime": "2026-08-06T15:23:18",
+      "sha256": "7716bc49d53cabe9cab7656d12a1f8b777ba9bc764f4b9a4fa5f6a6939856068",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "1a6cbe66-d139-46f5-bfdd-dfb9b1299205",
+      "path": "FactoryOS/1a6cbe66-d139-46f5-bfdd-dfb9b1299205/subagents/5599b8b3-caf4-487f-8a98-fbfb9f2831ab.jsonl",
+      "bytes": 33914,
+      "mtime": "2026-08-11T16:52:46",
+      "sha256": "62bc18e42e98e259ec1e1c57f20c5e0b54a81311af923be459988851692d9664",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "1a6cbe66-d139-46f5-bfdd-dfb9b1299205",
+      "path": "FactoryOS/1a6cbe66-d139-46f5-bfdd-dfb9b1299205/subagents/5791181d-52e4-4231-85ac-8103c9a433d5.jsonl",
+      "bytes": 28946,
+      "mtime": "2026-08-11T16:28:00",
+      "sha256": "60b5a85401134d3711a1c0f8b68a884340c94adf3161d0d703157c1bde13571e",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "1a6cbe66-d139-46f5-bfdd-dfb9b1299205",
+      "path": "FactoryOS/1a6cbe66-d139-46f5-bfdd-dfb9b1299205/subagents/700a9f47-d943-41d9-a2f3-6207afa04f76.jsonl",
+      "bytes": 31612,
+      "mtime": "2026-08-11T16:52:35",
+      "sha256": "d51dc67e332db20cca07e0cc3a5aa427d93ed4c47e34da5a5b967e8434c9e6e2",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "1a6cbe66-d139-46f5-bfdd-dfb9b1299205",
+      "path": "FactoryOS/1a6cbe66-d139-46f5-bfdd-dfb9b1299205/subagents/e9e4cb51-28ed-4a68-b6e9-8d9dcf3f3fed.jsonl",
+      "bytes": 27260,
+      "mtime": "2026-08-06T15:24:05",
+      "sha256": "d5355f20164d7b93b7db7d15d32a279fea73371604612f4880edf4a22488e3ab",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "1edf024c-27ac-4813-b81d-8995c5b78967",
+      "path": "FactoryOS/1edf024c-27ac-4813-b81d-8995c5b78967/subagents/17523496-d959-4699-87da-c9c82f60a962.jsonl",
+      "bytes": 40590,
+      "mtime": "2026-07-13T15:23:16",
+      "sha256": "3e3d13d107a519ea7cc6c80e5dab63c42ac97ca9b16a46afddaf12f218b9bc14",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "28fcba49-d200-4033-9f6b-513315f053bf",
+      "path": "FactoryOS/28fcba49-d200-4033-9f6b-513315f053bf/28fcba49-d200-4033-9f6b-513315f053bf.jsonl",
+      "bytes": 74370,
+      "mtime": "2026-08-05T16:30:05",
+      "sha256": "97d4a856af8116993e65e9f0e43b3f75575207dade21bb38b303ba56555ecbcc",
+      "title": "\\ndev模式启动\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "28fcba49-d200-4033-9f6b-513315f053bf",
+      "path": "FactoryOS/28fcba49-d200-4033-9f6b-513315f053bf/subagents/3be6fb1a-d687-450d-a6e6-6adae2301aea.jsonl",
+      "bytes": 35976,
+      "mtime": "2026-08-05T16:04:30",
+      "sha256": "ed1c0212b803d4c1e3b60290173c4e69b3d3e0d92456f29c2f84253ed691537c",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "28fcba49-d200-4033-9f6b-513315f053bf",
+      "path": "FactoryOS/28fcba49-d200-4033-9f6b-513315f053bf/subagents/8e3d38f4-7e77-4e98-b9b1-861782d0afab.jsonl",
+      "bytes": 36226,
+      "mtime": "2026-08-05T16:04:32",
+      "sha256": "9113c6b39d56d3125afb74b25a26b45978e23051287acc217ae8cc94c6b81fb7",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "28fcba49-d200-4033-9f6b-513315f053bf",
+      "path": "FactoryOS/28fcba49-d200-4033-9f6b-513315f053bf/subagents/df29d1a9-3e43-4219-9672-2ebbe448c4d0.jsonl",
+      "bytes": 27423,
+      "mtime": "2026-08-05T16:00:36",
+      "sha256": "505577b762c04cc1c56f2fd5814b8add2dbe29dc8ba17659c0ce309df6a07001",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "290bc5fd-9196-4951-8c7d-546f5a76f77f",
+      "path": "FactoryOS/290bc5fd-9196-4951-8c7d-546f5a76f77f/290bc5fd-9196-4951-8c7d-546f5a76f77f.jsonl",
+      "bytes": 105046,
+      "mtime": "2026-11-17T12:54:52",
+      "sha256": "2e12585bbaca9cd9d3f10eea7a29e0cf5666210b662a658fa132a58b29d54eda",
+      "title": "\\n看下何必的agent在执行browser-use测试流程为甚么一直卡住\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "2af33c3a-2423-4b9c-8795-5b40b164fd97",
+      "path": "FactoryOS/2af33c3a-2423-4b9c-8795-5b40b164fd97/2af33c3a-2423-4b9c-8795-5b40b164fd97.jsonl",
+      "bytes": 1009655,
+      "mtime": "2026-08-18T10:55:18",
+      "sha256": "148e055c045342aed0174d9e1da691aa537a69f2cefcb1e46c0002dcc6932137",
+      "title": "\\nWebTest·Step 1 验收\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "2e462322-7c1a-49e0-832f-1ebe12bcd990",
+      "path": "FactoryOS/2e462322-7c1a-49e0-832f-1ebe12bcd990/2e462322-7c1a-49e0-832f-1ebe12bcd990.jsonl",
+      "bytes": 1022504,
+      "mtime": "2026-07-08T10:39:46",
+      "sha256": "4330039c01ab903a24ba2ceb635184922d9eea89644091f136a97e046ca42a15",
+      "title": "\\n【Test模式启动】\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "36c5ad7a-b87e-4ddc-9af3-8ec387d5fd13",
+      "path": "FactoryOS/36c5ad7a-b87e-4ddc-9af3-8ec387d5fd13/36c5ad7a-b87e-4ddc-9af3-8ec387d5fd13.jsonl",
+      "bytes": 11870444,
+      "mtime": "2026-10-10T10:48:14",
+      "sha256": "c08860d0184ce22e4433da2666dd275d605ef7c8660b5da7d4e7e490aa2d6805",
+      "title": "\\n我现在对这个FactoryOS的思路越来越清晰。我在想首先这个项目是个agent，然后我要开发一个快速识别的系统的agent，即我可以把sap，金蝶，用友，mes，wms等制造业系统私有化部署然后通过这个agent肢解成最小功能单元，然后把最小单元的功能描述，应用场景，常用功能组合等等全量信息存储到rag，然后都喂"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "390bbb42-1750-4c05-86f2-ab323f248d2e",
+      "path": "FactoryOS/390bbb42-1750-4c05-86f2-ab323f248d2e/390bbb42-1750-4c05-86f2-ab323f248d2e.jsonl",
+      "bytes": 527651,
+      "mtime": "2026-07-21T11:45:23",
+      "sha256": "ec13e8ab0c7966029d52bc5bd45a44501b24b5a837540935d3faad68273fabc5",
+      "title": "\\n【Dev模式启动】\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "390bbb42-1750-4c05-86f2-ab323f248d2e",
+      "path": "FactoryOS/390bbb42-1750-4c05-86f2-ab323f248d2e/subagents/2d878eec-c5fe-4781-adb3-0eb145d0b925.jsonl",
+      "bytes": 26661,
+      "mtime": "2026-07-21T11:29:33",
+      "sha256": "9c45e2ba3c77ae54500afa552ee547d88119dd0ce4ee54a810a9d8e36f945633",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "3947d5c1-c080-419d-a0e6-3e20f6fa6413",
+      "path": "FactoryOS/3947d5c1-c080-419d-a0e6-3e20f6fa6413/3947d5c1-c080-419d-a0e6-3e20f6fa6413.jsonl",
+      "bytes": 7109,
+      "mtime": "2026-10-30T14:42:39",
+      "sha256": "cb9818c9d968b8ed2aab83f0f9c3efd520623f368ec41ec58d067a71c4b7c4bc",
+      "title": "\\nSearch through my recent agent transcripts to find conversations about: Wor\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "40c938f8-82a9-4a0f-9d84-e61b94a8f15b",
+      "path": "FactoryOS/40c938f8-82a9-4a0f-9d84-e61b94a8f15b/40c938f8-82a9-4a0f-9d84-e61b94a8f15b.jsonl",
+      "bytes": 190520,
+      "mtime": "2026-11-26T14:01:11",
+      "sha256": "810e74712959335e3bb7cf31fcaf11de5247a62c235a08ebec30ab090d37e5fc",
+      "title": "\\n重要：\\n1、本岗位需要有AI Native产品设计经验\\n2、有OPC意识，不固步自封\\n\\n硬性要求：\\n\\n1、4年以上制造业软件产品设计经验，有较高水准的审美能力和AI设计能力\\n2、有 ERP / MES / WMS 等多系统打通、业务协同及系统集成经验\\n3、1年以上 AI Native产品设计与落地经"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "40c938f8-82a9-4a0f-9d84-e61b94a8f15b",
+      "path": "FactoryOS/40c938f8-82a9-4a0f-9d84-e61b94a8f15b/subagents/19da361d-c4c2-4cea-a0e6-ebb649a2d099.jsonl",
+      "bytes": 15271,
+      "mtime": "2026-11-19T13:12:37",
+      "sha256": "68e1ef9ebcba61f3cffd67c3432a98f6a7867d932466ea9bfe519cb7b87029d8",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "40c938f8-82a9-4a0f-9d84-e61b94a8f15b",
+      "path": "FactoryOS/40c938f8-82a9-4a0f-9d84-e61b94a8f15b/subagents/1f0e3f29-4349-4d5a-b83d-8e9cccb60093.jsonl",
+      "bytes": 14785,
+      "mtime": "2026-11-19T13:12:39",
+      "sha256": "35fcf067b42271d6b079414c759d476013ef7b597bf4cca5cbfb759ca807df04",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "40c938f8-82a9-4a0f-9d84-e61b94a8f15b",
+      "path": "FactoryOS/40c938f8-82a9-4a0f-9d84-e61b94a8f15b/subagents/275eb75f-ab2e-43ff-99ad-22db4ab016fe.jsonl",
+      "bytes": 17146,
+      "mtime": "2026-11-19T13:12:19",
+      "sha256": "2c82667c738a09b7076de4cb52613ebc21da770c33cbcd7673a96ff2a4f7e408",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "40c938f8-82a9-4a0f-9d84-e61b94a8f15b",
+      "path": "FactoryOS/40c938f8-82a9-4a0f-9d84-e61b94a8f15b/subagents/76bc9f25-0809-47d9-9aef-85346dfb8101.jsonl",
+      "bytes": 16000,
+      "mtime": "2026-11-19T13:12:12",
+      "sha256": "4e0e2223020770cab2f079c4c08d765f93e01632a7299ba4fcaca43a0731f154",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "40c938f8-82a9-4a0f-9d84-e61b94a8f15b",
+      "path": "FactoryOS/40c938f8-82a9-4a0f-9d84-e61b94a8f15b/subagents/95b0608f-df94-4785-a71e-fa77dc425342.jsonl",
+      "bytes": 11801,
+      "mtime": "2026-11-19T15:48:23",
+      "sha256": "0a3cb0fd1118a18d86bdb0dd4dd5c8f89053390d231fa3f19e774a4188409fd9",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "40c938f8-82a9-4a0f-9d84-e61b94a8f15b",
+      "path": "FactoryOS/40c938f8-82a9-4a0f-9d84-e61b94a8f15b/subagents/a53c25a3-1863-4411-8e64-c9e71af3b3f4.jsonl",
+      "bytes": 10964,
+      "mtime": "2026-11-19T15:48:15",
+      "sha256": "26c1cf9df8d2b58492a9e36755701780f94407fa7fb2e24ca40b1d3ce9faee05",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "40c938f8-82a9-4a0f-9d84-e61b94a8f15b",
+      "path": "FactoryOS/40c938f8-82a9-4a0f-9d84-e61b94a8f15b/subagents/a972f327-372e-4c2a-9062-039f13cf0f54.jsonl",
+      "bytes": 11112,
+      "mtime": "2026-11-19T15:48:16",
+      "sha256": "2832bb38cf3296f5c75f3c0dd687aba04ec192150781cd789004180b016483c6",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "40c938f8-82a9-4a0f-9d84-e61b94a8f15b",
+      "path": "FactoryOS/40c938f8-82a9-4a0f-9d84-e61b94a8f15b/subagents/d0b3e512-4614-49be-945b-98b2fd1b6371.jsonl",
+      "bytes": 15870,
+      "mtime": "2026-11-19T13:12:14",
+      "sha256": "e460a379d672784836eadd97b7c18b498a56acb6e1e183d8102b4257161a85db",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "40c938f8-82a9-4a0f-9d84-e61b94a8f15b",
+      "path": "FactoryOS/40c938f8-82a9-4a0f-9d84-e61b94a8f15b/subagents/eaf775ea-5613-48af-a4a6-2b06fbf4e16c.jsonl",
+      "bytes": 16207,
+      "mtime": "2026-11-19T13:12:12",
+      "sha256": "4bdac7db996f55123d388cd3c31e72be77ec7866133a2ca867f166cb3fca92df",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "426489f0-dc49-4408-88ee-16451c30b834",
+      "path": "FactoryOS/426489f0-dc49-4408-88ee-16451c30b834/426489f0-dc49-4408-88ee-16451c30b834.jsonl",
+      "bytes": 621777,
+      "mtime": "2026-07-08T11:10:49",
+      "sha256": "d1560ab51b24a93abebba6f9cb0c5484f4d3f3419985037d4a969d757c30d1d0",
+      "title": "\\n【Verify回合】Step 1\\nplan: _factoryos_pipeline/2026-06-25/plan/plan-0116-w1-base.md\\nstep-stop: _factoryos_pipeline/2026-06-25/step-stop/step-stop-0716-step1.md\\"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "45fb6738-8d3c-46c5-8eda-adddaa1be2ae",
+      "path": "FactoryOS/45fb6738-8d3c-46c5-8eda-adddaa1be2ae/45fb6738-8d3c-46c5-8eda-adddaa1be2ae.jsonl",
+      "bytes": 4998,
+      "mtime": "2026-12-09T08:55:02",
+      "sha256": "c98bf3dfffe116d0a638649385a4d6daae00f7d8b2173ee82411bf95c43a1293",
+      "title": "\\n@idempiereall 现在这个文件夹就是，这个项目就是这个agent的工作目录，这个要锁死，不得越界\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "4802cb62-0365-4586-916b-53145e022c76",
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/4802cb62-0365-4586-916b-53145e022c76.jsonl",
+      "bytes": 17660802,
+      "mtime": "2026-11-17T16:02:06",
+      "sha256": "2f6689b7177b2b3706ccb341211dcfae107724781d1a5c21e6bf874c1ca2e580",
+      "title": "\\n@agents-to-system-design 这个文件夹就是当前窗口工作根目录，不得越界，你是否能理解？\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4802cb62-0365-4586-916b-53145e022c76",
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/subagents/07f280e9-71ff-440d-be4e-e6e8673cf435.jsonl",
+      "bytes": 31711,
+      "mtime": "2026-11-13T17:24:28",
+      "sha256": "9a508c70965f391ec3dfff6578e61c0a199927e45cad4d4da87749cf92cfd494",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4802cb62-0365-4586-916b-53145e022c76",
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/subagents/0b3ba568-6f61-4156-836f-82e78dc71d61.jsonl",
+      "bytes": 25108,
+      "mtime": "2026-11-03T11:49:43",
+      "sha256": "70df4820f4fecfabcdbcc76925cf48727dab7c0c8900dda854634373ff813ba9",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4802cb62-0365-4586-916b-53145e022c76",
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/subagents/18a6cc54-1f56-4dfb-a309-63f82f319d7d.jsonl",
+      "bytes": 29041,
+      "mtime": "2026-11-03T11:28:14",
+      "sha256": "83c4020804c97f676c58214d439348ad8ca1b75d97eaf0a03a101c3b27eb38c4",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4802cb62-0365-4586-916b-53145e022c76",
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/subagents/3b99d306-4e91-410c-be3e-599f2afb7c49.jsonl",
+      "bytes": 19672,
+      "mtime": "2026-10-28T13:12:47",
+      "sha256": "c266ff62cc70e5992bfa686fe0aba4de9effb35090226df76459a57f2462cbb2",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4802cb62-0365-4586-916b-53145e022c76",
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/subagents/49e3f1ca-43af-4e61-abb7-d061c8ef688c.jsonl",
+      "bytes": 23929,
+      "mtime": "2026-11-03T11:28:16",
+      "sha256": "b52c22edc95f1b16a420e715aa003350c030cfb5c565c3f6a37ed07aec1a9be1",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4802cb62-0365-4586-916b-53145e022c76",
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/subagents/54c7d317-4fc8-4004-b45a-dbfa5de9e8df.jsonl",
+      "bytes": 27711,
+      "mtime": "2026-11-03T11:27:17",
+      "sha256": "7e27f98f57b711c12ff9084f62bf96d45ffa3f967537a75cf25ffe66b2e50788",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4802cb62-0365-4586-916b-53145e022c76",
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/subagents/5f47c983-9d1b-4872-a830-de74e1f7bdf7.jsonl",
+      "bytes": 28173,
+      "mtime": "2026-11-13T17:24:13",
+      "sha256": "b16e9400eab88c18a64e504597d7f09ef312cff4420884a412e513c7d01b949c",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4802cb62-0365-4586-916b-53145e022c76",
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/subagents/5fd88ba7-4c93-4368-bb52-2ccbf54dd3af.jsonl",
+      "bytes": 19395,
+      "mtime": "2026-10-28T11:50:03",
+      "sha256": "4d3754cf22f547f014ca074e7471ed1875eed956892ebd43119b4bea3a466722",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4802cb62-0365-4586-916b-53145e022c76",
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/subagents/bb2936d1-3917-4b5a-a43f-272582008ee2.jsonl",
+      "bytes": 31338,
+      "mtime": "2026-11-13T17:24:21",
+      "sha256": "46c1cbad36fae3cd1b5aa1028f03dec3b615363dc8959309e5bf2e890a930e24",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4802cb62-0365-4586-916b-53145e022c76",
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/subagents/bdfa70af-d7b9-43f9-90f6-2f88e92a4f15.jsonl",
+      "bytes": 28897,
+      "mtime": "2026-11-13T16:49:55",
+      "sha256": "053f1776988e833fcee9e422f7c3db6161b0975e200803ed51024b97b3a9b3ab",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4802cb62-0365-4586-916b-53145e022c76",
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/subagents/cc64d525-faff-4703-b5f1-951d0da56fa5.jsonl",
+      "bytes": 16371,
+      "mtime": "2026-11-10T17:37:12",
+      "sha256": "4cb2ce9a95f7af0c1bcb8b96aab5025b7fcf03ca2f2f09026406999329e9b81e",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4802cb62-0365-4586-916b-53145e022c76",
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/subagents/ed8a5b51-22bd-44ee-b345-7957d9e260bb.jsonl",
+      "bytes": 24308,
+      "mtime": "2026-11-03T17:08:56",
+      "sha256": "e53b565bc9724fd3684010f0cb0f12d2f80344fee8ef3c69dfb56ce2d30de168",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4802cb62-0365-4586-916b-53145e022c76",
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/subagents/f609a65a-4372-4845-a569-56ad88e94f53.jsonl",
+      "bytes": 24453,
+      "mtime": "2026-11-13T16:49:56",
+      "sha256": "7be87159be7601dbf3af306f397c039eff7ca1a756c6938ec812732a4eb4a018",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782.jsonl",
+      "bytes": 777117,
+      "mtime": "2026-07-20T15:55:57",
+      "sha256": "2534687a1753590e146c32ec3e5ada9f1d0bad923b421c576811501dc4a9ac22",
+      "title": "\\n【Dev模式启动】\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/0281bbd0-862f-4578-a7bc-d7ba4f884c5a.jsonl",
+      "bytes": 1898,
+      "mtime": "2026-07-14T11:41:40",
+      "sha256": "c954acf52fc76e0de9168dca4c327c74131ed4066c1dc911c5ddd35d0e23a8fa",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/13a2a1ab-00c1-4dd7-b523-e49a20b60ec6.jsonl",
+      "bytes": 78,
+      "mtime": "2026-07-14T11:52:41",
+      "sha256": "c3e1e8db8e7d349af87d5af0f3f5268083432f4409bbeda86ef129ed02af3bc5",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/1f94f831-7bac-4448-a8f5-187666a3dbc6.jsonl",
+      "bytes": 78,
+      "mtime": "2026-07-14T13:37:53",
+      "sha256": "c3e1e8db8e7d349af87d5af0f3f5268083432f4409bbeda86ef129ed02af3bc5",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/22f21e7d-b6d9-4009-99c8-ae08c9780e15.jsonl",
+      "bytes": 20415,
+      "mtime": "2026-07-15T15:24:05",
+      "sha256": "5db4450e4ed82535c8227f88db2c7afbe369f2fe86cc46a2efd1d838841e6516",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/3d6e9b2b-64d7-4145-ba9f-4b6b47cfb0cd.jsonl",
+      "bytes": 24954,
+      "mtime": "2026-07-15T14:44:42",
+      "sha256": "90f5b39fdc98fbc275d5f8b92b0ad783a80f404d6ed406b4ccadb4975cf66b81",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/5164e607-45d6-4fac-af47-0bbc1f50d2c9.jsonl",
+      "bytes": 3423,
+      "mtime": "2026-07-14T11:40:34",
+      "sha256": "04b60f3c50f12b7af917b2572bdde7a83f2fdc672df719820b860afc2bc9a4f0",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/62d46dc7-9375-43ea-83bd-eeff7049c581.jsonl",
+      "bytes": 29986,
+      "mtime": "2026-07-15T14:45:59",
+      "sha256": "dda70e9c93c75672646174350c966f92a27117a6ee14a1ea4d3f855300c46a6f",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/69b37095-aafc-4932-bf4c-39a40ee93f9d.jsonl",
+      "bytes": 1295,
+      "mtime": "2026-07-14T11:46:42",
+      "sha256": "ef68ce7f61b9c4dca036eea6cf1c2ef684222bf8816d34688c7472da98368e86",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/8172cb0e-504d-4e9c-9619-61d355f2f19a.jsonl",
+      "bytes": 78,
+      "mtime": "2026-07-14T13:38:44",
+      "sha256": "c3e1e8db8e7d349af87d5af0f3f5268083432f4409bbeda86ef129ed02af3bc5",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/89434c8c-89cf-4f1a-829d-7a06ba57d00f.jsonl",
+      "bytes": 29751,
+      "mtime": "2026-07-15T14:45:24",
+      "sha256": "08643da725941a5bdd7b5b4e4cfc59f441d7cee61a8ece52531aa1511898de63",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/a257fbd5-a548-4d06-8522-2256a5ef6822.jsonl",
+      "bytes": 78,
+      "mtime": "2026-07-14T13:36:48",
+      "sha256": "c3e1e8db8e7d349af87d5af0f3f5268083432f4409bbeda86ef129ed02af3bc5",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/c989a14a-ce8a-4840-8f21-202955ebd607.jsonl",
+      "bytes": 78,
+      "mtime": "2026-07-14T11:29:47",
+      "sha256": "c3e1e8db8e7d349af87d5af0f3f5268083432f4409bbeda86ef129ed02af3bc5",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/d2399576-51ec-49c6-b15e-a08849fa4d3a.jsonl",
+      "bytes": 23458,
+      "mtime": "2026-07-15T15:23:57",
+      "sha256": "d73434410455da4b4029cdf57b5c89c8dd8c8b41f5b6724b03abfd718e3407b6",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/e9fafa2e-c0a1-421e-978a-e33072573ddb.jsonl",
+      "bytes": 32269,
+      "mtime": "2026-07-15T14:46:28",
+      "sha256": "38a35b9c65af3d98fdec1e036ddc8e4cb246600806c86c34b44492f2ce68e950",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "4e8c8b92-6e71-47c5-ad5d-607fe5dc3782",
+      "path": "FactoryOS/4e8c8b92-6e71-47c5-ad5d-607fe5dc3782/subagents/ee7dc906-862d-4ce5-986c-7faf04457f2f.jsonl",
+      "bytes": 1843,
+      "mtime": "2026-07-14T11:30:31",
+      "sha256": "ce542eccd1a0f9277be9a7c97ff315ae184b35c7b775417a94185bce96ec76de",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/58e262bf-3054-4647-855a-8bdae148d923.jsonl",
+      "bytes": 4134368,
+      "mtime": "2026-06-24T15:30:13",
+      "sha256": "4176370efcfc90c1d65560480e857f1d16781f2356b3bddb5a4b3cb2f0df5446",
+      "title": "\\nhttps://chatgpt.com/share/6a30bf36-d378-83e8-8e82-971a7ffdeaf6 你现在读取这一份文档，然后汇总其中关于产品方向和项目实施方案的重点\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/039d477d-7eea-4e70-b371-39bc5d5cd037.jsonl",
+      "bytes": 21161,
+      "mtime": "2026-06-23T13:36:16",
+      "sha256": "c71a2d07cc10e0968f6bb2358b4cfad91b4ce676034f2a9c83a6cc0b26bd34c6",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/0c4d2305-3127-4fed-88b6-8bdd9330e481.jsonl",
+      "bytes": 16683,
+      "mtime": "2026-06-17T18:05:13",
+      "sha256": "27962dc21bc9e1d3a64bb31968558e02350a293162ae53cace40c5c07edd9bf7",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/1e5424e7-4f74-4cf7-9fa8-aed20f9eb1a1.jsonl",
+      "bytes": 29227,
+      "mtime": "2026-06-22T12:48:03",
+      "sha256": "1ce5047adbfcf72051ee84acccca74d38832e8f54fd95896cd8d6664d1fe6c75",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/311c232f-8c24-4d72-b1cb-1807fec93c87.jsonl",
+      "bytes": 29199,
+      "mtime": "2026-06-22T10:53:38",
+      "sha256": "4e868c72b6f41660eb5e6e4bce7e3fe94007f22231b170c4342bfb1bfc4a3cce",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/31a2ae7d-7ab1-42a0-a304-a7b021c7f5af.jsonl",
+      "bytes": 34306,
+      "mtime": "2026-06-23T10:09:29",
+      "sha256": "bd86cc19604c9fdf26db46869873c35b042ac68eed5fdd93a5ae66d63f8d017f",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/33b6b359-306f-4f93-bd21-f73b3fa7ad68.jsonl",
+      "bytes": 20192,
+      "mtime": "2026-06-23T10:23:07",
+      "sha256": "a80ed2d464fd68f03c0b7cc40d453b453a1cec0faa75969286f1c1855810be3d",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/34992d81-14ad-4be2-904b-f70d88469184.jsonl",
+      "bytes": 17197,
+      "mtime": "2026-06-22T11:06:25",
+      "sha256": "82550956e45b64608235b1758a295bfc15cff1b305cab9deb888cbedbfa0390b",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/3a999862-7f09-4abb-b20a-7c5355392dd1.jsonl",
+      "bytes": 20563,
+      "mtime": "2026-06-22T10:15:13",
+      "sha256": "80e8b36222995ede08ad0274898a32e9b30b5ab1e61559c474e5c7cbeb842056",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/48f3b42a-8832-4775-b0da-8abd667ac6b2.jsonl",
+      "bytes": 20555,
+      "mtime": "2026-06-22T15:26:47",
+      "sha256": "a627903484f7c43932d9efb75af95315e592854621843cbc50c53d6f461b96cc",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/4a1c3dff-60f4-4347-9d42-d28cfa2b2496.jsonl",
+      "bytes": 28615,
+      "mtime": "2026-06-23T18:30:09",
+      "sha256": "fa3c9e216eb82c4dd9b3a7bb2040a1c25459162d0b2f6e61e21504d9cc247781",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/5503b141-1aa0-49aa-9333-986b82ab4058.jsonl",
+      "bytes": 20909,
+      "mtime": "2026-06-18T19:05:28",
+      "sha256": "bec6c057ca26d30ff8ed1a54c9851e54da8f34f99f805eb74ec0eab3d8244bb4",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/550622ca-360b-4b8a-b486-ff38d0ef2227.jsonl",
+      "bytes": 25424,
+      "mtime": "2026-06-17T18:05:46",
+      "sha256": "ebfe00f1878899c9d2a50af81384591c8d4bb9e283e1e8adc67f3636e2360c17",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/58a1f1fd-45f0-4d7c-880b-816ebb8d1b74.jsonl",
+      "bytes": 23858,
+      "mtime": "2026-06-22T11:06:37",
+      "sha256": "fffc08613709675a81f1562568e661c2db136ca8e79309f757cbcc8e52349f0a",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/6e7d78a8-9bce-4a28-8534-ff68c5fbdc31.jsonl",
+      "bytes": 24795,
+      "mtime": "2026-06-22T12:33:21",
+      "sha256": "9a20d7174a46b353179c5848f200061cb7541fe0d3747cf9d9c50400e023cb6a",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/7927143b-7405-4102-b907-350a08811689.jsonl",
+      "bytes": 24405,
+      "mtime": "2026-06-18T19:05:42",
+      "sha256": "3fba72b464269e7a2ca02ae04515ba05e97b3087c1e2300453e6ca80d1c86d01",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/80448599-f30c-4333-a7c9-7e88676b0f67.jsonl",
+      "bytes": 17135,
+      "mtime": "2026-06-22T10:14:19",
+      "sha256": "820b050e906c60605a5b4ffa4a59da0599ed6e38121935399612de59f34a8581",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/8536e5b6-0b73-4808-9069-410843e38ed0.jsonl",
+      "bytes": 27250,
+      "mtime": "2026-06-22T11:06:58",
+      "sha256": "bdc8e3075c7d1fd87ba782b6f87cfe1d38d59e56501e7ca45326fcbd750cf717",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/8a741586-303d-417f-b143-c4d264c4c62f.jsonl",
+      "bytes": 12699,
+      "mtime": "2026-06-22T10:34:06",
+      "sha256": "bbbcc778b41d19fc88de1f920dbf8a16e5508e0a37656420b4a99bac04d8e413",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/94b8708b-7b44-4334-b40c-ea87238cb010.jsonl",
+      "bytes": 22143,
+      "mtime": "2026-06-23T10:15:36",
+      "sha256": "dfd5ba347e585827c2dbb4f2b80454dbe03a45895d0b0dc47a7a9cbb8df18a88",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/9d6501a8-8992-4117-ac50-b9c3fa9a3a62.jsonl",
+      "bytes": 26567,
+      "mtime": "2026-06-23T18:28:40",
+      "sha256": "a1b9419483ca2fb22368b214295789e5f2e1299edc46a7d897404a964c6a970e",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/a2c2d6c2-affd-4e65-a817-65ac3f38f08f.jsonl",
+      "bytes": 22433,
+      "mtime": "2026-06-22T10:16:35",
+      "sha256": "e1ee258299e71ff4f12d470a55b86868eab5033161ead59a9e6ffa22a89ce430",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/a7d6f01b-2972-46fb-bdeb-c984b0b8d93b.jsonl",
+      "bytes": 16844,
+      "mtime": "2026-06-22T10:35:19",
+      "sha256": "6f1ae200d38d786534944beb69bcf6581cfe17db03da0c72a03fd5c2a5c3cd28",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/ba0a86dd-f723-4b36-b8eb-47472efaf3f8.jsonl",
+      "bytes": 26233,
+      "mtime": "2026-06-22T10:52:50",
+      "sha256": "83e16ded0acb3e8bc43f6c4fd2f3d523f4aad8503fcf32fa085732a0c5d9908f",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/bc6d07d4-ea63-4750-8a21-e335b78b40af.jsonl",
+      "bytes": 23582,
+      "mtime": "2026-06-23T10:15:07",
+      "sha256": "0cacfe7e57e7e70864131efb093c487bd494ee54ca4ac19cc46e7ed3528a8da0",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/be44b2d7-5eeb-4fd1-806b-b4070d22c14a.jsonl",
+      "bytes": 44209,
+      "mtime": "2026-06-22T11:45:12",
+      "sha256": "58358129d0d1373d9c310147b359876cb215d0cedfd9cbcb325d22ccbb89fb30",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/c321f241-64cd-43b0-b6b1-67104d719e8d.jsonl",
+      "bytes": 32017,
+      "mtime": "2026-06-22T10:14:14",
+      "sha256": "2945ce2768d23e6f9bb800ec586ccd7b2a4f5495c5487e8c15770def27427c17",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/c42d7149-c16c-433a-8bc1-8fad2109fbcd.jsonl",
+      "bytes": 26743,
+      "mtime": "2026-06-23T10:15:30",
+      "sha256": "2a48545b8f344280a5c5bc711d9fe251e8c410ece93fd89efe3a195636eaf849",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/c8c3a333-777d-4da4-92da-6dc249201722.jsonl",
+      "bytes": 28203,
+      "mtime": "2026-06-22T13:56:24",
+      "sha256": "a5214236f2163756fa130ed53b5ee7bb26e30628e04c3ea33eb13ac72ea2e222",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/cb5bcb86-91ac-4cf5-9a45-f94b062c9705.jsonl",
+      "bytes": 31453,
+      "mtime": "2026-06-22T13:05:50",
+      "sha256": "6fe435fe9bf68ee20a32ae10b87e8307c2d58d86f97dc075305d3f5bb80ece47",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/cc4f7140-7ff9-435e-88e1-7e7e2dfd5e06.jsonl",
+      "bytes": 17439,
+      "mtime": "2026-06-22T10:15:19",
+      "sha256": "01a0027f8ac3238666bfae63cc3e4c2a9ab256a21af73b436cb12e1adc35aaed",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/d09360ca-c17c-4dcd-9fb0-0e9158ca67fa.jsonl",
+      "bytes": 15815,
+      "mtime": "2026-06-22T10:15:07",
+      "sha256": "17d6ac2b9d72966da8c0785f99c00ab40c099c0260111efd5bb7f32a4e9668af",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/d5229354-222c-40ae-a9d8-82600228b963.jsonl",
+      "bytes": 33117,
+      "mtime": "2026-06-22T13:06:50",
+      "sha256": "e8781c9345914e648599f2ac83ef31ba01c402767ec189b4136331562e2cc75c",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/e4a1b966-aa4f-4b5a-b22d-a1b94d9e9acb.jsonl",
+      "bytes": 24466,
+      "mtime": "2026-06-17T18:08:56",
+      "sha256": "5fffc229701464ad760b1f89646ccec44fa7723ff68504ff125b4b593f77a555",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/ec422454-b3ba-4eee-9099-8d4c59031ba2.jsonl",
+      "bytes": 22727,
+      "mtime": "2026-06-22T11:07:11",
+      "sha256": "2e83f3323963090d7cea6c2bbabcb6a185bfacf0e7cfb0393b8c3c8776fd215e",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/f14ad784-bb5f-4a8a-b12e-cff4cad8b90a.jsonl",
+      "bytes": 36999,
+      "mtime": "2026-06-22T14:57:10",
+      "sha256": "c62fa06703600928c0084c3ec60c71b7cd11e250fd3d07665bdc916976125889",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/f3ef9814-7429-4a44-b93b-ee005e9579c7.jsonl",
+      "bytes": 22923,
+      "mtime": "2026-06-22T10:54:42",
+      "sha256": "f9dc4021b4d77a0152ca18baf1e8e178c02b8512a693a19f9d6dc467fc42cc68",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/f3fdaf68-db6c-4ec4-8143-7e4010f2c0a6.jsonl",
+      "bytes": 19819,
+      "mtime": "2026-06-22T10:34:22",
+      "sha256": "14b1bdcd6fc948ab70cb0a77c404f6d05e7ade0594fa539e9e5753933ea0cea1",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/f4701879-572e-444d-881b-e1d73dfd6a57.jsonl",
+      "bytes": 20875,
+      "mtime": "2026-06-22T10:52:31",
+      "sha256": "6185a73de66c19c06f923501cd364722536cffb320336f5f8bcde4bbb7fb45b2",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/f5b0ac15-2863-4b8d-89aa-e71901ed50be.jsonl",
+      "bytes": 15463,
+      "mtime": "2026-06-22T10:34:08",
+      "sha256": "16d2fc2edda51d4c9dd300d1c7662bee840b94ebd9b07b2b850622bb0372a581",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "58e262bf-3054-4647-855a-8bdae148d923",
+      "path": "FactoryOS/58e262bf-3054-4647-855a-8bdae148d923/subagents/f903e2b8-9d42-47f7-a63e-48d69630b99f.jsonl",
+      "bytes": 19221,
+      "mtime": "2026-06-18T19:05:27",
+      "sha256": "ed1069d8631642156ee608e025f31c1862e508ac1d5da129d6f7fa09553c60fd",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "5d2c8822-7270-4e5f-9d27-d20171ba81b0",
+      "path": "FactoryOS/5d2c8822-7270-4e5f-9d27-d20171ba81b0/5d2c8822-7270-4e5f-9d27-d20171ba81b0.jsonl",
+      "bytes": 134270,
+      "mtime": "2026-07-20T11:05:15",
+      "sha256": "671e22b4c48b020b18479c5a9b458a0b75fff2d2233e8e775713d7bbdb980cd6",
+      "title": "\\n你现在去全量阅读 @docs 里面所有的项目资料，遇到文件夹就继续递归阅读，如果是图片就像素级识别，100%确保你对项目整体设计，业务，商业逻辑等所有信息100%掌握，在确认绝对掌握所有项目信息之后，你去阅读 @.cursor 这个文件家中所有的文档，重点关注关于agent工作。在确保掌握项目信息的和工作流规则情况"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "5d2c8822-7270-4e5f-9d27-d20171ba81b0",
+      "path": "FactoryOS/5d2c8822-7270-4e5f-9d27-d20171ba81b0/subagents/080aa9a1-ad87-4074-b87a-e85354cb984c.jsonl",
+      "bytes": 17121,
+      "mtime": "2026-07-15T15:45:03",
+      "sha256": "01fc0772c1f09e677a28dbb711594220efbd39380c2d8e2285b3f85ca5ba2d23",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "5d2c8822-7270-4e5f-9d27-d20171ba81b0",
+      "path": "FactoryOS/5d2c8822-7270-4e5f-9d27-d20171ba81b0/subagents/5537c094-956c-4731-955e-6933e9b69029.jsonl",
+      "bytes": 30865,
+      "mtime": "2026-07-15T15:46:53",
+      "sha256": "f1ac4b9dad7896538c058e3dbbf92833dbad6b69451b12d31239253083df2a8a",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "5d2c8822-7270-4e5f-9d27-d20171ba81b0",
+      "path": "FactoryOS/5d2c8822-7270-4e5f-9d27-d20171ba81b0/subagents/680d5c5f-246c-4a2d-bdeb-e3f1c799a8dd.jsonl",
+      "bytes": 20328,
+      "mtime": "2026-07-15T15:45:33",
+      "sha256": "f6fcfab4747e2f21562b45403a47b60a41df5e445ac8b9aa2e1fb7492ef857dd",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "5d2c8822-7270-4e5f-9d27-d20171ba81b0",
+      "path": "FactoryOS/5d2c8822-7270-4e5f-9d27-d20171ba81b0/subagents/9b9e04e7-1088-48f9-bb0d-b04d21d1965f.jsonl",
+      "bytes": 31522,
+      "mtime": "2026-07-15T15:55:41",
+      "sha256": "d3c0eaedf991c22a77c9ce26714242db57c7dc431564fc956ede269838991c25",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "5d2c8822-7270-4e5f-9d27-d20171ba81b0",
+      "path": "FactoryOS/5d2c8822-7270-4e5f-9d27-d20171ba81b0/subagents/a90d8c00-fff2-431d-a26a-1ac793903efe.jsonl",
+      "bytes": 19213,
+      "mtime": "2026-07-15T15:45:37",
+      "sha256": "7c38f4d17df6778a33ffb0198d808d12c8abdce95ea9cfd511d3195fa9266d41",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "5d2c8822-7270-4e5f-9d27-d20171ba81b0",
+      "path": "FactoryOS/5d2c8822-7270-4e5f-9d27-d20171ba81b0/subagents/b941f134-6d8f-4422-803a-43065d5752e6.jsonl",
+      "bytes": 24351,
+      "mtime": "2026-07-15T15:45:57",
+      "sha256": "13a8cd4947ead2f0ef5598bb54eda061db5d8aa27d94667058fa4fae7cad9ca5",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "5d2c8822-7270-4e5f-9d27-d20171ba81b0",
+      "path": "FactoryOS/5d2c8822-7270-4e5f-9d27-d20171ba81b0/subagents/bc7d06b6-f364-4b4a-8078-de9f787389f4.jsonl",
+      "bytes": 17800,
+      "mtime": "2026-07-15T15:45:12",
+      "sha256": "c71f3d646a9d3c7a92b3f26fb75ce9b7b9483cb6b026cf7f17b47e848d8087c1",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "6558cc74-2a73-486c-b316-0e12e86cb9fb",
+      "path": "FactoryOS/6558cc74-2a73-486c-b316-0e12e86cb9fb/6558cc74-2a73-486c-b316-0e12e86cb9fb.jsonl",
+      "bytes": 8272,
+      "mtime": "2026-10-30T14:48:36",
+      "sha256": "22f758826ae5f96c3c95e939ed67ddc4ffd412cc26f45c12914bd3305a60aa4d",
+      "title": "\\nSearch through my recent agent transcripts to find conversations about: Working directory boundaries\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "75d825ae-3730-4fe5-b9b1-884c0d7f261b",
+      "path": "FactoryOS/75d825ae-3730-4fe5-b9b1-884c0d7f261b/75d825ae-3730-4fe5-b9b1-884c0d7f261b.jsonl",
+      "bytes": 6335,
+      "mtime": "2026-11-24T16:45:34",
+      "sha256": "66c4b1fd360cf01e82e0442c81c62e9d6aa7c21c5000068436e28a59372d4b1c",
+      "title": "\\n现在你是一个Agent业务产品经理，现在去要你帮我设计一张给销售能看懂的产品设计图。在我们开始之前 @docs/开发计划/给销售看的产品设计图 先锁定这个工作目录，并且我们只设计一张图，并且不断的修正它符合预期，这张图给销售看，所以体现产品意图，不体现产品技术策略，你能否理解？如果你能理解我的意图，你现在带着我的意"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "7b1d89f7-7fed-48dd-b26d-13ca907fb051",
+      "path": "FactoryOS/7b1d89f7-7fed-48dd-b26d-13ca907fb051/7b1d89f7-7fed-48dd-b26d-13ca907fb051.jsonl",
+      "bytes": 435019,
+      "mtime": "2026-08-17T17:11:10",
+      "sha256": "ea9b8fb219fac68148ae38c49c5e0c502d1406d771cd32bdfd0d8375238b296e",
+      "title": "\\nWebVerify回合】Step 1\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "826ce69b-42af-4156-bc6d-4ef2afe0d350",
+      "path": "FactoryOS/826ce69b-42af-4156-bc6d-4ef2afe0d350/826ce69b-42af-4156-bc6d-4ef2afe0d350.jsonl",
+      "bytes": 10733,
+      "mtime": "2026-06-27T14:38:42",
+      "sha256": "8fd15fe0b8ebee84d49e77e5886c9a29f7f891e38bd2183ca42e05144e9775eb",
+      "title": "\\nTest模式启动\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "8944adb4-2cb1-4404-92fa-3ce09fb13310",
+      "path": "FactoryOS/8944adb4-2cb1-4404-92fa-3ce09fb13310/8944adb4-2cb1-4404-92fa-3ce09fb13310.jsonl",
+      "bytes": 16014,
+      "mtime": "2026-07-21T13:14:24",
+      "sha256": "1d3dc26b6ad8fc3b3633fd9192b0d8b609e88db00739fdcb79a5cb73c6beb021",
+      "title": "\\n我问你什么是rpa？rpa是什么时间的产物？rpa在制造业应用的应用方向？rpa与agent的区别？agent能否平替rpa？你去联网查询相关的权威网站的资料，然后进行汇总，把这几个问题以最精简的策略来回复，让我一眼看懂与取舍\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8944adb4-2cb1-4404-92fa-3ce09fb13310",
+      "path": "FactoryOS/8944adb4-2cb1-4404-92fa-3ce09fb13310/subagents/754e4685-9bd7-4ed0-a70e-ca708d90e03a.jsonl",
+      "bytes": 9839,
+      "mtime": "2026-07-21T13:13:52",
+      "sha256": "f47d7a428ffe4d176e64fdb5b9bfb1482a96f814d26e2ec2375f42f0526a9a8a",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "8b00df84-44d6-463b-a960-fe4ebc171188",
+      "path": "FactoryOS/8b00df84-44d6-463b-a960-fe4ebc171188/8b00df84-44d6-463b-a960-fe4ebc171188.jsonl",
+      "bytes": 4239,
+      "mtime": "2026-06-27T14:36:50",
+      "sha256": "e8646ff12469dbae20fe43fc85bf13430347e83e91c4e893f198613671d17213",
+      "title": "\\nDev模式启动\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/8fd3434d-4cf1-46b5-87db-f2fa2a12971d.jsonl",
+      "bytes": 3621462,
+      "mtime": "2026-08-04T17:26:49",
+      "sha256": "8d9c4a47e81145931cf3d2262a0504cdab11fb5faaa269593cbf0b2c4c06f93c",
+      "title": "\\n现在你是一个AI 开发专家，你现在帮我审察当前项目的研发机制和架构设计机制，做综合评审：你现在去分析当前项目的整个前端和后端的架构设计以及分析 @rules 中的所有文件，分析研发工作流，研发工作机制，约束，架构设计等综合，然后给出综合评价搭当前工作流属于什么范畴，什么水准，架构设计以及约束机制属于什么水准。绝对门"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/1e31f409-d925-406b-b029-ea34c862fad1.jsonl",
+      "bytes": 24231,
+      "mtime": "2026-08-03T16:21:23",
+      "sha256": "36ea582a1a9b7ba08896ffa2b2898ee153b742aeccb783588cd14c9a46319992",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/20547d07-e7c0-4d67-aa96-b357efd16401.jsonl",
+      "bytes": 22934,
+      "mtime": "2026-07-31T15:58:08",
+      "sha256": "6399b044999247e21d3bd169fe6afc0b062bd8e6ccd46a678510eb7671b53fd7",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/2d9b1b99-0f4f-4660-bc00-1d9e87010a99.jsonl",
+      "bytes": 74735,
+      "mtime": "2026-07-31T16:50:34",
+      "sha256": "1f9937fade8aac2478bb7261d2602646c50bda21879d2e8d031afb4f2df184ff",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/38c81ba5-cab0-40c7-9cfe-ef560545b671.jsonl",
+      "bytes": 39984,
+      "mtime": "2026-08-03T14:12:15",
+      "sha256": "270d4b70463c63c891803befcbfaf524eeb65dde24907f4fa011496e812fdcc1",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/5aee6aea-8822-45eb-af05-a91f75e8f3a1.jsonl",
+      "bytes": 27486,
+      "mtime": "2026-07-31T15:43:38",
+      "sha256": "16fe05838373775e215364a7e872da292f7f902c9b619be741558f91756259b1",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/5b52f053-3240-4ef2-836a-0cb50698c5d8.jsonl",
+      "bytes": 56987,
+      "mtime": "2026-07-31T17:39:12",
+      "sha256": "c67fb8435abaeb0cf65e072351cabd88502b8acd575c74fe7375ea6fcbd33f49",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/7cf37f6a-a0a7-415b-9fa9-222e71dbd225.jsonl",
+      "bytes": 31212,
+      "mtime": "2026-07-31T16:16:31",
+      "sha256": "bdbf993f08e0094069842b385361304f8ea1c3aa8967958c4d4f58956fc66a7e",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/95ecd9d5-b080-44a7-b378-9d12c5c61f91.jsonl",
+      "bytes": 28372,
+      "mtime": "2026-07-31T17:34:10",
+      "sha256": "0a8d9f140917dfd84174a1e3d40744dfba62a2c9fc5e6478c1473bfa6e51cdeb",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/9cf6e971-8b40-40cf-bac5-422b2920e4ce.jsonl",
+      "bytes": 25417,
+      "mtime": "2026-07-31T15:58:49",
+      "sha256": "61eae0ed638af93079b7b6dfbfbc78fdf950ce69fff7d6776ec8867ea723079a",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/a6163103-279c-4bac-9eb9-870d4f37d579.jsonl",
+      "bytes": 21104,
+      "mtime": "2026-07-31T15:58:18",
+      "sha256": "7ebd081c3e04f3f131d4640228bc8e0321c4cd97e2cf6fe390aa52a88606e420",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/a68e6ca1-4b49-42c2-b672-3546724adf5e.jsonl",
+      "bytes": 53327,
+      "mtime": "2026-07-31T16:26:28",
+      "sha256": "713aa2102354752ad5ab04f3fc547732c7c2e39322138cbb263d202378bd04a9",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/c731f0d2-a109-4aed-95be-ab96974e3492.jsonl",
+      "bytes": 20213,
+      "mtime": "2026-08-03T16:24:54",
+      "sha256": "f7a9cbd41d1f3c5067313ec40c1994b3a7964e8c591b21f74ab5cf8af5582ebc",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/cb7361f6-32bb-41a4-93ad-888959198b7b.jsonl",
+      "bytes": 24700,
+      "mtime": "2026-08-03T16:20:54",
+      "sha256": "03ade5c1be5f53f23c7bf87e364a6d2906f4cd3ec97896872d2121a749099662",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/ef96527a-0b83-420c-a93a-526e186332c7.jsonl",
+      "bytes": 17784,
+      "mtime": "2026-07-31T15:10:17",
+      "sha256": "a6d549e8a06624437e95accdd28c6d211e369c56860e474a1b325d238e92bc89",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "8fd3434d-4cf1-46b5-87db-f2fa2a12971d",
+      "path": "FactoryOS/8fd3434d-4cf1-46b5-87db-f2fa2a12971d/subagents/f2db8596-d61b-463c-8f5a-5c61907dc3d1.jsonl",
+      "bytes": 44703,
+      "mtime": "2026-07-31T16:17:32",
+      "sha256": "11180f7f0e3ed0fa47b75b710eb5f084ee550fef157528e2b5274aff226f7ee6",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "9380283a-d512-443e-aeab-388b2bd24b5d",
+      "path": "FactoryOS/9380283a-d512-443e-aeab-388b2bd24b5d/9380283a-d512-443e-aeab-388b2bd24b5d.jsonl",
+      "bytes": 3957,
+      "mtime": "2026-06-27T14:33:42",
+      "sha256": "72d5c6cd819ddc284eb35498f71805d1ba61889ecc9d70b74da09b01bcf4164d",
+      "title": "\\nDev模式启动\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/966882a9-11c8-495d-878d-408ed809d958.jsonl",
+      "bytes": 14223842,
+      "mtime": "2026-07-14T10:29:26",
+      "sha256": "1a8170d50161fa94afefda812b7dc4175e2d7d35fb292a7ed83c4f52c7da510e",
+      "title": "\\n【Dev模式启动】\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/02448118-94a9-4446-b345-255757d26179.jsonl",
+      "bytes": 19784,
+      "mtime": "2026-07-03T13:18:39",
+      "sha256": "77034fec55b685e049730beb4ff4ffc17f76f86494eef8081c2edd5f4f321ef6",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/0415c097-a5b5-4f1d-bf2c-37d1a070a8c2.jsonl",
+      "bytes": 22177,
+      "mtime": "2026-07-13T15:49:09",
+      "sha256": "72ab89869e946d7e66927fb21244d3a256f67da8d98bd68f398d2e10dbdded3c",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/06880163-f4b7-4366-b84e-dc9556d0a54d.jsonl",
+      "bytes": 21722,
+      "mtime": "2026-06-26T19:56:25",
+      "sha256": "0353c22a4acf9d65c9ea490fb831582af608270bfc67993c56bbb7da412f109d",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/16ec024d-cd55-4593-b0e7-f8012e995aed.jsonl",
+      "bytes": 38408,
+      "mtime": "2026-07-13T14:49:59",
+      "sha256": "823170ff886dc1aa69f993d59620a18659880a7b2fa6bcc5cef66b0a2baa0b1e",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/187d4455-0081-4db3-a639-5b8bfc9a99e6.jsonl",
+      "bytes": 28804,
+      "mtime": "2026-06-26T17:49:36",
+      "sha256": "f9dd41beaf849aa587385fabac3acda2e0ee7ddd70b9210a8327b2609d43bb06",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/1edf024c-27ac-4813-b81d-8995c5b78967.jsonl",
+      "bytes": 35816,
+      "mtime": "2026-07-13T15:24:03",
+      "sha256": "08aed842855b401f1ef15e664f9ae2eaa6386c1da56b8f187c49c4c98a2b9e0b",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/201f4dd8-37b8-4a87-b540-b41e9771fa5a.jsonl",
+      "bytes": 23367,
+      "mtime": "2026-07-13T14:50:03",
+      "sha256": "55b39a1a370748c84e3b37dd4c4a60358e5d9401b8507321b50d4a88b6ad2263",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/35bea099-d9cd-434d-ae2f-8bb414193f90.jsonl",
+      "bytes": 31356,
+      "mtime": "2026-07-09T11:21:49",
+      "sha256": "61b2040631f003addb46e463085660d000b3f651c885d24de8b30d5c625a2906",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/38fe1922-0c55-49c0-a71f-c455719bd324.jsonl",
+      "bytes": 28566,
+      "mtime": "2026-07-13T15:21:38",
+      "sha256": "c60d4447b3b570fe267477d0f58ee7eb00badd0af7e919ac1e568e333dd205e4",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/4785e937-f5cd-4c64-b8fc-c6f1c85f0871.jsonl",
+      "bytes": 30593,
+      "mtime": "2026-07-06T14:18:26",
+      "sha256": "5cb43bb2f6b6bc999882a04c7209c30ebc12124723d87eec6f9814e177d59c33",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/5419cc10-9329-475a-96c2-3f88be17b8d8.jsonl",
+      "bytes": 16617,
+      "mtime": "2026-07-03T13:18:11",
+      "sha256": "31a314a66969acb8902a637a3f291e30d7ae7e30113238e412869427bdeeb085",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/73c9cffd-c8f5-4eec-b180-ad64f432a42d.jsonl",
+      "bytes": 27404,
+      "mtime": "2026-06-26T17:49:16",
+      "sha256": "aa918c35b18c007dee3304006a0043ef3588c16f02b699a7372faf05a772a984",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/81ba5c52-0921-4d99-b511-e5a1ed9177fc.jsonl",
+      "bytes": 26618,
+      "mtime": "2026-06-26T17:51:56",
+      "sha256": "92de401064899f6d487e0811ab48c7ecce43a122147f6ad4350d9a53bce37caf",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/8e0897be-f7c8-4fa4-8d67-7938ec403a2e.jsonl",
+      "bytes": 18681,
+      "mtime": "2026-07-08T15:23:32",
+      "sha256": "28e0b40669339dc54619964c9e46455bcb75e260331f1cebb4ae760ad9b81926",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/8fce35a8-4e5f-4671-bbc7-33b65673ab47.jsonl",
+      "bytes": 25035,
+      "mtime": "2026-07-03T13:18:40",
+      "sha256": "142cd72e766d68702ec358e403b4eed5352b44f47e8c653733fa0b250ec73234",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/9367a182-c9ab-4287-b289-fc3d4aa17547.jsonl",
+      "bytes": 19371,
+      "mtime": "2026-07-06T17:53:53",
+      "sha256": "6a759a6c1f1267107a8fb5e68ffe6a95c29a4c83afc1608dcdca27a461d5aaf3",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/9688b3ec-c3ef-440f-a64f-00350108d90d.jsonl",
+      "bytes": 48497,
+      "mtime": "2026-07-08T11:28:11",
+      "sha256": "334ac1d15ac303afa5e0ae255b3f7b51129c2e1033ed61a7415412b7559600c9",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/97c51662-32d0-4d86-a968-1199ad51216c.jsonl",
+      "bytes": 33269,
+      "mtime": "2026-07-09T11:22:00",
+      "sha256": "c9870c0cdccf20c62c13e9a9aeb82688c488499cb2c7c4461f020572ebc66853",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/aab9ebdd-d578-464d-852a-a0eac2856da0.jsonl",
+      "bytes": 23595,
+      "mtime": "2026-06-30T15:26:56",
+      "sha256": "d42c18497417868c46f9be7b3b35e336be5780f4b40cb7c05a5a9ca5c295c79f",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/ad946927-4566-4936-b1f6-d08c0c4de16b.jsonl",
+      "bytes": 29822,
+      "mtime": "2026-07-09T11:22:12",
+      "sha256": "117366db15ad00e01ecf8141995858d72dc2cea9089751e17bd763b40f884d29",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/bc2ed617-5385-4a7e-9ee5-34d2dd43f230.jsonl",
+      "bytes": 59338,
+      "mtime": "2026-07-08T09:47:57",
+      "sha256": "2d1358c971b6737e2136accea0da77eb9fd75d30f7677fb120e5ffd6c5bd7ee3",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/cbf492cd-8131-455a-a4c1-8d98c08ececd.jsonl",
+      "bytes": 26279,
+      "mtime": "2026-06-26T17:49:30",
+      "sha256": "d27dba4590b513111bda1b915dad982ffe1b48aad48cfba3d51f9b8770c83a71",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/d8053a6e-4bde-4b0c-9958-c1964f1028df.jsonl",
+      "bytes": 33138,
+      "mtime": "2026-07-03T10:26:44",
+      "sha256": "b3a4d7c6d1f7923bb5df511c6c7a305f0817bf8eda60b09fbc722acae6b7072c",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/e2670eb5-ada7-47b1-9522-95035a8eed09.jsonl",
+      "bytes": 3658,
+      "mtime": "2026-07-08T11:34:31",
+      "sha256": "c65233648cc1a18f6f613304bcfece6b654df151c9aff8b4b08353559cbe28b2",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/e987baa4-0290-479e-b324-68cd3417a1db.jsonl",
+      "bytes": 27450,
+      "mtime": "2026-07-13T15:44:02",
+      "sha256": "675b10d5baa348403b69d7db31992e2d10102f5818caf70269c428380525ab01",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/e9fdd0e2-b64a-4d15-be2b-ce6fc3ff7c12.jsonl",
+      "bytes": 30715,
+      "mtime": "2026-07-07T09:48:00",
+      "sha256": "736c2f729d8e0179b1858638db902ad50a839ed40325cbfd25b43c89ae4e6af6",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/fd0e4dbd-de72-4fb6-b106-32c30cb5c09d.jsonl",
+      "bytes": 33515,
+      "mtime": "2026-07-09T11:21:28",
+      "sha256": "4027648f39b3568d1ce78e728aadd722fadff63673c4d06c967e46ff510c6207",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "966882a9-11c8-495d-878d-408ed809d958",
+      "path": "FactoryOS/966882a9-11c8-495d-878d-408ed809d958/subagents/ff1e9165-b8c9-4740-9b81-2f06382af853.jsonl",
+      "bytes": 25122,
+      "mtime": "2026-07-03T10:26:22",
+      "sha256": "a7b5999179c21cc997aefcdf7f85915ab965785aab7ebf84ef17bac7022a8803",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "99528188-9355-4389-81be-5e5fe0e10557",
+      "path": "FactoryOS/99528188-9355-4389-81be-5e5fe0e10557/99528188-9355-4389-81be-5e5fe0e10557.jsonl",
+      "bytes": 762536,
+      "mtime": "2026-07-24T11:04:50",
+      "sha256": "555d7a396ae760509b9ca9cec44a39e5058fb0045b320679cdb4c6b89e89db24",
+      "title": "\\n【pm模式启动】\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "99528188-9355-4389-81be-5e5fe0e10557",
+      "path": "FactoryOS/99528188-9355-4389-81be-5e5fe0e10557/subagents/053bf95c-3db2-4134-b355-8d6e103c9570.jsonl",
+      "bytes": 27404,
+      "mtime": "2026-07-23T13:59:13",
+      "sha256": "0d00956f2ebac400ba4da63306e8d60ba78ac440466e3103622dffb27bb8b2d5",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "99528188-9355-4389-81be-5e5fe0e10557",
+      "path": "FactoryOS/99528188-9355-4389-81be-5e5fe0e10557/subagents/09ad4d9d-808c-494b-aa3d-e238016b4b83.jsonl",
+      "bytes": 28651,
+      "mtime": "2026-07-23T13:59:50",
+      "sha256": "e37592f57f18aabd9e458fbae9744d5db30e42d14130d7d9bdfb5eccfd4b015a",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "99528188-9355-4389-81be-5e5fe0e10557",
+      "path": "FactoryOS/99528188-9355-4389-81be-5e5fe0e10557/subagents/bd47b4c1-8d5f-4c19-95c0-d65c23fab89c.jsonl",
+      "bytes": 32944,
+      "mtime": "2026-07-23T14:00:33",
+      "sha256": "43257b700e631c899d503ef950ca566415eeef96380a62737bfd8788573a41d4",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "997d0fe4-c2c2-4fd2-8ec0-b9c5f34c5cbf",
+      "path": "FactoryOS/997d0fe4-c2c2-4fd2-8ec0-b9c5f34c5cbf/997d0fe4-c2c2-4fd2-8ec0-b9c5f34c5cbf.jsonl",
+      "bytes": 481246,
+      "mtime": "2026-11-24T15:30:05",
+      "sha256": "95dfdfafd21358161cad95f1d9b270d527f7972811631b147e6e506886068856",
+      "title": "\\n@docs/报销记录 这是工作目录，不得越界，你能否理解？\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "a4d945ee-9aa4-41c3-bfa4-c471a9c2f09a",
+      "path": "FactoryOS/a4d945ee-9aa4-41c3-bfa4-c471a9c2f09a/a4d945ee-9aa4-41c3-bfa4-c471a9c2f09a.jsonl",
+      "bytes": 1625145,
+      "mtime": "2026-12-09T08:53:34",
+      "sha256": "6e8e04c082ef6bec4d604e982888dede6f1d2271b1a786787097054ed2734e0b",
+      "title": "\\n@docs/开发计划/制造agent一期 现在你锁死这个文件夹作为工作目录不得越界，你能否理解\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "a68e6ca1-4b49-42c2-b672-3546724adf5e",
+      "path": "FactoryOS/a68e6ca1-4b49-42c2-b672-3546724adf5e/a68e6ca1-4b49-42c2-b672-3546724adf5e.jsonl",
+      "bytes": 54045,
+      "mtime": "2026-07-31T16:29:03",
+      "sha256": "5fdb195d3c85d63a04599def8e731d59b5e5897c1099b4163eab01e3fbc11cce",
+      "title": "\\nImplement these in /Users/sunhailiang/hasen-project/FactoryOS/aegis-harness/ ONLY. Do not modify FactoryOS outside aegis-harness.\\n\\n1) Create `src/aegis_gove"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "bdf93276-a523-4939-a3e1-0a83f5d33700",
+      "path": "FactoryOS/bdf93276-a523-4939-a3e1-0a83f5d33700/bdf93276-a523-4939-a3e1-0a83f5d33700.jsonl",
+      "bytes": 78417,
+      "mtime": "2026-12-11T13:09:32",
+      "sha256": "86ca50fca230deacadfad283b8e06c85468e40f19c10b78acd40cfe3627fd1bb",
+      "title": "\\n你现在帮我看一下这个项目的git指向的远程地址是哪里\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "c3c38e72-0b69-466d-abb5-8ad9482e1950",
+      "path": "FactoryOS/c3c38e72-0b69-466d-abb5-8ad9482e1950/c3c38e72-0b69-466d-abb5-8ad9482e1950.jsonl",
+      "bytes": 659385,
+      "mtime": "2026-10-30T14:38:25",
+      "sha256": "ab428c461ab1f01fb168671f45de006d45daa8a531b4745c62ffa63a734afb32",
+      "title": "\\n现在你是个ppt的制作专家，你现在去安装顶级ppt制作插件，准备帮我写一份用于产品路演的PPT。你想去安装制作一流ppt的最常用的插件\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "cc64d525-faff-4703-b5f1-951d0da56fa5",
+      "path": "FactoryOS/cc64d525-faff-4703-b5f1-951d0da56fa5/cc64d525-faff-4703-b5f1-951d0da56fa5.jsonl",
+      "bytes": 33151,
+      "mtime": "2026-11-11T14:21:35",
+      "sha256": "91f3762b77a52ec143a9dc378e2a180b6d1d89c813730b9b84822ddfba5d4513",
+      "title": "（原文含连接信息或口令，索引不摘抄，全文在 jsonl）"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "d26ae965-c496-435f-a5d1-1a397a9fca1d",
+      "path": "FactoryOS/d26ae965-c496-435f-a5d1-1a397a9fca1d/d26ae965-c496-435f-a5d1-1a397a9fca1d.jsonl",
+      "bytes": 48740,
+      "mtime": "2026-10-26T15:52:16",
+      "sha256": "ec98b970738c6aa6a1cae1a2bec61c28017086610619cf1e73d402c88c85d28c",
+      "title": "（原文含连接信息或口令，索引不摘抄，全文在 jsonl）"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "parent",
+      "parent_id": "eaa610c5-f152-49a8-94b4-9e62458b210f",
+      "path": "FactoryOS/eaa610c5-f152-49a8-94b4-9e62458b210f/eaa610c5-f152-49a8-94b4-9e62458b210f.jsonl",
+      "bytes": 4610834,
+      "mtime": "2026-10-16T10:59:31",
+      "sha256": "70192b91ffd15c240af46ffea2744ddd2df891cfb778e970077ac57b18f83659",
+      "title": "\\n@sql-to-system-design 注意这个文件夹，之后当前这个窗口的工作范围就在这个文件夹中，你能明白吗？\\n"
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "eaa610c5-f152-49a8-94b4-9e62458b210f",
+      "path": "FactoryOS/eaa610c5-f152-49a8-94b4-9e62458b210f/subagents/22fdab6f-127f-47b8-9619-08993b95a3c9.jsonl",
+      "bytes": 12713,
+      "mtime": "2026-10-14T13:38:04",
+      "sha256": "e694343c0cbaf018394fffe14c81729bb149ed25f046762d2f9b6b54eab17593",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "eaa610c5-f152-49a8-94b4-9e62458b210f",
+      "path": "FactoryOS/eaa610c5-f152-49a8-94b4-9e62458b210f/subagents/2c690f03-65e6-4467-b845-f73b9a05607a.jsonl",
+      "bytes": 36796,
+      "mtime": "2026-10-14T13:39:40",
+      "sha256": "15023cc89a985c77b3ad965daf8befbe5efc08272f95c1fa41628795059264d7",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS",
+      "kind": "subagent",
+      "parent_id": "eaa610c5-f152-49a8-94b4-9e62458b210f",
+      "path": "FactoryOS/eaa610c5-f152-49a8-94b4-9e62458b210f/subagents/4e882c9f-241d-4705-a12f-4f0e729d6774.jsonl",
+      "bytes": 31953,
+      "mtime": "2026-10-14T13:41:14",
+      "sha256": "cea364dc4149960869ccdd3c5805c0b57c7370080eb243574266e2f94214aeb1",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "parent",
+      "parent_id": "46dcd8e5-e92a-4c69-8d21-bb13ef94f137",
+      "path": "FactoryOS_vibecoding/46dcd8e5-e92a-4c69-8d21-bb13ef94f137/46dcd8e5-e92a-4c69-8d21-bb13ef94f137.jsonl",
+      "bytes": 1474830,
+      "mtime": "2026-08-25T16:57:05",
+      "sha256": "44ad526eba43b8afca524fe2f22c7cdf5b89d60182b017166dad5b56c6eef068",
+      "title": "\\n现在你去阅读 @.cursor/ 中的所有文档，以及 @docs/ 中的所有文档，你先去核实我们这套系统对于有系统的客户的产品设计，系统规划，系统设计，现在我开发这套功能界面，即前端界面，在开工之前，我们必须知道这套系统的具体实现方式，你先核实然后告诉我你对这套系统的理解，我确认后在开始落地代码。绝对门禁：必须全量"
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "subagent",
+      "parent_id": "46dcd8e5-e92a-4c69-8d21-bb13ef94f137",
+      "path": "FactoryOS_vibecoding/46dcd8e5-e92a-4c69-8d21-bb13ef94f137/subagents/2a469435-4b75-481f-9d2f-7c452ad34b5b.jsonl",
+      "bytes": 17348,
+      "mtime": "2026-08-25T15:43:05",
+      "sha256": "e48d0de42b93963fe20bf8e49f2f94f72d95a898bb629293eda8b1c4a1d7dc41",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "subagent",
+      "parent_id": "46dcd8e5-e92a-4c69-8d21-bb13ef94f137",
+      "path": "FactoryOS_vibecoding/46dcd8e5-e92a-4c69-8d21-bb13ef94f137/subagents/2bf0a59b-4125-4ed8-9535-2bebbc3be6ee.jsonl",
+      "bytes": 34711,
+      "mtime": "2026-08-25T09:50:15",
+      "sha256": "8e81becd64a07a90aadd79ae47d12bcfebd4a49fbbf3b3fff8e247bddd03e779",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "subagent",
+      "parent_id": "46dcd8e5-e92a-4c69-8d21-bb13ef94f137",
+      "path": "FactoryOS_vibecoding/46dcd8e5-e92a-4c69-8d21-bb13ef94f137/subagents/3bb74ede-1fb4-4dc9-9185-dcd12ef48248.jsonl",
+      "bytes": 13384,
+      "mtime": "2026-08-25T16:22:45",
+      "sha256": "5260095c2cc919c52914b830a58502b5e572c96958756b8d5e7fcf907d2d5133",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "subagent",
+      "parent_id": "46dcd8e5-e92a-4c69-8d21-bb13ef94f137",
+      "path": "FactoryOS_vibecoding/46dcd8e5-e92a-4c69-8d21-bb13ef94f137/subagents/46e5bc61-e6da-4ee0-ac9f-b81f63c5645d.jsonl",
+      "bytes": 33103,
+      "mtime": "2026-08-25T09:50:19",
+      "sha256": "1451638bb6537d8725f12808990a4b8556803355a488c2423400342068da122a",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "subagent",
+      "parent_id": "46dcd8e5-e92a-4c69-8d21-bb13ef94f137",
+      "path": "FactoryOS_vibecoding/46dcd8e5-e92a-4c69-8d21-bb13ef94f137/subagents/53e96804-97f0-40b6-bc09-448e83a2649e.jsonl",
+      "bytes": 32912,
+      "mtime": "2026-08-25T09:50:28",
+      "sha256": "f760e85f50c3c8e4b8866f74995a546008d271b49c91d722806a8af213534513",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "subagent",
+      "parent_id": "46dcd8e5-e92a-4c69-8d21-bb13ef94f137",
+      "path": "FactoryOS_vibecoding/46dcd8e5-e92a-4c69-8d21-bb13ef94f137/subagents/96d825b2-cf30-40c2-bf9f-b63a6d2da632.jsonl",
+      "bytes": 22991,
+      "mtime": "2026-08-24T16:54:50",
+      "sha256": "6b44a09d7765bcb944105122fd235ea4241c063da7b38b5fdb1c09dc914b9560",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "subagent",
+      "parent_id": "46dcd8e5-e92a-4c69-8d21-bb13ef94f137",
+      "path": "FactoryOS_vibecoding/46dcd8e5-e92a-4c69-8d21-bb13ef94f137/subagents/b290daf2-a324-4211-91cf-ef782c830a7d.jsonl",
+      "bytes": 29822,
+      "mtime": "2026-08-24T16:55:17",
+      "sha256": "9cc9b75c12fc72af3f07c0133d22d56dfc1152fc83bd3a34ffb88b32859f4a02",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "subagent",
+      "parent_id": "46dcd8e5-e92a-4c69-8d21-bb13ef94f137",
+      "path": "FactoryOS_vibecoding/46dcd8e5-e92a-4c69-8d21-bb13ef94f137/subagents/b722b97e-ba60-49d6-9829-0a300cc10f05.jsonl",
+      "bytes": 15990,
+      "mtime": "2026-08-25T16:23:10",
+      "sha256": "33fa3c47799e338ce270bf725f38e2d57f72c3a923e94d808fe7ca60ae827c22",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "subagent",
+      "parent_id": "46dcd8e5-e92a-4c69-8d21-bb13ef94f137",
+      "path": "FactoryOS_vibecoding/46dcd8e5-e92a-4c69-8d21-bb13ef94f137/subagents/f19f88b3-6617-4458-b01d-256b4feb58c7.jsonl",
+      "bytes": 29990,
+      "mtime": "2026-08-24T16:55:46",
+      "sha256": "808f6f3703769e7dc3035235cef5026b8eda2f673229f7365d47bedbc8c74942",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "parent",
+      "parent_id": "980e4b07-2019-47b5-9f3d-369b1551cff3",
+      "path": "FactoryOS_vibecoding/980e4b07-2019-47b5-9f3d-369b1551cff3/980e4b07-2019-47b5-9f3d-369b1551cff3.jsonl",
+      "bytes": 782618,
+      "mtime": "2026-09-16T16:58:36",
+      "sha256": "24c23ce5cb7a26d729590d1097b25e874b8f816e128c957c727301f456ebd49c",
+      "title": "\\n现在你是一个短途旅行专家，你现在去帮我去抖音，小红书等全网跟旅游有关的网站去拉取相关数据，我想在江浙沪500公里以内，找一个地方吸氧，摆烂，要求安静小众，最好是高海拔，能有日出日落和草甸，找一个真正的氧气充足，能发呆一整天的地方，我要去发呆两天，你综合数据分析应该是哪里\\n"
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "parent",
+      "parent_id": "c24c6d86-07f5-42fd-956c-10a6d5b55b7f",
+      "path": "FactoryOS_vibecoding/c24c6d86-07f5-42fd-956c-10a6d5b55b7f/c24c6d86-07f5-42fd-956c-10a6d5b55b7f.jsonl",
+      "bytes": 1788894,
+      "mtime": "2026-08-20T09:58:48",
+      "sha256": "f4e22ba4527a4f52176093546478778ca2026de736d4bcdaca65ddfdc1aea72f",
+      "title": "\\n你现在是一个高级产品经理以及资深前端开发。现在我要对一个设计好的业务进行落地前端界面，核心目的就是通过vibecoding 的策略实现该系统的界面还原系统设计的形态，确保系统的易用性以及可实现。现在你先去全量阅读 @docs/ 全量阅读所有的文档，如果是文件夹就递归阅读所有的文档，html以及图片，必须全量识别与像"
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "subagent",
+      "parent_id": "c24c6d86-07f5-42fd-956c-10a6d5b55b7f",
+      "path": "FactoryOS_vibecoding/c24c6d86-07f5-42fd-956c-10a6d5b55b7f/subagents/411c8827-179c-439f-808d-19ca5094fd32.jsonl",
+      "bytes": 49098,
+      "mtime": "2026-08-18T13:01:18",
+      "sha256": "b321a0e8276be934cf97ad610c61d16b0a5358ddb6f7aee99fb1904b32e3edb9",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "subagent",
+      "parent_id": "c24c6d86-07f5-42fd-956c-10a6d5b55b7f",
+      "path": "FactoryOS_vibecoding/c24c6d86-07f5-42fd-956c-10a6d5b55b7f/subagents/ad78006e-81a6-4ebf-ad16-a0695793c73e.jsonl",
+      "bytes": 31864,
+      "mtime": "2026-08-18T13:10:50",
+      "sha256": "64da5a6afb57a1def7cf631d608110d0d24c3380eb478a5fddf9a3dfd473875c",
+      "title": ""
+    },
+    {
+      "project": "FactoryOS_vibecoding",
+      "kind": "subagent",
+      "parent_id": "c24c6d86-07f5-42fd-956c-10a6d5b55b7f",
+      "path": "FactoryOS_vibecoding/c24c6d86-07f5-42fd-956c-10a6d5b55b7f/subagents/b6d3391a-f446-4a3f-b24a-bbd61125e4f0.jsonl",
+      "bytes": 30973,
+      "mtime": "2026-08-18T13:04:31",
+      "sha256": "bf815bda2e67d438f0d4dc5ea403bbe895ffa10c6851067c511a701218c697cd",
+      "title": ""
+    },
+    {
+      "project": "idempiereall",
+      "kind": "parent",
+      "parent_id": "5646394e-9bdc-4ce2-a3d3-9627e76ee481",
+      "path": "idempiereall/5646394e-9bdc-4ce2-a3d3-9627e76ee481/5646394e-9bdc-4ce2-a3d3-9627e76ee481.jsonl",
+      "bytes": 508610,
+      "mtime": "2026-12-11T12:36:03",
+      "sha256": "5ab4883be68d0849ad6e205b122546e8f0fb3cf855a6b0eb33873105cd1673c0",
+      "title": "\\n现在你是一个制造业的agent产品设计专家，我现在需要你帮我分析一个可靠的产品方案，接下来我们的对话，绝不能有幻觉或者凭空想象的内容，如果遇到有争议的或者你拿捏不准的，你就联网查询，再给出产品方案时必须是可以落地的，而且你给的产品方案，不要摊饼摊的很大，要严谨可靠，采用当前最新的技术策略，在技术可靠性上，建议给方案"
+    },
+    {
+      "project": "idempiereall",
+      "kind": "parent",
+      "parent_id": "a5c63f81-3ce0-4cd2-a93b-4d77bbe28d7c",
+      "path": "idempiereall/a5c63f81-3ce0-4cd2-a93b-4d77bbe28d7c/a5c63f81-3ce0-4cd2-a93b-4d77bbe28d7c.jsonl",
+      "bytes": 255719,
+      "mtime": "2026-12-09T17:15:05",
+      "sha256": "77391f3380376d9029054ea4d3ff697f0765fd4fa1a5859bf26e650373972e85",
+      "title": "\\n现在你是这个项目的专属Agent，现在你去帮我直接安装，部署，运行这套项目，在这个过程，你去统计这个项目涉及到运行环境，语言，技术结构，依赖方案做一个统筹，然后做一份完整技术结构说明，整理到 @_project_readme/01_基础了解 ，文件命名，见名知意， 你能否理解？ \\n"
+    },
+    {
+      "project": "idempiereall",
+      "kind": "parent",
+      "parent_id": "f5ec7c7e-0488-493e-a69a-a8870e5624a1",
+      "path": "idempiereall/f5ec7c7e-0488-493e-a69a-a8870e5624a1/f5ec7c7e-0488-493e-a69a-a8870e5624a1.jsonl",
+      "bytes": 34080,
+      "mtime": "2026-12-09T16:42:20",
+      "sha256": "c250d3b0c0823dde00ebab1980ed3a916ffa29d5d28f38e0fcacc41c7b7ece13",
+      "title": "\\n为什么项目安装与运行一直卡住，什么原因有没有解决方案\\n"
+    }
+  ],
+  "agent_store_notes": [
+    {
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/agent-store-files/REA-PLATFORM-UPGRADE-STRATEGY-2026-11-10.md",
+      "bytes": 1208,
+      "sha256": "5f0a3ea03b71da7e2769e873034530a29bde1548f6a9480855d713969d02aa5c"
+    },
+    {
+      "path": "FactoryOS/4802cb62-0365-4586-916b-53145e022c76/agent-store-files/REA-REVERSE-COGNITIVE-BARRIER.md",
+      "bytes": 3067,
+      "sha256": "756038f4c02d0231aea49c355e7f65453240adc65b1360bd44711f1f23ce8a0e"
+    }
+  ]
+}

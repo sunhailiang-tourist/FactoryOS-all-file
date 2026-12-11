@@ -1,0 +1,36 @@
+title: 金蝶云星空
+--- inputs (21) ---
+{'tag': 'INPUT', 'id': '', 'name': '', 'cls': '', 'text': '', 'x': 0, 'y': 46, 'w': 7, 'h': 7, 'disabled': False, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '', 'name': '', 'cls': '', 'text': '', 'x': 7, 'y': 46, 'w': 7, 'h': 7, 'disabled': False, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '', 'name': '', 'cls': '', 'text': '', 'x': 14, 'y': 46, 'w': 7, 'h': 7, 'disabled': False, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '87343e05-e53c-4829-955d-dd74f83d155f-FPHOTO-EDITOR_file', 'name': '', 'cls': '', 'text': '', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'disabled': False, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '', 'name': '', 'cls': 'k-input k-state-disabled', 'text': '100', 'x': 140, 'y': 208, 'w': 145, 'h': 19, 'disabled': True, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '8acb2c99-3e7f-4d20-be34-8d43ff306ce7_checkbox', 'name': '', 'cls': 'k-checkbox', 'text': 'on', 'x': 138, 'y': 282, 'w': 1, 'h': 15, 'disabled': False, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '', 'name': '', 'cls': 'k-input', 'text': '', 'x': 455, 'y': 231, 'w': 145, 'h': 19, 'disabled': False, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '', 'name': '', 'cls': 'k-input k-state-disabled', 'text': '100', 'x': 455, 'y': 206, 'w': 145, 'h': 19, 'disabled': True, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '', 'name': '', 'cls': 'k-input', 'text': '', 'x': 455, 'y': 256, 'w': 145, 'h': 19, 'disabled': False, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '87343e05-e53c-4829-955d-dd74f83d155f-FSTAFFNUMBER-EDITOR_c', 'name': '', 'cls': 'k-textbox k-state-disabled', 'text': '保存时自动生成', 'x': 140, 'y': 258, 'w': 168, 'h': 21, 'disabled': True, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '87343e05-e53c-4829-955d-dd74f83d155f-FSTARTDATE-EDITOR_c', 'name': '', 'cls': 'k-input', 'text': '2026/11/17', 'x': 455, 'y': 281, 'w': 145, 'h': 21, 'disabled': False, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '', 'name': '', 'cls': 'k-input', 'text': '', 'x': 140, 'y': 233, 'w': 145, 'h': 19, 'disabled': False, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '87343e05-e53c-4829-955d-dd74f83d155f-FPGENDER-EDITOR_c', 'name': '', 'cls': 'k-textbox k-state-disabled', 'text': '', 'x': 100, 'y': 390, 'w': 168, 'h': 21, 'disabled': True, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '87343e05-e53c-4829-955d-dd74f83d155f-FPMOBILE-EDITOR_c', 'name': '', 'cls': 'k-textbox k-state-disabled', 'text': '', 'x': 100, 'y': 415, 'w': 168, 'h': 21, 'disabled': True, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '87343e05-e53c-4829-955d-dd74f83d155f-FPTEL-EDITOR_c', 'name': '', 'cls': 'k-textbox k-state-disabled', 'text': '', 'x': 100, 'y': 440, 'w': 168, 'h': 21, 'disabled': True, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '87343e05-e53c-4829-955d-dd74f83d155f-FPEMAIL-EDITOR_c', 'name': '', 'cls': 'k-textbox k-state-disabled', 'text': '', 'x': 100, 'y': 465, 'w': 168, 'h': 21, 'disabled': True, 'readonly': False, 'checked': False}
+{'tag': 'TEXTAREA', 'id': '1794880328606_textarea', 'name': '', 'cls': 'k-textbox k-state-disabled', 'text': '', 'x': 100, 'y': 490, 'w': 520, 'h': 19, 'disabled': True, 'readonly': False, 'checked': None}
+{'tag': 'TEXTAREA', 'id': '', 'name': '', 'cls': 'k-input', 'text': '', 'x': 452, 'y': 390, 'w': 145, 'h': 95, 'disabled': False, 'readonly': False, 'checked': None}
+{'tag': 'INPUT', 'id': '', 'name': '', 'cls': '', 'text': '', 'x': 0, 'y': 0, 'w': 7, 'h': 7, 'disabled': False, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '', 'name': '', 'cls': '', 'text': '', 'x': 7, 'y': 0, 'w': 7, 'h': 7, 'disabled': False, 'readonly': False, 'checked': False}
+{'tag': 'INPUT', 'id': '', 'name': '', 'cls': '', 'text': '', 'x': 14, 'y': 0, 'w': 7, 'h': 7, 'disabled': False, 'readonly': False, 'checked': False}
+--- buttons (12) ---
+{'tag': 'LI', 'id': '', 'name': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kd-', 'text': ' ', 'x': 1133, 'y': 76, 'w': 46, 'h': 46, 'disabled': False, 'readonly': False, 'checked': None}
+{'tag': 'LI', 'id': '', 'name': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton ken', 'text': '新增', 'x': 20, 'y': 76, 'w': 71, 'h': 46, 'disabled': False, 'readonly': False, 'checked': None}
+{'tag': 'LI', 'id': '', 'name': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton ken', 'text': '保存', 'x': 93, 'y': 76, 'w': 54, 'h': 46, 'disabled': False, 'readonly': False, 'checked': None}
+{'tag': 'LI', 'id': '', 'name': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton ken', 'text': '提交', 'x': 149, 'y': 76, 'w': 71, 'h': 46, 'disabled': False, 'readonly': False, 'checked': None}
+{'tag': 'LI', 'id': '', 'name': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kd-', 'text': '审核', 'x': 221, 'y': 76, 'w': 71, 'h': 46, 'disabled': False, 'readonly': False, 'checked': None}
+{'tag': 'LI', 'id': '', 'name': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-separator-V', 'text': '', 'x': 294, 'y': 93, 'w': 1, 'h': 13, 'disabled': False, 'readonly': False, 'checked': None}
+{'tag': 'LI', 'id': '', 'name': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton ken', 'text': '业务操作', 'x': 296, 'y': 76, 'w': 100, 'h': 46, 'disabled': False, 'readonly': False, 'checked': None}
+{'tag': 'LI', 'id': '', 'name': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-separator-V', 'text': '', 'x': 397, 'y': 93, 'w': 1, 'h': 13, 'disabled': False, 'readonly': False, 'checked': None}
+{'tag': 'LI', 'id': '', 'name': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-co', 'text': '人员详细信息', 'x': 399, 'y': 76, 'w': 111, 'h': 46, 'disabled': False, 'readonly': False, 'checked': None}
+{'tag': 'LI', 'id': '', 'name': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-co', 'text': '列表', 'x': 511, 'y': 76, 'w': 54, 'h': 46, 'disabled': False, 'readonly': False, 'checked': None}
+{'tag': 'LI', 'id': '', 'name': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton ken', 'text': '选项', 'x': 567, 'y': 76, 'w': 71, 'h': 46, 'disabled': False, 'readonly': False, 'checked': None}
+{'tag': 'LI', 'id': '', 'name': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-last k', 'text': '退出', 'x': 639, 'y': 76, 'w': 54, 'h': 46, 'disabled': False, 'readonly': False, 'checked': None}

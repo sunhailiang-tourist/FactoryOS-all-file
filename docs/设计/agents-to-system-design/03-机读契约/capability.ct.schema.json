@@ -1,0 +1,1430 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arw.local/contracts/capability.ct.schema.json",
+  "title": "ARWCapabilityCT",
+  "description": "R5 通用功能 CT（v1.2）：Fact/Projection/Hint + provenance/dataflow/chains/integrity + 绝对人机注释门禁（doc + 全字段 description）。执行：真逆向R5功能CT执行.md；注释：capability.ct.ANNOTATION.md。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "schema_version",
+    "capability_id",
+    "title",
+    "summary",
+    "description",
+    "ownership",
+    "taxonomy",
+    "status",
+    "fidelity",
+    "risk_class",
+    "what_it_can_do",
+    "what_it_cannot_do",
+    "do_not_use_when",
+    "composition",
+    "feature_points",
+    "apis",
+    "field_dictionary",
+    "errors",
+    "runtime",
+    "invoke_contract",
+    "evidence_refs",
+    "exports_for_ai",
+    "provenance",
+    "dataflow",
+    "chains",
+    "integrity",
+    "generated_at",
+    "doc"
+  ],
+  "properties": {
+    "schema": {
+      "type": "string",
+      "const": "arw.capability.ct.v1",
+      "title": "协议标识",
+      "description": "固定为 arw.capability.ct.v1；破坏性变更才升主版本。"
+    },
+    "schema_version": {
+      "type": "string",
+      "const": "1.2.0",
+      "description": "模版小版本；当前必须为 1.2.0（含全访问注释门禁）。",
+      "title": "模版小版本"
+    },
+    "capability_id": {
+      "type": "string",
+      "minLength": 3,
+      "description": "与 register.json、bridge 一致；AI 路由主键；禁止随意改名。",
+      "title": "能力稳定 ID"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "title": "人读标题",
+      "description": "短标题；界面与 Agent Card 展示用。"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 8,
+      "description": "供 Agent 快速路由；≥8 字；不得含密钥。",
+      "title": "一句话摘要"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20,
+      "description": "写清做什么、何时用、如何表现；对齐 Anthropic tool description 详尽度。",
+      "title": "完整行为说明"
+    },
+    "ownership": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "project_name",
+        "module_name",
+        "function_name",
+        "system_label",
+        "path"
+      ],
+      "properties": {
+        "project_name": {
+          "type": "string",
+          "title": "项目名",
+          "description": "真实系统项目名称，如金蝶云星空。"
+        },
+        "module_name": {
+          "type": "string",
+          "title": "模块名",
+          "description": "功能所属模块，如公共资料。"
+        },
+        "function_name": {
+          "type": "string",
+          "title": "功能名",
+          "description": "叶功能名称，如业务员列表。"
+        },
+        "system_label": {
+          "type": "string",
+          "title": "系统标签",
+          "description": "系统侧展示名，可与项目名相同。"
+        },
+        "path": {
+          "type": "string",
+          "description": "项目组/{系统}/{模块}/{功能}。",
+          "title": "仓内相对路径"
+        },
+        "project_id": {
+          "type": "string",
+          "title": "项目 UUID",
+          "description": "平台 projects.id；可空字符串若未绑定。"
+        },
+        "node_id": {
+          "type": "string",
+          "title": "叶节点 UUID",
+          "description": "map_nodes.id；可空字符串若未绑定。"
+        }
+      },
+      "title": "归属定位",
+      "description": "项目/模块/功能/路径；回答「隶属于什么模块」。Fact。"
+    },
+    "taxonomy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "domain",
+        "system_layer",
+        "business_verb",
+        "tags"
+      ],
+      "properties": {
+        "domain": {
+          "type": "string",
+          "title": "业务域",
+          "description": "如 sales/oa；用于能力目录筛选。"
+        },
+        "system_layer": {
+          "type": "string",
+          "title": "系统层",
+          "description": "erp/mes/wms 等。"
+        },
+        "business_verb": {
+          "type": "string",
+          "title": "业务动词",
+          "description": "如 lookup_bd_operator；与叶 verb 对齐。"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "title": "标签",
+            "description": "检索。"
+          },
+          "title": "检索标签",
+          "description": "自由标签数组；便于 Agent 技能匹配。"
+        }
+      },
+      "title": "分类标签",
+      "description": "域/层/动词/tags；发现与检索用。Fact。"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "package_ready",
+        "verified",
+        "published",
+        "deprecated"
+      ],
+      "title": "能力状态",
+      "description": "draft|package_ready|verified|published|deprecated；仅过闸后可为 package_ready。"
+    },
+    "fidelity": {
+      "type": "string",
+      "enum": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "title": "保真等级",
+      "description": "F1/F2/F3；与能力元模型一致。"
+    },
+    "risk_class": {
+      "type": "string",
+      "enum": [
+        "R0_read",
+        "R1_sensitive_read",
+        "R2_write_draft",
+        "R3_write_commit"
+      ],
+      "title": "风险等级",
+      "description": "R0_read 起；写操作必须升档。"
+    },
+    "what_it_can_do": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "title": "what_it_can_do",
+        "description": "字段 what_it_can_do：须保持中文业务说明（注释绝对门禁）。"
+      },
+      "minItems": 1,
+      "title": "能做什么",
+      "description": "正向能力列表；Fact；至少 1 条。"
+    },
+    "what_it_cannot_do": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "title": "what_it_cannot_do",
+        "description": "字段 what_it_cannot_do：须保持中文业务说明（注释绝对门禁）。"
+      },
+      "title": "不能做什么",
+      "description": "负向边界；防误调度。"
+    },
+    "do_not_use_when": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "title": "do_not_use_when",
+        "description": "字段 do_not_use_when：须保持中文业务说明（注释绝对门禁）。"
+      },
+      "title": "禁用场景",
+      "description": "用户意图命中时禁止选用本能力。"
+    },
+    "composition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "composable_with",
+        "requires_upstream",
+        "conflicts_with",
+        "suggested_chains"
+      ],
+      "properties": {
+        "composable_with": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "capability_id_or_pattern",
+              "reason"
+            ],
+            "properties": {
+              "capability_id_or_pattern": {
+                "type": "string",
+                "title": "可组合目标",
+                "description": "能力 ID 或通配模式；无证据勿填。"
+              },
+              "reason": {
+                "type": "string",
+                "title": "组合理由",
+                "description": "人读说明；Hint 语气可，但 ID 必须可核。"
+              },
+              "join_fields": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "title": "连接字段",
+                  "description": "双方字段键列表；须属于 field_dictionary。"
+                },
+                "title": "连接字段",
+                "description": "双方字段键列表；须属于 field_dictionary。"
+              }
+            },
+            "title": "可组合",
+            "description": "数组。"
+          },
+          "title": "可组合能力",
+          "description": "无证据必须 []；含 join_fields 时字段须在字典内。"
+        },
+        "requires_upstream": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "title": "上游",
+            "description": "数组。"
+          },
+          "title": "上游依赖",
+          "description": "能力 ID 列表；无则 []。"
+        },
+        "conflicts_with": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "title": "冲突",
+            "description": "数组。"
+          },
+          "title": "冲突能力",
+          "description": "互斥说明列表。"
+        },
+        "suggested_chains": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "steps"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "title": "名称",
+                "description": "人读短名。"
+              },
+              "steps": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "title": "步骤列表",
+                  "description": "Hint 链为字符串；Fact chains 为对象数组。"
+                },
+                "minItems": 1,
+                "title": "步骤列表",
+                "description": "Hint 链为字符串；Fact chains 为对象数组。"
+              }
+            },
+            "title": "建议链 Hint",
+            "description": "数组。"
+          },
+          "title": "建议链路 Hint",
+          "description": "散文步骤；不可当可执行编排；可执行见 chains。"
+        }
+      },
+      "title": "组合关系",
+      "description": "可组合/上游/冲突/建议链(Hint)。"
+    },
+    "feature_points": {
+      "type": "array",
+      "minItems": 1,
+      "description": "每点含入口与 I/O；AI 按 feature 调度。Fact。",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "feature_id",
+          "name",
+          "description",
+          "entry",
+          "api_refs",
+          "inputs",
+          "outputs",
+          "side_effects",
+          "examples"
+        ],
+        "properties": {
+          "feature_id": {
+            "type": "string",
+            "title": "功能点 ID",
+            "description": "稳定短码，如 fp.lookup；链与 dataflow 引用。"
+          },
+          "name": {
+            "type": "string",
+            "title": "功能点名称",
+            "description": "人读短名。"
+          },
+          "description": {
+            "type": "string",
+            "title": "功能点说明",
+            "description": "≥20 字；何时调用、行为、副作用。绝对注释门禁。",
+            "minLength": 20
+          },
+          "entry": {
+            "type": "object",
+            "required": [
+              "kind",
+              "target"
+            ],
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "python_callable",
+                  "cli",
+                  "http",
+                  "mcp_tool",
+                  "other"
+                ],
+                "title": "入口类型",
+                "description": "python_callable|cli|http|mcp_tool|other。"
+              },
+              "target": {
+                "type": "string",
+                "title": "入口目标",
+                "description": "相对代码包路径或模块名。"
+              },
+              "callable": {
+                "type": "string",
+                "title": "可调用名",
+                "description": "如 run；cli 可省略。"
+              },
+              "cwd_hint": {
+                "type": "string",
+                "title": "工作目录提示",
+                "description": "通常为 R5/代码包。"
+              }
+            },
+            "title": "独立入口",
+            "description": "kind+target(+callable)；必须指向包内真实文件。"
+          },
+          "api_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "title": "API 引用",
+              "description": "api_id 列表。"
+            },
+            "title": "关联 API",
+            "description": "指向 apis[].api_id。"
+          },
+          "inputs": {
+            "type": "object",
+            "description": "object schema；投影 input 真源。",
+            "title": "入参 JSON Schema"
+          },
+          "outputs": {
+            "type": "object",
+            "description": "object schema。",
+            "title": "出参 JSON Schema"
+          },
+          "side_effects": {
+            "type": "string",
+            "enum": [
+              "none",
+              "read_external",
+              "write_local_db",
+              "write_external",
+              "unknown"
+            ],
+            "title": "副作用",
+            "description": "none|read_external|write_local_db|write_external|unknown。"
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "title": "示例",
+              "description": "可追溯。"
+            },
+            "title": "示例",
+            "description": "须可追溯黄金；禁止臆造业务值。"
+          }
+        },
+        "title": "feature_points",
+        "description": "字段 feature_points：须保持中文业务说明（注释绝对门禁）。"
+      },
+      "title": "独立功能点"
+    },
+    "apis": {
+      "type": "array",
+      "minItems": 1,
+      "description": "入参/出参/错误/鉴权；OpenAPI 思想。Fact。",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "api_id",
+          "name",
+          "protocol",
+          "direction",
+          "operation",
+          "input_schema",
+          "output_schema",
+          "errors",
+          "auth",
+          "notes"
+        ],
+        "properties": {
+          "api_id": {
+            "type": "string",
+            "title": "API ID",
+            "description": "稳定标识，如 api.package_run。"
+          },
+          "name": {
+            "type": "string",
+            "title": "API 名称",
+            "description": "人读名。"
+          },
+          "protocol": {
+            "type": "string",
+            "enum": [
+              "python",
+              "http",
+              "cdp",
+              "sql",
+              "local_db",
+              "other"
+            ],
+            "title": "协议",
+            "description": "python|http|cdp|sql|local_db|other。"
+          },
+          "direction": {
+            "type": "string",
+            "enum": [
+              "inbound_package",
+              "outbound_source",
+              "local"
+            ],
+            "title": "方向",
+            "description": "inbound_package|outbound_source|local。"
+          },
+          "operation": {
+            "type": "object",
+            "required": [
+              "method_or_callable"
+            ],
+            "properties": {
+              "method_or_callable": {
+                "type": "string",
+                "title": "方法或可调用名",
+                "description": "如 POST、run、execute_bill_query。"
+              },
+              "path_or_module": {
+                "type": "string",
+                "title": "路径或模块",
+                "description": "URL path 或包内模块路径。"
+              },
+              "operation_id": {
+                "type": "string",
+                "title": "操作 ID",
+                "description": "OpenAPI 风格稳定 id。"
+              }
+            },
+            "title": "操作定位",
+            "description": "method_or_callable + path_or_module + operation_id。"
+          },
+          "input_schema": {
+            "type": "object",
+            "title": "入参 schema",
+            "description": "JSON Schema。"
+          },
+          "output_schema": {
+            "type": "object",
+            "title": "出参 schema",
+            "description": "JSON Schema。"
+          },
+          "errors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "code",
+                "when"
+              ],
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "title": "错误码",
+                  "description": "与代码常量对齐的稳定码。"
+                },
+                "when": {
+                  "type": "string",
+                  "title": "触发条件",
+                  "description": "何时出现该错误；注释门禁。"
+                },
+                "http_status": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "title": "HTTP 状态",
+                  "description": "无 HTTP 时为 null。"
+                }
+              },
+              "title": "错误列表",
+              "description": "本 API 或全局。"
+            },
+            "title": "本 API 错误",
+            "description": "code/when/http_status。"
+          },
+          "auth": {
+            "type": "object",
+            "required": [
+              "required",
+              "scheme"
+            ],
+            "properties": {
+              "required": {
+                "type": "boolean",
+                "title": "是否必填或是否需鉴权",
+                "description": "布尔；视所在对象上下文。"
+              },
+              "scheme": {
+                "type": "string",
+                "title": "鉴权方案",
+                "description": "none|cookie|bearer 等；禁止写密钥值。"
+              },
+              "env_vars": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "title": "相关环境变量名",
+                  "description": "只列变量名，不列密文。"
+                },
+                "title": "相关环境变量名",
+                "description": "只列变量名，不列密文。"
+              },
+              "secret_policy": {
+                "type": "string",
+                "title": "密钥策略",
+                "description": "如 env_only_never_commit。"
+              }
+            },
+            "title": "鉴权",
+            "description": "required/scheme/env_vars/secret_policy；禁止明文密钥。"
+          },
+          "notes": {
+            "type": "string",
+            "title": "API 注释",
+            "description": "≥8 字中文；绝对注释门禁。",
+            "minLength": 8
+          }
+        },
+        "title": "apis",
+        "description": "字段 apis：须保持中文业务说明（注释绝对门禁）。"
+      },
+      "title": "API 透视表"
+    },
+    "field_dictionary": {
+      "type": "array",
+      "description": "宁多勿缺；每条必须有 business_meaning。Fact。",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "key",
+          "label",
+          "type",
+          "required",
+          "source",
+          "used_by",
+          "business_meaning"
+        ],
+        "properties": {
+          "key": {
+            "type": "string",
+            "title": "字段键",
+            "description": "如 FNumber；与黄金列对齐。"
+          },
+          "label": {
+            "type": "string",
+            "title": "字段中文名",
+            "description": "人读标签。"
+          },
+          "type": {
+            "type": "string",
+            "title": "类型",
+            "description": "string/integer/…。"
+          },
+          "required": {
+            "type": "boolean",
+            "title": "是否必填",
+            "description": "业务必填语义。"
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "gold",
+              "adjudication",
+              "runtime",
+              "derived",
+              "reserved"
+            ],
+            "title": "来源",
+            "description": "gold|adjudication|runtime|derived|reserved。"
+          },
+          "used_by": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "title": "使用方",
+              "description": "列表。"
+            },
+            "title": "被谁使用",
+            "description": "feature_id/api_id/表名列表。"
+          },
+          "example": {
+            "title": "示例值",
+            "description": "优先来自黄金；禁止臆造敏感数据。"
+          },
+          "enum": {
+            "type": "array",
+            "title": "枚举",
+            "description": "可选枚举值列表。"
+          },
+          "nullable": {
+            "type": "boolean",
+            "title": "可空",
+            "description": "是否允许 null。"
+          },
+          "business_meaning": {
+            "type": "string",
+            "minLength": 8,
+            "title": "业务含义注释",
+            "description": "≥8 字中文；绝对注释门禁；读字段像读业务。"
+          }
+        },
+        "title": "field_dictionary",
+        "description": "字段 field_dictionary：须保持中文业务说明（注释绝对门禁）。"
+      },
+      "title": "字段全字典"
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "when",
+          "recovery"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "错误码",
+            "description": "与代码常量对齐的稳定码。"
+          },
+          "when": {
+            "type": "string",
+            "title": "触发条件",
+            "description": "何时出现该错误；注释门禁。"
+          },
+          "recovery": {
+            "type": "string",
+            "title": "恢复建议",
+            "description": "出错后怎么修。"
+          }
+        },
+        "title": "错误列表",
+        "description": "本 API 或全局。"
+      },
+      "title": "错误码表",
+      "description": "code/when/recovery；与代码错误常量对齐。"
+    },
+    "runtime": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "language",
+        "package_root",
+        "init",
+        "modes",
+        "data_store"
+      ],
+      "properties": {
+        "language": {
+          "type": "string",
+          "title": "语言",
+          "description": "如 python。"
+        },
+        "package_root": {
+          "type": "string",
+          "title": "包根",
+          "description": "R5/代码包。"
+        },
+        "init": {
+          "type": "string",
+          "title": "初始化入口",
+          "description": "scripts/init_all.py。"
+        },
+        "modes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "title": "运行模式列表",
+            "description": "local_db 等。"
+          },
+          "title": "运行模式列表",
+          "description": "local_db 等。"
+        },
+        "data_store": {
+          "type": "string",
+          "title": "数据存储路径",
+          "description": "sqlite 路径。"
+        },
+        "requirements": {
+          "type": "string",
+          "title": "依赖文件",
+          "description": "requirements.txt。"
+        }
+      },
+      "title": "运行时",
+      "description": "语言/包根/init/模式/库路径。"
+    },
+    "invoke_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "primary_entry",
+        "mcp_projection",
+        "openai_projection",
+        "anthropic_projection"
+      ],
+      "description": "primary_entry + 三家 projection；Projection 层。",
+      "properties": {
+        "primary_entry": {
+          "type": "object",
+          "required": [
+            "python",
+            "callable"
+          ],
+          "properties": {
+            "python": {
+              "type": "string",
+              "title": "Python 文件",
+              "description": "如 index.py。"
+            },
+            "callable": {
+              "type": "string",
+              "title": "可调用符号",
+              "description": "如 run。"
+            }
+          },
+          "title": "主入口",
+          "description": "python+callable。"
+        },
+        "mcp_projection": {
+          "type": "object",
+          "required": [
+            "name",
+            "description",
+            "inputSchema"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "title": "名称",
+              "description": "人读短名。"
+            },
+            "title": {
+              "type": "string",
+              "title": "标题",
+              "description": "人读标题。"
+            },
+            "description": {
+              "type": "string",
+              "title": "说明",
+              "description": "行为或用途说明。"
+            },
+            "inputSchema": {
+              "type": "object",
+              "title": "MCP 入参 schema",
+              "description": "与主 feature.inputs 必须一致。"
+            },
+            "outputSchema": {
+              "type": "object",
+              "title": "MCP 出参 schema",
+              "description": "可选但推荐。"
+            }
+          },
+          "title": "MCP 投影",
+          "description": "R6 可直接挂。"
+        },
+        "openai_projection": {
+          "type": "object",
+          "required": [
+            "type",
+            "function"
+          ],
+          "properties": {
+            "type": {
+              "const": "function",
+              "title": "类型或工具类型",
+              "description": "视上下文：字段类型或 OpenAI function。"
+            },
+            "function": {
+              "type": "object",
+              "required": [
+                "name",
+                "description",
+                "parameters"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "title": "名称",
+                  "description": "人读短名。"
+                },
+                "description": {
+                  "type": "string",
+                  "title": "说明",
+                  "description": "行为或用途说明。"
+                },
+                "parameters": {
+                  "type": "object",
+                  "title": "OpenAI parameters",
+                  "description": "JSON Schema；与 inputs 一致。"
+                },
+                "strict": {
+                  "type": "boolean",
+                  "title": "严格模式",
+                  "description": "true 时约束采样符合 schema。"
+                }
+              },
+              "title": "OpenAI function 体",
+              "description": "name/description/parameters/strict。"
+            }
+          },
+          "title": "OpenAI 投影",
+          "description": "function tools。"
+        },
+        "anthropic_projection": {
+          "type": "object",
+          "required": [
+            "name",
+            "description",
+            "input_schema"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "title": "名称",
+              "description": "人读短名。"
+            },
+            "description": {
+              "type": "string",
+              "title": "说明",
+              "description": "行为或用途说明。"
+            },
+            "input_schema": {
+              "type": "object",
+              "title": "入参 JSON Schema",
+              "description": "Anthropic 或 API 入参。"
+            },
+            "strict": {
+              "type": "boolean",
+              "title": "严格模式",
+              "description": "true 时约束采样符合 schema。"
+            },
+            "input_examples": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "title": "入参示例",
+                "description": "可选；利于模型填槽。"
+              },
+              "title": "入参示例",
+              "description": "可选；利于模型填槽。"
+            }
+          },
+          "title": "Anthropic 投影",
+          "description": "tools 列表项。"
+        }
+      },
+      "title": "AI 调用合同"
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "title": "evidence_refs",
+        "description": "字段 evidence_refs：须保持中文业务说明（注释绝对门禁）。"
+      },
+      "minItems": 1,
+      "title": "证据引用",
+      "description": "相对路径列表；溯源用。"
+    },
+    "exports_for_ai": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "routing_hints",
+        "slot_filling_order",
+        "negative_examples",
+        "layer"
+      ],
+      "description": "layer 必须 hint；不得改 inputSchema。",
+      "properties": {
+        "layer": {
+          "type": "string",
+          "const": "hint",
+          "title": "分层",
+          "description": "fact|projection|hint|integrity。"
+        },
+        "routing_hints": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "title": "路由关键词",
+            "description": "Hint。"
+          },
+          "title": "路由关键词",
+          "description": "Hint。"
+        },
+        "slot_filling_order": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "title": "填槽顺序",
+            "description": "Hint。"
+          },
+          "title": "填槽顺序",
+          "description": "Hint。"
+        },
+        "negative_examples": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "title": "负例说法",
+            "description": "Hint。"
+          },
+          "title": "负例说法",
+          "description": "Hint。"
+        }
+      },
+      "title": "AI 路由 Hint"
+    },
+    "source_system": {
+      "type": "object",
+      "properties": {
+        "vendor": {
+          "type": "string",
+          "title": "厂商",
+          "description": "如金蝶云星空。"
+        },
+        "form_id": {
+          "type": "string",
+          "title": "表单 FormId",
+          "description": "源系统表单标识。"
+        },
+        "primary_endpoint_kind": {
+          "type": "string",
+          "title": "主端点类型",
+          "description": "如 ExecuteBillQuery。"
+        },
+        "endpoint_paths": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "title": "端点路径列表",
+            "description": "相对 path。"
+          },
+          "title": "端点路径列表",
+          "description": "相对 path。"
+        }
+      },
+      "title": "源系统信息",
+      "description": "厂商/FormId/端点。"
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "generator",
+        "generated_from",
+        "content_hash",
+        "inputs_digest"
+      ],
+      "description": "generator/generated_from/content_hash/inputs_digest。",
+      "properties": {
+        "generator": {
+          "type": "string",
+          "minLength": 1,
+          "title": "生成器",
+          "description": "程序标识。"
+        },
+        "generated_from": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "title": "来源清单",
+            "description": "相对路径证据列表。"
+          },
+          "title": "来源清单",
+          "description": "相对路径证据列表。"
+        },
+        "content_hash": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$",
+          "title": "内容哈希",
+          "description": "sha256 前缀；不含 integrity。"
+        },
+        "inputs_digest": {
+          "type": "string",
+          "minLength": 1,
+          "title": "输入摘要",
+          "description": "黄金或字段指纹。"
+        }
+      },
+      "title": "生成溯源"
+    },
+    "dataflow": {
+      "type": "array",
+      "description": "无跨点证据必须 []。",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "from",
+          "to"
+        ],
+        "properties": {
+          "from": {
+            "type": "object",
+            "required": [
+              "feature_id",
+              "field"
+            ],
+            "properties": {
+              "feature_id": {
+                "type": "string",
+                "title": "功能点 ID",
+                "description": "如 fp.lookup。"
+              },
+              "api_id": {
+                "type": "string",
+                "title": "API ID",
+                "description": "可选引用。"
+              },
+              "field": {
+                "type": "string",
+                "title": "字段键",
+                "description": "如 FNumber。"
+              }
+            },
+            "title": "数据流起点",
+            "description": "feature_id + field。"
+          },
+          "to": {
+            "type": "object",
+            "required": [
+              "feature_id",
+              "field"
+            ],
+            "properties": {
+              "feature_id": {
+                "type": "string",
+                "title": "功能点 ID",
+                "description": "如 fp.lookup。"
+              },
+              "api_id": {
+                "type": "string",
+                "title": "API ID",
+                "description": "可选引用。"
+              },
+              "field": {
+                "type": "string",
+                "title": "字段键",
+                "description": "如 FNumber。"
+              }
+            },
+            "title": "数据流终点",
+            "description": "feature_id + field。"
+          }
+        },
+        "title": "dataflow",
+        "description": "字段 dataflow：须保持中文业务说明（注释绝对门禁）。"
+      },
+      "title": "字段数据流"
+    },
+    "chains": {
+      "type": "array",
+      "description": "无证据必须 []；与 suggested_chains 分立。",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "chain_id",
+          "name",
+          "steps"
+        ],
+        "properties": {
+          "chain_id": {
+            "type": "string",
+            "title": "链路 ID",
+            "description": "稳定短码。"
+          },
+          "name": {
+            "type": "string",
+            "title": "名称",
+            "description": "人读短名。"
+          },
+          "steps": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "step_id",
+                "capability_id",
+                "feature_id"
+              ],
+              "properties": {
+                "step_id": {
+                  "type": "string",
+                  "title": "步骤 ID",
+                  "description": "链内唯一。"
+                },
+                "capability_id": {
+                  "type": "string",
+                  "title": "能力 ID",
+                  "description": "本叶或他叶 capability_id。"
+                },
+                "feature_id": {
+                  "type": "string",
+                  "title": "功能点 ID",
+                  "description": "如 fp.lookup。"
+                },
+                "input_bindings": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "to_field",
+                      "from_step_id",
+                      "from_field"
+                    ],
+                    "properties": {
+                      "to_field": {
+                        "type": "string",
+                        "title": "目标字段",
+                        "description": "本步入参字段。"
+                      },
+                      "from_step_id": {
+                        "type": "string",
+                        "title": "来源步骤",
+                        "description": "上游 step_id。"
+                      },
+                      "from_field": {
+                        "type": "string",
+                        "title": "来源字段",
+                        "description": "上游出参字段。"
+                      }
+                    },
+                    "title": "入参绑定",
+                    "description": "from_step/from_field 到 to_field。"
+                  },
+                  "title": "入参绑定",
+                  "description": "from_step/from_field 到 to_field。"
+                },
+                "on_success": {
+                  "type": "string",
+                  "title": "成功下一跳",
+                  "description": "step_id 或空。"
+                },
+                "on_failure": {
+                  "type": "string",
+                  "title": "失败下一跳",
+                  "description": "step_id 或空。"
+                }
+              },
+              "title": "步骤列表",
+              "description": "Hint 链为字符串；Fact chains 为对象数组。"
+            },
+            "title": "步骤列表",
+            "description": "Hint 链为字符串；Fact chains 为对象数组。"
+          }
+        },
+        "title": "chains",
+        "description": "字段 chains：须保持中文业务说明（注释绝对门禁）。"
+      },
+      "title": "结构化链路"
+    },
+    "integrity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ok",
+        "checks",
+        "checked_at"
+      ],
+      "description": "ok!=true 禁止注册。",
+      "properties": {
+        "ok": {
+          "type": "boolean",
+          "title": "是否通过",
+          "description": "布尔。"
+        },
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "ok"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "title": "检查项 ID",
+                "description": "如 G_DOC。"
+              },
+              "ok": {
+                "type": "boolean",
+                "title": "是否通过",
+                "description": "布尔。"
+              },
+              "detail": {
+                "type": "string",
+                "title": "检查说明",
+                "description": "失败原因或通过摘要。"
+              }
+            },
+            "title": "检查明细",
+            "description": "id/ok/detail 列表。"
+          },
+          "title": "检查明细",
+          "description": "id/ok/detail 列表。"
+        },
+        "checked_at": {
+          "type": "string",
+          "title": "检查时间",
+          "description": "ISO8601。"
+        }
+      },
+      "title": "过闸证明"
+    },
+    "generated_at": {
+      "type": "string",
+      "title": "生成时间",
+      "description": "ISO8601 UTC。"
+    },
+    "generator": {
+      "type": "string",
+      "title": "生成器标识",
+      "description": "可选；与 provenance.generator 可并存。"
+    },
+    "doc": {
+      "type": "object",
+      "title": "人机阅读地图",
+      "description": "绝对门禁：打开 CT 的第一站；见 capability.ct.ANNOTATION.md。",
+      "additionalProperties": false,
+      "required": [
+        "schema_ref",
+        "schema_version",
+        "how_to_read",
+        "layer_legend",
+        "section_index"
+      ],
+      "properties": {
+        "schema_ref": {
+          "type": "string",
+          "title": "协议引用",
+          "description": "通常 arw.capability.ct.v1。"
+        },
+        "schema_version": {
+          "type": "string",
+          "title": "实例声明的模版版本",
+          "description": "须与根 schema_version 一致（1.2.0）。"
+        },
+        "how_to_read": {
+          "type": "string",
+          "minLength": 20,
+          "title": "阅读指引",
+          "description": "告诉人/AI 先读哪几节、如何调度。"
+        },
+        "layer_legend": {
+          "type": "object",
+          "title": "分层图例",
+          "description": "fact/projection/hint/integrity 含义。",
+          "required": [
+            "fact",
+            "projection",
+            "hint",
+            "integrity"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "fact": {
+              "type": "string",
+              "title": "Fact",
+              "description": "证据机填；调用必信。"
+            },
+            "projection": {
+              "type": "string",
+              "title": "Projection",
+              "description": "由 Fact 派生的工具合同。"
+            },
+            "hint": {
+              "type": "string",
+              "title": "Hint",
+              "description": "路由暗示；不改 schema。"
+            },
+            "integrity": {
+              "type": "string",
+              "title": "Integrity",
+              "description": "闸门结果。"
+            }
+          }
+        },
+        "section_index": {
+          "type": "array",
+          "minItems": 8,
+          "title": "章节索引",
+          "description": "覆盖全部主要顶层键；便于全访问导航。",
+          "items": {
+            "type": "object",
+            "required": [
+              "key",
+              "title",
+              "layer"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "key": {
+                "type": "string",
+                "title": "顶层键",
+                "description": "如 feature_points。"
+              },
+              "title": {
+                "type": "string",
+                "title": "中文节名",
+                "description": "人读。"
+              },
+              "layer": {
+                "type": "string",
+                "enum": [
+                  "fact",
+                  "projection",
+                  "hint",
+                  "integrity"
+                ],
+                "title": "所属层",
+                "description": "分层标注。"
+              }
+            },
+            "title": "章节索引",
+            "description": "全访问导航。"
+          }
+        }
+      }
+    }
+  },
+  "$comment": "ARW Capability CT Schema 1.2.0 — 全属性须含 title+description（中文）；实例必须含 doc；每次逆向产出须过 G_DOC。规范：capability.ct.ANNOTATION.md"
+}

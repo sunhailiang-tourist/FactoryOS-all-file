@@ -1,0 +1,2 @@
+{'trs': 18, 'loading': True, 'txt': '上海光梭未来100 上海光梭未来 孙海亮 应用菜单应用菜单社区知识员工任岗 - 新增 员工任岗信息列表 新版主页 CN新版主页 !按钮完成取消制作卡片添加卡片编辑方案常用功能展开展开暂无内容立即添加最近更新:2026-11-16-15:18:13人人报销展开展开取数时间：11-14 16:000未还款的费用申请单0未还款的出差申请单0审核中的差旅费报销单待办任务查看全部(0)查看全部展开展开很抱歉'}
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/.browser-use/screenshots/0018.jpg

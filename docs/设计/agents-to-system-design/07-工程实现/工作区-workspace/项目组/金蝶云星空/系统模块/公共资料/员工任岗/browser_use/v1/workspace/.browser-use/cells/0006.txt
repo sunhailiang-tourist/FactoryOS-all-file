@@ -1,0 +1,4 @@
+JINDIE_USERNAME: None
+JINDIE_URL: None
+pw length: 9
+username matches 孙海亮: False

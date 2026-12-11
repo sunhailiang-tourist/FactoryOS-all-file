@@ -1,0 +1,3 @@
+True 1
+... : auto; width: 1160px; margin: 0px 9px 0px 19px; padding: 0px; position: relative; min-height: inherit;" data-kdformid="BD_NEWSTAFF" data-sync="false" data-attdata="{&quot;id&quot;:&quot;48e91a0c-7d5b
+tabs: [{'cls': 'k-tabstrip-wrapper', 'text': '员工任岗 - 新增\xa0新版主页  CN新版主页 !按钮完成取消制作卡片添加卡片编辑'}, {'cls': 'k-widget k-header k-tabstrip k-floatwrap k-tabstrip-top CloudProductTabsHeader', 'text': '员工任岗 - 新增\xa0新版主页  CN新版主页 !按钮完成取消制作卡片添加卡片编辑'}, {'cls': 'k-tabstrip-items k-reset kdMainTabsHeaderExtend', 'text': '员工任岗 - 新增'}, {'cls': 'k-item k-state-default k-last contentHeadEL kd_sortable k-tab-on-top k-state-active', 'text': '员工任岗 - 新增'}, {'cls': 'k-content k-state-active kd-tab-form-container-ui-fluid', 'text': '员工任岗信息\xa0新增新增复制保存保存暂存提交提交撤销审核审核反审核业务操作禁用反禁'}]

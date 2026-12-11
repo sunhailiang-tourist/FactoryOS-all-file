@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "mwudrbgp-zd39wx",
+      "amount": 254,
+      "purpose": "哈森工业同事协同辅助下午茶",
+      "date": "2026-11-24",
+      "createdAt": 1795505739721,
+      "reimbursed": true,
+      "tags": [],
+      "remarks": [],
+      "payments": [
+        {
+          "id": "mwudrklv-ag1pfo",
+          "name": "11-24-254.jpg",
+          "relativePath": "2026/11/24/哈森工业同事协同辅助下午茶/付款截图/11-24-254.jpg",
+          "mime": "image/jpeg",
+          "addedAt": 1795505751571
+        }
+      ],
+      "invoices": [
+        {
+          "id": "mwuds2k3-d05obo",
+          "name": "coffe-254.pdf",
+          "relativePath": "2026/11/24/哈森工业同事协同辅助下午茶/发票/coffe-254.pdf",
+          "mime": "application/pdf",
+          "addedAt": 1795505774835
+        }
+      ]
+    },
+    {
+      "id": "mwudn8zd-lbwcxz",
+      "amount": 550,
+      "purpose": "团建聚餐",
+      "date": "2026-11-20",
+      "createdAt": 1795505549881,
+      "reimbursed": true,
+      "tags": [],
+      "remarks": [],
+      "payments": [
+        {
+          "id": "mwudnhfg-00i2w8",
+          "name": "11-20-550.jpg",
+          "relativePath": "2026/11/20/团建聚餐/付款截图/11-20-550.jpg",
+          "mime": "image/jpeg",
+          "addedAt": 1795505560828
+        }
+      ],
+      "invoices": [
+        {
+          "id": "mwudsda9-4qz0sm",
+          "name": "èé¤-550.pdf",
+          "relativePath": "2026/11/20/团建聚餐/发票/èé¤-550.pdf",
+          "mime": "application/pdf",
+          "addedAt": 1795505788738
+        }
+      ]
+    },
+    {
+      "id": "mwon2d0x-ks9qb7",
+      "amount": 143,
+      "purpose": "团建咖啡",
+      "date": "2026-11-19",
+      "createdAt": 1795158574449,
+      "reimbursed": true,
+      "tags": [],
+      "remarks": [],
+      "payments": [
+        {
+          "id": "mwudmql8-rzftbt",
+          "name": "11-19-143.jpg",
+          "relativePath": "2026/11/19/团建咖啡/付款截图/11-19-143.jpg",
+          "mime": "image/jpeg",
+          "addedAt": 1795505526044
+        }
+      ],
+      "invoices": [
+        {
+          "id": "mwudsp44-her978",
+          "name": "coffe-335.pdf",
+          "relativePath": "2026/11/19/团建咖啡/发票/coffe-335.pdf",
+          "mime": "application/pdf",
+          "addedAt": 1795505804068
+        }
+      ]
+    },
+    {
+      "id": "mwon34sd-enup3p",
+      "amount": 63,
+      "purpose": "团建咖啡",
+      "date": "2026-09-09",
+      "createdAt": 1795158610429,
+      "reimbursed": false,
+      "tags": [],
+      "remarks": [],
+      "payments": [
+        {
+          "id": "mwudmilp-daeo2a",
+          "name": "9-9-63.jpg",
+          "relativePath": "2026/09/09/团建咖啡/付款截图/9-9-63.jpg",
+          "mime": "image/jpeg",
+          "addedAt": 1795505515693
+        }
+      ],
+      "invoices": []
+    },
+    {
+      "id": "mwon45bm-bo64vk",
+      "amount": 63,
+      "purpose": "团建咖啡",
+      "date": "2026-09-04",
+      "createdAt": 1795158657778,
+      "reimbursed": false,
+      "tags": [],
+      "remarks": [],
+      "payments": [
+        {
+          "id": "mwudmap2-7fku78",
+          "name": "9-4-63.jpg",
+          "relativePath": "2026/09/04/团建咖啡/付款截图/9-4-63.jpg",
+          "mime": "image/jpeg",
+          "addedAt": 1795505505446
+        }
+      ],
+      "invoices": []
+    },
+    {
+      "id": "mwon4pf8-vokttl",
+      "amount": 66,
+      "purpose": "团建咖啡",
+      "date": "2026-08-19",
+      "createdAt": 1795158683828,
+      "reimbursed": false,
+      "tags": [],
+      "remarks": [],
+      "payments": [
+        {
+          "id": "mwudm2ew-rns7ql",
+          "name": "8-19-66.jpg",
+          "relativePath": "2026/08/19/团建咖啡/付款截图/8-19-66.jpg",
+          "mime": "image/jpeg",
+          "addedAt": 1795505494712
+        }
+      ],
+      "invoices": []
+    },
+    {
+      "id": "mx423owe-cjoui8",
+      "amount": 136,
+      "purpose": "团建咖啡",
+      "date": "2026-11-30",
+      "createdAt": 1796090823374,
+      "reimbursed": false,
+      "tags": [],
+      "remarks": [],
+      "payments": [],
+      "invoices": []
+    },
+    {
+      "id": "mx8crjor-w544me",
+      "amount": 94,
+      "purpose": "团建咖啡",
+      "date": "2026-12-04",
+      "createdAt": 1796350597227,
+      "reimbursed": false,
+      "tags": [],
+      "remarks": [],
+      "payments": [],
+      "invoices": []
+    }
+  ],
+  "monthTags": {}
+}

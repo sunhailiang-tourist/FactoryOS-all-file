@@ -1,0 +1,1232 @@
+[
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kdcss.min.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kdcss.standard.min.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/Content/themes/images/cloud_loading_galaxy.gif?p=1"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/socket.io/socket.io.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kdUtils.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/require-min.js"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/Script/kd/global/KDRes_2052.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kdcss.min.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kdcss.standard.min.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/Content/themes/images/cloud_loading_galaxy.gif?p=1"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/Content/themes/images/cloud_loading_galaxy.gif?p=1"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kdcss.standard.min.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kdcss.min.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/socket.io/socket.io.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/socket.io/socket.io.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kdUtils.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kdUtils.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/Script/kd/global/KDRes_2052.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/Script/kd/global/KDRes_2052.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/require-min.js"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/require-min.js"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kdformjsloader.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kdformjsloader.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kdformjsloader.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/index.aspx"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/index.aspx"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kdcss.min.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kdcss.min.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kdcss.min.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kdcss.standard.min.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kdcss.standard.min.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kdcss.standard.min.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kd.ui.login.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/forgeRSA/forge.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kdUtils.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kdUtils.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kdUtils.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/require-min.js"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/require-min.js"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/require-min.js"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/Script/kd/global/KDRes_2052.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/Script/kd/global/KDRes_2052.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/Script/kd/global/KDRes_2052.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/js/ca/topca.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/Content/themes/images/cloud_loading_galaxy.gif"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/index.aspx"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/js/ca/topca.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/js/ca/topca.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/Content/themes/images/cloud_loading_galaxy.gif"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kd.ui.login.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kd.ui.login.css?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/Content/themes/images/cloud_loading_galaxy.gif"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/forgeRSA/forge.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/forgeRSA/forge.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kdformjsloader_slogin.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kdformjsloader_slogin.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kdformjsloader_slogin.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/jquery/jquery.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/jquery/jquery.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/jquery/jquery.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/LangRes/MlResource_2052.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.virtuallist.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.dateinput.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.window.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.dropdownlist.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.listview.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.button.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.tooltip.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.autocomplete.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.core.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/LangRes/MlResource_2052.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/LangRes/MlResource_2052.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.virtuallist.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.virtuallist.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.dateinput.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.dateinput.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.window.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.window.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.dropdownlist.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.dropdownlist.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.listview.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.listview.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.button.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.button.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.tooltip.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.tooltip.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.autocomplete.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.autocomplete.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.core.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.core.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/cultures/kendo.culture.en-US.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/cultures/kendo.culture.zh-CN.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/messages/kendo.messages.zh-CN.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/messages/kendo.messages.zh-CN.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/messages/kendo.messages.zh-CN.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.data.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/cultures/kendo.culture.en-US.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/cultures/kendo.culture.en-US.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/cultures/kendo.culture.zh-CN.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/cultures/kendo.culture.zh-CN.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.draganddrop.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.list.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.mobile.scroller.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.draganddrop.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.draganddrop.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.editable.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.selectable.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.popup.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.data.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.data.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.mobile.scroller.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.mobile.scroller.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.editable.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.editable.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.selectable.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.selectable.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.popup.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.popup.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.list.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.list.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.userevents.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.data.odata.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.data.xml.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.fx.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.userevents.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.userevents.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.data.odata.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.data.odata.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.data.xml.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.data.xml.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.fx.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.fx.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.datepicker.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.numerictextbox.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.validator.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.binder.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.datepicker.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.datepicker.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.numerictextbox.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.numerictextbox.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.validator.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.validator.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.binder.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.binder.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.calendar.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.calendar.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/thirdpart/kendo/kendo.calendar.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/k3cloud.slogin.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/k3cloud.slogin.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/k3cloud.slogin.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.ClienterService.GetServerCommonConfig.common.kdsvc"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kd/plugins/Kingdee.EntryRole.HTML5.Plugin.css?ver=9.0.553.12_1.0"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kd/plugins/Kingdee.EntryRole.HTML5.Refrences.js?ver=9.0.553.12_1.0"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kd/plugins/Kingdee.EntryRole.HTML5.Plugin.js?ver=9.0.553.12_1.0"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kd/plugins/QingboardRefresh.Plugin.js?ver=9.0.553.12_1.0"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kd/plugins/Kingdee.EntryRole.HTML5.Plugin.css?ver=9.0.553.12_1.0"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/kd/plugins/Kingdee.EntryRole.HTML5.Plugin.css?ver=9.0.553.12_1.0"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kd/plugins/Kingdee.EntryRole.HTML5.Refrences.js?ver=9.0.553.12_1.0"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kd/plugins/Kingdee.EntryRole.HTML5.Refrences.js?ver=9.0.553.12_1.0"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kd/plugins/Kingdee.EntryRole.HTML5.Plugin.js?ver=9.0.553.12_1.0"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kd/plugins/Kingdee.EntryRole.HTML5.Plugin.js?ver=9.0.553.12_1.0"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kd/plugins/QingboardRefresh.Plugin.js?ver=9.0.553.12_1.0"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/script/kd/plugins/QingboardRefresh.Plugin.js?ver=9.0.553.12_1.0"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/images/kd_icon_extend.png?version=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/images/scan-guid.png"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/images/kd_icon.png"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/images/kd_icon_extend.png?version=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/images/kd_icon_extend.png?version=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/images/kd_icon.png"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/images/kd_icon.png"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/images/biz/International/kdcloud_login_bg.png?version=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/images/biz/International/kingdee_icon.png?version=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/images/biz/International/kdcloud_login_bg.png?version=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/images/biz/International/kingdee_icon.png?version=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/images/biz/International/kingdee_icon.png?version=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.ClienterService.GetServerCommonConfig.common.kdsvc"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "https://localhost:8022/RunningProcessCallback.kcapi?Kingdee.BOS.DeskClient.WinService&clientproxycallback=jQuery371059013117393316_1792487337906&_=1792487337907"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.Account.AccountService.GetDataCenterList.common.kdsvc"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.ClienterService.GetServerCommonConfig.common.kdsvc"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/images/scan-guid.png"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/images/scan-guid.png"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/images/biz/International/kdcloud_login_bg.png?version=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.Account.AccountService.GetDataCenterList.common.kdsvc"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.Account.AccountService.GetDataCenterLoginLanguages.common.kdsvc"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.Account.AccountService.GetDataCenterList.common.kdsvc"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/js/ca/topEsa.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/js/ca/topEsa.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/js/ca/topEsa.min.js?ver=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.Account.AccountService.GetDataCenterLoginLanguages.common.kdsvc"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/images/biz/International/kdcloud_login_bg.png?v=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/images/biz/International/kingdee_icon.png?v=9.0.553.12"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DataCenterService.InitializeHtml5MainConsoleInner.common.kdsvc"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.Account.AccountService.GetDataCenterLoginLanguages.common.kdsvc"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/images/biz/International/kingdee_icon.png?v=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/images/biz/International/kingdee_icon.png?v=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/images/biz/International/kdcloud_login_bg.png?v=9.0.553.12"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "GET",
+    "url": "http://58.210.201.106:8090/k3cloud/images/biz/International/kdcloud_login_bg.png?v=9.0.553.12"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DataCenterService.InitializeHtml5MainConsoleInner.common.kdsvc"
+  },
+  {
+    "kind": "request",
+    "status": null,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.Account.AccountService.GetLoginTabInfo.common.kdsvc"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DataCenterService.InitializeHtml5MainConsoleInner.common.kdsvc"
+  },
+  {
+    "kind": "response",
+    "status": 200,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.Account.AccountService.GetLoginTabInfo.common.kdsvc"
+  },
+  {
+    "kind": "request-finished",
+    "status": null,
+    "method": "POST",
+    "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.Account.AccountService.GetLoginTabInfo.common.kdsvc"
+  }
+]

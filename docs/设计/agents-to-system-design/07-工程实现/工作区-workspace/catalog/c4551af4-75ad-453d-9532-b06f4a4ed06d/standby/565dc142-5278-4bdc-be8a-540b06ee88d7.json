@@ -1,0 +1,19 @@
+{
+  "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+  "node_id": "565dc142-5278-4bdc-be8a-540b06ee88d7",
+  "name": "库存检验控制码",
+  "path": "金蝶云星空/质量管理/基础资料/库存检验控制码",
+  "verb": "QM_STKQCCTRLCODE",
+  "form_id": "QM_STKQCCTRLCODE",
+  "confuse_with": "有 FormId；是否独立闭环请业务裁定后勾选",
+  "provenance": {
+    "source": "sql:T_META_CONSOLEDETAIL:QM_STKQCCTRLCODE",
+    "confidence": "catalog_metadata",
+    "candidate_closed_loop": false,
+    "note": "candidates≠truth；须人工升待命"
+  },
+  "probe": {},
+  "reconcile": {},
+  "lifecycle": "standby",
+  "promoted_by": "actor_it"
+}

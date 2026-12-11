@@ -1,0 +1,1964 @@
+{
+  "T_BD_MATERIAL": [
+    {
+      "COLUMN_NAME": "FMATERIALID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FNUMBER",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 80,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FOLDNUMBER",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 80,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMNEMONICCODE",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 20,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FMASTERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FMATERIALGROUP",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCREATEORGID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FUSEORGID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCREATORID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCREATEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FMODIFIERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMODIFYDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FDOCUMENTSTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FFORBIDSTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FAPPROVERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FAPPROVEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FFORBIDDERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FFORBIDDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FIMAGE",
+      "DATA_TYPE": "image",
+      "CHARACTER_MAXIMUM_LENGTH": 2147483647,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FPLMMATERIALID",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 50,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FMATERIALSRC",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FIMAGEFILESERVER",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FIMGSTORAGETYPE",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FISSALESBYNET",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FIsAutoAllocate",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSPUID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPinYin",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 500,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FREFSTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    }
+  ],
+  "T_BD_MATERIAL_L": [
+    {
+      "COLUMN_NAME": "FPKID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMATERIALID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLOCALEID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FNAME",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FSPECIFICATION",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 510,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FDESCRIPTION",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 510,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FUSEORGID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FFORBIDREASON",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "YES"
+    }
+  ],
+  "T_BD_CUSTOMER": [
+    {
+      "COLUMN_NAME": "FCUSTID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMASTERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FNUMBER",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 30,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FDOCUMENTSTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCOUNTRY",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPROVINCIAL",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FADDRESS",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FZIP",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 30,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FWEBSITE",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FTEL",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 80,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FFAX",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 50,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FTAXREGISTERCODE",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 50,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FGROUPCUSTID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSUPPLIERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FTRADINGCURRID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSALDEPTID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSALGROUPID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSELLER",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FTRANSLEADTIME",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRICELISTID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FDISCOUNTLISTID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSETTLETYPEID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FRECEIVECURRID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FRECCONDITIONID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FISCREDITCHECK",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FTAXRATE",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FFORBIDSTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCREATEORGID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FUSEORGID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCREATORID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCREATEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FMODIFIERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMODIFYDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FAPPROVERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FAPPROVEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FFORBIDDERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FFORBIDDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FTAXTYPE",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCUSTTYPEID",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRIMARYGROUP",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FCOMPANYSCALE",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCOMPANYNATURE",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCOMPANYCLASSIFY",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCORRESPONDORGID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRIORITY",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FINVOICETYPE",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FISDEFPAYER",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCPADMINCODE",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 30,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FISGROUP",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FISTRADE",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FINVOICEADDRESS",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FUNCHECKEXPECTQTY",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLEGALPERSON",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FREGISTERFUND",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FFOUNDDATE",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FSOCIALCRECODE",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FREGISTERADDRESS",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FISGROUPTAG",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FDOMAINS",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FSCOPE",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 2000,
+      "IS_NULLABLE": "NO"
+    }
+  ],
+  "T_BD_CUSTOMER_L": [
+    {
+      "COLUMN_NAME": "FPKID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCUSTID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLOCALEID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FNAME",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSHORTNAME",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FDESCRIPTION",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    }
+  ],
+  "T_SAL_PRICELIST": [
+    {
+      "COLUMN_NAME": "FID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FNUMBER",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 30,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSALEORGID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCARRIAGECLAUSE",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCHARGECLAUSE",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FISINCLUDEDTAX",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FISLIMITCUSTOMER",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FISLIMITSALESMAN",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCURRENCYID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FDOCUMENTSTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FEFFECTIVEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FEXPIRYDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FUSEORGID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCREATORID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCREATEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMODIFIERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMODIFYDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FAPPROVERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FAPPROVEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FFORBIDSTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FFORBIDERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FFORBIDDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FPRICEOBJECT",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 20,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLIMITSALESMAN",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 20,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLIMITCUSTOMER",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 20,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMASTERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FAUDITSTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRICETYPE",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FISNOTCHECKPRICE",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    }
+  ],
+  "T_SAL_PRICELISTENTRY": [
+    {
+      "COLUMN_NAME": "FENTRYID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSEQ",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FTYPEID",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMATERIALTYPEID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMATERIALID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FAUXPROPID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRICEUNITID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRICEBASE",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FTOQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRICE",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FDOWNPRICE",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FEFFECTIVEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FEXPRIYDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FFORBIDSTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FFORBIDERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FFORBIDDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FROWAUDITSTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FUNITID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FFROMQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRICEPLAN",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FDEFBASEDATAO",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FDEFBASEDATAT",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FDEFASSISTANTO",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FDEFASSISTANTT",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FDEFTEXTO",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FDEFTEXTT",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FBOMID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FLOT",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FLOT_TEXT",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FDEFAULTPRICEO",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FDEFAULTPRICET",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMATERIALGROUPID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMAPID",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    }
+  ],
+  "T_STK_INVENTORY": [
+    {
+      "COLUMN_NAME": "FID",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSTOCKORGID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FKEEPERTYPEID",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FKEEPERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FOWNERTYPEID",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FOWNERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSTOCKID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSTOCKLOCID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FAUXPROPID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSTOCKSTATUSID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLOT",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FBOMID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMTONO",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPROJECTNO",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 30,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRODUCEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FEXPIRYDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FBASEUNITID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FBASEQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FBASELOCKQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSECQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSECLOCKQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSTOCKUNITID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMATERIALID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLOCKQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSECUNITID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FOBJECTTYPEID",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FBASEAVBQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FAVBQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSECAVBQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FUPDATETIME",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCOMBINEID",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 8000,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FISEFFECTIVED",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLASTMODIFY",
+      "DATA_TYPE": "timestamp",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FEXPIRYDAYS",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    }
+  ],
+  "T_SAL_ORDER": [
+    {
+      "COLUMN_NAME": "FID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FBILLTYPEID",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FBILLNO",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 30,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCUSTID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSALEORGID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSALEGROUPID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSALEDEPTID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSALERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCREATORID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCREATEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMODIFIERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMODIFYDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FDOCUMENTSTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FAPPROVERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FAPPROVEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FCLOSESTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCLOSERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCLOSEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FCANCELSTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCANCELLERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCANCELDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FRECEIVEID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSETTLEID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCHARGEID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FVERSIONNO",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 30,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCHANGEREASON",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCHANGEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FCHANGERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FNOTE",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FBUSINESSTYPE",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 20,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FHEADLOCID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FHEADLOCADDRESS",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FHEADDELIVERYWAY",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCOUNTRY",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FRECEIVEADDRESS",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCREDITCHECKRESULT",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FOBJECTTYPEID",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FFINALVERSION",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FORIGINALFID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCORRESPONDORGID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FRECCONTACTID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FNETORDERBILLNO",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FNETORDERBILLID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FISINIT",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FOPPID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSALEPHASEID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FISMOBILE",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSIGNSTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMANUALCLOSE",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLinkMan",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 100,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLinkPhone",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 100,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSOFROM",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 20,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCONTRACTTYPE",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 20,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCONTRACTID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FISUSEOEMBOMPUSH",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FXPKID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCLOSEREASON",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 1000,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FISUSEDRPSALEPOPUSH",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FISCREATESTRAIGHTOUTIN",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRESETBASE1",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRESETBASE2",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRESETASSISTANT1",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRESETASSISTANT2",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    }
+  ],
+  "T_SAL_ORDERENTRY": [
+    {
+      "COLUMN_NAME": "FENTRYID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSEQ",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMAPID",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 30,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FMAPNAME",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 80,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FMATERIALID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FAUXPROPID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FBOMID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FUNITID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FBASEUNITID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FBASEUNITQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FNOTE",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMRPFREEZESTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FFREEZEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FFREEZERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMRPTERMINATESTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FTERMINATERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FTERMINATESTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FTERMINATEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FMRPCLOSESTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLOT",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FCHANGEFLAG",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 20,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSTOCKORGID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSTOCKID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLOCKQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLOCKFLAG",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FOWNERTYPEID",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FOWNERID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLOT_TEXT",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRODUCEDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FEXPIRYDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FEXPUNIT",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FEXPPERIOD",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FRETURNTYPE",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 20,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FBFLOWID",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 36,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPRIORITY",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FMTONO",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 255,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FRESERVETYPE",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FPLANDELIVERYDATE",
+      "DATA_TYPE": "datetime",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "COLUMN_NAME": "FDELIVERYSTATUS",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FOLDQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FPROMOTIONMATCHTYPE",
+      "DATA_TYPE": "varchar",
+      "CHARACTER_MAXIMUM_LENGTH": 20,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSUPPLYORGID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FNETORDERENTRYID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSTOCKUNITID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSTOCKQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSTOCKBASEQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FLEFTQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FINSTOCKPRICE",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSOSTOCKID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FSOSTOCKLOCALID",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FBarcode",
+      "DATA_TYPE": "nvarchar",
+      "CHARACTER_MAXIMUM_LENGTH": 50,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FBranchId",
+      "DATA_TYPE": "bigint",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FRetailSaleProm",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FALLAMOUNTEXCEPTDISCOUNT",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMATERIALGROUP",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "F_UN_JOINPREPICKBASEQTY",
+      "DATA_TYPE": "decimal",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMANUALROWCLOSE",
+      "DATA_TYPE": "char",
+      "CHARACTER_MAXIMUM_LENGTH": 1,
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "COLUMN_NAME": "FMATERIALGROUPBYMAT",
+      "DATA_TYPE": "int",
+      "CHARACTER_MAXIMUM_LENGTH": null,
+      "IS_NULLABLE": "NO"
+    }
+  ]
+}

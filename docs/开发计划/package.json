@@ -1,0 +1,11 @@
+{
+  "name": "devplan",
+  "private": true,
+  "scripts": {
+    "dev:server": "npm run dev --prefix server",
+    "dev:web": "npm run dev --prefix web",
+    "build": "npm run build --prefix web",
+    "start": "npm run start --prefix server",
+    "migrate:json": "npm run migrate:json --prefix server"
+  }
+}

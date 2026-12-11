@@ -1,0 +1,160 @@
+[ok] click [6540] menuitem "审核 " -> page changed
+click 审核: 
+kd-mouseover-el kd-menubar :: 返回数据过滤刷新新增新增复制打开删除提交提交审核审核反审核业务操作禁用反禁用分配取消分配分配日志查询同步批改文本翻译s-HR同步强制更新s-HR数据s-HR同步日志选项选项打印预览打印打印所选单据预览预览所选单据引入引入引入模板设置引出引出格式设置按列表引出数据按引出模板引出数据按引入模板引出数据附件流式配置业务查询退出返回数据过滤刷新新增新增复制打开删除提交提交审核审核反审核业务操作禁用反禁用分配取消分配分配日志查询同步批改文本翻译s-HR同步强制更新s-HR数据s-HR同步日志选项选项打印预览打印打印所选单据预览预览所选单据引入引入引入模板设置引出引出格式设置按列表引出数据按引出模板引出数据按引入模板引出数据附件流式配置业务查询退出
+kd-menu k-widget k-reset k-header k-menu k-menu-ho :: 返回数据过滤刷新新增新增复制打开删除提交提交审核审核反审核业务操作禁用反禁用分配取消分配分配日志查询同步批改文本翻译s-HR同步强制更新s-HR数据s-HR同步日志选项选项打印预览打印打印所选单据预览预览所选单据引入引入引入模板设置引出引出格式设置按列表引出数据按引出模板引出数据按引入模板引出数据附件流式配置业务查询退出返回数据过滤刷新新增新增复制打开删除提交提交审核审核反审核业务操作禁用反禁用分配取消分配分配日志查询同步批改文本翻译s-HR同步强制更新s-HR数据s-HR同步日志选项选项打印预览打印打印所选单据预览预览所选单据引入引入引入模板设置引出引出格式设置按列表引出数据按引出模板引出数据按引入模板引出数据附件流式配置业务查询退出
+k-item k-state-default kdmenuitem kdmenuitem-split :: 返回数据过滤刷新新增新增复制打开删除提交提交审核审核反审核业务操作禁用反禁用分配取消分配分配日志查询同步批改文本翻译s-HR同步强制更新s-HR数据s-HR同步日志选项选项打印预览打印打印所选单据预览预览所选单据引入引入引入模板设置引出引出格式设置按列表引出数据按引出模板引出数据按引入模板引出数据附件流式配置业务查询退出
+kdmenuitem-content kdmenuitem-content-customize tb :: 
+k-item k-state-default kdmenuitem kdmenuitem-butto :: 过滤
+kdmenuitem-content  :: 过滤
+k-item k-state-default kdmenuitem kdmenuitem-butto :: 刷新
+kdmenuitem-content  :: 刷新
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhUShVIlRQISF7IScnIXsjI1Une1AnUiJ7UVFRUVJRIichI1UncyEhenMhIWJYU3MhISlzISFTVVVUJyAnIXskJ1MleyNTIiR7J1MoIHsoVFUmfn4mUyYiVFBzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=
+[5575] file "abe5e5a9-7de1-45da-b081-e17e7c27b0dc-FPHOTO-EDITOR_file" (hidden)
+[539] link "上海光梭未来"
+[545] link "孙海亮"
+[546] link "在线客服"
+[547] link "帮助"
+[548] link "消息"
+[530] textbox
+[531] textbox
+[532] textbox
+[553] tab
+[1085] tab
+[4748] tab "员工任岗 - 新增"
+[6450] tab "员工任岗信息列表" selected
+[6740] menuitem
+[6500] menuitem "过滤"
+[6504] menuitem "刷新"
+[6508] menuitem
+[6511] menuitem "新增 "
+[6527] menuitem "删除"
+[6531] menuitem "提交 "
+[6540] menuitem "审核 "
+[6552] menuitem
+[6555] menuitem "业务操作 "
+[6597] menuitem
+[6600] menuitem "选项 "
+[6671] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[7748] combobox "员工任岗编码" = "员工任岗编码" collapsed
+[7749] button "select"
+[7836] listbox
+包含
+[7873] textbox "请输入关键字后回车查询"
+[7924] combobox "员工名称" = "员工名称" collapsed
+[7925] button "select"
+[8017] listbox
+包含
+[8054] textbox "请输入关键字后回车查询"
+[7032] link
+保存 重置 分组查询
+[7126] textbox
+分组维度
+[7137] listbox
+组织部门
+[7153] link "查询"
+[8567] treeitem "全部" expanded selected
+[8575] treeitem "上海光梭未来" expanded selected
+[8584] treeitem "业务部（BM000012）" selected
+[8589] treeitem "仓储部（BM000013）" selected
+[8594] treeitem "采购部（BM000014）" selected
+[8599] treeitem "财务部（BM000016）" selected
+[8604] treeitem "太仓制造部（BM000031）" selected
+[8609] treeitem "钣金生产部（BM000032）" selected
+[7429] separator = "50"
+[8823] link "设置"
+[8709] link
+[8684] checkbox unchecked
+[8828] link "设置"
+[8713] link "员工编码"
+[8833] link "设置"
+[8717] link "员工"
+[8838] link "设置"
+[8721] link "来源于s-HR"
+[8843] link "设置"
+[8725] link "员工任岗编码"
+[8848] link "设置"
+[8729] link "所属部门"
+[8853] link "设置"
+[8733] link "就任岗位"
+[8858] link "设置"
+[8737] link "HR职员任职"
+[8863] link "设置"
+[8741] link "禁用状态"
+[8868] link "设置"
+[8745] link "数据状态"
+[8873] link "设置"
+[8749] link "负责人岗位"
+[9291] checkbox unchecked
+X 否
+[9301] link
+否 否 暂存 否
+[9317] checkbox unchecked
+否
+[9327] link
+否 否 暂存 否
+[9343] checkbox unchecked
+0001 肖启波 否
+[9353] link "0001_GW000093_1"
+业务部 销售员 否 否 已审核 否
+[9369] checkbox unchecked
+004 马腾 否
+[9379] link "004_GW000096_1"
+采购部 采购员 否 否 已审核 否
+[9395] checkbox unchecked
+005 薛桂红 否
+[9405] link "005_GW000097_1"
+财务部 财务经理 否 否 已审核 否
+[9421] checkbox unchecked
+006 洪忠 否
+[9431] link "006_GW000098_1"
+财务部 财务总监 否 否 已审核 否
+[9447] checkbox unchecked
+011 王立标 否
+[9457] link "011_GW000096_1"
+采购部 采购员 否 否 已审核 否
+[9473] checkbox unchecked
+019 刘子章 否
+[9483] link "019_GW000093_1"
+业务部 销售员 否 否 创建 否
+[9499] checkbox unchecked
+220 刘站业 否
+[9509] link "220_GW000123_1"
+钣金生产部 生产 否 否 已审核 否
+[9525] checkbox unchecked
+HB001 杜成萍 否
+... 3 lines cut here (bu.state(max=30000) or js(...))
+JM01 陈玲玲 否
+[9561] link "JM01_GW000095_1"
+仓储部 仓管员 否 否 已审核 否
+[9577] checkbox unchecked
+ks1 宋连海 否
+[9587] link "ks1_GW000093_1"
+业务部 销售员 否 否 已审核 否
+[9603] checkbox unchecked
+KS102 陈波 否
+[9613] link "KS102_GW000096_1"
+采购部 采购员 否 否 已审核 否
+[9629] checkbox unchecked
+LX205 吴月 否
+[9639] link "LX205_GW000095_1"
+仓储部 仓管员 否 否 已审核 否
+[9655] checkbox unchecked
+LX207 沈宗富 否
+[9665] link "LX207_GW000122_1"
+太仓制造部 生产 否 否 已审核 否
+已选 0 行
+第
+[7271] textbox = "1"
+1 页 / * 页
+每页显示
+[7285] combobox = "15" collapsed
+[7286] button "select"
+行/
+共*行
+没有选择任何数据，请先选择数据！
+*[9870] button "确定"
+[533] textbox
+[534] textbox
+[535] textbox
+[/state]

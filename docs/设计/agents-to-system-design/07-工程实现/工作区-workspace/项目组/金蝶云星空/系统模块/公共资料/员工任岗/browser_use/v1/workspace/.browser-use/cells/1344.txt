@@ -1,0 +1,8 @@
+{'i': 0, 'tag': 'A', 'cls': 'type-link kd-text-ellipsis type-link-kd-text-ellip', 'x': 641, 'y': 373, 'w': 95, 'h': 34}
+{'i': 1, 'tag': 'SPAN', 'cls': 'kd-grid-cellspan kd-grid-linktd   ', 'x': 639, 'y': 373, 'w': 99, 'h': 34}
+{'i': 2, 'tag': 'TD', 'cls': '', 'x': 639, 'y': 373, 'w': 100, 'h': 35}
+{'i': 3, 'tag': 'TR', 'cls': 'k-alt', 'x': 311, 'y': 373, 'w': 1028, 'h': 35}
+{'i': 4, 'tag': 'TBODY', 'cls': '', 'x': 311, 'y': 268, 'w': 1028, 'h': 525}
+{'i': 5, 'tag': 'TABLE', 'cls': 'k-selectable', 'x': 311, 'y': 268, 'w': 1028, 'h': 525}
+{'i': 6, 'tag': 'DIV', 'cls': 'k-virtual-scrollable-wrap', 'x': 311, 'y': 268, 'w': 854, 'h': 416}
+{'i': 7, 'tag': 'DIV', 'cls': 'k-grid-content k-auto-scrollable', 'x': 311, 'y': 268, 'w': 865, 'h': 416}

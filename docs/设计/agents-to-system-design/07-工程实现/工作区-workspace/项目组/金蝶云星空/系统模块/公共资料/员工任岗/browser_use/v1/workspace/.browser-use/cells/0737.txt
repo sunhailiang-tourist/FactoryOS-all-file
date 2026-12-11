@@ -1,0 +1,73 @@
+[ok] click [3951] menuitem "反审核" -> page changed
+[ok] click [3951] menuitem "反审核" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=WWt2WWZmSklZZmZuWWZmOGhqZmg7ZmhhZjhtbGFoaGxlYWw4bGphZTk7OTZpZmxpbTplWWZmYFlmZkg%2BOVlmZm5ZZmZlazo6ZzprN2FrazZnYWg3OGthbDdqOmFnazZlZGhnbWxpODZZZmZgWWZmQDpOWWZmbllmZk85RUY%2FTzc7R0RpPEw9ZEVFS2c6Sz1oR1lmZmBZZmZBOEVZZmZuWWt2WWZmenc9QHsqfSRBOSI2PkN3RENIQTpZZmZuOzZBSDpgWWZmenc9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmen1IeD5INjdBOjl7Rz45J0RMd0RFTllmZm47NkFIOmBZZmZ6fUh4Pkg2N0E6OXc6QUEoOjhJPkRDWWZmbjs2QUg6YFlmZnp6PjpBOXg%2BSDY3QTo5KD1ETHZERzk6R1lmZm47NkFIOmBZZmZ6IT5ISSZKPjhAej5BSTpHdjY4QCRBOVlmZm47NkFIOmBZZmZ6fUI8ej5BOndEQkVHOkhIWWZmbjs2QUg6YFlmZnooTkhJOkIpPkVIJ0pBOllmZm5ZZmZZZmZgWWZmeipDdUFBREwpNjdBOndEQUpCQ3VKSUR8Pjk5OkNZZmZuOzZBSDpgWWZmenc9QClEREF2Nkd6RENJITZHPDoiRDk6WWZmbjs2QUg6YFlmZnoqQ3c9QHlDNjdBOjkoOkYnOkZZZmZuOzZBSDpgWWZmendBREg6IScpPkVIWWZmbjs2QUg6WWt4WWt4&custparam=
+[4693] file "f9289c18-96e8-48dc-8de6-0144f8ba5978-FPHOTO-EDITOR_file" (hidden)
+[555] link "上海光梭未来"
+[557] link "孙海亮"
+[560] link "在线客服"
+[562] link "帮助"
+[564] link "消息"
+[531] textbox
+[532] textbox
+[533] textbox
+[570] tab
+[571] tab
+[3866] tab "员工任岗信息 - 修改" selected
+[12349] tab "员工任岗信息列表"
+[4114] menuitem
+[3907] menuitem "新增 "
+[3919] menuitem "保存"
+[3931] menuitem "提交 "
+[3943] menuitem "审核 "
+[3948] menuitem "审核"
+[3951] menuitem "反审核"
+[3955] menuitem
+[3958] menuitem "业务操作 "
+[3979] menuitem
+[3982] menuitem "人员详细信息"
+[4016] menuitem "列表"
+[4020] menuitem "选项 "
+[4040] menuitem "退出"
+[4462] tab "关键信息" selected
+[4472] tab "员工信息"
+关键信息 业务员类型
+[4630] listbox
+[4686] generic "支持ctrl+v粘贴截图"
+创建组织
+[4716] textbox = "100" disabled
+上海光梭未来 *
+[4726] checkbox "✓ 是否主岗位" checked
+是否主岗位 所属部门
+*[4739] button "select"
+[4742] textbox = "BM000016"
+财务部 * 使用组织
+[4757] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+*[4770] button "select"
+[4773] textbox = "GW000099"
+成本会计 * 员工任岗编码
+[4781] textbox "保存时自动生成" = "LX212_GW000099_1" disabled
+任岗开始日期
+[4784] combobox = "2026/11/16" collapsed
+[4789] button "select"
+* 员工
+[4805] textbox = "苏杉" disabled
+苏杉 * 员工信息 性别
+[5023] textbox disabled
+移动电话
+[5048] textbox disabled
+固定电话
+[5051] textbox disabled
+电子邮箱
+[5054] textbox disabled
+联系地址
+[5061] textbox disabled
+描述
+[5070] button "CN"
+[5075] textbox
+员工任岗编码为“LX212_GW000099_1”员工名称为“苏杉”的员工任岗信息，反审核成功！
+*[29608] button "确定"
+[534] textbox
+[535] textbox
+[536] textbox
+[/state]

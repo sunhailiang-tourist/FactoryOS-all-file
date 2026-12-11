@@ -1,0 +1,532 @@
+{
+  "ok": true,
+  "engine": "arw_github",
+  "provider": "github",
+  "source_url": "https://github.com/adamzhang1987/kingdee-k3cloud-mcp",
+  "resolved_url": "https://github.com/adamzhang1987/kingdee-k3cloud-mcp",
+  "owner": "adamzhang1987",
+  "repo": "kingdee-k3cloud-mcp",
+  "default_branch": "main",
+  "eligible_full_bundle": true,
+  "bundle_mode": "full",
+  "skip_reason": null,
+  "cache_rel_path": ".cache/github/adamzhang1987__kingdee-k3cloud-mcp",
+  "library_rel_path": "library/GitHub/adamzhang1987__kingdee-k3cloud-mcp",
+  "commit_sha": "59ccddf26ecb5ed5f330e5d46304049bd5304781",
+  "tree": {
+    "version": 1,
+    "root": [
+      {
+        "name": ".github",
+        "path": ".github",
+        "type": "dir",
+        "size": 0,
+        "sha": "",
+        "previewable": true,
+        "language": "",
+        "children": [
+          {
+            "name": "ISSUE_TEMPLATE",
+            "path": ".github/ISSUE_TEMPLATE",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "bug_report.md",
+                "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+                "type": "file",
+                "size": 984,
+                "sha": "b534100cdea34a052b2d4ae131f173cabc7f4418",
+                "previewable": true,
+                "language": "markdown"
+              },
+              {
+                "name": "bug_report_en.md",
+                "path": ".github/ISSUE_TEMPLATE/bug_report_en.md",
+                "type": "file",
+                "size": 1004,
+                "sha": "6d4b1bb8fcc1fcee4b6a92e32e980b112c23f58c",
+                "previewable": true,
+                "language": "markdown"
+              },
+              {
+                "name": "config.yml",
+                "path": ".github/ISSUE_TEMPLATE/config.yml",
+                "type": "file",
+                "size": 301,
+                "sha": "cce64443f21e048098f79a125a5ca27c4442df20",
+                "previewable": true,
+                "language": "yaml"
+              },
+              {
+                "name": "feature_request.md",
+                "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+                "type": "file",
+                "size": 502,
+                "sha": "7129986bfe23568c226d271d568c7af1804eadab",
+                "previewable": true,
+                "language": "markdown"
+              },
+              {
+                "name": "feature_request_en.md",
+                "path": ".github/ISSUE_TEMPLATE/feature_request_en.md",
+                "type": "file",
+                "size": 590,
+                "sha": "e04f3b61eb4f616c8e93a6ea0263e023ef6f8252",
+                "previewable": true,
+                "language": "markdown"
+              }
+            ]
+          },
+          {
+            "name": "workflows",
+            "path": ".github/workflows",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "ci.yml",
+                "path": ".github/workflows/ci.yml",
+                "type": "file",
+                "size": 2157,
+                "sha": "a387c13ed05be1ed2e5e337c4e52af096687ba88",
+                "previewable": true,
+                "language": "yaml"
+              },
+              {
+                "name": "pages.yml",
+                "path": ".github/workflows/pages.yml",
+                "type": "file",
+                "size": 639,
+                "sha": "4dd07578b44705e273e48bbf714e0539af8224da",
+                "previewable": true,
+                "language": "yaml"
+              },
+              {
+                "name": "release.yml",
+                "path": ".github/workflows/release.yml",
+                "type": "file",
+                "size": 764,
+                "sha": "f8206a12ef747aae74b8cd64af1c4b8109a04b1c",
+                "previewable": true,
+                "language": "yaml"
+              }
+            ]
+          },
+          {
+            "name": "dependabot.yml",
+            "path": ".github/dependabot.yml",
+            "type": "file",
+            "size": 505,
+            "sha": "92cf3053670102201a204c5034ffed260a052476",
+            "previewable": true,
+            "language": "yaml"
+          },
+          {
+            "name": "PULL_REQUEST_TEMPLATE.md",
+            "path": ".github/PULL_REQUEST_TEMPLATE.md",
+            "type": "file",
+            "size": 1036,
+            "sha": "f0ccb8ca7ea5f0f28d10ff7ee5e9ed0efdf0d790",
+            "previewable": true,
+            "language": "markdown"
+          }
+        ]
+      },
+      {
+        "name": "docs",
+        "path": "docs",
+        "type": "dir",
+        "size": 0,
+        "sha": "",
+        "previewable": true,
+        "language": "",
+        "children": [
+          {
+            "name": "submissions",
+            "path": "docs/submissions",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "awesome-mcp-servers.md",
+                "path": "docs/submissions/awesome-mcp-servers.md",
+                "type": "file",
+                "size": 2945,
+                "sha": "991e333cff4fe6e85dbac88e5d145677f58d9b1c",
+                "previewable": true,
+                "language": "markdown"
+              },
+              {
+                "name": "listings.md",
+                "path": "docs/submissions/listings.md",
+                "type": "file",
+                "size": 3849,
+                "sha": "d6ad2fb677b571660c4354645e4739cb48ad41d9",
+                "previewable": true,
+                "language": "markdown"
+              }
+            ]
+          },
+          {
+            "name": "index.html",
+            "path": "docs/index.html",
+            "type": "file",
+            "size": 46802,
+            "sha": "e050ca706be0b3d6260a54684a7efa0c11c0702b",
+            "previewable": true,
+            "language": "html"
+          },
+          {
+            "name": "session-auth-experiments.md",
+            "path": "docs/session-auth-experiments.md",
+            "type": "file",
+            "size": 21303,
+            "sha": "70188a658d4002dcad5c8f4d6acf383fffe7407b",
+            "previewable": true,
+            "language": "markdown"
+          },
+          {
+            "name": "session-auth-review.md",
+            "path": "docs/session-auth-review.md",
+            "type": "file",
+            "size": 61280,
+            "sha": "72cd35e72b9a375dac3a9d2e0fd1fb360574737d",
+            "previewable": true,
+            "language": "markdown"
+          },
+          {
+            "name": "sitemap.xml",
+            "path": "docs/sitemap.xml",
+            "type": "file",
+            "size": 295,
+            "sha": "7c5d78c729ac5ccd4d3017484a38122a93798fa1",
+            "previewable": true,
+            "language": "xml"
+          }
+        ]
+      },
+      {
+        "name": "src",
+        "path": "src",
+        "type": "dir",
+        "size": 0,
+        "sha": "",
+        "previewable": true,
+        "language": "",
+        "children": [
+          {
+            "name": "kingdee_k3cloud_mcp",
+            "path": "src/kingdee_k3cloud_mcp",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "__init__.py",
+                "path": "src/kingdee_k3cloud_mcp/__init__.py",
+                "type": "file",
+                "size": 34,
+                "sha": "ea75f2524215aa9e2ec89ba8e2e6742f17ccd861",
+                "previewable": true,
+                "language": "python"
+              },
+              {
+                "name": "py.typed",
+                "path": "src/kingdee_k3cloud_mcp/py.typed",
+                "type": "file",
+                "size": 0,
+                "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+                "previewable": true,
+                "language": "text"
+              },
+              {
+                "name": "server.py",
+                "path": "src/kingdee_k3cloud_mcp/server.py",
+                "type": "file",
+                "size": 40895,
+                "sha": "bb5d39a33844baf35f26f947d1bfb7e0148d5197",
+                "previewable": true,
+                "language": "python"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "tests",
+        "path": "tests",
+        "type": "dir",
+        "size": 0,
+        "sha": "",
+        "previewable": true,
+        "language": "",
+        "children": [
+          {
+            "name": "test_server.py",
+            "path": "tests/test_server.py",
+            "type": "file",
+            "size": 32594,
+            "sha": "76485580bfdb44384e02b0476a53f1188b9a09bc",
+            "previewable": true,
+            "language": "python"
+          },
+          {
+            "name": "test_tools.py",
+            "path": "tests/test_tools.py",
+            "type": "file",
+            "size": 27537,
+            "sha": "b4ae5c6c7e0eb9e84f2834d94923c977269177e0",
+            "previewable": true,
+            "language": "python"
+          }
+        ]
+      },
+      {
+        "name": ".env.example",
+        "path": ".env.example",
+        "type": "file",
+        "size": 910,
+        "sha": "c2f5d4d8069a2ddaefc121dfce5780e3fd403431",
+        "previewable": true,
+        "language": "text"
+      },
+      {
+        "name": ".gitignore",
+        "path": ".gitignore",
+        "type": "file",
+        "size": 1166,
+        "sha": "7b32e2db9bb80fb72965571fe2010c073659aedd",
+        "previewable": true,
+        "language": "text"
+      },
+      {
+        "name": ".pre-commit-config.yaml",
+        "path": ".pre-commit-config.yaml",
+        "type": "file",
+        "size": 307,
+        "sha": "d46d286f41bdf4ce7add9bede754abe493c36105",
+        "previewable": true,
+        "language": "yaml"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "path": "CHANGELOG.md",
+        "type": "file",
+        "size": 10683,
+        "sha": "d34652cdb36f529ad718d5d66c4023973431d844",
+        "previewable": true,
+        "language": "markdown"
+      },
+      {
+        "name": "CLAUDE.md",
+        "path": "CLAUDE.md",
+        "type": "file",
+        "size": 1656,
+        "sha": "ba405bab59b3bb1df9581503c4029e46795d8de8",
+        "previewable": true,
+        "language": "markdown"
+      },
+      {
+        "name": "CODE_OF_CONDUCT.md",
+        "path": "CODE_OF_CONDUCT.md",
+        "type": "file",
+        "size": 404,
+        "sha": "67ba8287543ba90e753e583007b69e4a6ff24e82",
+        "previewable": true,
+        "language": "markdown"
+      },
+      {
+        "name": "CONTRIBUTING.md",
+        "path": "CONTRIBUTING.md",
+        "type": "file",
+        "size": 1258,
+        "sha": "a85bbc5effdcc2a67f47234e8e4ed2fcd4b03a63",
+        "previewable": true,
+        "language": "markdown"
+      },
+      {
+        "name": "LICENSE",
+        "path": "LICENSE",
+        "type": "file",
+        "size": 11340,
+        "sha": "fa879b7592fb8abb35d94921d59a97bf1bf737c8",
+        "previewable": true,
+        "language": "text"
+      },
+      {
+        "name": "Makefile",
+        "path": "Makefile",
+        "type": "file",
+        "size": 329,
+        "sha": "32ece014258ed9447229e133770cfca888a68c82",
+        "previewable": true,
+        "language": "text"
+      },
+      {
+        "name": "pyproject.toml",
+        "path": "pyproject.toml",
+        "type": "file",
+        "size": 2351,
+        "sha": "77030c2b61124932c80c3696184c52d0a0f371e8",
+        "previewable": true,
+        "language": "text"
+      },
+      {
+        "name": "README.en.md",
+        "path": "README.en.md",
+        "type": "file",
+        "size": 21935,
+        "sha": "48713272f5fdc15a0a4f403e0b217152b6753d16",
+        "previewable": true,
+        "language": "markdown"
+      },
+      {
+        "name": "README.md",
+        "path": "README.md",
+        "type": "file",
+        "size": 21141,
+        "sha": "5b0f30b056395e5e08d35c1dc536ef77eb777e06",
+        "previewable": true,
+        "language": "markdown"
+      },
+      {
+        "name": "SECURITY.md",
+        "path": "SECURITY.md",
+        "type": "file",
+        "size": 886,
+        "sha": "3e52706c10230b674e963dad6e1251f00fd31ecc",
+        "previewable": true,
+        "language": "markdown"
+      },
+      {
+        "name": "uv.lock",
+        "path": "uv.lock",
+        "type": "file",
+        "size": 316948,
+        "sha": "3d91166b5247464f01e8934aac934e0b075a7bb9",
+        "previewable": true,
+        "language": "text"
+      }
+    ],
+    "file_count": 35,
+    "truncated": false
+  },
+  "files_materialized": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "bytes": 984,
+      "sha256": "a08d41af62e304bb2e7986822b8cdb9ed029feb4a3ef41e50ce9c2c862dd06a4"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report_en.md",
+      "bytes": 1004,
+      "sha256": "4260f5b3a8e436ccf865039101f714ecc4d642b0dbafcc9d33c19a68eda88904"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "bytes": 502,
+      "sha256": "9aa6697481ffbfee9b91226a9bfde4d400f035faa4ff44e5297bc1447fd99c68"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request_en.md",
+      "bytes": 590,
+      "sha256": "812ab7dd3cb0e9e9a7142f92e7d87a4fa6ed73ac59ced75a7aaa5c6c1c959edc"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "bytes": 1036,
+      "sha256": "a7084bc3a796d86417dafa890364a0b1d49b381ebc91fdcbb875b09b9546ec4f"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 10683,
+      "sha256": "9e60dd27621f2b07d8eb70ac24f6ca3104887c7b754f888f56be6cecdc281fa2"
+    },
+    {
+      "path": "CLAUDE.md",
+      "bytes": 1656,
+      "sha256": "6ad992fc89b85103e33b1e9ef06392aa291a04d4af552a6b98431e2409acb48c"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "bytes": 404,
+      "sha256": "de1eb13f116aa335bcbd66fe1424dc5a5eb2539f5a37723e54ffc82cc813bca0"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1258,
+      "sha256": "0a5f08cee23bc1664a8f49ccaada44a6591759d82fc3005ca2a9dbbc707235cf"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11340,
+      "sha256": "ff20724ea215862060dfe76be3683912e891a593325e537cdc22164bdfa78da1"
+    },
+    {
+      "path": "README.en.md",
+      "bytes": 21935,
+      "sha256": "6cffd503703d6b169675d22b4c3da403cd49b01bfcc539752688efa4337df056"
+    },
+    {
+      "path": "README.md",
+      "bytes": 21141,
+      "sha256": "d15e9a601420aff3dc974827a3acb6144b5c2d813b7c49c1a80d4907a17a3813"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 886,
+      "sha256": "a7a9153845a7eb76ed2cd0a821efb174d86bb7492776947aa27d437d69e8bbec"
+    },
+    {
+      "path": "docs/index.html",
+      "bytes": 46802,
+      "sha256": "65d76ed82b064953778285407ac0e287ed49cf05e38b42d6e71a4cbd611fe82a"
+    },
+    {
+      "path": "docs/session-auth-experiments.md",
+      "bytes": 21303,
+      "sha256": "692b8e35761949209c46a1811ba575171726f4d470adf5d028c7b7cb13141d4b"
+    },
+    {
+      "path": "docs/session-auth-review.md",
+      "bytes": 61280,
+      "sha256": "a113db463b66edfb36aa11d766ee886baf7c6913e8aab565da32a611aa9eb585"
+    },
+    {
+      "path": "docs/sitemap.xml",
+      "bytes": 295,
+      "sha256": "78b8f9bf72c5dec15f9282fe2ff3b6aa3c294430e3ae08198d8cadeef587393e"
+    },
+    {
+      "path": "docs/submissions/awesome-mcp-servers.md",
+      "bytes": 2945,
+      "sha256": "06e5e5bbdcf7df52a3467e0878d7808391d90dc6508f8f447d0612353a9528af"
+    },
+    {
+      "path": "docs/submissions/listings.md",
+      "bytes": 3849,
+      "sha256": "89f93a8a601dc21a9af56e1077d97ef319eb8b57c0480aa493050ec3b099186f"
+    }
+  ],
+  "zipball": {
+    "present": true,
+    "rel_path": ".cache/github/adamzhang1987__kingdee-k3cloud-mcp/_repo.zip",
+    "bytes": 224602,
+    "content_type": "application/zip"
+  },
+  "markdown_summary": "# adamzhang1987/kingdee-k3cloud-mcp\n\n- branch: `main`\n- commit: `59ccddf26ecb`\n- files(in tree): 35\n- zip_bytes: 224602\n- description: 金蝶MCP Server（Kingdee K3Cloud MCP）：让 Claude、Cursor 等 AI 助手通过自然语言查询和操作金蝶云星空 ERP。\n\n## README\n\n# Kingdee MCP Server — K3Cloud (金蝶MCP)\n\n[English](README.en.md) | [中文](README.md)\n\n[Official Website](https://adamzhang1987.github.io/kingdee-k3cloud-mcp/) | [GitHub](https://github.com/adamzhang1987/kingdee-k3cloud-mcp) | [PyPI](https://pypi.org/project/kingdee-k3cloud-mcp/)\n\n[![PyPI version](https://img.shields.io/pypi/v/kingdee-k3cloud-mcp)](https://pypi.org/project/kingdee-k3cloud-mcp/)\n[![Downloads](https://img.shields.io/pypi/dm/kingdee-k3cloud-mcp)](https://pypi.org/project/kingdee-k3cloud-mcp/)\n[![Python](https://img.shields.io/pypi/pyversions/kingdee-k3cloud-mcp)](https://pypi.org/project/kingdee-k3cloud-mcp/)\n[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)\n[![CI](https://github.com/adamzhang1987/kingdee-k3cloud-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/adamzhang1987/kingdee-k3cloud-mcp/actions/workflows/ci.yml)\n\nKingdee MCP Server (金蝶MCP) for Kingdee K3Cloud / 金蝶云星空 ERP. It lets AI assistants (Claude Desktop, Claude Code, Cursor, Windsurf, Cline, Continue, Cherry Studio, and any MCP-compatible client) query and operate your Kingdee ERP system through natural language. A standard PyPI package — `pip install` or `uvx` both work out of the box, with no dependency on a specific package manager.\n\n> **Tip**: Connect through an MCP-capable agent platform like [Openclaw](https://docs.openclaw.ai/) to query stock levels or bills via natural language directly from the IM channels it supports (e.g. WeChat, Telegram) — no need to open the K3Cloud web UI. Agents that support the Skill mechanism (Claude Code, Openclaw, etc.) can additionally pair this with [kingdee-k3cloud-skill](https://github.com/adamzhang1987/kingdee-k3cloud-skill) for a better experience — the Skill injects K3Cloud form field knowledge, common query patterns, and workflow guidance, significantly reducing trial and error — but it's **not required**: the MCP server works standalone with the full tool set on any MCP client.\n\n```\n┌─────────────────────┐    ┌─────────────────────┐    ┌──────────────────┐\n│  kingdee-k3cloud    │───▶│  kingdee-k3cloud    │───▶│  K3Cloud Web API │\n│  -skill             │    │  -mcp               │    │  (Kingdee Cloud) │\n│  Knowledge / Flows  │    │  Execution / Tools  │    │                  │\n└─────────────────────┘    └─────────────────────┘    └──────────────────┘\n      Skill-capable agents        All MCP clients\n```\n\n## Features\n\n- **15 MCP tools**: covers query, bulk export, create, submit, audit, unaudit, delete, push-down, and more\n- **Universal interface design**: a single `form_id` parameter supports materials, customers, sales orders, purchase orders, and all other forms — no per-form configuration needed\n- **Advanced query primitives**: `query_bill_all` (auto-pagination), `query_bill_to_file` (streaming to disk), `query_bill_range` (date sharding) — eliminate the need for manual looping\n- **Read-only / read-write modes**: restrict AI to query-only operations to prevent accidental writes\n- **Authentication diagnostics**: credentials are verified at startup, and auth/authorization misconfiguration returns actionable remediation instead of Kingdee's misleading \"session lost\" message\n- **Multiple transport protocols**: stdio (local), SSE, streamable-http (remote / shared)\n- **Standard Python package**: install with `pip install`, requires only Python 3.10+, no mandatory package manager\n- **Type-safe argument validation**: every tool's parameters are type-annotated and validated at call time by FastMCP's automatic Pydantic runtime validation — malformed input is rejected before it ever reaches the K3Cloud API\n\n## 5-Minute Quick Start\n\n1. Install: `pip install kingdee-k3cloud-mcp` (or run without installing via `uvx kingdee-k3cloud-mcp`)\n2. Request an app ID/secret under \"Third-party System Login Authorization\" in K3Cloud, and get the 5 required environment variables (see [Configuration](#configuration) below)\n3. Add them to your MCP client config (see [Client Configuration](#client-configuration) below) and restart\n4. Start asking in natural language, e.g.:\n   - \"Show me last week's audited sales orders, sorted by amount\"\n   - \"What's the current stock of material XX across all warehouses?\"\n   - \"Export all March sales outbound bills to CSV\"\n\n## Quick Start\n\n### Option 1: pip install (Recommended, no uv required)\n\n```bash\npip install kingdee-k3cloud-mcp\nkingdee-k3cloud-mcp\n```\n\nA standard PyPI package requiring only Python 3.10+ — no dependency on `uv`. **Note**: five required environment variables must be set at startup (`KD_SERVER_URL`, `KD_ACCT_ID`, `KD_USERNAME`, `KD_APP_ID`, `KD_APP_SEC`); the server will exit with an error if any are missing.\n\n**In an MCP client** (recommended — see the \"Client Configuration\" section below): pass the variables via the client config's `env` field.\n\n**For manual testing**, provide the environment variables in one of these ways:\n\n```bash\n# Option A: create a .env file in the current directory (loaded automatically on startup)\ncp .env.example .env   # fill in real values, then run\nkingdee-k3cloud-mcp\n\n# Option B: export temporarily in the shell\nexport KD_SERVER_URL=https://your-server/k3cloud/\nexport KD_ACCT_ID=your_acct_id\nexport KD_USERNAME=your_username\nexport KD_APP_ID=your_app_id\nexport KD_APP_SEC=your_app_secret\nkingdee-k3cloud-mcp\n```\n\n### Option 2: Run with uvx (no install step)\n\nNo `pip install` needed — `uvx` creates an isolated environment and runs it automatically. Usage is identical to above; just swap `kingdee-k3cloud-mcp` for `uvx kingdee-k3cloud-mcp`:\n\n```bash\ncp .env.example .env\nuvx kingdee-k3cloud-mcp\n```\n\n### Option 3: Run from Source\n\n```bash\ngit clone https://github.com/adamzhang1987/kingdee-k3cloud-mcp.git\ncd kingdee-k3cloud-mcp\nuv sync\nuv run kingdee-k3cloud-mcp\n```\n\n## Configuration\n\nCopy the environment variable template and fill in your values:\n\n```bash\ncp .env.example .env\n```\n\n| Variable | Description | Example |\n|----------|-------------|---------|\n| `KD_SERVER_URL` | Kingdee server URL (must end with `/k3cloud/`) | `https://your-server/k3cloud/` |\n| `KD_ACCT_ID` | Account set ID | `your_acct_id` |\n| `KD_USERNAME` | Integration user account | `your_username` |\n| `KD_APP_ID` | Application ID | `your_app_id` |\n| `KD_APP_SEC` | Application secret | `your_app_secret` |\n| `KD_LCID` | Language code (default 2052 = Simplified Chinese) | `2052` |\n| `KD_ORG_NUM` | Organization number (optional) | |\n\n> The Application ID and Secret must be obtained from the \"Third-party System Login Authorization\" section in the Kingdee K3Cloud admin console.\n\n### How to Obtain Credentials\n\n#### 1. Log in to the Kingdee K3Cloud Admin Console\n\n1. Log in with an admin account, navigate to **System Settings → Third-party System Login Authorization**.\n2. Click **New** to open the authorization creation page.\n3. Click **Get Application ID**, which redirects you to [open.kingdee.com](https://open.kingdee.com/). Click **New Authorization**.\n4. Fill in the form with your information and submit.\n5. After submission, copy the generated application info back into the K3Cloud console and click **Confirm**.\n6. Configure the integration user account.\n7. Click **Save**, then click **Generate Test Link** to verify the connection.\n\n> **Note**: the current database center ID (account set ID) can be found in the information shown after generating the test link.\n\n#### 2. KD_SERVER_URL\n\nFormat: `https://your-server/k3cloud/`, where `your-server` is the domain or IP of your Kingdee server. Example: `https://erp.company.com/k3cloud/`.\n\n#### 3. KD_ACCT_ID — Account Set ID\n\n#### 4. KD_USERNAME — Integration User Account\n\nUse an account that has the necessary module permissions. **Do not use the admin account.** Create a dedicated integration account with only the required permissions.\n\n#### 5. KD_APP_ID / KD_APP_SEC\n\n> **Note**: the APP_SECRET can be viewed in the application detail at any time; if lost, it can be regenerated via the **Reset** function.\n\n#### 6. Verify Configuration\n\n``",
+  "error": null,
+  "detail": null
+}

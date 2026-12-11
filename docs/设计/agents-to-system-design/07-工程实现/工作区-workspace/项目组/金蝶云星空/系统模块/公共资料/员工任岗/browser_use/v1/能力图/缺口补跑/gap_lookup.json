@@ -1,0 +1,13 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:lookup",
+  "capability_id": "lookup",
+  "display": "只读查询(BD_NEWSTAFF)",
+  "job_id": "smoke-job-3",
+  "batch_id": "batch-4961932dbb3a",
+  "schedule_state": "running",
+  "round": 1,
+  "started_at": "2026-11-17T05:33:40.811925+00:00",
+  "finished_at": null,
+  "result": null
+}

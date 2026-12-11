@@ -1,0 +1,46 @@
+[ok] click [376] button "确定" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud
+金蝶云星空账号
+[29] listbox
+命名用户身份
+[158] listbox
+中文(简体)
+[33] listbox
+上海光梭未来
+[9] textbox "用户名" = "孙海亮"
+[10] textbox "密码"
+[23] button "登录"
+忘记密码
+[230] link "用户协议"
+|
+[232] link "隐私政策"
+[241] link "建议浏览器："
+Chrome | 建议分辨率：1280x1024以上像素 |
+[245] link "清除本地缓存"
+[370] dialog "金蝶提示"
+请输入密码。
+[376] button "确定" focused
+[/state]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud
+金蝶云星空账号
+[29] listbox
+命名用户身份
+[158] listbox
+中文(简体)
+[33] listbox
+上海光梭未来
+[9] textbox "用户名" = "孙海亮"
+[10] textbox "密码"
+[23] button "登录"
+忘记密码
+[230] link "用户协议"
+|
+[232] link "隐私政策"
+[241] link "建议浏览器："
+Chrome | 建议分辨率：1280x1024以上像素 |
+[245] link "清除本地缓存"
+[370] dialog "金蝶提示"
+请输入密码。
+[376] button "确定" focused
+[/state]
+dom ok 金蝶云星空 dialogs:0

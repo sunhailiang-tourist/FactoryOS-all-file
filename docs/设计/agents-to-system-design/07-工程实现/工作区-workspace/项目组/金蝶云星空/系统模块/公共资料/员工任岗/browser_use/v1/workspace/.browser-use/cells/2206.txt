@@ -1,0 +1,63 @@
+{
+ "close": [
+  {
+   "cls": " k-i-close mainTabCloseButton",
+   "title": "",
+   "x": 216,
+   "y": 63,
+   "w": 18
+  },
+  {
+   "cls": " k-i-close mainTabCloseButton",
+   "title": "",
+   "x": 372,
+   "y": 63,
+   "w": 18
+  },
+  {
+   "cls": " k-i-close mainTabCloseButton",
+   "title": "",
+   "x": 548,
+   "y": 63,
+   "w": 18
+  },
+  {
+   "cls": "k-window-action k-link",
+   "title": "",
+   "x": 990,
+   "y": 60,
+   "w": 20
+  },
+  {
+   "cls": "k-icon k-i-close",
+   "title": "",
+   "x": 990,
+   "y": 60,
+   "w": 16
+  },
+  {
+   "cls": "k-window-action k-link",
+   "title": "",
+   "x": 1031,
+   "y": 41,
+   "w": 20
+  }
+ ],
+ "titles": [
+  {
+   "t": "员工列表",
+   "x": 0,
+   "y": 0
+  },
+  {
+   "t": "员工列表",
+   "x": 204,
+   "y": 51
+  },
+  {
+   "t": "员工 - 修改",
+   "x": 163,
+   "y": 32
+  }
+ ]
+}

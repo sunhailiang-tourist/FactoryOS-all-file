@@ -1,0 +1,1 @@
+{'icon': {'x': 952, 'y': 16, 'w': 20, 'h': 20, 'vis': True}, 'iconCls': 'kd-fullsearch-searchicon', 'input': {'x': 0, 'y': 0, 'w': 0, 'h': 0, 'vis': False}}

@@ -1,0 +1,2 @@
+checkpoint saved; steps=7 controls=36
+final url prefix: http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobile

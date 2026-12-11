@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "apis": [
+    {
+      "id": "OTHER.Save",
+      "kind": "form_operation",
+      "form_id": "OTHER",
+      "name": "Save",
+      "summary": "他叶",
+      "path": "http://example.test/same"
+    }
+  ]
+}

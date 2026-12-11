@@ -1,0 +1,37 @@
+---
+description: idempiereall 工作目录锁 — 该目录是 iDempiere agent 的唯一工作根，禁止越界到 FactoryOS 其余路径
+alwaysApply: true
+---
+
+# idempiereall · 工作目录锁（绝对 · 不得越界）
+
+**工作根**：`idempiereall/`
+
+当本轮任务涉及 `idempiereall/**`，或用户把该目录指定为本 agent 的项目 / 工作目录时，下面全部生效。
+
+## 锁死范围
+
+| 允许 | 禁止 |
+|---|---|
+| 读、写、改、删、移动 `idempiereall/**` | 写、改、删、移动该目录之外的任何路径 |
+| 在 `idempiereall/` 内执行构建、迁移、脚本 | 改 FactoryOS `src/`、`contracts/`、`docs/`、`.cursor/factoryos/`、`src/apps/web-admin/`、`_factoryos_pipeline/` |
+| 本目录内的 iDempiere、汉化、迁移工具 | 用 FactoryOS `【Dev模式启动】`、`./scripts/gate`、pytest、注册表去驱动本目录 |
+
+FactoryOS 步步流、编码门禁、结构门禁 **不适用于** 本目录内的 iDempiere 工作。
+
+## 越界即停
+
+要读（为了改）或要写工作根之外 → 立即停机，输出：
+
+```text
+⛔ idempiereall 工作目录锁
+原因：<路径或行为>
+工作根仅限 idempiereall/
+未收到「确认越界」+ 范围说明前：禁止落盘、禁止执行目录外命令
+```
+
+## 自检（每轮动手前）
+
+1. 本轮路径是否都在 `idempiereall/` 下？
+2. 是否在套 FactoryOS 步步流，或要改内核 / 契约 / web-admin？
+3. 是 → 停机，等用户 `确认越界`。

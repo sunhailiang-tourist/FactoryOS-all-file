@@ -1,0 +1,3 @@
+parent div listeners: []
+a listeners: [{"type": "click", "useCapture": false, "handlerName": null, "scriptLine": null}]
+groupitem listeners: []

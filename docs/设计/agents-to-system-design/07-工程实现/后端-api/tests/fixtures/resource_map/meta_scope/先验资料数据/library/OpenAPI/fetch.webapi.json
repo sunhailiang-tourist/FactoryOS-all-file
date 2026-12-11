@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "style": "foxapi",
+  "api_count": 3,
+  "apis": [
+    {
+      "id": "OBJ_DEMO",
+      "kind": "business_meta",
+      "form_id": null,
+      "name": "Demo Meta",
+      "path": "http://example.test/QueryBusinessInfo.common.kdsvc",
+      "response_fields": [
+        {
+          "name": "NeedReturnData",
+          "children": [
+            {
+              "name": "Id",
+              "description": "Id=OBJ_DEMO"
+            },
+            {
+              "name": "Entrys",
+              "description": "2 entities",
+              "children": [
+                {
+                  "name": "FBillHead",
+                  "description": "TableName=T_DEMO_OBJ · EntryName=HEAD",
+                  "children": [
+                    {
+                      "name": "FID",
+                      "description": "TableName=T_DEMO_OBJ · FieldName=FID"
+                    }
+                  ]
+                },
+                {
+                  "name": "FAux",
+                  "description": "TableName=t_demo_aux · EntryName=AUX",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Noise",
+              "description": "TableName=T_NOISE_OUTSIDE · should not emit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OBJ_DEMO.Save",
+      "kind": "form_operation",
+      "form_id": "OBJ_DEMO",
+      "name": "Save",
+      "summary": "保存",
+      "path": "http://example.test/QueryBusinessInfo.common.kdsvc"
+    },
+    {
+      "id": "OBJ_DEMO.Delete",
+      "kind": "form_operation",
+      "form_id": "OBJ_DEMO",
+      "name": "Delete",
+      "summary": "删除",
+      "path": "http://example.test/QueryBusinessInfo.common.kdsvc"
+    }
+  ]
+}

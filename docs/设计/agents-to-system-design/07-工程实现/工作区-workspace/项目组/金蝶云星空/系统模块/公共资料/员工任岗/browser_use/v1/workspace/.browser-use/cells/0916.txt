@@ -1,0 +1,2 @@
+当前表单工具栏 split: [{"main":"新增","arrow":[77,100],"subs":["新增","复制"]},{"main":"保存","arrow":null,"subs":["保存","暂存"]},{"main":"提交","arrow":[205,100],"subs":["提交","撤销"]},{"main":"审核","arrow":[278,100],"subs":["审核","反审核"]},{"main":"业务操作","arrow":[381,100],"subs":["禁用","反禁用","分配","取消分配","文本翻译"]},{"main":"选项","arrow":[623,100],"subs":["打印","选项","附件","流式配置"]}]
+url: http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formT title: 金蝶云星空

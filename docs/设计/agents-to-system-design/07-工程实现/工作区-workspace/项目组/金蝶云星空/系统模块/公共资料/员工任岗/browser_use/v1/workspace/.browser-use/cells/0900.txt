@@ -1,0 +1,4 @@
+业务操作 popup: [{"main":"业务操作","items":[{"t":"禁用","dis":false,"rect":[297,81,75,27]},{"t":"反禁用","dis":false,"rect":[297,108,75,27]},{"t":"分配","dis":false,"rect":[0,0,0,0]},{"t":"取消分配","dis":false,"rect":[0,0,0,0]},{"t":"文本翻译","dis":false,"rect":[0,0,0,0]}]}]
+选项 popup: [{"main":"选项","items":[{"t":"打印","dis":false,"rect":[0,0,0,0]},{"t":"选项","dis":false,"rect":[568,114,89,27]},{"t":"附件","dis":false,"rect":[568,142,89,27]},{"t":"流式配置","dis":false,"rect":[568,169,89,27]}]}]
+新增 popup: [{"main":"新增","items":[{"t":"新增","dis":false,"rect":[21,104,60,27]},{"t":"复制","dis":false,"rect":[21,132,60,27]}]}]
+closed all: [{"main":"新增","items":[{"t":"新增","dis":false,"rect":[21,109,60,27]},{"t":"复制","dis":false,"rect":[21,136,60,27]}]}]

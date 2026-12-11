@@ -1,0 +1,6 @@
+{
+  "verb": "lookup_deal_price",
+  "har": "har/成交价回查-销售订单列表.har",
+  "gold": "captures/成交价-黄金三联对照.json",
+  "banned_form_ids": ["SAL_QueryLatestPrice"]
+}

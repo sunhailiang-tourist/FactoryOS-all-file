@@ -1,0 +1,103 @@
+total interactive: 101
+Counter({'link': 44, 'checkbox': 16, 'menuitem': 13, 'textbox': 10, 'treeitem': 8, 'tab': 4, 'combobox': 3, 'button': 3})
+420 textbox 
+421 textbox 
+422 textbox 
+417 textbox 
+418 textbox 
+419 textbox 
+456 tab 
+457 tab 
+3759 tab 员工任岗 - 新增  
+5465 tab 员工任岗信息列表  
+441 link 上海光梭未来
+443 link 孙海亮
+446 link 在线客服
+448 link 帮助
+450 link 消息
+6047 link 
+5755 menuitem  
+5515 menuitem 过滤
+5519 menuitem 刷新
+5523 menuitem 
+5526 menuitem 新增 
+5542 menuitem 删除
+5546 menuitem 提交 
+5555 menuitem 审核 
+5567 menuitem 
+5570 menuitem 业务操作 
+5612 menuitem 
+5615 menuitem 选项 
+5686 menuitem 退出
+6761 combobox 员工任岗编码
+6762 button select
+6940 combobox 员工名称
+6941 button select
+6886 textbox 请输入关键字后回车查询
+7067 textbox 请输入关键字后回车查询
+6168 link 查询
+7582 treeitem 全部
+6286 textbox 
+6141 textbox 
+7590 treeitem 上海光梭未来
+6300 combobox 
+6301 button select
+7599 treeitem 业务部（BM000012）
+7604 treeitem 仓储部（BM000013）
+7609 treeitem 采购部（BM000014）
+7614 treeitem 财务部（BM000016）
+7619 treeitem 太仓制造部（BM000031）
+7624 treeitem 钣金生产部（BM000032）
+7842 link 设置
+7728 link 
+7847 link 设置
+7732 link 员工编码
+7852 link 设置
+7736 link 员工
+7857 link 设置
+7740 link 来源于s-HR
+7862 link 设置
+7744 link 员工任岗编码
+7867 link 设置
+7748 link 所属部门
+7872 link 设置
+7752 link 就任岗位
+7877 link 设置
+7756 link HR职员任职
+7882 link 设置
+7760 link 禁用状态
+7887 link 设置
+7764 link 数据状态
+7892 link 设置
+7768 link 负责人岗位
+7703 checkbox 
+8320 link 
+8346 link 
+8372 link 0001_GW000093_1
+8398 link 004_GW000096_1
+8424 link 005_GW000097_1
+8450 link 006_GW000098_1
+8476 link 011_GW000096_1
+8502 link 019_GW000093_1
+8528 link 220_GW000123_1
+8554 link HB001_GW000101_1
+8580 link JM01_GW000095_1
+8606 link ks1_GW000093_1
+8632 link KS102_GW000096_1
+8658 link LX205_GW000095_1
+8684 link LX207_GW000122_1
+8310 checkbox 
+8336 checkbox 
+8362 checkbox 
+8388 checkbox 
+8414 checkbox 
+8440 checkbox 
+8466 checkbox 
+8492 checkbox 
+8518 checkbox 
+8544 checkbox 
+8570 checkbox 
+8596 checkbox 
+8622 checkbox 
+8648 checkbox 
+8674 checkbox 

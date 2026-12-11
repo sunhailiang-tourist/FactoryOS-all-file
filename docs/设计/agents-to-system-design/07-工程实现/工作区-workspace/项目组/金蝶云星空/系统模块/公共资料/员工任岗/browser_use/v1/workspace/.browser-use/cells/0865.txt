@@ -1,0 +1,11 @@
+def load_adapter_dotenv(*, force: bool = False) -> dict[str, str]:
+    """***""***LLM_MODEL"***ARW_BROWSER_EXPLORE_LLM_MODEL") or ""***BASE_URL"***ARW_BROWSER_EXPLORE_LLM_BASE_URL") or ""***API_KEY"***OPENAI_API_KEY") or ""***GLM"***ARW_BROWSER_EXPLORE_LLM_MODEL"***OPENAI_MODEL"***/"***ARW_BROWSER_EXPLORE_LLM_BASE_URL"***OPENAI_BASE_URL"***OPENAI_API_KEY"***ARW_BROWSER_EXPLORE_LLM_PROVIDER", "***)
+
+    # 备用 Key 池（限流切换）：BAK_API_KEY / BAK_API_KEY_2… 或 BAK_API_KEYS=a,b,c
+    # 仅写入专用环境变量名列表，不覆盖主 OPENAI_API_KEY
+    pool = llm_api_keys_from_dotenv(raw)
+    if pool:
+        os.environ.setdefault("***, ","***JINDIE_URL"***TARGET_URL"***ARW_BROWSER_EXPLORE_START_URL"***"
+    ).strip()
+    site_user = (
+        ra

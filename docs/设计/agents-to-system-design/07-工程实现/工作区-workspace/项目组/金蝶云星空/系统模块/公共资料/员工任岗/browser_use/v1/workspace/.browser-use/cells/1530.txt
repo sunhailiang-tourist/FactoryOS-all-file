@@ -1,0 +1,230 @@
+[ok] click [6717] button "select" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cSQvcX5%2BYmFxfn4ncX5%2BflAkISQhUn55UFIkUnkhJCJOeSUiJX15TiZ8ICVPISUjTiFTcX5%2BeHF%2BfmBWUXF%2Bfidxfn4kfFJSfE9QUHlSJlNSeSEgUiV5JU8mIHl8IVJQU1EhJiJOJCJxfn54cX5%2BWFJmcX5%2BJ3F%2BflpfVWZ8VFVgXWJZXX1TVVJkW2JgYFFeUHF%2Bfnhxfn5ZUF1xfn4ncSQvcX5%2BMzBVWDRCNjxZUTpOVlswXFtgWVJxfn4nU05ZYFJ4cX5%2BMzBVWDJbTk9ZUlFAUl4%2FUl5xfn4nU05ZYFJ4cX5%2BMzZgMVZgTk9ZUlE0X1ZRP1xkMFxdZnF%2BfidTTllgUnhxfn4zNmAxVmBOT1lSUTBSWVlAUlBhVlxbcX5%2BJ1NOWWBSeHF%2BfjMzVlJZUTFWYE5PWVJRQFVcZC9cX1FSX3F%2BfidTTllgUnhxfn4zOVZgYT5iVlBYM1ZZYVJfL05QWDxZUXF%2BfidTTllgUnhxfn4zNlpUM1ZZUjBcWl1fUmBgcX5%2BJ1NOWWBSeHF%2BfjNAZmBhUlpBVl1gP2JZUnF%2Bfidxfn5xfn54cX5%2BM0JbLllZXGRBTk9ZUjBcWWJaWy5iYVw1VlFRUltxfn4nU05ZYFJ4cX5%2BMzBVWEFcXFkvTl8zXFthOU5fVFI6XFFScX5%2BJ1NOWWBSeHF%2BfjNCWzBVWDJbTk9ZUlFAUl4%2FUl5xfn4nU05ZYFJ4cX5%2BMzBZXGBSOT9BVl1gcX5%2BJ1NOWWBScSQxcSQx&custparam=
+[6608] file "87343e05-e53c-4829-955d-dd74f83d155f-FPHOTO-EDITOR_file" (hidden)
+[15322] file "d2d17ce5-2749-42ba-b64e-4ce0dcc7849f-FPHOTO-EDITOR_file" (hidden)
+[2470] link "上海光梭未来"
+[2472] link "孙海亮"
+[2475] link "在线客服"
+[2477] link "帮助"
+[2479] link "消息"
+[2447] textbox
+[2448] textbox
+[2449] textbox
+[2485] tab
+[2486] tab
+[5781] tab "员工任岗 - 新增" selected
+[11057] tab "员工任岗信息列表"
+[14476] tab "员工任岗信息 - 修改"
+[6029] menuitem
+[5822] menuitem "新增 "
+[5834] menuitem "保存"
+[5846] menuitem "提交 "
+[5858] menuitem "审核 "
+[5870] menuitem
+[5873] menuitem "业务操作 "
+[5894] menuitem
+[5897] menuitem "人员详细信息"
+[5931] menuitem "列表"
+[5935] menuitem "选项 "
+[5955] menuitem "退出"
+[6377] tab "关键信息" selected
+[6387] tab "员工信息"
+关键信息 业务员类型
+[6545] listbox
+[6601] generic "支持ctrl+v粘贴截图"
+创建组织
+[6631] textbox = "100" disabled
+上海光梭未来 *
+[6641] checkbox "是否主岗位" unchecked
+所属部门
+[6654] button "select"
+[6657] textbox
+* 使用组织
+[6672] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[6685] button "select"
+[6688] textbox
+* 员工任岗编码
+[6696] textbox "保存时自动生成" disabled
+任岗开始日期
+[6699] combobox = "2026/11/17" collapsed
+[6704] button "select"
+* 员工
+[6717] button "select"
+[6720] textbox
+* 员工信息 性别
+[6938] textbox disabled
+移动电话
+[6963] textbox disabled
+固定电话
+[6966] textbox disabled
+电子邮箱
+[6969] textbox disabled
+联系地址
+[6976] textbox disabled
+描述
+[6985] button "CN"
+[6990] textbox
+[2450] textbox
+[2451] textbox
+[2452] textbox
+员工列表
+*[20375] button "Close"
+*[20735] menuitem
+*[20420] menuitem "返回数据 "
+*[20450] menuitem "过滤"
+*[20454] menuitem "刷新"
+*[20458] menuitem
+*[20461] menuitem "新增 "
+*[20473] menuitem "修改"
+*[20657] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[21587] combobox "员工编号" = "员工编号" collapsed
+*[21588] button "select"
+*[21655] listbox
+包含
+*[21692] textbox "请输入关键字后回车查询" focused
+*[21743] combobox "员工姓名" = "员工姓名" collapsed
+*[21744] button "select"
+*[21816] listbox
+包含
+*[21853] textbox "请输入关键字后回车查询"
+*[21108] link
+保存 重置
+*[23057] link "设置"
+*[22654] link "员工姓名"
+*[23062] link "设置"
+*[22700] link ""
+*[22658] link "员工编号"
+*[23067] link "设置"
+*[22662] link "主任岗岗位"
+*[23072] link "设置"
+*[22666] link "主任岗开始日期"
+*[23077] link "设置"
+*[22670] link "移动电话"
+*[23082] link "设置"
+*[22674] link "固定电话"
+*[23087] link "设置"
+*[22678] link "电子邮箱"
+*[23092] link "设置"
+*[22682] link "来源于s-HR"
+*[23097] link "设置"
+*[22686] link "数据状态"
+*[23102] link "设置"
+*[22690] link "禁用状态"
+*[23107] link "设置"
+*[22694] link "联系地址"
+*[22732] textbox "过滤条件"
+*[22757] textbox "过滤条件"
+*[22782] textbox "过滤条件"
+*[22807] textbox "过滤条件"
+*[22832] textbox "过滤条件"
+*[22857] textbox "过滤条件"
+*[22882] textbox "过滤条件"
+*[22907] textbox "过滤条件"
+*[22932] textbox "过滤条件"
+*[22957] textbox "过滤条件"
+*[22982] textbox "过滤条件"
+肖启波
+*[24096] link "0001"
+销售员 2024/12/31 否 已审核 否
+马腾
+*[24124] link "004"
+采购员 2024/12/31 否 已审核 否
+薛桂红
+*[24152] link "005"
+财务经理 2024/12/31 否 已审核 否
+洪忠
+*[24180] link "006"
+财务总监 2024/12/31 否 已审核 否
+王立标
+*[24208] link "011"
+采购员 2025/9/2 否 已审核 否
+刘子章
+*[24236] link "019"
+销售员 2026/11/12 否 已审核 否
+刘子章
+*[24264] link "020"
+否 已审核 否
+甘伟元
+*[24292] link "021"
+否 已审核 否
+苏杉
+*[24320] link "022"
+否 已审核 否
+陈悦
+*[24348] link "12"
+否 已审核 否
+宋连彬
+*[24376] link "21"
+否 已审核 否
+刘站业
+*[24404] link "220"
+生产 2026/7/6 否 已审核 否
+杜成萍
+*[24432] link "HB001"
+会计 2025/9/19 否 已审核 否
+陈悦
+*[24460] link "HSHB25"
+否 已审核 否
+陈玲玲
+*[24488] link "JM01"
+仓管员 2026/5/12 否 已审核 否
+... 12 lines cut here (bu.state(max=30000) or js(...))
+沈宗富
+*[24628] link "LX207"
+生产 2026/7/1 否 已审核 否
+张森
+*[24656] link "LX208"
+生产 2026/7/1 否 已审核 否
+罗禹科
+*[24684] link "LX209"
+生产 2026/7/1 否 已审核 否
+朱恩迪
+*[24712] link "LX210"
+生产 2026/7/1 否 已审核 否
+黎光松
+*[24740] link "LX211"
+生产 2026/7/1 否 已审核 否
+苏杉
+*[24768] link "LX212"
+否 已审核 否
+商林豪
+*[24796] link "LX213"
+生产 2026/7/1 否 已审核 否
+刘子章
+*[24824] link "LX214"
+生产 2026/7/1 否 已审核 否
+周兵
+*[24852] link "LX215"
+生产 2026/7/1 否 已审核 否
+施发荣
+*[24880] link "LX216"
+生产 2026/7/1 否 已审核 否
+宋连彬
+*[24908] link "LX217"
+仓管员 2026/7/1 否 已审核 否
+汪永福
+*[24936] link "LX218"
+否 已审核 否
+卢师会
+*[24964] link "LX219"
+采购员 2026/7/1 否 已审核 否
+张忠孝
+*[24992] link "LX220"
+否 已审核 否
+杜成东
+*[25020] link "LX221"
+否 已审核 否
+朱永军
+*[25048] link "LX222"
+否 已审核 否
+第
+*[21188] textbox = "1"
+1 页 / 1 页
+每页显示
+*[21202] combobox = "200" collapsed
+*[21203] button "select"
+行/
+共35行
+[/state]

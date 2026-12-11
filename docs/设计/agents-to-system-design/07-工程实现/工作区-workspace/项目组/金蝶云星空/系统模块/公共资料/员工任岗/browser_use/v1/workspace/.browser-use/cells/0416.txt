@@ -1,0 +1,15 @@
+{'url': 'http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=S11oS1hYPDtLWFhgS1hYKlcrKykpX1ZTWitfW1NaKiopU15fWl5TWFwrKV1fWy0oVl5bS1hYUktYWDowK0tYWGBLWFgtK14sXixdXVNeX14rU1osVilTKStbWlNYXyhfLSlaKVZXWi1LWFhSS1hYMixAS1hYYEtYWEFbOFopKFcoNStYOiotNio0Pi0%2BNzpWMUtYWFJLWFgzKjdLWFhgS11oS1hYbGkvMm17b3UzK3MoMDVpNjU6MyxLWFhgLSgzOixSS1hYbGkvMms1KCkzLCt5LDh4LDhLWFhgLSgzOixSS1hYbG86ajA6KCkzLCttOTAreDY%2BaTY3QEtYWGAtKDM6LFJLWFhsbzpqMDooKTMsK2ksMzN5LCo7MDY1S1hYYC0oMzosUktYWGxsMCwzK2owOigpMywreS82Pmg2OSssOUtYWGAtKDM6LFJLWFhscjA6O3c8MCoybDAzOyw5aCgqMnUzK0tYWGAtKDM6LFJLWFhsbzQubDAzLGk2NDc5LDo6S1hYYC0oMzosUktYWGx5QDo7LDR6MDc6eDwzLEtYWGBLWFhLWFhSS1hYbHs1ZzMzNj56KCkzLGk2Mzw0NWc8OzZuMCsrLDVLWFhgLSgzOixSS1hYbGkvMno2NjNoKDlsNjU7cig5LixzNissS1hYYC0oMzosUktYWGx7NWkvMms1KCkzLCt5LDh4LDhLWFhgLSgzOixSS1hYbGkzNjoscnh6MDc6S1hYYC0oMzosS11qS11q&custparam=', 'title': '金蝶云星空', 'w': 1200, 'h': 728, 'pw': 1200, 'ph': 728}
+{'tag': 'DIV', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNDATACENTER', 'cls': 'kd-mouseover-el HeadMenuSplitButtonStyle kd_top_k3cloud_leftfloat kd_top_k3cloud', 'x': 255, 'y': 26, 'title': ''}
+{'tag': 'A', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNDATACENTER-FBTNDATACENTER', 'cls': 'HeadMenuSplitButtonStyle', 'x': 255, 'y': 23, 'title': '数据中心:上海光梭未来'}
+{'tag': 'DIV', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNUSER', 'cls': 'kd-mouseover-el HeadMenuSplitButtonStyle kd_consoleheader_btnuser', 'x': 1127, 'y': 26, 'title': ''}
+{'tag': 'A', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNUSER-FBTNUSER', 'cls': 'HeadMenuSplitButtonStyle kd-button-inlineStyle', 'x': 1127, 'y': 26, 'title': '孙海亮'}
+{'tag': 'DIV', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNONSERVICE', 'cls': 'kd-mouseover-el HeadMenuSplitButtonStyle kd-consoleheader-btnring', 'x': 1066, 'y': 19, 'title': ''}
+{'tag': 'A', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNONSERVICE-FBTNONSERVICE', 'cls': 'HeadMenuSplitButtonStyle', 'x': 1066, 'y': 24, 'title': '在线客服'}
+{'tag': 'DIV', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNHELP1', 'cls': 'kd-mouseover-el HeadMenuSplitButtonStyle kd-consoleheader-btnhelp', 'x': 1030, 'y': 22, 'title': ''}
+{'tag': 'A', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNHELP1-FBTNHELP1', 'cls': 'HeadMenuSplitButtonStyle', 'x': 1030, 'y': 24, 'title': '帮助'}
+{'tag': 'DIV', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNMESSAGE', 'cls': 'kd-mouseover-el HeadMenuSplitButtonStyle kd-consoleheader-btnring', 'x': 994, 'y': 19, 'title': ''}
+{'tag': 'A', 'id': '5f8be585-647e-4208-8bfb-7e3a85260397-FBTNMESSAGE-FBTNMESSAGE', 'cls': 'HeadMenuSplitButtonStyle', 'x': 994, 'y': 24, 'title': '消息'}
+{'tag': 'DIV', 'id': '', 'cls': 'k-tabstrip-wrapper', 'x': 600, 'y': 386, 'title': ''}
+{'tag': 'SPAN', 'id': '', 'cls': 'k-link kd-item-home', 'x': 37, 'y': 62, 'title': '主页'}
+{'tag': 'SPAN', 'id': '', 'cls': 'k-link kd_SystemMenu', 'x': 66, 'y': 61, 'title': '主控台菜单'}
+{'tag': 'A', 'id': '3dd2f2a3-c153-44f1-a240-49c2dd072d62-FLINKEXPAND_c', 'cls': 'kd-link DefaultLinkButtonStyle kd-button-letterspacing kd-smartcard-getmore', 'x': 1011, 'y': 151, 'title': ''}

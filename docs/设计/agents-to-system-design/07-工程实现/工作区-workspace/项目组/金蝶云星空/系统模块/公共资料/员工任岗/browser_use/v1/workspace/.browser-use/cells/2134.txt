@@ -1,0 +1,230 @@
+[ok] click [4764] tab "员工任岗信息 - 修改" -> page changed
+
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=
+[5601] file "f12039bb-5df9-4301-b541-099a5fdd7d35-FPHOTO-EDITOR_file" (hidden)
+[761] link "上海光梭未来"
+[860] link "孙海亮"
+[1167] link "在线客服"
+[1182] link "帮助"
+[1197] link "消息"
+[1237] textbox
+[1238] textbox
+[1239] textbox
+[1259] tab
+[1378] tab
+[4764] tab "员工任岗信息 - 修改" selected
+[6681] tab "员工任岗信息列表"
+*[5022] menuitem
+*[4815] menuitem "新增 "
+*[4827] menuitem "保存"
+*[4839] menuitem "提交 "
+*[4851] menuitem "审核 "
+*[4863] menuitem
+*[4866] menuitem "业务操作 "
+*[4887] menuitem
+*[4890] menuitem "人员详细信息"
+*[4924] menuitem "列表"
+*[4928] menuitem "选项 "
+*[4948] menuitem "退出"
+*[5370] tab "关键信息" selected
+*[5380] tab "员工信息"
+关键信息 业务员类型
+*[5538] listbox
+*[5594] generic "支持ctrl+v粘贴截图"
+创建组织
+*[5624] textbox = "100" disabled
+上海光梭未来 *
+*[5634] checkbox "✓ 是否主岗位" checked
+所属部门
+*[5647] button "select"
+*[5650] textbox = "BM000016"
+财务部 * 使用组织
+*[5665] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+*[5678] button "select"
+*[5681] textbox = "GW000101"
+会计 * 员工任岗编码
+*[5689] textbox "保存时自动生成" = "021_GW000101_1" disabled
+任岗开始日期
+*[5692] combobox = "2026/11/17" collapsed
+*[5697] button "select"
+* 员工
+*[5713] textbox = "甘伟元" disabled
+甘伟元 * 员工信息 性别
+*[5931] textbox disabled
+移动电话
+*[5956] textbox disabled
+固定电话
+*[5959] textbox disabled
+电子邮箱
+*[5962] textbox disabled
+联系地址
+*[5969] textbox disabled
+描述
+*[5978] button "CN"
+*[5983] textbox = "browser-use 测试记录"
+browser-use 测试记录
+[1242] textbox
+[1243] textbox
+[1244] textbox
+[/state]
+form tab active: True
+[ok] click [4948] menuitem "退出" -> page changed
+
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=
+[761] link "上海光梭未来"
+[860] link "孙海亮"
+[1167] link "在线客服"
+[1182] link "帮助"
+[1197] link "消息"
+[1237] textbox
+[1238] textbox
+[1239] textbox
+[1259] tab
+[1378] tab selected
+[6681] tab "员工任岗信息列表"
+我的
+员工服务
+财务会计
+税务管理
+成本管理
+资产管理
+管理会计
+供应链
+PLM
+电商与分销
+生产制造
+智慧车间MES
+质量管理
+流程中心
+星空云服务
+经营分析
+RPA机器人
+基础管理
+基础资料
+公共设置
+消息平台
+业务监控预警
+实施平台
+翻译平台
+移动设置
+报表秀秀
+特性集成
+系统管理
+移动应用
+*[1875] link
+主数据
+*[3967] link "物料"
+*[3976] link "物料列表"
+*[3985] link "供应商"
+*[3994] link "供应商列表"
+*[4003] link "客户"
+*[4012] link "客户列表"
+*[4021] link "部门"
+*[4030] link "部门列表"
+*[4039] link "员工"
+*[4048] link "员工列表"
+公共资料
+*[4065] link "币别"
+*[4074] link "费用项目"
+*[4083] link "岗位信息"
+*[4092] link "岗位信息列表"
+*[4101] link "岗位汇报关系"
+*[4110] link "岗位汇报体系"
+*[4119] link "联系对象列表"
+*[4128] link "员工任岗"
+*[4137] link "员工任岗明细"
+*[4146] link "薪资项"
+*[4155] link "薪资"
+*[4164] link "薪资汇总"
+*[4173] link "业务员列表"
+*[4182] link "业务组列表"
+*[4191] link "计量单位列表"
+*[4200] link "存货类别列表"
+*[4209] link "物料模板列表"
+*[4218] link "物料单位换算列表"
+*[4227] link "组织形态列表"
+*[4236] link "安全库存设置"
+*[4245] link "工作日历模板列表"
+*[4254] link "工作日历列表"
+*[4263] link "班制列表"
+*[4272] link "班次列表"
+*[4281] link "成本中心"
+*[4298] link "单据类型"
+*[4307] link "单据类型列表"
+*[4324] link "编码规则"
+*[4333] link "编码规则列表"
+财务会计
+*[4350] link "汇率体系"
+*[4359] link "会计日历"
+*[4368] link "会计核算体系"
+*[4377] link "银行"
+*[4386] link "银行账号"
+*[4395] link "会计政策"
+*[4404] link "其他往来单位"
+*[4413] link "现金账号"
+*[4422] link "结算方式"
+*[4431] link "差旅费类型"
+税务管理
+*[4448] link "税收制度列表"
+*[4457] link "税种列表"
+*[4466] link "税率列表"
+*[4475] link "税务规则列表"
+供应链
+*[4492] link "仓库列表"
+*[4501] link "仓位值集列表"
+辅助属性
+*[4518] link "辅助属性列表"
+*[4527] link "辅助属性值列表"
+*[4536] link "辅助属性值批量复制"
+*[4545] link "辅助属性值组合列表"
+辅助资料
+*[4562] link "辅助资料列表"
+多语言管理
+*[4579] link "多语言文本翻译"
+快递100
+*[4596] link "快递100物流公司列表"
+预置基础资料
+*[4613] link "预置基础资料1"
+*[4622] link "预置基础资料2"
+*[4631] link "预置基础资料3"
+*[4640] link "预置基础资料4"
+*[4649] link "预置基础资料5"
+[1242] textbox
+[1243] textbox
+[1244] textbox
+[/state]
+修改 tab still present: False
+[6681] tab "员工任岗信息列表"
+我的
+员工服务
+财务会计
+税务管理
+成本管理
+资产管理
+管理会计
+供应链
+PLM
+电商与分销
+生产制造
+智慧车间MES
+质量管理
+流程中心
+星空云服务
+经营分析
+RPA机器人
+基础管理
+基础资料
+公共设置
+消息平台
+业务监控预警
+实施平台
+翻译平台
+移动设置
+报表秀秀
+特性集成
+系统管理
+移动应用
+*[1875] link
+主数据
+*[3967] lin

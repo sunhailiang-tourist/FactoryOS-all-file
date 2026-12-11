@@ -1,0 +1,287 @@
+{
+  "schema_version": "arw.cfm.observed_map.v1",
+  "job_id": "13d9abaf-2900-4e69-b6de-c05cefbe9006",
+  "events": [
+    {
+      "step_index": 0,
+      "intent_raw": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+      "intent_norm": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+      "phase": "navigate",
+      "ok": true
+    },
+    {
+      "step_index": 1,
+      "intent_raw": "填入密码并点击登录按钮完成登录(密码不在输出中回显)",
+      "intent_norm": "填入密码并点击登录按钮完成登录(密码不在输出中回显)",
+      "phase": "login",
+      "ok": true
+    },
+    {
+      "step_index": 2,
+      "intent_raw": "点击顶部主控台菜单按钮展开功能导航",
+      "intent_norm": "点击顶部主控台菜单按钮展开功能导航",
+      "phase": "enter",
+      "ok": true
+    },
+    {
+      "step_index": 3,
+      "intent_raw": "点击 公共资料 > 员工任岗 进入目标功能页",
+      "intent_norm": "点击 公共资料 > 员工任岗 进入目标功能页",
+      "phase": "enter",
+      "ok": true
+    },
+    {
+      "step_index": 4,
+      "intent_raw": "确认目标业务页已打开并枚举控件",
+      "intent_norm": "确认目标业务页已打开并枚举控件",
+      "phase": "verify",
+      "ok": true
+    },
+    {
+      "step_index": 5,
+      "intent_raw": "点击表单工具栏[列表]按钮打开列表页",
+      "intent_norm": "点击表单工具栏[列表]按钮打开列表页",
+      "phase": "enumerate",
+      "ok": true
+    },
+    {
+      "step_index": 6,
+      "intent_raw": "枚举列表页全部可交互控件",
+      "intent_norm": "枚举列表页全部可交互控件",
+      "phase": "enumerate",
+      "ok": true
+    },
+    {
+      "step_index": 7,
+      "intent_raw": "意外点击表单态[提交]主体按钮,观察到空表单校验结果弹窗(查看类验证,无数据变更)",
+      "intent_norm": "read",
+      "phase": "verify_view",
+      "ok": true
+    },
+    {
+      "step_index": 8,
+      "intent_raw": "点击表单工具栏各▾箭头枚举下拉项",
+      "intent_norm": "点击表单工具栏各▾箭头枚举下拉项",
+      "phase": "enumerate",
+      "ok": true
+    },
+    {
+      "step_index": 9,
+      "intent_raw": "直读表单工具栏DOM完整菜单树(避免点击污染)",
+      "intent_norm": "直读表单工具栏dom完整菜单树(避免点击污染)",
+      "phase": "enumerate",
+      "ok": true
+    },
+    {
+      "step_index": 10,
+      "intent_raw": "第一次尝试枚举列表工具栏下拉(失败方法)",
+      "intent_norm": "第一次尝试枚举列表工具栏下拉(失败方法)",
+      "phase": "enumerate",
+      "ok": false
+    },
+    {
+      "step_index": 11,
+      "intent_raw": "恢复被意外关闭的列表页签(两次)",
+      "intent_norm": "恢复被意外关闭的列表页签(两次)",
+      "phase": "recover",
+      "ok": true
+    },
+    {
+      "step_index": 12,
+      "intent_raw": "用纯hover(mouseMoved,不点击)枚举列表工具栏全部下拉",
+      "intent_norm": "用纯hover(mousemoved,不点击)枚举列表工具栏全部下拉",
+      "phase": "enumerate",
+      "ok": true
+    },
+    {
+      "step_index": 13,
+      "intent_raw": "确认列表页签激活状态并复位界面",
+      "intent_norm": "确认列表页签激活状态并复位界面",
+      "phase": "verify_view",
+      "ok": true
+    },
+    {
+      "step_index": 14,
+      "intent_raw": "点击表单工具栏[列表]按钮打开列表页",
+      "intent_norm": "点击表单工具栏[列表]按钮打开列表页",
+      "phase": "enumerate",
+      "ok": true
+    },
+    {
+      "step_index": 15,
+      "intent_raw": "枚举列表页全部可交互控件",
+      "intent_norm": "枚举列表页全部可交互控件",
+      "phase": "enumerate",
+      "ok": true
+    },
+    {
+      "step_index": 16,
+      "intent_raw": "意外点击表单态[提交]主体按钮,观察到空表单校验结果弹窗(查看类验证,无数据变更)",
+      "intent_norm": "read",
+      "phase": "verify_view",
+      "ok": true
+    },
+    {
+      "step_index": 17,
+      "intent_raw": "点击表单工具栏各▾箭头枚举下拉项",
+      "intent_norm": "点击表单工具栏各▾箭头枚举下拉项",
+      "phase": "enumerate",
+      "ok": true
+    },
+    {
+      "step_index": 18,
+      "intent_raw": "直读表单工具栏DOM完整菜单树(避免点击污染)",
+      "intent_norm": "直读表单工具栏dom完整菜单树(避免点击污染)",
+      "phase": "enumerate",
+      "ok": true
+    },
+    {
+      "step_index": 19,
+      "intent_raw": "第一次尝试枚举列表工具栏下拉(失败方法)",
+      "intent_norm": "第一次尝试枚举列表工具栏下拉(失败方法)",
+      "phase": "enumerate",
+      "ok": false
+    },
+    {
+      "step_index": 20,
+      "intent_raw": "恢复被意外关闭的列表页签(两次)",
+      "intent_norm": "恢复被意外关闭的列表页签(两次)",
+      "phase": "recover",
+      "ok": true
+    },
+    {
+      "step_index": 21,
+      "intent_raw": "用纯hover(mouseMoved,不点击)枚举列表工具栏全部下拉",
+      "intent_norm": "用纯hover(mousemoved,不点击)枚举列表工具栏全部下拉",
+      "phase": "enumerate",
+      "ok": true
+    },
+    {
+      "step_index": 22,
+      "intent_raw": "确认列表页签激活状态并复位界面",
+      "intent_norm": "确认列表页签激活状态并复位界面",
+      "phase": "verify_view",
+      "ok": true
+    }
+  ],
+  "controls": [
+    {
+      "name": "工具栏-新增(▾)"
+    },
+    {
+      "name": "工具栏-保存(▾)"
+    },
+    {
+      "name": "工具栏-提交(▾)"
+    },
+    {
+      "name": "工具栏-审核(▾)"
+    },
+    {
+      "name": "工具栏-业务操作(▾)"
+    },
+    {
+      "name": "工具栏-人员详细信息"
+    },
+    {
+      "name": "工具栏-业务查询(查看态显示)"
+    },
+    {
+      "name": "工具栏-列表"
+    },
+    {
+      "name": "工具栏-选项(▾)"
+    },
+    {
+      "name": "工具栏-退出"
+    },
+    {
+      "name": "工具栏右侧-更多(»)"
+    },
+    {
+      "name": "处理结果对话框(操作反馈)"
+    },
+    {
+      "name": "列表工具栏-过滤"
+    },
+    {
+      "name": "列表工具栏-刷新"
+    },
+    {
+      "name": "列表工具栏-新增(▾)"
+    },
+    {
+      "name": "列表工具栏-删除"
+    },
+    {
+      "name": "列表工具栏-提交(▾)"
+    },
+    {
+      "name": "列表工具栏-审核(▾)"
+    },
+    {
+      "name": "列表工具栏-业务操作(▾)"
+    },
+    {
+      "name": "列表工具栏-选项(▾)"
+    },
+    {
+      "name": "列表工具栏-退出"
+    },
+    {
+      "name": "快捷过滤-过滤方案(方案切换)"
+    },
+    {
+      "name": "快捷过滤-字段1+操作(包含)+关键字"
+    },
+    {
+      "name": "快捷过滤-字段2(员工名称)+包含+关键字"
+    },
+    {
+      "name": "过滤方案-保存/重置"
+    },
+    {
+      "name": "分组查询-分组维度(组织部门)"
+    },
+    {
+      "name": "分组查询-组织部门树"
+    },
+    {
+      "name": "分组查询-查询按钮"
+    },
+    {
+      "name": "表格-全选复选框"
+    },
+    {
+      "name": "表格-列头"
+    },
+    {
+      "name": "表格-单据编号链接(行点击查看)"
+    },
+    {
+      "name": "表格-数据状态实际值(单据主链证据)"
+    },
+    {
+      "name": "表格-禁用状态列"
+    },
+    {
+      "name": "分页控件"
+    },
+    {
+      "name": "页签右键菜单"
+    },
+    {
+      "name": "用户菜单(孙海亮)"
+    },
+    {
+      "name": "主控台菜单面板(全屏功能导航)"
+    }
+  ],
+  "crud_coverage": {
+    "read": true,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "generated_at": "2026-11-17T07:37:46.280054+00:00"
+}

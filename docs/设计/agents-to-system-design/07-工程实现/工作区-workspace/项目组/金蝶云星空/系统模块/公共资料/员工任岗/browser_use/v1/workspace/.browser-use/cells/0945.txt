@@ -1,0 +1,153 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=QVNeQU5OMjFBTk5WQU5OTn4gTlAgTiJJTiJSI0lQfU9MSX1PUVBJT35MTFBNUX0iT0xPQU5OSEFOTjAmIUFOTlZBTk5NflROUk5PIUl%2BfUwhSVAhflRJfk0jVUlOICBSIFBOfSF9I0xBTk5IQU5OKCI2QU5OVkFOTiojKCUkLzBMNDIzKjczNSYsJCUqfiV%2BI0FOTkhBTk4pIC1BTk5WQVNeQU5OYl8lKGNxZWspIWl9JitfLCswKSJBTk5WI30pMCJIQU5OYl8lKGErfX4pIiFvIi5uIi5BTk5WI30pMCJIQU5OYmUwYCYwfX4pIiFjLyYhbiw0XywtNkFOTlYjfSkwIkhBTk5iZTBgJjB9fikiIV8iKSlvIiAxJiwrQU5OViN9KTAiSEFOTmJiJiIpIWAmMH1%2BKSIhbyUsNF4sLyEiL0FOTlYjfSkwIkhBTk5iaCYwMW0yJiAoYiYpMSIvXn0gKGspIUFOTlYjfSkwIkhBTk5iZSokYiYpIl8sKi0vIjAwQU5OViN9KTAiSEFOTmJvNjAxIipwJi0wbjIpIkFOTlZBTk5BTk5IQU5OYnErXSkpLDRwfX4pIl8sKTIqK10yMSxkJiEhIitBTk5WI30pMCJIQU5OYl8lKHAsLClefS9iLCsxaH0vJCJpLCEiQU5OViN9KTAiSEFOTmJxK18lKGErfX4pIiFvIi5uIi5BTk5WI30pMCJIQU5OYl8pLDAiaG5wJi0wQU5OViN9KTAiQVNgQVNg&custparam=
+[8734] file "ec99543b-06b3-4cec-9485-fd98b0a3f344-FPHOTO-EDITOR_file" (hidden)
+[554] link "上海光梭未来"
+[556] link "孙海亮"
+[559] link "在线客服"
+[561] link "帮助"
+[563] link "消息"
+[530] textbox
+[531] textbox
+[532] textbox
+[569] tab
+[570] tab
+[3984] tab "员工任岗信息列表"
+[7909] tab "员工任岗信息 - 新增" selected
+[8156] menuitem
+[7949] menuitem "新增 "
+[7961] menuitem "保存"
+[7973] menuitem "提交 "
+[7985] menuitem "审核 "
+[7997] menuitem
+[8000] menuitem "业务操作 "
+[8021] menuitem
+[8024] menuitem "人员详细信息"
+[8058] menuitem "列表"
+[8062] menuitem "选项 "
+[8082] menuitem "退出"
+[8503] tab "关键信息" selected
+[8513] tab "员工信息"
+关键信息 业务员类型
+[8671] listbox
+[8727] generic "支持ctrl+v粘贴截图"
+创建组织
+[8757] textbox = "100" disabled
+上海光梭未来 *
+[8767] checkbox "✓ 是否主岗位" checked
+所属部门
+[8780] button "select"
+[8783] textbox = "BM000012"
+业务部 * 使用组织
+[8798] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[8811] button "select"
+[8814] textbox = "GW000093"
+销售员 * 员工任岗编码
+[8822] textbox "保存时自动生成" disabled
+任岗开始日期
+[8825] combobox = "2026/11/16" collapsed
+[8830] button "select"
+* 员工
+[8843] button "select"
+[8846] textbox = "甘伟元"
+甘伟元 * 员工信息 性别
+[9064] textbox disabled
+移动电话
+[9089] textbox disabled
+固定电话
+[9092] textbox disabled
+电子邮箱
+[9095] textbox disabled
+联系地址
+[9102] textbox disabled
+描述
+[9111] button "CN"
+[9116] textbox
+[533] textbox
+[534] textbox
+[535] textbox
+[36676] button "Close"
+*[36968] menuitem
+*[36722] menuitem "返回数据"
+*[36726] menuitem "过滤"
+*[36730] menuitem "刷新"
+*[36734] menuitem
+*[36737] menuitem "新增 "
+*[36749] menuitem "打开"
+*[36757] menuitem "提交"
+*[36820] menuitem
+*[36823] menuitem "选项 "
+*[36894] menuitem "查看汇报关系"
+*[36898] menuitem "退出"
+*[37515] combobox "编码" = "编码" collapsed
+*[37516] button "select"
+*[37579] listbox
+*[39010] textbox "请输入关键字后回车查询" = "GW000093"
+*[39061] combobox "名称" = "名称" collapsed
+*[39062] button "select"
+*[39130] listbox
+*[39167] textbox "请输入关键字后回车查询"
+*[37256] link
+保存
+*[39964] link "设置"
+*[39701] link "编码"
+*[39969] link "设置"
+*[39705] link "助记码"
+*[39974] link "设置"
+*[39709] link "名称"
+*[39979] link "设置"
+*[39713] link "所属部门"
+*[39984] link "设置"
+*[39717] link "数据状态"
+*[39989] link "设置"
+*[39721] link "禁用状态"
+*[39994] link "设置"
+*[39725] link "部门全称"
+*[39751] textbox "过滤条件"
+*[39776] textbox "过滤条件"
+*[39801] textbox "过滤条件"
+*[39826] textbox "过滤条件"
+*[39851] textbox "过滤条件"
+*[39876] textbox "过滤条件"
+*[39901] textbox "过滤条件"
+*[40043] link "GW000093"
+销售员
+*[40048] gridcell "业务部" focused
+否 业务部
+*[40083] textbox = "业务部"
+*[37336] textbox = "1"
+*[37350] combobox = "30" collapsed
+*[37351] button "select"
+[/state]
+dialog closed: True
+[8783] textbox = "BM000012"
+业务部 * 使用组织
+[8798] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[8811] button "select"
+[8814] textbox = "GW000093"
+销售员 * 员工任岗编码
+[8822] textbox "保存时自动生成" disabled
+任岗开始日期
+[8825] combobox = "2026/11/16" collapsed
+[8830] button "select"
+* 员工
+[8843] button "select"
+[8846] textbox = "甘伟元"
+甘伟元 * 员工信息 性别
+[9064] textbox disabled
+移动电话
+[9089] textbox disabled
+固定电话
+[9092] textbox disabled
+电子邮箱
+[9095] textbox disabled
+联系地址
+[9102] textbox disabled
+描述
+[9111] button "CN"
+[9116] textbox
+[533] textbox
+[534] textbox
+[535] textbox
+[36676] button "Close"
+*[36968] menuitem

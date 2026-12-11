@@ -1,0 +1,1452 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗(BD_NEWSTAFF) CRUD 全链路验证（含读/写 intent）",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=UmRvUl9fQ0JSX19nUl9fYWVhZTIxMWVaNGNiXlphM2QzWmVdXjJaYmVkYjNlYF1eXmJjUl9fW",
+ "steps": [
+  {
+   "step_id": "S1",
+   "phase": "navigate",
+   "action": "navigate",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "返回金蝶云星空登录页，用户名已预填「孙海亮」"
+  },
+  {
+   "step_id": "S2",
+   "phase": "login",
+   "action": "fill_password",
+   "intent": "从环境变量/.env(web_password, 与 web_user=孙海亮、web_url 均匹配)读取密码填入密码框，明文不落日志",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "密码框 id=6 (textbox 密码)，填写成功"
+  },
+  {
+   "step_id": "S3",
+   "phase": "login",
+   "action": "click",
+   "intent": "点击「登录」按钮",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "首次点击弹出警告：『该帐号已登录在线，确认让对方下线』(首次登录提示『请点击忘记密码设置密码』出现过一次后消失)"
+  },
+  {
+   "step_id": "S4",
+   "phase": "login",
+   "action": "click",
+   "intent": "在『继续登录？』对话框点「确认」让对方会话下线并继续登录",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId...",
+   "note": "登录成功，进入新版主页，右上角显示 孙海亮"
+  },
+  {
+   "step_id": "S5",
+   "phase": "enter",
+   "action": "click",
+   "intent": "点击左上角「主控台菜单」图标(kd_SystemMenu)展开应用菜单",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnnept",
+   "note": "菜单含 基础管理→基础资料/公共设置… 等模块"
+  },
+  {
+   "step_id": "S6",
+   "phase": "enter",
+   "action": "click",
+   "intent": "菜单路径 基础管理→公共资料→「员工任岗」(id=4175) 打开目标业务单据",
+   "ok": true,
+   "url_after": "主控台内新开页签「员工任岗 - 新增」",
+   "note": "表单容器 data-kdformid=\"BD_NEWSTAFF\" 已确认，object_key 匹配"
+  },
+  {
+   "step_id": "S7",
+   "phase": "enter",
+   "action": "click",
+   "intent": "在表单工具栏点「列表」进入单据查询/列表页(员工任岗信息列表)",
+   "ok": true,
+   "url_after": "主控台内新开页签「员工任岗信息列表」",
+   "note": "列表加载出 16 行数据，数据状态含 暂存/创建/审核中/重新审核/已审核；列: 员工编码/员工/来源于s-HR/员工任岗编码/所属部门/就任岗位/HR职员任职/禁用状态/数据状态/负责人岗位"
+  },
+  {
+   "step_id": "S8",
+   "phase": "enumerate",
+   "action": "click_view_only",
+   "intent": "列表工具栏点「提交」主体（本意展开下拉）",
+   "ok": false,
+   "url_after": "员工任岗信息列表 页签内",
+   "note": "触发选择校验：toast『没有选择任何数据，请先选择数据！』+ 确定[10019]；点确定关闭，未产生数据变更。教训：下拉需点右侧箭头区域"
+  },
+  {
+   "step_id": "S9",
+   "phase": "enumerate",
+   "action": "read_dom_menus",
+   "intent": "从DOM隐藏节点只读枚举列表工具栏各下拉菜单项",
+   "ok": true,
+   "url_after": "员工任岗信息列表",
+   "note": "新增▾[新增,复制] 提交▾[提交,撤销] 审核▾[审核,反审核] 业务操作▾[禁用,反禁用,分配,取消分配,分配日志查询,同步,批改,文本翻译] 选项▾[选项,打印▸,预览▸(打印/预览所选单据),引入▸(引入,引入模板设置),引出▸(引出格式设置,按列表引出数据,按引出模板引出数据,按引入模板引出数据),附件,流式配置]"
+  },
+  {
+   "step_id": "S10",
+   "phase": "enumerate",
+   "action": "click_view_only",
+   "intent": "点「过滤」打开『列表过滤-[员工任岗信息]』方案面板（查看类）",
+   "ok": true,
+   "url_after": "员工任岗信息列表",
+   "note": "面板含：保存/另存/复制/重置/修改、方案树(默认方案[14595])、下次以此方案自动进入[10188]、页签 条件[10413]/高级[10511]/排序[10788]/显示隐藏列[10921]、条件区(员工信息√disabled/任职信息/其他信息 + 新增行/删除行/全部删除/插入行/复制行)、固定过滤 数据状态[10474]/禁用状态[14023]/任职状态[14128]=全部、取消[10150]/确定[10155]；随后点取消关闭"
+  },
+  {
+   "step_id": "S11",
+   "phase": "enumerate",
+   "action": "switch_tab+read_dom_menus",
+   "intent": "切换到「员工任岗 - 新增」表单页签，枚举表单工具栏下拉与全部字段",
+   "ok": true,
+   "url_after": "员工任岗 - 新增 页签 (data-kdformid=BD_NEWSTAFF)",
+   "note": "保存▾[保存,暂存]→暂存入口找到；表单字段 AX id 见 controls_found"
+  },
+  {
+   "step_id": "S12",
+   "phase": "create",
+   "action": "fill_lookup",
+   "intent": "新增表单：员工F7→过滤LX213→选行→返回数据",
+   "ok": true,
+   "url_after": "员工任岗信息 - 新增 页签",
+   "note": "员工=商林豪(LX213)回填；插曲：误点姓名链接打开『员工-修改』窗口，未做任何修改即X关闭"
+  },
+  {
+   "step_id": "S13",
+   "phase": "create",
+   "action": "fill_lookup",
+   "intent": "所属部门F7→选BM000012业务部→返回数据",
+   "ok": true,
+   "url_after": "同上",
+   "note": "13行部门列表；返回数据按钮曾被加载态遮挡，重试成功"
+  },
+  {
+   "step_id": "S14",
+   "phase": "create",
+   "action": "fill_lookup",
+   "intent": "就任岗位F7(自动按业务部过滤)→选GW000093销售员→返回数据",
+   "ok": true,
+   "url_after": "同上",
+   "note": "就任岗位=销售员(GW000093)"
+  },
+  {
+   "step_id": "S15",
+   "phase": "create",
+   "action": "fill_text+click_save",
+   "intent": "填描述『browser-use自动化测试单』→点工具栏「保存」",
+   "ok": true,
+   "url_after": "页签变为 员工任岗信息 - 修改",
+   "note": "写✅ 保存成功！员工任岗编码自动生成 LX213_GW000093_1（toast确认）"
+  },
+  {
+   "step_id": "S16",
+   "phase": "update",
+   "action": "click_submit",
+   "intent": "点「提交」",
+   "ok": true,
+   "url_after": "同上",
+   "note": "写✅ 提交成功！toast确认；全部字段转只读"
+  },
+  {
+   "step_id": "S17",
+   "phase": "update",
+   "action": "click_audit",
+   "intent": "审核▾→审核（表单侧下拉）",
+   "ok": true,
+   "url_after": "同上",
+   "note": "写✅ 下拉展开后点『审核』；表单无toast但随后列表查得该单 数据状态=已审核"
+  },
+  {
+   "step_id": "S18",
+   "phase": "read",
+   "action": "query_quickfilter",
+   "intent": "单据查询：列表快捷过滤 员工任岗编码 包含 LX213 回车",
+   "ok": true,
+   "url_after": "员工任岗信息列表 页签",
+   "note": "读✅ 命中2行(共2行)：LX213_GW000093_1 业务部/销售员/已审核（我们的单）；LX213_GW000122_1(旧单)"
+  },
+  {
+   "step_id": "S19",
+   "phase": "update",
+   "action": "click_unaudit_from_list",
+   "intent": "列表侧勾选行→审核▾(尝试反审核)",
+   "ok": false,
+   "url_after": "员工任岗信息列表",
+   "note": "被守卫拦截：『孙海亮使用业务单据员工任岗信息 业务操作-[LX213_GW000093_1-修改]冲突，请稍候再使用』——因表单页签仍打开持有编辑锁；改走表单侧操作"
+  },
+  {
+   "step_id": "S20",
+   "phase": "update",
+   "action": "click_unaudit",
+   "intent": "表单 审核▾→反审核",
+   "ok": true,
+   "url_after": "员工任岗信息 - 修改",
+   "note": "写✅ toast『反审核成功！』；字段恢复可编辑"
+  },
+  {
+   "step_id": "S21",
+   "phase": "update",
+   "action": "click_disable",
+   "intent": "业务操作▾→禁用",
+   "ok": true,
+   "url_after": "同上",
+   "note": "写✅ toast『禁用成功！』；字段转只读"
+  },
+  {
+   "step_id": "S22",
+   "phase": "update",
+   "action": "click_undisable",
+   "intent": "业务操作▾→反禁用",
+   "ok": true,
+   "url_after": "同上",
+   "note": "写✅ toast『反禁用成功！』；字段恢复"
+  },
+  {
+   "step_id": "S23",
+   "phase": "delete",
+   "action": "exit_form+select_row+click_delete",
+   "intent": "退出表单释放锁→列表勾选该行→点「删除」",
+   "ok": true,
+   "url_after": "员工任岗信息列表",
+   "note": "写✅ toast『员工任岗编码为LX213_GW000093_1…删除成功！』；列表过滤后仅剩1行(LX213_GW000122_1)"
+  },
+  {
+   "step_id": "S24",
+   "phase": "save_temp",
+   "action": "attempt_save_temp",
+   "intent": "补测暂存：新增空单→保存(触发必填校验)→尝试打开保存▾下拉点『暂存』",
+   "ok": false,
+   "url_after": "员工任岗信息 - 新增 页签(已退出未保存)",
+   "note": "守卫/入口缺失：空单保存被拦『共有3处必录项未填(所属部门/就任岗位/员工)』；暂存项存在于DOM(id=…BILLMENU_TOOLBAR-tbSaveTemp, 保存li隐藏UL内)但箭头为kd-ui-hiddenElem且kendoMenu实例缺失，合成事件/解除隐藏后真实鼠标点击/悬停均未触发处理器；4种方式均无效，刷新列表确认未产生新暂存单(暂存行仍=2,与测试前基线一致)"
+  },
+  {
+   "step_id": "S25",
+   "phase": "read",
+   "action": "query_full_list",
+   "intent": "清空快捷过滤+刷新，核对基线",
+   "ok": true,
+   "url_after": "员工任岗信息列表",
+   "note": "读✅ 全量列表恢复基线16行(第1页15行)，2条预置暂存行保持不变；测试单已删除，环境无残留"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "用户名",
+   "role": "textbox",
+   "locator": {
+    "ax_id": 5,
+    "css": "input[placeholder*=用户名], .kd-login input",
+    "observed_value": "孙海亮",
+    "page": "login"
+   }
+  },
+  {
+   "name": "密码",
+   "role": "textbox",
+   "locator": {
+    "ax_id": 6,
+    "css": "input[type=password]",
+    "page": "login"
+   }
+  },
+  {
+   "name": "登录",
+   "role": "button",
+   "locator": {
+    "ax_id": 22,
+    "page": "login"
+   }
+  },
+  {
+   "name": "忘记密码",
+   "role": "link",
+   "locator": {
+    "page": "login"
+   }
+  },
+  {
+   "name": "账号数据组织-上海光梭未来",
+   "role": "listbox",
+   "locator": {
+    "ax_id": 33,
+    "page": "login"
+   }
+  },
+  {
+   "name": "警告提示-继续登录？确认",
+   "role": "link",
+   "locator": {
+    "ax_id": 572,
+    "text": "确认",
+    "dialog": "该帐号已登录在线，确认让对方下线",
+    "page": "login"
+   }
+  },
+  {
+   "name": "警告提示-继续登录？取消",
+   "role": "link",
+   "locator": {
+    "ax_id": 567,
+    "text": "取消",
+    "page": "login"
+   }
+  },
+  {
+   "name": "主控台菜单",
+   "role": "button",
+   "locator": {
+    "css": "span.kd_SystemMenu[title=主控台菜单]",
+    "xy": [
+     65,
+     61
+    ],
+    "page": "console"
+   }
+  },
+  {
+   "name": "菜单项-员工任岗",
+   "role": "link",
+   "locator": {
+    "ax_id": 4175,
+    "path": "基础管理>公共资料>员工任岗",
+    "page": "console-menu"
+   }
+  },
+  {
+   "name": "菜单项-员工任岗明细",
+   "role": "link",
+   "locator": {
+    "ax_id": 4184,
+    "path": "基础管理>公共资料>员工任岗明细",
+    "page": "console-menu"
+   }
+  },
+  {
+   "name": "主页页签",
+   "role": "tab",
+   "locator": {
+    "css": ".kd-maintab",
+    "page": "console"
+   }
+  },
+  {
+   "name": "员工任岗-新增 页签",
+   "role": "tab",
+   "locator": {
+    "ax_id": 4884,
+    "name": "员工任岗 - 新增",
+    "form": "BD_NEWSTAFF",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "新增(含下拉)",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     47,
+     99
+    ],
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "保存",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     120,
+     99
+    ],
+    "page": "bill-form",
+    "ref_capability": "保存"
+   }
+  },
+  {
+   "name": "提交(含下拉)",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     176,
+     99
+    ],
+    "page": "bill-form",
+    "ref_capability": "提交"
+   }
+  },
+  {
+   "name": "审核(含下拉,新增态灰显)",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     248,
+     99
+    ],
+    "page": "bill-form",
+    "ref_capability": "审核/反审核"
+   }
+  },
+  {
+   "name": "业务操作(含下拉)",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     337,
+     99
+    ],
+    "page": "bill-form",
+    "ref_capability": "禁用/暂存等"
+   }
+  },
+  {
+   "name": "人员详细信息",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     454,
+     99
+    ],
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "列表",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     538,
+     99
+    ],
+    "page": "bill-form",
+    "ref_capability": "单据查询"
+   }
+  },
+  {
+   "name": "选项(含下拉)",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     594,
+     99
+    ],
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "退出",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     666,
+     99
+    ],
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "tab-关键信息",
+   "role": "tab",
+   "locator": {
+    "css": "span.k-link",
+    "xy": [
+     60,
+     145
+    ],
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "tab-员工信息",
+   "role": "tab",
+   "locator": {
+    "css": "span.k-link",
+    "xy": [
+     144,
+     145
+    ],
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-创建组织",
+   "role": "textbox",
+   "locator": {
+    "label": "创建组织",
+    "value": "上海光梭未来",
+    "required": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-使用组织",
+   "role": "textbox",
+   "locator": {
+    "label": "使用组织",
+    "value": "上海光梭未来",
+    "required": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-员工",
+   "role": "lookup",
+   "locator": {
+    "label": "员工",
+    "required": true,
+    "css": "带放大镜F7基础资料查找",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-所属部门",
+   "role": "lookup",
+   "locator": {
+    "label": "所属部门",
+    "required": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "label": "员工任岗编码",
+    "placeholder": "保存时自动生成",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-就任岗位",
+   "role": "lookup",
+   "locator": {
+    "label": "就任岗位",
+    "required": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "label": "是否主岗位",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-任岗开始日期",
+   "role": "datepicker",
+   "locator": {
+    "label": "任岗开始日期",
+    "value": "2026/11/17",
+    "required": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-业务员类型",
+   "role": "combobox",
+   "locator": {
+    "label": "业务员类型",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-描述",
+   "role": "textarea",
+   "locator": {
+    "label": "描述",
+    "lang_tag": "CN",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "只读员工信息(性别/移动电话/固定电话/电子邮箱/联系地址)",
+   "role": "textbox",
+   "locator": {
+    "readonly": true,
+    "auto_fill_by": "员工",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "员工任岗信息列表 页签",
+   "role": "tab",
+   "locator": {
+    "name": "员工任岗信息列表",
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "列表-过滤",
+   "role": "button",
+   "locator": {
+    "css": "span.kdmenuitem-content",
+    "xy": [
+     47,
+     97
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "列表-刷新",
+   "role": "button",
+   "locator": {
+    "xy": [
+     103,
+     97
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "列表-新增(含下拉)",
+   "role": "button",
+   "locator": {
+    "xy": [
+     161,
+     97
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "列表-删除",
+   "role": "button",
+   "locator": {
+    "xy": [
+     234,
+     97
+    ],
+    "page": "bill-list",
+    "ref_capability": "删除"
+   }
+  },
+  {
+   "name": "列表-提交(含下拉)",
+   "role": "button",
+   "locator": {
+    "xy": [
+     289,
+     97
+    ],
+    "page": "bill-list",
+    "ref_capability": "提交"
+   }
+  },
+  {
+   "name": "列表-审核(含下拉)",
+   "role": "button",
+   "locator": {
+    "xy": [
+     362,
+     97
+    ],
+    "page": "bill-list",
+    "ref_capability": "审核/反审核"
+   }
+  },
+  {
+   "name": "列表-业务操作(含下拉)",
+   "role": "button",
+   "locator": {
+    "xy": [
+     437,
+     97
+    ],
+    "page": "bill-list",
+    "ref_capability": "禁用等"
+   }
+  },
+  {
+   "name": "列表-选项(含下拉)",
+   "role": "button",
+   "locator": {
+    "xy": [
+     540,
+     97
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "列表-退出",
+   "role": "button",
+   "locator": {
+    "xy": [
+     612,
+     97
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "列表-我的方案(默认方案)",
+   "role": "link",
+   "locator": {
+    "css": "默认方案",
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "快捷过滤-字段选择(员工任岗编码)",
+   "role": "combobox",
+   "locator": {
+    "css": "input.k-input.defaultQuikerRowEmptyShow",
+    "xy": [
+     126,
+     232
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "快捷过滤-操作符(包含)",
+   "role": "combobox",
+   "locator": {
+    "xy": [
+     220,
+     232
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "快捷过滤-关键字输入",
+   "role": "textbox",
+   "locator": {
+    "css": "input.k-textbox",
+    "placeholder": "请输入关键字后回车查询",
+    "xy": [
+     437,
+     232
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "快捷过滤-查询按钮",
+   "role": "button",
+   "locator": {
+    "css": "放大镜图标",
+    "xy": [
+     623,
+     232
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "分组维度(组织部门)",
+   "role": "combobox",
+   "locator": {
+    "xy": [
+     195,
+     258
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "分组查询输入+查询按钮",
+   "role": "textbox",
+   "locator": {
+    "xy": [
+     159,
+     280
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "分组树(全部/上海光梭未来/业务部BM000012/仓储部BM000013/采购部BM000014/财务部BM000016/太仓制造部BM000031/钣金生产部BM000032)",
+   "role": "tree",
+   "locator": {
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "列表网格(16行, 列: 员工编码|员工|来源于s-HR|员工任岗编码|所属部门|就任岗位|HR职员任职|禁用状态|数据状态|负责人岗位)",
+   "role": "grid",
+   "locator": {
+    "page": "bill-list",
+    "sample_row": "0001|肖启波|否|0001_GW000093_1|业务部|销售员|否|否|已审核|否"
+   }
+  },
+  {
+   "name": "列表-新增▾",
+   "role": "split_button",
+   "locator": {
+    "ax_id": 6660,
+    "page": "bill-list"
+   },
+   "menu_items": [
+    "新增",
+    "复制"
+   ]
+  },
+  {
+   "name": "列表-提交▾",
+   "role": "split_button",
+   "locator": {
+    "ax_id": 6680,
+    "page": "bill-list"
+   },
+   "capability": "提交",
+   "menu_items": [
+    "提交",
+    "撤销"
+   ],
+   "guard": "点主体未选行时 toast『没有选择任何数据，请先选择数据！』"
+  },
+  {
+   "name": "列表-审核▾",
+   "role": "split_button",
+   "locator": {
+    "ax_id": 6689,
+    "page": "bill-list"
+   },
+   "capability": "审核/反审核",
+   "menu_items": [
+    "审核",
+    "反审核"
+   ]
+  },
+  {
+   "name": "列表-业务操作▾",
+   "role": "split_button",
+   "locator": {
+    "ax_id": 6704,
+    "page": "bill-list"
+   },
+   "capability": "禁用等",
+   "menu_items": [
+    "禁用",
+    "反禁用",
+    "分配",
+    "取消分配",
+    "分配日志查询",
+    "同步",
+    "批改",
+    "文本翻译"
+   ]
+  },
+  {
+   "name": "列表-选项▾",
+   "role": "split_button",
+   "locator": {
+    "ax_id": 6749,
+    "page": "bill-list"
+   },
+   "menu_items": [
+    "选项",
+    "打印▸",
+    "预览▸[打印所选单据/预览所选单据]",
+    "引入▸[引入/引入模板设置]",
+    "引出▸[引出格式设置/按列表引出数据/按引出模板引出数据/按引入模板引出数据]",
+    "附件",
+    "流式配置"
+   ]
+  },
+  {
+   "name": "列表过滤面板-保存/另存/复制/重置/修改",
+   "role": "link_group",
+   "locator": {
+    "ax_ids": [
+     10210,
+     10220,
+     10229,
+     10238,
+     10247
+    ],
+    "page": "filter-dialog"
+   }
+  },
+  {
+   "name": "列表过滤面板-方案树 默认方案",
+   "role": "treeitem",
+   "locator": {
+    "ax_id": 14595,
+    "page": "filter-dialog"
+   }
+  },
+  {
+   "name": "列表过滤面板-下次以此方案自动进入",
+   "role": "checkbox",
+   "locator": {
+    "ax_id": 10188,
+    "checked": false,
+    "page": "filter-dialog"
+   }
+  },
+  {
+   "name": "过滤页签 条件/高级/排序/显示隐藏列",
+   "role": "tab_group",
+   "locator": {
+    "ax_ids": [
+     10413,
+     10511,
+     10788,
+     10921
+    ],
+    "page": "filter-dialog"
+   }
+  },
+  {
+   "name": "过滤条件-字段分组勾选 员工信息√(disabled)/任职信息/其他信息",
+   "role": "checkbox_group",
+   "locator": {
+    "ax_ids": [
+     11179,
+     11184,
+     11189
+    ],
+    "page": "filter-dialog"
+   }
+  },
+  {
+   "name": "过滤条件-行操作 新增行/删除行/全部删除/插入行/复制行",
+   "role": "link_group",
+   "locator": {
+    "page": "filter-dialog",
+    "empty_state": "暂无新增条件数据"
+   }
+  },
+  {
+   "name": "固定过滤-数据状态=全部",
+   "role": "combobox",
+   "locator": {
+    "ax_id": 10474,
+    "page": "filter-dialog"
+   }
+  },
+  {
+   "name": "固定过滤-禁用状态=全部",
+   "role": "combobox",
+   "locator": {
+    "ax_id": 14023,
+    "page": "filter-dialog"
+   }
+  },
+  {
+   "name": "固定过滤-任职状态=全部",
+   "role": "combobox",
+   "locator": {
+    "ax_id": 14128,
+    "page": "filter-dialog"
+   }
+  },
+  {
+   "name": "过滤面板-取消/确定",
+   "role": "button_group",
+   "locator": {
+    "ax_ids": [
+     10150,
+     10155
+    ],
+    "page": "filter-dialog"
+   }
+  },
+  {
+   "name": "快捷过滤1-字段=员工任岗编码",
+   "role": "combobox",
+   "locator": {
+    "ax_id": 7812,
+    "collapsed": true,
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "快捷过滤1-操作符=包含",
+   "role": "listbox",
+   "locator": {
+    "ax_id": 7900,
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "快捷过滤1-关键字输入",
+   "role": "textbox",
+   "locator": {
+    "ax_id": 7937,
+    "placeholder": "请输入关键字后回车查询",
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "快捷过滤2-字段=员工名称",
+   "role": "combobox",
+   "locator": {
+    "ax_id": 7988,
+    "collapsed": true,
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "快捷过滤2-操作符=包含",
+   "role": "listbox",
+   "locator": {
+    "ax_id": 8081,
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "快捷过滤2-关键字输入",
+   "role": "textbox",
+   "locator": {
+    "ax_id": 8118,
+    "placeholder": "请输入关键字后回车查询",
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "方案工具-保存/重置",
+   "role": "link",
+   "locator": {
+    "ax_id": 7181,
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "分组维度=组织部门",
+   "role": "combobox",
+   "locator": {
+    "ax_id": 7275,
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "分组查询-输入+查询",
+   "role": "textbox+button",
+   "locator": {
+    "ax_ids": [
+     7302
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "分组树 全部/上海光梭未来/业务部(BM000012)/仓储部(BM000013)/采购部(BM000014)/财务部(BM000016)/太仓制造部(BM000031)/钣金生产部(BM000032)",
+   "role": "tree",
+   "locator": {
+    "ax_ids": [
+     8194,
+     8202,
+     8211,
+     8216,
+     8221,
+     8226,
+     8231,
+     8236
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "网格列头(可排序/设置) 员工编码/员工/来源于s-HR/员工任岗编码/所属部门/就任岗位/HR职员任职/禁用状态/数据状态/负责人岗位",
+   "role": "grid_header",
+   "locator": {
+    "ax_ids": [
+     8837,
+     8841,
+     8845,
+     8849,
+     8853,
+     8857,
+     8861,
+     8865,
+     8869,
+     8873
+    ],
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "行选择 checkbox(每行)+单据号链接(如 0001_GW000093_1)",
+   "role": "row_control",
+   "locator": {
+    "ax_ids": [
+     9424,
+     9486,
+     9515,
+     9547,
+     9573,
+     9599,
+     9625,
+     9651
+    ],
+    "page": "bill-list",
+    "note": "点单据号链接可查看单据(查看能力)"
+   }
+  },
+  {
+   "name": "分页 当前页输入[7420]=1 / 每页显示[7434]=15",
+   "role": "pager",
+   "locator": {
+    "page": "bill-list"
+   }
+  },
+  {
+   "name": "表单-新增▾",
+   "role": "split_button",
+   "locator": {
+    "ax_id": 4935,
+    "page": "bill-form"
+   },
+   "menu_items": [
+    "新增",
+    "复制"
+   ]
+  },
+  {
+   "name": "表单-保存▾",
+   "role": "split_button",
+   "locator": {
+    "ax_id": 4947,
+    "page": "bill-form"
+   },
+   "capability": "保存/暂存",
+   "menu_items": [
+    "保存",
+    "暂存"
+   ]
+  },
+  {
+   "name": "表单-提交▾",
+   "role": "split_button",
+   "locator": {
+    "ax_id": 4959,
+    "page": "bill-form"
+   },
+   "capability": "提交",
+   "menu_items": [
+    "提交",
+    "撤销"
+   ]
+  },
+  {
+   "name": "表单-审核▾",
+   "role": "split_button",
+   "locator": {
+    "ax_id": 4971,
+    "page": "bill-form"
+   },
+   "capability": "审核/反审核",
+   "menu_items": [
+    "审核",
+    "反审核"
+   ]
+  },
+  {
+   "name": "表单-业务操作▾",
+   "role": "split_button",
+   "locator": {
+    "ax_id": 4986,
+    "page": "bill-form"
+   },
+   "capability": "禁用等",
+   "menu_items": [
+    "禁用",
+    "反禁用",
+    "分配",
+    "取消分配",
+    "文本翻译"
+   ]
+  },
+  {
+   "name": "表单-人员详细信息",
+   "role": "button",
+   "locator": {
+    "ax_id": 5010,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "表单-列表",
+   "role": "button",
+   "locator": {
+    "ax_id": 5044,
+    "page": "bill-form"
+   },
+   "behavior": "打开员工任岗信息列表页签"
+  },
+  {
+   "name": "表单-选项▾",
+   "role": "split_button",
+   "locator": {
+    "ax_id": 5048,
+    "page": "bill-form"
+   },
+   "menu_items": [
+    "打印▸",
+    "选项",
+    "附件",
+    "流式配置"
+   ]
+  },
+  {
+   "name": "表单-退出",
+   "role": "button",
+   "locator": {
+    "ax_id": 5068,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "表单tab 关键信息[5490]selected/员工信息[5500]",
+   "role": "tab_group",
+   "locator": {
+    "ax_ids": [
+     5490,
+     5500
+    ],
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-创建组织(必填,disabled=100/上海光梭未来)",
+   "role": "textbox",
+   "locator": {
+    "ax_id": 5744,
+    "required": true,
+    "disabled": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-使用组织(必填,disabled=100)",
+   "role": "textbox",
+   "locator": {
+    "ax_id": 5785,
+    "required": true,
+    "disabled": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-所属部门(必填,F7查找 button[5767]+textbox[5770])",
+   "role": "lookup",
+   "locator": {
+    "ax_ids": [
+     5767,
+     5770
+    ],
+    "required": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-员工任岗编码(保存时自动生成,disabled)",
+   "role": "textbox",
+   "locator": {
+    "ax_id": 5809,
+    "disabled": true,
+    "placeholder": "保存时自动生成",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-就任岗位(必填,F7查找 button[5798]+textbox[5801])",
+   "role": "lookup",
+   "locator": {
+    "ax_ids": [
+     5798,
+     5801
+    ],
+    "required": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-任岗开始日期(必填,=2026/11/17)",
+   "role": "datepicker",
+   "locator": {
+    "ax_ids": [
+     5812,
+     5817
+    ],
+    "required": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-员工(必填,F7查找 button[5830]+textbox[5833])",
+   "role": "lookup",
+   "locator": {
+    "ax_ids": [
+     5830,
+     5833
+    ],
+    "required": true,
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "员工信息只读区 性别[6051]/移动电话[6076]/固定电话[6079]/电子邮箱[6082]/联系地址[6089]",
+   "role": "readonly_group",
+   "locator": {
+    "ax_ids": [
+     6051,
+     6076,
+     6079,
+     6082,
+     6089
+    ],
+    "disabled": true,
+    "auto": "由员工带出",
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "字段-描述(多语言CN button[6098]+textbox[6103])",
+   "role": "textarea",
+   "locator": {
+    "ax_ids": [
+     6098,
+     6103
+    ],
+    "page": "bill-form"
+   }
+  },
+  {
+   "name": "F7员工查找-弹窗(员工列表)",
+   "role": "lookup_window",
+   "locator": {
+    "title": "员工列表",
+    "toolbar": [
+     "返回数据",
+     "过滤",
+     "刷新",
+     "新增▾",
+     "修改",
+     "退出"
+    ],
+    "quickfilter": [
+     "员工编号 包含",
+     "员工姓名 包含"
+    ],
+    "grid_cols": [
+     "员工姓名",
+     "员工编号",
+     "主任岗岗位",
+     "主任岗开始日期",
+     "移动电话",
+     "固定电话",
+     "电子邮箱",
+     "来源于s-HR",
+     "数据状态",
+     "禁用状态",
+     "联系地址"
+    ],
+    "rows": "共35行"
+   },
+   "behavior": "快捷过滤+点行(kd-state-selected)+返回数据 回填；点姓名链接会打开『员工-修改』窗口(误操作风险)"
+  },
+  {
+   "name": "F7部门查找-弹窗(部门列表)",
+   "role": "lookup_window",
+   "locator": {
+    "title": "部门列表",
+    "rows": 13,
+    "sample": [
+     "BM000012 业务部",
+     "BM000013 仓储部",
+     "BM000014 采购部",
+     "BM000015 工程部",
+     "BM000016 财务部",
+     "BM000026 制造部",
+     "BM000031 太仓制造部",
+     "BM000032 钣金生产部",
+     "BM000033 管理部",
+     "BM000034-37 子部门"
+    ]
+   }
+  },
+  {
+   "name": "F7岗位查找-弹窗(岗位信息列表)",
+   "role": "lookup_window",
+   "locator": {
+    "title": "岗位信息列表",
+    "behavior": "按所属部门自动过滤(业务部→GW000093销售员 单行)"
+   }
+  },
+  {
+   "name": "保存成功toast+确定",
+   "role": "toast",
+   "locator": {
+    "text": "员工任岗编码为LX213_GW000093_1员工名称为商林豪的员工任岗信息，保存成功！",
+    "auto_dismiss": true
+   }
+  },
+  {
+   "name": "提交成功toast",
+   "role": "toast",
+   "locator": {
+    "text": "…提交成功！",
+    "effect": "字段全部disabled"
+   }
+  },
+  {
+   "name": "反审核成功/禁用成功/反禁用成功/删除成功 toast",
+   "role": "toast_group",
+   "locator": {
+    "texts": [
+     "…反审核成功！",
+     "…禁用成功！",
+     "…反禁用成功！",
+     "…删除成功！"
+    ]
+   }
+  },
+  {
+   "name": "必填校验面板(字段必录提示)",
+   "role": "validation_panel",
+   "locator": {
+    "text": "共有3处必录项未填",
+    "items": [
+     "[所属部门] 是必填项，不能为空！",
+     "[就任岗位] 是必填项，不能为空！",
+     "[员工] 是必填项，不能为空！"
+    ],
+    "effect": "保存被拦截,空缺字段标!"
+   }
+  },
+  {
+   "name": "编辑锁冲突提示",
+   "role": "error_dialog",
+   "locator": {
+    "text": "『孙海亮』使用业务单据：员工任岗信息业务操作-[员工任岗信息-LX213_GW000093_1-修改]冲突，请稍候再使用。",
+    "trigger": "单据在表单页签打开时从列表侧执行反审核",
+    "resolution": "先退出表单再操作列表"
+   }
+  },
+  {
+   "name": "列表行复选框+已选N行",
+   "role": "row_select",
+   "locator": {
+    "ax_id_sample": 45893,
+    "behavior": "勾选后工具栏操作作用于所选行"
+   }
+  },
+  {
+   "name": "暂存菜单项(隐藏,不可达)",
+   "role": "hidden_menuitem",
+   "locator": {
+    "id": "<formGuid>-BILLMENU_TOOLBAR-tbSaveTemp",
+    "parent": "保存li隐藏UL[保存,暂存]",
+    "arrow": "kd-ui-hiddenElem",
+    "reachable": false
+   },
+   "capability": "暂存",
+   "status": "入口被隐藏/未授权,4种触发方式均无效"
+  }
+ ]
+}

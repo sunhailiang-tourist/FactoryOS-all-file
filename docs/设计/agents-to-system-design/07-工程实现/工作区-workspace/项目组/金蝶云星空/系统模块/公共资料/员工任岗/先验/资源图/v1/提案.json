@@ -1,0 +1,507 @@
+{
+  "schema": "arw.resource_map.proposals.v1",
+  "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+  "leaf_dir": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗",
+  "object_keys": {
+    "form_id": "BD_NEWSTAFF"
+  },
+  "updated_at": "2026-11-12T01:28:51+00:00",
+  "proposals": [
+    {
+      "id": "00c34503eabe7a98",
+      "channel": "leaf_registry",
+      "kind": "object_key",
+      "value": {
+        "key_type": "form_id",
+        "key": "BD_NEWSTAFF"
+      },
+      "source_ref": {
+        "channel": "leaf_registry",
+        "rel_path": "注册文档.md",
+        "locator": "form_id",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "28b4f2c5a8c561d9",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "Delete",
+        "title": "删除",
+        "text": "删除",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.Delete",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "09fa40cdfffc1926",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "View",
+        "title": "查看",
+        "text": "查看",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.View",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "67086fd9371fb453",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "Draft",
+        "title": "暂存",
+        "text": "暂存",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.Draft",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "f98c4f40d363cde4",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "Save",
+        "title": "保存",
+        "text": "保存",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.Save",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "04257f1f757f0bff",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "Submit",
+        "title": "提交",
+        "text": "提交",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.Submit",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "354db2dd63d0f090",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "Audit",
+        "title": "审核",
+        "text": "审核",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.Audit",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "e408d25f8cf5e072",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "UnAudit",
+        "title": "反审核",
+        "text": "反审核",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.UnAudit",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "f1ccb892f80083aa",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "Forbid",
+        "title": "禁用",
+        "text": "禁用",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.Forbid",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "39110364503e0235",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "Enable",
+        "title": "反禁用",
+        "text": "反禁用",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.Enable",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "32d5e473053a4199",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "Allocate",
+        "title": "分配",
+        "text": "分配",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.Allocate",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "cb96ab0bd09901b9",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "CancelAllocate",
+        "title": "取消分配",
+        "text": "取消分配",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.CancelAllocate",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "4c019ab01518cc38",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "CancelAssign",
+        "title": "撤销",
+        "text": "撤销",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.CancelAssign",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "dde8e3e4a6ab24d1",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "DoNothing",
+        "title": "同步",
+        "text": "同步",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.DoNothing",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "3a27a594607f84ae",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "None",
+        "title": "None",
+        "text": "None",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.None",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "6025331b5db06eb9",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "ValidateUser",
+        "title": "登录",
+        "text": "登录",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.ValidateUser",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "018afdbf85b4dae0",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "BatchSave",
+        "title": "批量保存",
+        "text": "批量保存",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.BatchSave",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "bc7d4b9312ad4dff",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "ExecuteBillQuery",
+        "title": "单据查询",
+        "text": "单据查询",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.ExecuteBillQuery",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "dc7dd31da661bff6",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "BillQuery",
+        "title": "单据查询(json)",
+        "text": "单据查询(json)",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.BillQuery",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "35c42d88a35684b0",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "QueryBusinessInfo",
+        "title": "元数据查询",
+        "text": "元数据查询",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.QueryBusinessInfo",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "7735e0728cdcb239",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "WorkflowAudit",
+        "title": "工作流审批",
+        "text": "工作流审批",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.WorkflowAudit",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "a70d8994e6bdf02f",
+      "channel": "openapi",
+      "kind": "op_hint",
+      "value": {
+        "op_id": "SwitchOrg",
+        "title": "切换组织",
+        "text": "切换组织",
+        "meta_path": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.QueryBusinessInfo.common.kdsvc"
+      },
+      "source_ref": {
+        "channel": "openapi",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "BD_NEWSTAFF.SwitchOrg",
+        "via": "proposer"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "e8ac233705e11f69",
+      "channel": "meta",
+      "kind": "table",
+      "value": {
+        "table_name": "T_BD_STAFF"
+      },
+      "source_ref": {
+        "channel": "meta",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "TableName=T_BD_STAFF",
+        "via": "meta"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "5f40d54b31dff87b",
+      "channel": "meta",
+      "kind": "table",
+      "value": {
+        "table_name": "T_BD_STAFFROLE"
+      },
+      "source_ref": {
+        "channel": "meta",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "TableName=T_BD_STAFFROLE",
+        "via": "meta"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "a5a01d1950fd70f7",
+      "channel": "meta",
+      "kind": "table",
+      "value": {
+        "table_name": "T_BD_STAFFPOSTINFO"
+      },
+      "source_ref": {
+        "channel": "meta",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "TableName=T_BD_STAFFPOSTINFO",
+        "via": "meta"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "9e64a31bf933b14a",
+      "channel": "meta",
+      "kind": "table",
+      "value": {
+        "table_name": "T_BD_STAFFINTRANSINFO"
+      },
+      "source_ref": {
+        "channel": "meta",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "TableName=T_BD_STAFFINTRANSINFO",
+        "via": "meta"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    },
+    {
+      "id": "385926adaec9c8a5",
+      "channel": "meta",
+      "kind": "table",
+      "value": {
+        "table_name": "T_BAS_HRCLOUDMAPPING4S"
+      },
+      "source_ref": {
+        "channel": "meta",
+        "rel_path": "先验资料数据/library/OpenAPI/fetch.webapi.json",
+        "locator": "TableName=T_BAS_HRCLOUDMAPPING4S",
+        "via": "meta"
+      },
+      "drafted_by": "rules",
+      "status": "proposed"
+    }
+  ]
+}

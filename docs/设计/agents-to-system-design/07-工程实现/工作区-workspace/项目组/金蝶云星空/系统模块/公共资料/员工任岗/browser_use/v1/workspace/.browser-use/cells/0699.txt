@@ -1,0 +1,24 @@
+4716 {"tag": "INPUT", "id": "", "class": "k-input k-state-disabled"}
+4726 {"tag": "INPUT", "id": "dc6991d6-65db-4f41-8247-95ea2acd8530_checkbox", "class": "k-checkbox"}
+4739 {"tag": "SPAN", "id": "", "class": "k-select kd-editor-btn"}
+4742 {"tag": "INPUT", "id": "", "class": "k-input"}
+4757 {"tag": "INPUT", "id": "", "class": "k-input k-state-disabled"}
+4770 {"tag": "SPAN", "id": "", "class": "k-select kd-editor-btn"}
+4773 {"tag": "INPUT", "id": "", "class": "k-input"}
+4781 {"tag": "INPUT", "id": "f9289c18-96e8-48dc-8de6-0144f8ba5978-FSTAFFNUMBER-EDITOR_c", "class": "k-textbox k-state-disabled"}
+4784 {"tag": "INPUT", "id": "f9289c18-96e8-48dc-8de6-0144f8ba5978-FSTARTDATE-EDITOR_c", "class": "k-input"}
+4789 {"tag": "SPAN", "id": "", "class": "k-select"}
+4802 {"tag": "SPAN", "id": "", "class": "k-select kd-editor-btn"}
+4805 {"tag": "INPUT", "id": "", "class": "k-input"}
+5023 {"tag": "INPUT", "id": "f9289c18-96e8-48dc-8de6-0144f8ba5978-FPGENDER-EDITOR_c", "class": "k-textbox k-state-disabled"}
+5048 {"tag": "INPUT", "id": "f9289c18-96e8-48dc-8de6-0144f8ba5978-FPMOBILE-EDITOR_c", "class": "k-textbox k-state-disabled"}
+5051 {"tag": "INPUT", "id": "f9289c18-96e8-48dc-8de6-0144f8ba5978-FPTEL-EDITOR_c", "class": "k-textbox k-state-disabled"}
+5054 {"tag": "INPUT", "id": "f9289c18-96e8-48dc-8de6-0144f8ba5978-FPEMAIL-EDITOR_c", "class": "k-textbox k-state-disabled"}
+5061 {"tag": "TEXTAREA", "id": "1794820240804_textarea", "class": "k-textbox k-state-disabled"}
+5070 {"tag": "SPAN", "id": "", "class": "k-select kd-editor-btn"}
+5075 {"tag": "TEXTAREA", "id": "", "class": "k-input"}
+4630 {"tag": "SPAN", "id": "", "class": "k-widget k-dropdown k-header"}
+4686 {"tag": "DIV", "id": "FPHOTO-editor", "class": ""}
+4693 {"tag": "INPUT", "id": "f9289c18-96e8-48dc-8de6-0144f8ba5978-FPHOTO-EDITOR_file", "class": ""}
+4472 {"tag": "LI", "id": "li_f9289c18-96e8-48dc-8de6-0144f8ba5978-FTAB_BASE-KDBILLDASHBOARANCHOR", "class": "k-item k-state-default contentHeadEL"}
+4462 {"tag": "LI", "id": "li_f9289c18-96e8-48dc-8de6-0144f8ba5978-FPANEL-KDBILLDASHBOARANCHORPOI", "class": "k-item k-state-default k-first contentHeadEL k-tab-on-top kd"}

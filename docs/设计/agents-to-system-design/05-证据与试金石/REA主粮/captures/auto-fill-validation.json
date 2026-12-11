@@ -1,0 +1,72 @@
+{
+  "cand": {
+    "material_number": "101-100027",
+    "material_name": "立式加工中心",
+    "customer_number": "CSR0273",
+    "customer_name": "无锡叄陆拾科技有限公司",
+    "expect_price": 194690.265487,
+    "expect_tax_price": 220000,
+    "order_date": "2026-09-12T00:00:00",
+    "bill_no": "KSLX1260914002"
+  },
+  "latest_price_query_note": "SAL_QueryLatestPrice + 物料/客户 返回 rowcount=0（价目表无命中）",
+  "order_probe": {
+    "kdforms": [
+      "BOS_HtmlConsole",
+      "BOS_HtmlConsoleMain",
+      "BOS_INFOFLOWLAYOUTPANEL_SMARTCARD",
+      "BAS_HTML5SMARTCOMMFUNCARD",
+      "BAS_H5SMARTDATAVIEWCARD",
+      "BOS_Html5ExtandLinkCard",
+      "BOS_Html5SmartAgencyTaskCard",
+      "BOS_Html5SmartWarnMessageCard",
+      "BOS_Html5SmartNewsCard",
+      "BOS_Html5SmartCloudCommunityElite",
+      "BOS_H5SmartKDCloudCommunityAct",
+      "BOS_HtmlConsoleMainFooter",
+      "BOS_MainSystemMenuCard",
+      "SAL_QueryLatestPrice",
+      "SAL_QueryLatestPrice"
+    ],
+    "summaries": [
+      {
+        "ap2": "ButtonClick",
+        "forminfo": "%7B%22scope%22%3A%22SAL_QueryLatestPrice%22%7D",
+        "rowcount": "0",
+        "prices": [],
+        "taxprices": [],
+        "bills": [],
+        "bodyLen": 5251,
+        "hasCandBill": false,
+        "hasCandMat": false,
+        "bodyHead": "[{\"actionname\":\"UpdateControlStates\",\"params\":[{\"key\":\"FSALEPRICEDETAILENTITY\",\"data\":{\"rowcount\":0,\"rows\":[],\"pagerows\":200,\"pageindex\":1,\"isSplitPage\":true,\"currencyfmtinfo\":{\"NumType\":\"C\",\"NDSeparator\":\".\",\"NGSeparator\":\",\",\"CNPattern\":2,\"CPPattern\":0,\"NSign\":\"-\",\"FieldMap\":{},\"ValueMap\":{}},\"numfmtinfo\":{\"NDSeparator\":\".\",\"NGSeparator\":\",\",\"NNPattern\":1,\"NSign\":\"-\"}},\"disabled\":false,\"visible\":true,\"fieldCellstates\":[],\"fieldstates\":[{\"disabled\":true,\"visible\":true,\"key\":\"FPRICELISTNUMBER\"},"
+      },
+      {
+        "ap2": "GetDynamicFormConfig",
+        "forminfo": "%7B%22scope%22%3A%22%22%7D",
+        "prices": [],
+        "taxprices": [],
+        "bills": [],
+        "bodyLen": 657,
+        "hasCandBill": false,
+        "hasCandMat": false,
+        "bodyHead": "{\"serviceUrl\":\"Service.aspx\",\"parentPageId\":null,\"pageId\":\"1f9a1b3d-9dfe-4263-9b9c-e473426b05f6\",\"billTitle\":\"销售订单 - 新增\",\"serviceName\":\"service100\",\"formid\":\"SAL_SaleOrder\",\"dbid\":\"6aa3b518b2ba8b\",\"lcid\":2052,\"layoutID\":null,\"version\":\"638779272571335072\",\"loadUrl\":\"Service.aspx?servicename=FormMetaDataService&methodname=GetFormMetaData&pageid=SAL_SaleOrder&paramtype=url&paramdata=%5bnull%2cnull%5d&dbid=6aa3b518b2ba8b&lang=2052&layoutID=&ver=638779272571335072\",\"xtype\":\"kdform\",\"width\":1569,\"hei"
+      },
+      {
+        "ap2": "LoadData",
+        "forminfo": "%7B%22scope%22%3A%22SAL_SaleOrder%22%7D",
+        "prices": [],
+        "taxprices": [],
+        "bills": [],
+        "bodyLen": 0,
+        "hasCandBill": false,
+        "hasCandMat": false,
+        "bodyHead": ""
+      }
+    ]
+  },
+  "match_price": false,
+  "match_tax": false,
+  "observed_prices": [],
+  "observed_tax": []
+}

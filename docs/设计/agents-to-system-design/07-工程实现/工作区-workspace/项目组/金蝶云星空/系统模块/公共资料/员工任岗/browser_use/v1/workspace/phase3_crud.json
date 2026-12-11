@@ -1,0 +1,363 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗 CRUD 实操 (BD_NEWSTAFF)",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+ "controls_found": [
+  {
+   "name": "员工(F7)",
+   "role": "button",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5710,
+    "window": "员工列表",
+    "rows_observed": 35,
+    "picked": "甘伟元 021"
+   }
+  },
+  {
+   "name": "员工列表-返回数据",
+   "role": "menuitem",
+   "locator": {
+    "page": "f7_员工列表",
+    "xy": [
+     242,
+     94
+    ]
+   }
+  },
+  {
+   "name": "所属部门(F7)",
+   "role": "button",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5647,
+    "window": "部门列表",
+    "rows_observed": 13,
+    "picked": "BM000016 财务部"
+   }
+  },
+  {
+   "name": "就任岗位(F7)",
+   "role": "button",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5678,
+    "window": "岗位信息列表",
+    "rows_observed": 5,
+    "picked": "GW000101 会计"
+   }
+  },
+  {
+   "name": "岗位列表-编码链接",
+   "role": "link",
+   "locator": {
+    "page": "f7_岗位信息列表",
+    "behavior": "点编码链接会打开「岗位信息-修改」窗口（查看/编辑入口）"
+   },
+   "note": "误触后未保存关闭，未造成数据变更"
+  },
+  {
+   "name": "保存",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 4827
+   },
+   "note": "新增与编辑均用它提交；成功后弹确认框"
+  },
+  {
+   "name": "员工任岗编码(生成)",
+   "role": "textbox",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 5689,
+    "generated_value": "021_GW000101_1",
+    "disabled": true
+   }
+  },
+  {
+   "name": "描述",
+   "role": "textbox",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "css": "textarea.k-input",
+    "focus_xy": [
+     525,
+     437
+    ],
+    "edited_value": "browser-use 测试记录"
+   }
+  },
+  {
+   "name": "列表页签",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 6681,
+    "title": "员工任岗信息列表"
+   }
+  },
+  {
+   "name": "快捷过滤-员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 8029,
+    "operator": "包含",
+    "tested_keyword": "021_GW000101_1"
+   }
+  },
+  {
+   "name": "删除",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 6768
+   },
+   "note": "需先勾选行；单据被编辑页签占用时提示冲突"
+  },
+  {
+   "name": "行复选框",
+   "role": "checkbox",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "css": "input.gridCheckCell",
+    "xy": [
+     329,
+     276
+    ],
+    "behavior": "点击=切换勾选；a11y id 会随刷新变化"
+   },
+   "note": "已选 N 行 计数联动"
+  },
+  {
+   "name": "刷新",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "backendNodeId": 6745
+   }
+  },
+  {
+   "name": "冲突提示-确定",
+   "role": "button",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "dialog": "孙海亮…[员工任岗信息-021_GW000101_1-修改]冲突，请稍候再使用",
+    "note": "确定按钮短暂存在后随对话框自毁(Target detached)"
+   }
+  },
+  {
+   "name": "保存成功/删除成功提示",
+   "role": "dialog",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "texts": [
+     "员工任岗编码为“021_GW000101_1”员工名称为“甘伟元”的员工任岗信息，保存成功！",
+     "…删除成功！"
+    ]
+   }
+  },
+  {
+   "name": "退出",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_new",
+    "backendNodeId": 4948
+   },
+   "note": "关闭单据页签并释放单据锁"
+  },
+  {
+   "name": "空列表提示",
+   "role": "label",
+   "locator": {
+    "page": "bd_newstaff_list",
+    "text": "很抱歉，暂时没有相关数据~",
+    "pagination": "0页/共0行"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "step_id": "C1",
+   "phase": "explore",
+   "action": "verify_state",
+   "intent": "确认会话与目标功能页仍可用（员工任岗-新增表单 + 信息列表）",
+   "locator": {
+    "method": "bu.state",
+    "page": "bd_newstaff"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "登录态保持，两个页签均在"
+  },
+  {
+   "step_id": "C2",
+   "phase": "write",
+   "action": "click_and_fill",
+   "intent": "写操作-新增准备：点击「员工」F7[5710]打开员工列表，勾选「甘伟元(021)」行，点「返回数据」带回",
+   "locator": {
+    "role": "button",
+    "name": "select",
+    "backendNodeId": 5710,
+    "f7_window": "员工列表",
+    "picked_row": "甘伟元 021",
+    "pick_xy": [
+     750,
+     550
+    ],
+    "return_btn_xy": [
+     242,
+     94
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "员工=甘伟元；是否主岗位自动勾选；F7共35行"
+  },
+  {
+   "step_id": "C3",
+   "phase": "write",
+   "action": "click_and_fill",
+   "intent": "写操作-新增准备：点击「所属部门」F7[5647]打开部门列表（共13行），选「BM000016 财务部」返回",
+   "locator": {
+    "role": "button",
+    "name": "select",
+    "backendNodeId": 5647,
+    "f7_window": "部门列表",
+    "picked_row": "BM000016 财务部",
+    "pick_xy": [
+     662,
+     450
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "所属部门=BM000016 财务部"
+  },
+  {
+   "step_id": "C4",
+   "phase": "write",
+   "action": "click_and_fill",
+   "intent": "写操作-新增准备：点击「就任岗位」F7[5678]打开岗位信息列表（按部门过滤共5行），选「GW000101 会计」返回",
+   "locator": {
+    "role": "button",
+    "name": "select",
+    "backendNodeId": 5678,
+    "f7_window": "岗位信息列表",
+    "picked_row": "GW000101 会计",
+    "pick_xy": [
+     927,
+     440
+    ],
+    "return_btn_xy": [
+     237,
+     89
+    ],
+    "pitfall": "首次误点编码链接打开了「岗位信息-修改」窗口，已不保存关闭；改点行内非链接单元格"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "就任岗位=GW000101 会计"
+  },
+  {
+   "step_id": "C5",
+   "phase": "write",
+   "action": "click",
+   "intent": "写操作-新增：点击「保存」[4827] 创建员工任岗记录",
+   "locator": {
+    "role": "menuitem",
+    "name": "保存",
+    "backendNodeId": 4827
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "保存成功：页签转「员工任岗信息 - 修改」，编码自动生成 021_GW000101_1（甘伟元@财务部/会计，开始日期2026/11/17）"
+  },
+  {
+   "step_id": "C6",
+   "phase": "read",
+   "action": "query",
+   "intent": "读操作-查询：切到列表页签，快捷过滤「员工任岗编码」输入 021_GW000101_1 回车查询",
+   "locator": {
+    "role": "textbox",
+    "name": "请输入关键字后回车查询",
+    "backendNodeId": 8029,
+    "operator": "包含",
+    "field": "员工任岗编码",
+    "keyword": "021_GW000101_1"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "命中共1行：021 甘伟元 / 021_GW000101_1 / 财务部 / 会计 / 数据状态=创建"
+  },
+  {
+   "step_id": "C7",
+   "phase": "write",
+   "action": "fill_and_save",
+   "intent": "写操作-编辑：在修改页签填 描述='browser-use 测试记录' 后保存",
+   "locator": {
+    "role": "textbox",
+    "desc": "描述 textarea.k-input",
+    "focus_xy": [
+     525,
+     437
+    ],
+    "typed": "browser-use 测试记录",
+    "save_backendNodeId": 4827,
+    "pitfall": "bu.type 对该 textarea 报被覆盖，改 click_at_xy+type_text"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "系统提示「员工任岗编码为021_GW000101_1…保存成功！」；字段值保持 browser-use 测试记录"
+  },
+  {
+   "step_id": "C8",
+   "phase": "write",
+   "action": "click",
+   "intent": "写操作-删除：列表勾选目标行复选框，点「删除」[6768]",
+   "locator": {
+    "role": "menuitem",
+    "name": "删除",
+    "backendNodeId": 6768,
+    "row_checkbox_xy": [
+     325,
+     276
+    ]
+   },
+   "ok": false,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "被阻止：提示「孙海亮使用业务单据：员工任岗信息 业务操作-[员工任岗信息-021_GW000101_1-修改]冲突，请稍候再使用」——单据仍被修改页签锁定"
+  },
+  {
+   "step_id": "C9",
+   "phase": "write",
+   "action": "close_tab_and_retry",
+   "intent": "解除锁定：在表单页签点「退出」[4948]关闭单据页签，再回列表勾选行并点「删除」",
+   "locator": {
+    "exit_backendNodeId": 4948,
+    "delete_backendNodeId": 6768,
+    "row_checkbox_xy": [
+     329,
+     276
+    ],
+    "pitfall": "复选框点击为切换行为，首次误将已选行取消勾选（已选1行→0行），二次点击恢复"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "删除成功：系统提示「…删除成功！」，网格变「很抱歉，暂时没有相关数据~」共0行"
+  },
+  {
+   "step_id": "C10",
+   "phase": "read",
+   "action": "verify",
+   "intent": "读操作-复核：点「刷新」[6745]确认删除已持久化",
+   "locator": {
+    "role": "menuitem",
+    "name": "刷新",
+    "backendNodeId": 6745
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=YnQgYm9vU1Jib293Ym9vRG0%2FQENEc3ZqcXNwRGpxdkQ%2Faj9Ebm1qcXREb3R0RER1bW5vYm9vaWJvb1FHQmJvb3dib29zQD9xbnVBdGpyQXM%2FanF0QnBqdXJ2QmpBbXVucHV2bXJ2bXBib29pYm9vSUNXYm9vd2Jvb1JtTEFTblZEb0FWQUdvQlhRUG5SUUtBcGJvb2lib29KQU5ib293YnQgYm9vJCFGSSUzJy1KQis%2FR0whTUxRSkNib293RD9KUUNpYm9vJCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCdRIkdRP0BKQ0IlUEdCME1VIU1OV2Jvb3dEP0pRQ2lib28kJ1EiR1E%2FQEpDQiFDSkoxQ0FSR01MYm9vd0Q%2FSlFDaWJvbyQkR0NKQiJHUT9ASkNCMUZNVSBNUEJDUGJvb3dEP0pRQ2lib28kKkdRUi9TR0FJJEdKUkNQID9BSS1KQmJvb3dEP0pRQ2lib28kJ0tFJEdKQyFNS05QQ1FRYm9vd0Q%2FSlFDaWJvbyQxV1FSQ0syR05RMFNKQ2Jvb3dib29ib29pYm9vJDNMfkpKTVUyP0BKQyFNSlNLTH5TUk0mR0JCQ0xib293RD9KUUNpYm9vJCFGSTJNTUogP1AkTUxSKj9QRUMrTUJDYm9vd0Q%2FSlFDaWJvbyQzTCFGSSNMP0BKQ0IxQ08wQ09ib293RD9KUUNpYm9vJCFKTVFDKjAyR05RYm9vd0Q%2FSlFDYnQiYnQi&custparam=",
+   "note": "过滤词仍为 021_GW000101_1，结果 共0行/0页「暂时没有相关数据」——记录已不存在；测试数据已清理，环境还原"
+  }
+ ]
+}

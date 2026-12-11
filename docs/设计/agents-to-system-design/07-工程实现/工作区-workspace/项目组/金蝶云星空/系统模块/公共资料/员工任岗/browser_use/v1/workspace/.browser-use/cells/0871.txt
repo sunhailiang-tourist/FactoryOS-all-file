@@ -1,0 +1,57 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=QVNeQU5OMjFBTk5WQU5OTn4gTlAgTiJJTiJSI0lQfU9MSX1PUVBJT35MTFBNUX0iT0xPQU5OSEFOTjAmIUFOTlZBTk5NflROUk5PIUl%2BfUwhSVAhflRJfk0jVUlOICBSIFBOfSF9I0xBTk5IQU5OKCI2QU5OVkFOTiojKCUkLzBMNDIzKjczNSYsJCUqfiV%2BI0FOTkhBTk4pIC1BTk5WQVNeQU5OYl8lKGNxZWspIWl9JitfLCswKSJBTk5WI30pMCJIQU5OYl8lKGErfX4pIiFvIi5uIi5BTk5WI30pMCJIQU5OYmUwYCYwfX4pIiFjLyYhbiw0XywtNkFOTlYjfSkwIkhBTk5iZTBgJjB9fikiIV8iKSlvIiAxJiwrQU5OViN9KTAiSEFOTmJiJiIpIWAmMH1%2BKSIhbyUsNF4sLyEiL0FOTlYjfSkwIkhBTk5iaCYwMW0yJiAoYiYpMSIvXn0gKGspIUFOTlYjfSkwIkhBTk5iZSokYiYpIl8sKi0vIjAwQU5OViN9KTAiSEFOTmJvNjAxIipwJi0wbjIpIkFOTlZBTk5BTk5IQU5OYnErXSkpLDRwfX4pIl8sKTIqK10yMSxkJiEhIitBTk5WI30pMCJIQU5OYl8lKHAsLClefS9iLCsxaH0vJCJpLCEiQU5OViN9KTAiSEFOTmJxK18lKGErfX4pIiFvIi5uIi5BTk5WI30pMCJIQU5OYl8pLDAiaG5wJi0wQU5OViN9KTAiQVNgQVNg&custparam=
+*[554] link "上海光梭未来"
+*[556] link "孙海亮"
+*[559] link "在线客服"
+*[561] link "帮助"
+*[563] link "消息"
+*[530] textbox
+*[531] textbox
+*[532] textbox
+*[569] tab selected
+*[570] tab
+新版主页
+*[574] link "切换方案"
+*[544] link "编辑方案"
+常用功能
+*[579] link "展开"
+暂无内容
+*[944] link "立即添加"
+人人报销
+*[584] link
+*[585] link "展开"
+取数时间：11-16 16:00 0 未还款的费用申请单 0 未还款的出差申请单 0 审核中的差旅费报销单 待办任务
+*[603] link "查看全部(0)"
+*[605] link
+*[606] link "展开"
+很抱歉，暂时没有相关数据~
+待处理监控消息
+*[611] link "查看全部(0)"
+*[613] link
+*[614] link "展开"
+很抱歉，暂时没有相关数据~
+企业新闻
+*[623] link "更多动态"
+*[625] link "展开"
+*[1128] listbox
+*[1129] option "用EBC，向管理要效益 未来40年，我们要靠什么？我们更应该靠管理 01-05 18:06 · Administrator"
+*[1134] option "企业自建新闻指引 帮助用户快速掌握企业新闻的发布方法 01-05 18:05 · Administrator"
+热门活动
+*[1161] link
+*[1164] link
+外部链接
+*[638] link "展开"
+*[640] link "查看全部"
+权限管理 基础资料分配 金蝶云星空安全防护专题 玩转金蝶云星空客户端 我的成长
+*[645] link "更多>"
+很抱歉，暂时没有相关数据~ ©1993-2026 金蝶国际软件集团有限公司版权所有
+*[654] link "|"
+*[656] link "金蝶云社区"
+*[658] link "关于我们"
+*[660] link "在线体验"
+*[662] link "|"
+*[664] link "|"
+*[666] link "客服热线 4008-836-836"
+*[533] textbox
+*[534] textbox
+*[535] textbox
+[/state]

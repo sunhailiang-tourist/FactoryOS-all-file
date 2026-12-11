@@ -1,0 +1,1 @@
+[{'tag': 'SPAN', 'cls': ' k-i-close mainTabCloseButton', 'x': 207, 'y': 55, 'vis': True}, {'tag': 'SPAN', 'cls': ' k-i-close mainTabCloseButton', 'x': 363, 'y': 55, 'vis': True}, {'tag': 'SPAN', 'cls': 'k-icon k-i-close', 'x': 964, 'y': 27, 'vis': True}]

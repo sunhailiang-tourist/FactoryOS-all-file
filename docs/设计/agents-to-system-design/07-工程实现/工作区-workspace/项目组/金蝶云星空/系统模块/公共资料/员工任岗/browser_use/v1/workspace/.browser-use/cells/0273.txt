@@ -1,0 +1,1 @@
+[{'x': 0, 'y': 0, 'w': 0, 'vis': False, 'dlg': ''}, {'x': 0, 'y': 0, 'w': 0, 'vis': False, 'dlg': ''}, {'x': 0, 'y': 0, 'w': 0, 'vis': False, 'dlg': ''}, {'x': 0, 'y': 0, 'w': 0, 'vis': False, 'dlg': ''}, {'x': 490, 'y': 187, 'w': 256, 'vis': True, 'dlg': ''}, {'x': 490, 'y': 219, 'w': 256, 'vis': True, 'dlg': ''}]

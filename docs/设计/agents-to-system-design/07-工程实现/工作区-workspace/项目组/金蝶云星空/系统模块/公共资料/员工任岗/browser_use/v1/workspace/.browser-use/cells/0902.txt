@@ -1,0 +1,2 @@
+019 checkbox box: 325 512.625 325 528.625
+viewport: 1200 728 scroll: 0 0

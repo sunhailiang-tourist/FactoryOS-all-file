@@ -1,0 +1,2 @@
+selector div rect: {'x': 312, 'y': 408, 'w': 26, 'h': 34}
+checked: {'checked': True} | 已选 0 行

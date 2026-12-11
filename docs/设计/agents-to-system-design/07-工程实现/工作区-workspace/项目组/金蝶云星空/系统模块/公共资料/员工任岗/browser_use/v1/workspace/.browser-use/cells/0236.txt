@@ -1,0 +1,25 @@
+{'hits': [], 'loc': 'http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formT'}
+{'text': '新增', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox k-first kd-customiseli-sho', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'disabled': False}
+{'text': '保存', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'disabled': False}
+{'text': '暂存', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-hide', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'disabled': False}
+{'text': '提交', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'disabled': False}
+{'text': '审核', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'disabled': False}
+{'text': '反审核', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'disabled': False}
+{'text': '业务操作', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'disabled': False}
+{'text': '禁用', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'disabled': False}
+{'text': '人员详细信息', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'disabled': False}
+{'text': '列表', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'disabled': False}
+{'text': '选项', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'disabled': False}
+{'text': '退出', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default k-last kdmenuitem kdmenuitem-checkbox kd-customiseli-show', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'disabled': False}
+{'text': '新增', 'tag': 'SPAN', 'id': 'c96af0e5-639c-494f-a07b-7d1f4fb32077-BILLMENU_TOOLBAR-tbSplitNew', 'cls': 'kdmenuitem-content  ', 'x': 33, 'y': 89, 'w': 28, 'h': 20, 'disabled': False}
+{'text': '保存', 'tag': 'SPAN', 'id': 'c96af0e5-639c-494f-a07b-7d1f4fb32077-BILLMENU_TOOLBAR-tbSplitSave', 'cls': 'kdmenuitem-content  ', 'x': 106, 'y': 89, 'w': 28, 'h': 20, 'disabled': False}
+{'text': '提交', 'tag': 'SPAN', 'id': 'c96af0e5-639c-494f-a07b-7d1f4fb32077-BILLMENU_TOOLBAR-tbSplitSubmit', 'cls': 'kdmenuitem-content  ', 'x': 162, 'y': 89, 'w': 28, 'h': 20, 'disabled': False}
+{'text': '审核', 'tag': 'SPAN', 'id': 'c96af0e5-639c-494f-a07b-7d1f4fb32077-BILLMENU_TOOLBAR-tbSplitAudit', 'cls': 'kdmenuitem-content  ', 'x': 234, 'y': 89, 'w': 28, 'h': 20, 'disabled': False}
+{'text': '业务操作', 'tag': 'SPAN', 'id': 'c96af0e5-639c-494f-a07b-7d1f4fb32077-BILLMENU_TOOLBAR-tbSplitBussinessOpt', 'cls': 'kdmenuitem-content  ', 'x': 309, 'y': 89, 'w': 56, 'h': 20, 'disabled': False}
+{'text': '人员详细信息', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-color', 'x': 399, 'y': 76, 'w': 111, 'h': 46, 'disabled': False}
+{'text': '人员详细信息', 'tag': 'SPAN', 'id': 'c96af0e5-639c-494f-a07b-7d1f4fb32077-BILLMENU_TOOLBAR-tbDetails', 'cls': 'kdmenuitem-content ', 'x': 412, 'y': 89, 'w': 84, 'h': 20, 'disabled': False}
+{'text': '列表', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-color', 'x': 511, 'y': 76, 'w': 54, 'h': 46, 'disabled': False}
+{'text': '列表', 'tag': 'SPAN', 'id': 'c96af0e5-639c-494f-a07b-7d1f4fb32077-BILLMENU_TOOLBAR-tbCallList', 'cls': 'kdmenuitem-content ', 'x': 524, 'y': 89, 'w': 28, 'h': 20, 'disabled': False}
+{'text': '选项', 'tag': 'SPAN', 'id': 'c96af0e5-639c-494f-a07b-7d1f4fb32077-BILLMENU_TOOLBAR-tbSplitPara', 'cls': 'kdmenuitem-content  ', 'x': 580, 'y': 89, 'w': 28, 'h': 20, 'disabled': False}
+{'text': '退出', 'tag': 'LI', 'id': '', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-last kendo-color', 'x': 639, 'y': 76, 'w': 54, 'h': 46, 'disabled': False}
+{'text': '退出', 'tag': 'SPAN', 'id': 'c96af0e5-639c-494f-a07b-7d1f4fb32077-BILLMENU_TOOLBAR-tbClose', 'cls': 'kdmenuitem-content ', 'x': 652, 'y': 89, 'w': 28, 'h': 20, 'disabled': False}

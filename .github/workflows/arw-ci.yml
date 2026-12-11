@@ -1,0 +1,36 @@
+# ARW（agents-to-system-design/07-工程实现）独立 CI — P0/P1 门禁
+name: ARW CI
+
+on:
+  push:
+    paths:
+      - "docs/设计/agents-to-system-design/07-工程实现/**"
+      - "docs/设计/agents-to-system-design/03-机读契约/**"
+      - "docs/设计/agents-to-system-design/06-工具脚本/**"
+      - ".github/workflows/arw-ci.yml"
+  pull_request:
+    paths:
+      - "docs/设计/agents-to-system-design/07-工程实现/**"
+      - "docs/设计/agents-to-system-design/03-机读契约/**"
+      - "docs/设计/agents-to-system-design/06-工具脚本/**"
+      - ".github/workflows/arw-ci.yml"
+
+jobs:
+  arw:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: docs/设计/agents-to-system-design/07-工程实现
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run ARW CI script
+        env:
+          SKIP_PW: "0"
+          CI_FULL: "0"
+        run: bash scripts/ci.sh

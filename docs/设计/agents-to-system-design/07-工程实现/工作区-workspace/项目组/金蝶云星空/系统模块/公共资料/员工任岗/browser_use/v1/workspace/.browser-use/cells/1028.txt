@@ -1,0 +1,2 @@
+total nodes: 2270
+sample keys: ['nodeId', 'ignored', 'role', 'chromeRole', 'name', 'properties', 'parentId', 'childIds', 'backendDOMNodeId']

@@ -1,0 +1,9 @@
+{
+  "schema_version": "arw.cfm.enrich_report.v1",
+  "status": "ok",
+  "dropped_no_quote": 0,
+  "dropped_noise": 0,
+  "accepted": 1,
+  "error": null,
+  "generated_at": "2026-11-17T07:50:11.459098+00:00"
+}

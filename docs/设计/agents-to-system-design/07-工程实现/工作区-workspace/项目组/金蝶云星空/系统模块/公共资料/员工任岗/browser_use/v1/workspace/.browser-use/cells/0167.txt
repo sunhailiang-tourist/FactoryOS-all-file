@@ -1,0 +1,4 @@
+[{'txt': 'HB001\n\t\n杜成萍\n\t\n否\n\t\nHB001_GW000101_1\n\t\n财务部\n\t\n会计\n\t\n否\n\t\n否\n\t\n已审核\n\t\n否',
+  'cls': 'k-alt k-state-selected kd-state-selected',
+  'cbCls': 'k-checkbox gridCheck gridCheckCell gridC',
+  'cbXY': [325, 591]}]

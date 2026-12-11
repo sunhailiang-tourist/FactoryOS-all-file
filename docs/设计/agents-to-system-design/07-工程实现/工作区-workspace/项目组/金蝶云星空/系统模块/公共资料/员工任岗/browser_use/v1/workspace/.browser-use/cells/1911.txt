@@ -1,0 +1,150 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=P1FcP0xMMC8%2FTExUP0xMUH17S09LSkxHS1EhfUdOSyFNR1JOIUxHTkpRUFB7fCBQTk5PP0xMRj9MTC4kfj9MTFQ%2FTEwhTXtQfEx7UUdPT0t%2BR05LIVBHUn1OTUdLTE57IE1PSn18fk4%2FTExGP0xMJiA0P0xMVD9MTEotLX0kIzEsIjIxTCYsNTQvMX1PSy8lKT9MTEY%2FTEwnfSs%2FTExUP1FcP0xMYF0jJmFvY2knfmd7JCldKikuJyA%2FTExUIXsnLiBGP0xMYF0jJl8pe3wnIH5tICxsICw%2FTExUIXsnLiBGP0xMYGMuXiQue3wnIH5hLSR%2BbCoyXSorND9MTFQheycuIEY%2FTExgYy5eJC57fCcgfl0gJydtIH0vJCopP0xMVCF7Jy4gRj9MTGBgJCAnfl4kLnt8JyB%2BbSMqMlwqLX4gLT9MTFQheycuIEY%2FTExgZiQuL2swJH0mYCQnLyAtXHt9Jmknfj9MTFQheycuIEY%2FTExgYygiYCQnIF0qKCstIC4uP0xMVCF7Jy4gRj9MTGBtNC4vIChuJCsubDAnID9MTFQ%2FTEw%2FTExGP0xMYG8pWycnKjJue3wnIF0qJzAoKVswLypiJH5%2BICk%2FTExUIXsnLiBGP0xMYF0jJm4qKidcey1gKikvZnstIiBnKn4gP0xMVCF7Jy4gRj9MTGBvKV0jJl8pe3wnIH5tICxsICw%2FTExUIXsnLiBGP0xMYF0nKi4gZmxuJCsuP0xMVCF7Jy4gP1FeP1Fe&custparam=
+[4698] file "be5648fd-faa9-40bd-82e6-da291f83a519-FPHOTO-EDITOR_file" (hidden)
+[18112] file "2396ed5a-d76d-4d28-8a5b-7c0a555456d1-FPHOTO-EDITOR_file" (hidden)
+[23456] file "c48fc4a0-7913-4232-a9fd-de1df32f00f4-FPHOTO-EDITOR_file" (hidden)
+[33032] file "74cd3ec8-cb06-4488-bef2-a765de184d41-FPHOTO-EDITOR_file" (hidden)
+[46196] file "2279402f-b312-4d19-b8f9-e742e4d975d5-FPHOTO-EDITOR_file" (hidden)
+[552] link "上海光梭未来"
+[554] link "孙海亮"
+[557] link "在线客服"
+[559] link "帮助"
+[561] link "消息"
+[528] textbox
+[529] textbox
+[530] textbox
+[567] tab
+[568] tab
+[3871] tab "员工任岗 - 新增"
+[5567] tab "员工任岗信息列表"
+[17257] tab "员工任岗信息 - 修改"
+[18943] tab "员工任岗信息列表"
+[22616] tab "员工任岗信息 - 修改"
+[24789] tab "员工任岗信息列表"
+[32215] tab "员工任岗信息 - 修改" selected
+[32454] menuitem
+[32247] menuitem "新增 "
+[32259] menuitem "保存"
+[32271] menuitem "提交 "
+[32283] menuitem "审核 "
+[32295] menuitem
+[32298] menuitem "业务操作 "
+[32319] menuitem
+[32322] menuitem "人员详细信息"
+[32356] menuitem "列表"
+[32360] menuitem "选项 "
+[32380] menuitem "退出"
+[32801] tab "关键信息" selected
+[32811] tab "员工信息"
+关键信息 业务员类型
+[32969] listbox
+[33025] generic "支持ctrl+v粘贴截图"
+创建组织
+[33055] textbox = "100" disabled
+上海光梭未来 *
+[33065] checkbox "✓ 是否主岗位" checked
+是否主岗位 所属部门
+[33078] button "select"
+[33081] textbox = "BM000012"
+业务部 * 使用组织
+[33096] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[33109] button "select"
+[33112] textbox = "GW000093"
+销售员 * 员工任岗编码
+[33120] textbox "保存时自动生成" = "021_GW000093_1" disabled
+任岗开始日期
+[33123] combobox = "2026/11/17" collapsed
+[33128] button "select"
+* 员工
+[33144] textbox = "甘伟元" disabled
+甘伟元 * 员工信息 性别
+[33362] textbox disabled
+移动电话
+[33387] textbox disabled
+固定电话
+[33390] textbox disabled
+电子邮箱
+[33393] textbox disabled
+联系地址
+[33400] textbox disabled
+描述
+[33409] button "CN"
+[33414] textbox
+[531] textbox
+[532] textbox
+[533] textbox
+员工列表
+[40655] button "Close"
+[41015] menuitem
+[40700] menuitem "返回数据 "
+[40730] menuitem "过滤"
+[40734] menuitem "刷新"
+[40738] menuitem
+[40741] menuitem "新增 "
+[40753] menuitem "修改"
+[40879] menuitem
+[40937] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[41779] combobox "员工编号" = "员工编号" collapsed
+[41780] button "select"
+[41847] listbox
+包含
+[41884] textbox "请输入关键字后回车查询"
+[41938] combobox "员工姓名" = "员工姓名" collapsed
+[41939] button "select"
+[42008] listbox
+包含
+[42045] textbox "请输入关键字后回车查询"
+[41388] link
+保存 重置
+[43307] link "设置"
+[42904] link "员工姓名"
+[43312] link "设置"
+[42908] link "员工编号"
+[43317] link "设置"
+[42912] link "主任岗岗位"
+[43322] link "设置"
+... 150 lines cut here (bu.state(max=30000) or js(...))
+[45781] menuitem "后一 "
+[45793] menuitem "列表"
+[45797] menuitem "选项 "
+[45814] menuitem "退出"
+员工姓名
+[46162] button "CN"
+[46165] textbox = "甘伟元" disabled
+甘伟元 * 创建组织
+[46180] textbox = "100" disabled
+上海光梭未来 *
+[46189] generic "支持ctrl+v粘贴截图"
+员工编号
+[46212] textbox = "021" disabled
+* 使用组织
+[46229] textbox = "100" disabled
+上海光梭未来 *
+[46262] tab "基本信息" selected
+[46487] tab "员工任岗信息"
+[46772] tab "财务信息"
+移动电话
+[46393] textbox disabled
+固定电话
+[46396] textbox disabled
+电子邮箱
+[46399] textbox disabled
+描述
+[46408] button "CN"
+[46413] textbox disabled
+联系地址
+[46425] button "CN"
+[46430] textbox disabled
+[/state]
+弹窗已关: True
+3055] textbox = "100" disabled
+上海光梭未来 *
+[33065] checkbox "✓ 是否主岗位" checked
+是否主岗位 所属部门
+[33078] button "select"
+[33081] textbox = "BM000012"
+业务部 * 使用组织
+[33096] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[33109] butt

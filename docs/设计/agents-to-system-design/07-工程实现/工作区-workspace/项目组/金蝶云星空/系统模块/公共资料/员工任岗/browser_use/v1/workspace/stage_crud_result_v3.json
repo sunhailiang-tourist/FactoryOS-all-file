@@ -1,0 +1,571 @@
+{
+ "page_title": "金蝶云星空",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+ "steps": [
+  {
+   "step_id": "W1",
+   "phase": "write_prep",
+   "action": "click_tab",
+   "intent": "切换到表单页签（员工任岗信息-新增）准备创建",
+   "locator": {
+    "backendNodeId": 7909,
+    "role": "tab"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "登录态保持（孙海亮），本轮不重新登录"
+  },
+  {
+   "step_id": "W2",
+   "phase": "write",
+   "action": "fill_f7",
+   "intent": "通过F7选择器填「员工」=甘伟元(编号021，该员工无既有任岗记录)",
+   "locator": {
+    "f7_button": {
+     "backendNodeId": 8843
+    },
+    "dialog": "员工列表(close=11799)",
+    "search_input": {
+     "backendNodeId": 23534,
+     "placeholder": "请输入关键字后回车查询",
+     "page": "员工列表弹窗"
+    },
+    "pick": "双击行 甘伟元/021 (rect css 200,532,1100x35)",
+    "field_after": {
+     "backendNodeId": 8846,
+     "value": "甘伟元"
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "弹窗内快捷过滤员工编号 搜索；双击行返回值；是否主岗位(8767)自动勾选"
+  },
+  {
+   "step_id": "W3",
+   "phase": "write",
+   "action": "fill_f7",
+   "intent": "通过F7选择器填「所属部门」=业务部(BM000012)",
+   "locator": {
+    "f7_button": {
+     "backendNodeId": 8780
+    },
+    "dialog": "部门列表(close=31216)",
+    "search_keyword": "BM000012",
+    "pick": "双击行 BM000012/业务部",
+    "field_after": {
+     "backendNodeId": 8783,
+     "value": "BM000012 业务部"
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]"
+  },
+  {
+   "step_id": "W4",
+   "phase": "write",
+   "action": "fill_f7",
+   "intent": "通过F7选择器填「就任岗位」=销售员(GW000093)",
+   "locator": {
+    "f7_button": {
+     "backendNodeId": 8811
+    },
+    "dialog": "岗位信息列表(close=36676)",
+    "search_keyword": "GW000093",
+    "pick": "双击行 GW000093/销售员/业务部",
+    "field_after": {
+     "backendNodeId": 8814,
+     "value": "GW000093 销售员"
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "任岗开始日期保留默认 2026/11/16"
+  },
+  {
+   "step_id": "W5",
+   "phase": "write",
+   "action": "attempt_menu_item",
+   "intent": "尝试执行「暂存」（参考能力:暂存）",
+   "locator": {
+    "save_split": {
+     "backendNodeId": 7961,
+     "subs_dom": [
+      "保存",
+      "暂存"
+     ],
+     "arrow_class": "k-i-arrow-s kd-ui-hiddenElem(箭头被隐藏)"
+    },
+    "attempts": [
+     "保存按钮右缘真击(138,100)",
+     "悬停(120,100)",
+     "jQuery kendoKDMenu.open()",
+     "强制display:block后点击"
+    ],
+    "js_click_result": "rect 0,0,0,0 clicked=true 但无保存动作"
+   },
+   "ok": false,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "暂存子菜单存在于DOM但箭头渲染被隐藏(kd-ui-hiddenElem)，UI/API 均未能展开，未强行点击避免误保存；暂存能力本轮未能真实执行（改以「保存」完成创建写入）"
+  },
+  {
+   "step_id": "W6",
+   "phase": "write",
+   "action": "click_save",
+   "intent": "点击「保存」创建员工任岗记录",
+   "locator": {
+    "backendNodeId": 7961,
+    "role": "menuitem",
+    "text": "保存",
+    "page": "form"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "★创建成功：员工任岗编码自动生成 021_GW000093_1(8822)；页签 变更为「员工任岗信息 - 修改」；员工字段转disabled"
+  },
+  {
+   "step_id": "W7",
+   "phase": "write",
+   "action": "click_menu_item",
+   "intent": "执行「提交」(提交▾→提交)",
+   "locator": {
+    "split": {
+     "backendNodeId": 7973,
+     "arrow_css_px": [
+      185,
+      99
+     ]
+    },
+    "item": {
+     "backendNodeId": 7978,
+     "text": "提交"
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "提交执行成功：表单所有字段转 disabled（提交态锁定）"
+  },
+  {
+   "step_id": "W8",
+   "phase": "write",
+   "action": "click_menu_item",
+   "intent": "★执行「撤销」（本轮重点能力，提交▾→撤销）",
+   "locator": {
+    "parent_split": {
+     "backendNodeId": 7973
+    },
+    "item": {
+     "backendNodeId": 7981,
+     "text": "撤销",
+     "popup_rect_css_px": [
+      150,
+      149,
+      60,
+      27
+     ]
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "撤销执行成功：所属部门/就任岗位 F7 按钮与字段解锁（由提交态退回）；列表端随后观测该行数据状态=重新审核（本系统撤销后的实际状态，如实记录）"
+  },
+  {
+   "step_id": "R1",
+   "phase": "read_verify",
+   "action": "refresh_and_query",
+   "intent": "列表验证创建/撤销结果：刷新+快捷过滤 员工任岗编码 包含 '021'",
+   "locator": {
+    "list_tab": {
+     "backendNodeId": 3984
+    },
+    "refresh": {
+     "backendNodeId": 4038
+    },
+    "quick_filter": {
+     "backendNodeId": 43010,
+     "combobox": "员工任岗编码",
+     "op": "包含",
+     "value": "021",
+     "enter": true
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "查询返回 共1行：021/甘伟元/否/021_GW000093_1/业务部/销售员/否/否/数据状态=重新审核/否（backendNodeId 行链接 42539）；读验证通过"
+  },
+  {
+   "step_id": "D1",
+   "phase": "write",
+   "action": "click_delete_guard",
+   "intent": "删除尝试#1：未选行点击「删除」验证守卫",
+   "locator": {
+    "backendNodeId": 4061,
+    "guard_banner": "没有选择任何数据，请先选择数据！",
+    "confirm": {
+     "backendNodeId": 42724,
+     "text": "确定"
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "守卫横幅弹出并以确定关闭；无数据变更（该横幅会留下 kd-ui-blockingExtention 遮罩层，需等待/隐藏后才能继续点击工具栏）"
+  },
+  {
+   "step_id": "D2",
+   "phase": "write",
+   "action": "click_delete_conflict",
+   "intent": "删除尝试#2：勾选行(42272 checked, 已选1行)后点删除，但单据仍在「修改」页签打开",
+   "locator": {
+    "row_checkbox": {
+     "backendNodeId": 42272,
+     "row": "021_GW000093_1"
+    },
+    "delete": {
+     "backendNodeId": 4061
+    },
+    "conflict_dialog": "“孙海亮”使用业务单据：“员工任岗信息”业务操作-“[员工任岗信息-021_GW000093_1-修改]”冲突，请稍候再使用。(确定=42786)"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "★删除被业务锁拒绝：同一单据在修改视图打开时不允许列表删除（冲突提示为真实观测）；关闭确定后继续"
+  },
+  {
+   "step_id": "D3",
+   "phase": "write_prep",
+   "action": "exit_form",
+   "intent": "表单点「退出」关闭修改页签，释放单据锁",
+   "locator": {
+    "form_tab": {
+     "backendNodeId": 7909
+    },
+    "exit": {
+     "backendNodeId": 8082,
+     "text": "退出"
+    }
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "修改页签关闭，仅剩列表页签；行勾选保持"
+  },
+  {
+   "step_id": "D4",
+   "phase": "write",
+   "action": "click_delete",
+   "intent": "删除尝试#3：已选1行且无锁，点「删除」",
+   "locator": {
+    "delete": {
+     "backendNodeId": 4061
+    },
+    "selected": "021_GW000093_1"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "★删除成功：行 021_GW000093_1 从列表消失（删除前行在，删除后查询无此行）"
+  },
+  {
+   "step_id": "D5",
+   "phase": "read_verify",
+   "action": "clear_filter_verify",
+   "intent": "清空快捷过滤并复核删除结果",
+   "locator": {
+    "quick_filter": {
+     "backendNodeId": 44118,
+     "value_cleared": true
+    },
+    "expect": "021_GW000093_1 不再出现"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPage…[会话令牌截断]",
+   "note": "删除验证通过；本轮测试数据已自清理（创建→提交→撤销→删除 全链路）"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "表单页签(员工任岗信息-新增/修改)",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 7909
+   }
+  },
+  {
+   "name": "表单-保存(split:保存/暂存)",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 7961,
+    "subs_dom": [
+     "保存",
+     "暂存"
+    ],
+    "arrow_hidden": "kd-ui-hiddenElem"
+   },
+   "capability": "保存/暂存",
+   "note": "保存真实点击成功(创建)；暂存入口本轮无法展开未执行"
+  },
+  {
+   "name": "表单-提交▾(提交/撤销)",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 7973,
+    "items": {
+     "提交": {
+      "backendNodeId": 7978
+     },
+     "撤销": {
+      "backendNodeId": 7981
+     }
+    },
+    "arrow_css_px": [
+     185,
+     99
+    ]
+   },
+   "capability": "提交/撤销",
+   "note": "★撤销(7981)真实点击执行成功"
+  },
+  {
+   "name": "表单-审核▾(审核/反审核)",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 7985
+   },
+   "capability": "审核/反审核",
+   "note": "本轮未执行"
+  },
+  {
+   "name": "表单-业务操作▾(禁用/反禁用/分配/取消分配/文本翻译)",
+   "role": "menuitem(split)",
+   "locator": {
+    "backendNodeId": 8000
+   },
+   "capability": "禁用",
+   "note": "本轮未执行"
+  },
+  {
+   "name": "表单-人员详细信息/列表/选项▾/退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeIds": [
+     8024,
+     8058,
+     8062,
+     8082
+    ]
+   },
+   "note": "退出(8082)用于关闭修改页签释放单据锁"
+  },
+  {
+   "name": "F7-员工选择按钮",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 8843,
+    "dialog": "员工列表",
+    "dialog_search": {
+     "backendNodeId": 23534
+    },
+    "field": {
+     "backendNodeId": 8846
+    }
+   },
+   "value_written": "甘伟元"
+  },
+  {
+   "name": "F7-所属部门选择按钮",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 8780,
+    "dialog": "部门列表",
+    "field": {
+     "backendNodeId": 8783
+    }
+   },
+   "value_written": "BM000012 业务部"
+  },
+  {
+   "name": "F7-就任岗位选择按钮",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 8811,
+    "dialog": "岗位信息列表",
+    "field": {
+     "backendNodeId": 8814
+    }
+   },
+   "value_written": "GW000093 销售员"
+  },
+  {
+   "name": "员工任岗编码(自动生成)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 8822,
+    "placeholder": "保存时自动生成"
+   },
+   "value_observed": "021_GW000093_1(保存后)",
+   "state": "disabled"
+  },
+  {
+   "name": "是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 8767
+   },
+   "state": "选员工后自动勾选"
+  },
+  {
+   "name": "任岗开始日期",
+   "role": "combobox",
+   "locator": {
+    "backendNodeIds": [
+     8825,
+     8830
+    ],
+    "value": "2026/11/16"
+   }
+  },
+  {
+   "name": "列表-删除",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4061
+   },
+   "capability": "删除",
+   "note": "真实执行成功(条件:行已勾选+单据未被修改页签占用)"
+  },
+  {
+   "name": "列表-刷新",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4038
+   },
+   "capability": "查看",
+   "note": "加载期间工具栏被 loading 遮罩覆盖"
+  },
+  {
+   "name": "列表-过滤/新增▾/提交▾/审核▾/业务操作▾/选项▾/退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeIds": [
+     4034,
+     4045,
+     4065,
+     4074,
+     4089,
+     4134,
+     4205
+    ]
+   }
+  },
+  {
+   "name": "快捷过滤(员工任岗编码 包含)",
+   "role": "combobox+textbox",
+   "locator": {
+    "combobox": {
+     "backendNodeId": 5223
+    },
+    "op_listbox": {
+     "backendNodeId": 5311
+    },
+    "textbox": {
+     "backendNodeId": 44118
+    }
+   },
+   "value_written": "021",
+   "capability": "查询",
+   "note": "回车查询返回 共1行（021_GW000093_1）"
+  },
+  {
+   "name": "列表行勾选框(021 甘伟元)",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 42272,
+    "row_link": {
+     "backendNodeId": 42539,
+     "text": "021_GW000093_1"
+    },
+    "row_text": "021 甘伟元 否 021_GW000093_1 业务部 销售员 否 否 重新审核 否"
+   },
+   "state": "勾选后 已选1行；删除后行消失"
+  },
+  {
+   "name": "未选行守卫横幅",
+   "role": "dialog/banner",
+   "locator": {
+    "text": "没有选择任何数据，请先选择数据！",
+    "confirm": {
+     "backendNodeId": 42724,
+     "text": "确定"
+    }
+   },
+   "note": "删除/提交未选行时的守卫；横幅带 kd-ui-blockingExtention 全屏遮罩(z=10099)，确定后遮罩可能残留需刷新页面交互"
+  },
+  {
+   "name": "单据锁冲突提示",
+   "role": "dialog",
+   "locator": {
+    "text": "“孙海亮”使用业务单据：“员工任岗信息”业务操作-“[员工任岗信息-021_GW000093_1-修改]”冲突，请稍候再使用。",
+    "confirm": {
+     "backendNodeId": 42786,
+     "text": "确定"
+    }
+   },
+   "note": "单据在修改视图打开时列表删除被拒（真实业务锁观测）"
+  },
+  {
+   "name": "组织树(全部/上海光梭未来/各部门)",
+   "role": "tree",
+   "locator": {
+    "backendNodeIds": [
+     6080,
+     6088,
+     6097,
+     6102,
+     6107,
+     6112,
+     6117,
+     6122
+    ]
+   },
+   "note": "点击部门过滤列表(观测)；「全部」恢复"
+  },
+  {
+   "name": "分页与行数",
+   "role": "pager",
+   "locator": {
+    "backendNodeIds": [
+     4805,
+     4819,
+     4820
+    ],
+    "page_size": "15行/页"
+   },
+   "observed": "过滤时 共1行"
+  },
+  {
+   "name": "登录用户信息",
+   "role": "link",
+   "locator": {
+    "backendNodeIds": [
+     554,
+     556
+    ],
+    "text": "上海光梭未来/孙海亮"
+   }
+  }
+ ],
+ "meta": {
+  "object_key": "BD_NEWSTAFF",
+  "module": "公共资料",
+  "function": "员工任岗",
+  "focus": "撤销",
+  "intents_covered": [
+   "read(列表浏览/刷新/快捷过滤查询/组织树过滤)",
+   "write(新增-保存)",
+   "write(提交)",
+   "write(撤销★)",
+   "write(删除)"
+  ],
+  "create_result": "021_GW000093_1 创建成功(员工=甘伟元/业务部/销售员/2026-11-16)",
+  "undo_result": "撤销执行成功；表单由提交态解锁；列表端数据状态显示=重新审核（本系统对该撤销的真实状态观测）",
+  "delete_result": "删除成功（需行已勾选且单据未被修改页签占用，否则出现守卫/冲突提示）；测试数据已自清理",
+  "temp_save_result": "暂存入口存在于保存split的隐藏子菜单(kd-ui-hiddenElem)，UI/Kendo API 均未能展开，本轮未执行（ok=false 如实记录）",
+  "mutations": "创建并删除了自建记录 021_GW000093_1；未改动其他业务数据；预存的两条空暂存草稿未触碰"
+ }
+}

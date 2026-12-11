@@ -1,0 +1,35 @@
+{
+  "schema_version": "arw.cfm.ai_suggestions.v1",
+  "leaf_ref": {
+    "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+    "node_id": "9a6a3801-efe9-45fc-b5dc-ef4c3d24b607",
+    "project_name": "金蝶云星空",
+    "module_name": "公共资料",
+    "function_name": "员工任岗",
+    "artifact_root": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗"
+  },
+  "capabilities": [
+    {
+      "capability_id": "suggest:aefedf758da48868",
+      "origin": "ai_suggested",
+      "display": "查询",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "enrichment": {
+        "gap_reason": "真实层未见该能力字面，说明文档出现",
+        "rationale": "文档「注册文档.md」含「查询」，高概率为本叶能力",
+        "confidence": "medium",
+        "based_on": [
+          {
+            "rel_path": "注册文档.md",
+            "quote_span": "le\": \"只读查询(BD_NEWS",
+            "channel": "doc"
+          }
+        ]
+      }
+    }
+  ],
+  "insufficiency_notes": [],
+  "generated_at": "2026-11-17T07:50:11.459092+00:00"
+}

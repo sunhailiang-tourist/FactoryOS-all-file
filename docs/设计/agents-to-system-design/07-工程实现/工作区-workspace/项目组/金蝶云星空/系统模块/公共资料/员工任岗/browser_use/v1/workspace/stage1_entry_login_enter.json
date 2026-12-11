@@ -1,0 +1,535 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗信息列表（BD_NEWSTAFF）",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+ "steps": [
+  {
+   "step_id": "s1",
+   "phase": "navigate",
+   "action": "goto_url",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "locator": {
+    "url": "http://58.210.201.106:8090/k3cloud"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "入口可达，渲染金蝶云星空登录页（标题=金蝶云星空）。登录页可访问性树为空，通过 DOM 查询定位到 #user/#password/#btnLogin。"
+  },
+  {
+   "step_id": "s2",
+   "phase": "login",
+   "action": "fill_credentials_and_click_login",
+   "intent": "用任务指定账号登录（用户名=王春虹）",
+   "locator": {
+    "user_input": "input#user",
+    "password_input": "input#password",
+    "login_button": "button#btnLogin"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "用户名填『王春虹』、密码按任务要求填入后点击『登录』按钮；登录成功进入新版主页（顶栏显示组织=上海光梭未来、用户=王春虹）。密码明文已按规不记录。首次点击登录按钮时页面仍在加载（点空），等待渲染完成后按按钮实际坐标点击成功。"
+  },
+  {
+   "step_id": "s3",
+   "phase": "enter",
+   "action": "search_and_open_function",
+   "intent": "通过顶部全局搜索找到『员工任岗』并打开",
+   "locator": {
+    "search_icon": "顶栏放大镜按钮 CSS(765,24)",
+    "search_textbox": "input[placeholder*=请输入内容进行搜索]",
+    "result_item": "li.kd-fullsearch-item-container 文本=YGRG员工任岗 基础管理>基础资料>公共资料"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "搜索『员工任岗』命中：YGRG员工任岗（基础管理>基础资料>公共资料）与 YGRGMX员工任岗明细。点击『员工任岗』后系统在同页打开标签页『员工任岗 - 新增』（另弹出一个未被使用的 about:blank 窗口，已关闭）。"
+  },
+  {
+   "step_id": "s4",
+   "phase": "enter",
+   "action": "click_menu_item",
+   "intent": "从单据新增页切到『员工任岗信息列表』（单据查询视图，本轮重点）",
+   "locator": {
+    "backendNodeId": 4214,
+    "role": "menuitem",
+    "name": "列表"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "点击工具栏『列表』后出现选中标签『员工任岗信息列表』：含过滤/刷新/新增/删除/提交/审核/业务操作/选项/退出 工具栏、快捷过滤（员工任岗编码/包含/关键字）、分组维度=组织部门 树（上海光梭未来及下属部门）、数据网格（示例行 0001_GW000093_1 肖启波/业务部/销售员/已审核 等），分页第1页每页15行。"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "用户名输入框",
+   "role": "textbox",
+   "locator": {
+    "css": "input#user",
+    "placeholder": "用户名"
+   },
+   "page": "登录页"
+  },
+  {
+   "name": "密码输入框",
+   "role": "password",
+   "locator": {
+    "css": "input#password",
+    "placeholder": "密码"
+   },
+   "page": "登录页"
+  },
+  {
+   "name": "登录按钮",
+   "role": "button",
+   "locator": {
+    "css": "button#btnLogin",
+    "text": "登录"
+   },
+   "page": "登录页"
+  },
+  {
+   "name": "数据中心下拉",
+   "role": "select",
+   "locator": {
+    "css": "select#datacenter1"
+   },
+   "page": "登录页",
+   "note": "当前布局中不可见，为隐藏备用控件"
+  },
+  {
+   "name": "验证码输入框",
+   "role": "textbox",
+   "locator": {
+    "css": "input#velidationCode"
+   },
+   "page": "登录页",
+   "note": "本次登录未要求验证码（不可见）"
+  },
+  {
+   "name": "全局搜索图标",
+   "role": "button",
+   "locator": {
+    "css_xy": "[765,24]"
+   },
+   "page": "新版主页"
+  },
+  {
+   "name": "全局搜索输入框",
+   "role": "textbox",
+   "locator": {
+    "placeholder": "请输入内容进行搜索"
+   },
+   "page": "新版主页"
+  },
+  {
+   "name": "常用功能-销售订单",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 1039
+   },
+   "page": "新版主页"
+  },
+  {
+   "name": "常用功能-收料通知单",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 1048
+   },
+   "page": "新版主页"
+  },
+  {
+   "name": "员工任岗-新增 标签页",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 4055,
+    "text": "员工任岗 - 新增"
+   },
+   "page": "表单"
+  },
+  {
+   "name": "新增",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4105
+   },
+   "page": "表单"
+  },
+  {
+   "name": "保存",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4117
+   },
+   "page": "表单"
+  },
+  {
+   "name": "提交",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4129
+   },
+   "page": "表单"
+  },
+  {
+   "name": "审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4141
+   },
+   "page": "表单"
+  },
+  {
+   "name": "业务操作",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4156
+   },
+   "page": "表单"
+  },
+  {
+   "name": "人员详细信息",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4180
+   },
+   "page": "表单"
+  },
+  {
+   "name": "列表",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4214
+   },
+   "page": "表单"
+  },
+  {
+   "name": "选项",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4218
+   },
+   "page": "表单"
+  },
+  {
+   "name": "退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4238
+   },
+   "page": "表单"
+  },
+  {
+   "name": "业务员类型",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId": 4862
+   },
+   "page": "表单-关键信息"
+  },
+  {
+   "name": "是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 4958,
+    "state": "unchecked"
+   },
+   "page": "表单-关键信息"
+  },
+  {
+   "name": "所属部门-select",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 4971,
+    "text": "select"
+   },
+   "page": "表单-关键信息"
+  },
+  {
+   "name": "使用组织",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 4989,
+    "value": "上海光梭未来",
+    "disabled": true
+   },
+   "page": "表单-关键信息"
+  },
+  {
+   "name": "就任岗位-select",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 5002,
+    "text": "select"
+   },
+   "page": "表单-关键信息"
+  },
+  {
+   "name": "员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5013,
+    "placeholder": "保存时自动生成",
+    "disabled": true
+   },
+   "page": "表单-关键信息"
+  },
+  {
+   "name": "任岗开始日期",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 5016,
+    "value": "2026/11/17"
+   },
+   "page": "表单-关键信息"
+  },
+  {
+   "name": "员工-select",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 5034,
+    "text": "select"
+   },
+   "page": "表单-关键信息"
+  },
+  {
+   "name": "描述输入",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5307
+   },
+   "page": "表单-员工信息"
+  },
+  {
+   "name": "员工任岗信息列表 标签页",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 5793,
+    "text": "员工任岗信息列表",
+    "selected": true
+   },
+   "page": "列表"
+  },
+  {
+   "name": "过滤",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 5843
+   },
+   "page": "列表"
+  },
+  {
+   "name": "刷新",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 5847
+   },
+   "page": "列表"
+  },
+  {
+   "name": "新增",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 5854
+   },
+   "page": "列表"
+  },
+  {
+   "name": "删除",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 5870
+   },
+   "page": "列表"
+  },
+  {
+   "name": "提交",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 5874
+   },
+   "page": "列表"
+  },
+  {
+   "name": "审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 5883
+   },
+   "page": "列表"
+  },
+  {
+   "name": "业务操作",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 5898
+   },
+   "page": "列表"
+  },
+  {
+   "name": "选项",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 5943
+   },
+   "page": "列表"
+  },
+  {
+   "name": "退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6014
+   },
+   "page": "列表"
+  },
+  {
+   "name": "快捷过滤-字段选择",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 7040,
+    "value": "员工任岗编码"
+   },
+   "page": "列表"
+  },
+  {
+   "name": "快捷过滤-操作符",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 7128,
+    "value": "包含"
+   },
+   "page": "列表"
+  },
+  {
+   "name": "快捷过滤-关键字输入",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 7165,
+    "placeholder": "请输入关键字后回车查询"
+   },
+   "page": "列表"
+  },
+  {
+   "name": "快捷过滤-员工名称字段",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 7219,
+    "value": "员工名称"
+   },
+   "page": "列表"
+  },
+  {
+   "name": "快捷过滤-员工名称关键字",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 7346
+   },
+   "page": "列表"
+  },
+  {
+   "name": "方案保存",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 6375,
+    "text": "保存"
+   },
+   "page": "列表"
+  },
+  {
+   "name": "方案重置",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 6375,
+    "text": "重置"
+   },
+   "page": "列表"
+  },
+  {
+   "name": "分组维度",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 6469,
+    "value": "组织部门"
+   },
+   "page": "列表"
+  },
+  {
+   "name": "分组查询按钮",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 6496,
+    "text": "查询"
+   },
+   "page": "列表"
+  },
+  {
+   "name": "组织树-全部",
+   "role": "treeitem",
+   "locator": {
+    "backendNodeId": 7627,
+    "selected": true
+   },
+   "page": "列表"
+  },
+  {
+   "name": "组织树-上海光梭未来",
+   "role": "treeitem",
+   "locator": {
+    "backendNodeId": 7635
+   },
+   "page": "列表"
+  },
+  {
+   "name": "列头-员工编码/员工/来源于s-HR/员工任岗编码/所属部门/就任岗位/HR职员任职/禁用状态/数据状态/负责人岗位",
+   "role": "columnheader",
+   "locator": {
+    "backendNodeIds": [
+     8052,
+     8056,
+     8060,
+     8064,
+     8068,
+     8072,
+     8076,
+     8080,
+     8084,
+     8088
+    ]
+   },
+   "page": "列表"
+  },
+  {
+   "name": "行选择复选框",
+   "role": "checkbox",
+   "locator": {
+    "example_backendNodeId": 8639,
+    "state": "unchecked"
+   },
+   "page": "列表"
+  },
+  {
+   "name": "数据行链接(员工任岗编码)",
+   "role": "link",
+   "locator": {
+    "example_backendNodeId": 8701,
+    "example_text": "0001_GW000093_1"
+   },
+   "page": "列表"
+  },
+  {
+   "name": "分页-页码输入",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 6614,
+    "value": "1"
+   },
+   "page": "列表"
+  },
+  {
+   "name": "分页-每页行数",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 6628,
+    "value": "15"
+   },
+   "page": "列表"
+  }
+ ]
+}

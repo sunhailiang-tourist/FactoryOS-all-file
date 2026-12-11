@@ -1,0 +1,145 @@
+{
+  "handlers": {
+    "ok": true,
+    "eventKeys": [],
+    "parentKeys": [],
+    "chain": [
+      {
+        "tag": "DIV",
+        "id": "BOS_MainSystemMenuCard-5efd83a8fceccb",
+        "cls": "kd_consolerightmenu_divlink",
+        "evKeys": []
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "kd_consolerightmenu_groupmenuitems",
+        "evKeys": []
+      },
+      {
+        "tag": "DIV",
+        "id": "BussinessPanel_0b3c5ede7e2d4e71b9caeaee7f853b8f",
+        "cls": "kd_consolerightmenu_groupitem",
+        "evKeys": []
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "kd-consolerightmenu-accordion",
+        "evKeys": []
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "cls": "kd-allmenu-tree",
+        "evKeys": [
+          "click"
+        ]
+      },
+      {
+        "tag": "DIV",
+        "id": "BOS_MainSystemMenuCard-FH5CARDMAINSYSTEMMENUFLOWLAYOUT",
+        "cls": "kd-mouseover-el kd-consolerightmenu",
+        "evKeys": [
+          "focusin"
+        ]
+      },
+      {
+        "tag": "DIV",
+        "id": "BOS_MainSystemMenuCard-FFLOWLAYOUTRIGHT_c",
+        "cls": "",
+        "evKeys": []
+      },
+      {
+        "tag": "DIV",
+        "id": "BOS_MainSystemMenuCard-FFLOWLAYOUTRIGHT",
+        "cls": "kd-mouseover-el kd-flowlayout",
+        "evKeys": [
+          "focusin"
+        ]
+      }
+    ],
+    "onclick": false,
+    "attrs": [
+      "id=BOS_MainSystemMenuCard-5efd83a8fceccb",
+      "class=kd_consolerightmenu_divlink",
+      "style=width: 175px",
+      "groupid=BussinessPanel_0b3c5ede7e2d4e71b9caeaee7f853b8f",
+      "data-itemid=5efd83a8fceccb"
+    ]
+  },
+  "menuApi": {
+    "_err": {
+      "exceptionId": 2,
+      "text": "Uncaught",
+      "lineNumber": 2,
+      "columnNumber": 131,
+      "scriptId": "1292",
+      "stackTrace": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "1292",
+            "url": "",
+            "lineNumber": 2,
+            "columnNumber": 131
+          },
+          {
+            "functionName": "",
+            "scriptId": "1292",
+            "url": "",
+            "lineNumber": 4,
+            "columnNumber": 4
+          }
+        ]
+      },
+      "exception": {
+        "type": "object",
+        "subtype": "error",
+        "className": "ReferenceError",
+        "description": "ReferenceError: n is not defined\n    at <anonymous>:3:132\n    at <anonymous>:5:5",
+        "objectId": "-6923211998676813324.25.2"
+      }
+    }
+  },
+  "fire": {
+    "ok": true,
+    "x": 0,
+    "y": 0,
+    "text": "最新价格查询"
+  },
+  "state": {
+    "tabTexts": [],
+    "titles": [
+      "主控台菜单"
+    ],
+    "anyLatest": true
+  },
+  "openForms": [
+    {
+      "FormId": "SAL_LastPriceQuery",
+      "err": "TypeError: Cannot read properties of null (reading 'customxtype')"
+    },
+    {
+      "FormId": "SAL_PriceList",
+      "err": "TypeError: Cannot read properties of null (reading 'customxtype')"
+    },
+    {
+      "FormId": "SAL_SaleOrder",
+      "err": "TypeError: Cannot read properties of null (reading 'customxtype')"
+    },
+    {
+      "FormId": "SAL_SaleOrderList",
+      "err": "TypeError: Cannot read properties of null (reading 'customxtype')"
+    },
+    {
+      "FormId": "BD_MATERIAL",
+      "err": "TypeError: Cannot read properties of null (reading 'customxtype')"
+    }
+  ],
+  "state2": {
+    "tabTexts": [],
+    "alerts": false
+  },
+  "count": 1
+}

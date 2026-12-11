@@ -1,0 +1,140 @@
+[ok] type [53431] textbox "请输入关键字后回车查询" = "施发荣" +Enter -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=ei04eigoa2p6KCgweigoKiYqLVsrWSwjW1kqWiMqJlouIy8sWiYjLC0nKlcuK1knK1xXeigoInooKGlfWnooKDB6KChZLVwpLFxZLyMrWystIyomJ1wjWC5YKiNYWy0rLSwvWFdaLSZ6KCgieigoYVtveigoMHooKFxaJ2ApV3AnJ2NkWG1dW15ZXnBraipwJ3ooKCJ6KChiWWZ6KCgwei04eigoPDleYT1LP0ViWkNXX2Q5ZWRpYlt6KCgwXFdiaVsieigoPDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPD9pOl9pV1hiW1o9aF9aSGVtOWVmb3ooKDBcV2JpWyJ6KCg8P2k6X2lXWGJbWjlbYmJJW1lqX2VkeigoMFxXYmlbInooKDw8X1tiWjpfaVdYYltaSV5lbThlaFpbaHooKDBcV2JpWyJ6KCg8Ql9pakdrX1lhPF9ialtoOFdZYUViWnooKDBcV2JpWyJ6KCg8P2NdPF9iWzllY2ZoW2lpeigoMFxXYmlbInooKDxJb2lqW2NKX2ZpSGtiW3ooKDB6KCh6KCgieigoPEtkN2JiZW1KV1hiWzllYmtjZDdramU%2BX1paW2R6KCgwXFdiaVsieigoPDleYUplZWI4V2g8ZWRqQldoXVtDZVpbeigoMFxXYmlbInooKDxLZDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPDliZWlbQkhKX2ZpeigoMFxXYmlbei06ei06&custparam=
+[50900] file "4117ad05-e9b5-449d-93af-c497dc30e40f-FPHOTO-EDITOR_file" (hidden)
+[541] link "上海光梭未来"
+[543] link "孙海亮"
+[546] link "在线客服"
+[548] link "帮助"
+[550] link "消息"
+[517] textbox
+[518] textbox
+[519] textbox
+[556] tab
+[557] tab
+[7813] tab "员工任岗信息列表"
+[39843] tab "员工任岗信息列表"
+[50075] tab "员工任岗信息 - 新增" selected
+[50322] menuitem
+[50115] menuitem "新增 "
+[50127] menuitem "保存"
+[50139] menuitem "提交 "
+[50151] menuitem "审核 "
+[50163] menuitem
+[50166] menuitem "业务操作 "
+[50187] menuitem
+[50190] menuitem "人员详细信息"
+[50224] menuitem "列表"
+[50228] menuitem "选项 "
+[50248] menuitem "退出"
+[50669] tab "关键信息" selected
+[50679] tab "员工信息"
+关键信息 业务员类型
+[50837] listbox
+[50893] generic "支持ctrl+v粘贴截图"
+创建组织
+[50923] textbox = "100" disabled
+上海光梭未来 *
+[50933] checkbox "是否主岗位" unchecked
+所属部门
+[50946] button "select"
+[50949] textbox
+* 使用组织
+[50964] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[50977] button "select"
+[50980] textbox
+* 员工任岗编码
+[50988] textbox "保存时自动生成" disabled
+任岗开始日期
+[50991] combobox = "2026/11/17" collapsed
+[50996] button "select"
+* 员工
+[51009] button "select"
+[51012] textbox
+* 员工信息 性别
+[51230] textbox disabled
+移动电话
+[51255] textbox disabled
+固定电话
+[51258] textbox disabled
+电子邮箱
+[51261] textbox disabled
+联系地址
+[51268] textbox disabled
+描述
+[51277] button "CN"
+[51282] textbox
+[520] textbox
+[521] textbox
+[522] textbox
+员工列表
+[51957] button "Close"
+[52317] menuitem
+[52002] menuitem "返回数据 "
+[52032] menuitem "过滤"
+[52036] menuitem "刷新"
+[52040] menuitem
+[52043] menuitem "新增 "
+[52055] menuitem "修改"
+*[52087] menuitem
+[52239] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[53165] combobox "员工编号" = "员工编号" collapsed
+[53166] button "select"
+[53233] listbox
+包含
+*[57052] textbox "请输入关键字后回车查询"
+*[57103] combobox "员工姓名" = "员工姓名" collapsed
+*[57104] button "select"
+*[57176] listbox
+包含
+*[57213] textbox "请输入关键字后回车查询" = "施发荣"
+[52690] link
+保存 重置
+*[58560] link "设置"
+*[58157] link "员工姓名"
+*[58565] link "设置"
+*[58161] link "员工编号"
+*[58570] link "设置"
+*[58165] link "主任岗岗位"
+*[58575] link "设置"
+*[58169] link "主任岗开始日期"
+*[58580] link "设置"
+*[58173] link "移动电话"
+*[58585] link "设置"
+*[58177] link "固定电话"
+*[58590] link "设置"
+*[58181] link "电子邮箱"
+*[58595] link "设置"
+*[58185] link "来源于s-HR"
+*[58600] link "设置"
+*[58189] link "数据状态"
+*[58605] link "设置"
+*[58193] link "禁用状态"
+*[58610] link "设置"
+*[58197] link "联系地址"
+*[58235] textbox "过滤条件"
+*[58260] textbox "过滤条件"
+*[58285] textbox "过滤条件"
+*[58310] textbox "过滤条件"
+*[58335] textbox "过滤条件"
+*[58360] textbox "过滤条件"
+*[58385] textbox "过滤条件"
+*[58410] textbox "过滤条件"
+*[58435] textbox "过滤条件"
+*[58460] textbox "过滤条件"
+*[58485] textbox "过滤条件"
+施发荣
+*[58681] link "LX216"
+生产 2026/7/1 否 已审核 否
+第
+[52770] textbox = "1"
+1 页 / 1 页
+每页显示
+[52784] combobox = "200" collapsed
+[52785] button "select"
+行/
+共1行
+[/state]
+*[58681] link "LX216" | next: 生产 2026/7/1 否 已审核 否
+共1行

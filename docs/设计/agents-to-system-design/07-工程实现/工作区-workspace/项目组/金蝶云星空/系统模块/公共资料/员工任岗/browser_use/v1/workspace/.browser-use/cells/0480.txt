@@ -1,0 +1,1 @@
+[{'cls': 'k-state-selected kd-state-selected', 'selected': True}]

@@ -1,0 +1,3 @@
+page tabs: ['员工任岗 - 新增', '关键信息', '员工信息']
+dialogs: []
+menu state: [{'cls': 'k-item k-state-default kdmenuitem kdmenuitem-checkbox kd-customiseli-show', 'selected': None, 'expanded': None}, {'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-color k-state-hover k-state-focused', 'selected': None, 'expanded': None}]

@@ -1,0 +1,64 @@
+{
+  "opened": [
+    {
+      "name": "最新价格查询",
+      "click": {
+        "ok": true,
+        "tag": "DIV",
+        "cls": "kd_consolerightmenu_divlink",
+        "id": "BOS_MainSystemMenuCard-5efd83a8fceccb"
+      },
+      "meta": {
+        "href": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=anwoand3W1pqd3cgand3e3tJfXxJSnxyfnd9dnJ5R357ckh3SHVyR",
+        "title": "金蝶云星空",
+        "tabs": []
+      }
+    },
+    {
+      "name": "价格综合查询",
+      "click": {
+        "ok": true,
+        "tag": "DIV",
+        "cls": "kd_consolerightmenu_divlink",
+        "id": "BOS_MainSystemMenuCard-58b778b3cbba9a"
+      },
+      "meta": {
+        "href": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=anwoand3W1pqd3cgand3e3tJfXxJSnxyfnd9dnJ5R357ckh3SHVyR",
+        "title": "金蝶云星空",
+        "tabs": []
+      }
+    },
+    {
+      "name": "销售价格分析表",
+      "click": {
+        "ok": true,
+        "tag": "DIV",
+        "cls": "kd_consolerightmenu_divlink",
+        "id": "BOS_MainSystemMenuCard-614fc9e77382ee"
+      },
+      "meta": {
+        "href": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=anwoand3W1pqd3cgand3e3tJfXxJSnxyfnd9dnJ5R357ckh3SHVyR",
+        "title": "金蝶云星空",
+        "tabs": []
+      }
+    },
+    {
+      "name": "销售订单列表",
+      "click": {
+        "ok": true,
+        "tag": "DIV",
+        "cls": "kd_consolerightmenu_divlink",
+        "id": "BOS_MainSystemMenuCard-9b0da941f6e44028964a0d6bf239d99f"
+      },
+      "meta": {
+        "href": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=anwoand3W1pqd3cgand3e3tJfXxJSnxyfnd9dnJ5R357ckh3SHVyR",
+        "title": "金蝶云星空",
+        "tabs": []
+      }
+    }
+  ],
+  "entryCount": 6,
+  "urls": [
+    "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc"
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "schema_version": "bu.prior_compare.v1",
+  "leaf_ref": {
+    "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+    "node_id": "9a6a3801-efe9-45fc-b5dc-ef4c3d24b607",
+    "project_name": "金蝶云星空",
+    "module_name": "公共资料",
+    "function_name": "员工任岗",
+    "artifact_root": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗"
+  },
+  "status": "partial",
+  "items": [
+    {
+      "kind": "intent",
+      "expect": "delete",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "intent",
+      "expect": "read",
+      "found": true,
+      "verdict": "match"
+    },
+    {
+      "kind": "intent",
+      "expect": "create",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FSTAFFID",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FMASTERID",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FNUMBER",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FPERSONID",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FPOSTID",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FFIRSTCARDID",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FISHR",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FSTARTDATE",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FCREATEORGID",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FUSEORGID",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FCREATORID",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FCREATEDATE",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FMODIFIERID",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FMODIFYDATE",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FAUDITORID",
+      "found": false,
+      "verdict": "missing"
+    },
+    {
+      "kind": "control",
+      "expect": "FAUDITDATE",
+      "found": false,
+      "verdict": "missing"
+    }
+  ],
+  "conflicts": [
+    {
+      "kind": "intent",
+      "expect": "delete",
+      "found": null,
+      "detail": "期望意图 delete 在 steps 终态成功中未出现"
+    },
+    {
+      "kind": "intent",
+      "expect": "create",
+      "found": null,
+      "detail": "期望意图 create 在 steps 终态成功中未出现"
+    },
+    {
+      "kind": "control",
+      "expect": "FSTAFFID",
+      "found": null,
+      "detail": "期望控件「FSTAFFID」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FMASTERID",
+      "found": null,
+      "detail": "期望控件「FMASTERID」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FNUMBER",
+      "found": null,
+      "detail": "期望控件「FNUMBER」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FPERSONID",
+      "found": null,
+      "detail": "期望控件「FPERSONID」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FPOSTID",
+      "found": null,
+      "detail": "期望控件「FPOSTID」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FFIRSTCARDID",
+      "found": null,
+      "detail": "期望控件「FFIRSTCARDID」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FISHR",
+      "found": null,
+      "detail": "期望控件「FISHR」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FSTARTDATE",
+      "found": null,
+      "detail": "期望控件「FSTARTDATE」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FCREATEORGID",
+      "found": null,
+      "detail": "期望控件「FCREATEORGID」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FUSEORGID",
+      "found": null,
+      "detail": "期望控件「FUSEORGID」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FCREATORID",
+      "found": null,
+      "detail": "期望控件「FCREATORID」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FCREATEDATE",
+      "found": null,
+      "detail": "期望控件「FCREATEDATE」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FMODIFIERID",
+      "found": null,
+      "detail": "期望控件「FMODIFIERID」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FMODIFYDATE",
+      "found": null,
+      "detail": "期望控件「FMODIFYDATE」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FAUDITORID",
+      "found": null,
+      "detail": "期望控件「FAUDITORID」未在 controls_found.name 中命中"
+    },
+    {
+      "kind": "control",
+      "expect": "FAUDITDATE",
+      "found": null,
+      "detail": "期望控件「FAUDITDATE」未在 controls_found.name 中命中"
+    }
+  ],
+  "skipped_reason": null
+}

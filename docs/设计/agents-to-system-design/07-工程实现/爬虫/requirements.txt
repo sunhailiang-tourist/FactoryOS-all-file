@@ -1,0 +1,3 @@
+# 先验强爬 · Crawl4AI + Playwright（落地方案 §3）
+crawl4ai>=0.7.0
+playwright>=1.49.0

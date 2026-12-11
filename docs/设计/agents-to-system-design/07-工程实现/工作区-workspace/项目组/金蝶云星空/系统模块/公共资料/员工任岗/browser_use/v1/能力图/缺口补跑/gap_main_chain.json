@@ -1,0 +1,13 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:main_chain",
+  "capability_id": "main_chain",
+  "display": "单据主链",
+  "job_id": "13d9abaf-2900-4e69-b6de-c05cefbe9006",
+  "batch_id": "batch-b6ac473304fc",
+  "schedule_state": "blocked",
+  "round": 2,
+  "started_at": "2026-11-17T06:42:41.706879+00:00",
+  "finished_at": "2026-11-17T07:37:46.288404+00:00",
+  "result": "still_open"
+}

@@ -1,0 +1,389 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗(BD_NEWSTAFF) 读写全流程验证",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+ "controls_found": [
+  {
+   "name": "快捷过滤-员工任岗编码关键字输入框",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 9562,
+    "page": "bd_newstaff_list",
+    "ability": "查询",
+    "verified": "输入0001回车后过滤为14行"
+   }
+  },
+  {
+   "name": "快捷过滤-员工名称关键字输入框",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 9743,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "查询(方案区)",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 6753,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "分页:页码/每页行数(14行/1页)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 6871,
+    "page": "bd_newstaff_list",
+    "value": "1"
+   }
+  },
+  {
+   "name": "新增表单-员工F7",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 5293,
+    "page": "bd_newstaff_form",
+    "label": "select"
+   }
+  },
+  {
+   "name": "F7员工列表-员工姓名过滤框",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 23154,
+    "page": "f7_employee_dialog",
+    "verified": "输入刘子章过滤为3行"
+   }
+  },
+  {
+   "name": "F7员工列表-数据行(019 刘子章)",
+   "role": "row",
+   "locator": {
+    "css": "tr.k-state-selected",
+    "page": "f7_employee_dialog",
+    "pick": "点击行姓名单元格(250,308)选中"
+   }
+  },
+  {
+   "name": "F7员工列表-返回数据",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 21941,
+    "page": "f7_employee_dialog",
+    "verified": "带回员工=刘子章"
+   }
+  },
+  {
+   "name": "F7员工列表-关闭",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 21896,
+    "page": "f7_employee_dialog"
+   }
+  },
+  {
+   "name": "新增表单-就任岗位F7",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 5261,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "F7岗位列表-数据行(GW000096 采购员)",
+   "role": "row",
+   "locator": {
+    "page": "f7_position_dialog",
+    "pick": "点击行单元格(481,413)选中"
+   },
+   "count": 11
+  },
+  {
+   "name": "F7岗位列表-返回数据",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 31819,
+    "page": "f7_position_dialog",
+    "verified": "带回岗位=GW000096,并自动联动所属部门=BM000014采购部"
+   }
+  },
+  {
+   "name": "新增表单-所属部门(自动带出BM000014)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5233,
+    "page": "bd_newstaff_form",
+    "value": "BM000014"
+   }
+  },
+  {
+   "name": "新增表单-任岗开始日期(默认2026/11/17)",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 5275,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "表单-保存",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4410,
+    "page": "bd_newstaff_form",
+    "ability": "保存",
+    "verified": "保存成功,编码019_GW000096_1自动生成"
+   }
+  },
+  {
+   "name": "表单-暂存",
+   "role": "menuitem",
+   "locator": {
+    "page": "bd_newstaff_form",
+    "note": "仅存在于隐藏工具栏模板(保存/暂存),可见工具栏无此按钮,无法点击(未执行)"
+   }
+  },
+  {
+   "name": "表单-提交(分按钮)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4422,
+    "page": "bd_newstaff_form",
+    "ability": "提交",
+    "verified": "提交成功"
+   }
+  },
+  {
+   "name": "表单-审核(分按钮)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4434,
+    "page": "bd_newstaff_form",
+    "ability": "审核",
+    "verified": "审核成功"
+   }
+  },
+  {
+   "name": "表单-下拉:反审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4442,
+    "page": "bd_newstaff_form",
+    "ability": "反审核",
+    "parent": "审核箭头(278,100)",
+    "verified": "反审核成功,字段恢复可编辑"
+   }
+  },
+  {
+   "name": "表单-业务操作-下拉:禁用",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4454,
+    "page": "bd_newstaff_form",
+    "ability": "禁用",
+    "parent": "业务操作箭头(381,100)",
+    "verified": "禁用成功"
+   }
+  },
+  {
+   "name": "表单-业务操作-下拉:反禁用",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4457,
+    "page": "bd_newstaff_form",
+    "parent": "业务操作箭头(381,100)",
+    "verified": "反禁用成功"
+   }
+  },
+  {
+   "name": "操作结果确认对话框-确定",
+   "role": "button",
+   "locator": {
+    "css": "弹窗确定按钮(常自动关闭,Target detached)",
+    "page": "message_dialog",
+    "note": "保存/提交/审核/反审核/禁用/反禁用/删除均有成功提示"
+   }
+  },
+  {
+   "name": "表单-列表(切换)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4507,
+    "page": "bd_newstaff_form"
+   }
+  },
+  {
+   "name": "表单-退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4531,
+    "page": "bd_newstaff_form",
+    "verified": "关闭单据页签并释放编辑锁"
+   }
+  },
+  {
+   "name": "列表-删除",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 35126,
+    "page": "bd_newstaff_list",
+    "ability": "删除",
+    "verified": "第二次点击删除成功(第一次因编辑锁冲突被拒)"
+   }
+  },
+  {
+   "name": "列表-行复选框(需点可见label而非input)",
+   "role": "checkbox",
+   "locator": {
+    "css": "td .k-checkbox+label",
+    "page": "bd_newstaff_list",
+    "pick": "019_GW000096_1行label(326,548)",
+    "note": "input有onclick=return false"
+   }
+  },
+  {
+   "name": "冲突提示对话框",
+   "role": "dialog",
+   "locator": {
+    "page": "message_dialog",
+    "text_key": "业务单据冲突,请稍候再使用",
+    "cause": "单据仍在修改页签占用编辑锁"
+   }
+  },
+  {
+   "name": "列表-数据状态列(重新审核/已审核/审核中/创建/暂存)",
+   "role": "column",
+   "locator": {
+    "backendNodeId": 39683,
+    "page": "bd_newstaff_list"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "step_id": "w1",
+   "phase": "query",
+   "action": "type_enter",
+   "intent": "读操作:快捷过滤员工任岗编码包含0001",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "过滤生效:共14行/1页,含0001_GW000093_1、0001_GW000095_1等;查询能力验证通过"
+  },
+  {
+   "step_id": "w2",
+   "phase": "enter",
+   "action": "click_tab",
+   "intent": "切换到「员工任岗 - 新增」页签准备新增",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "新增表单:创建/使用组织=100上海光梭未来,编码待保存自动生成"
+  },
+  {
+   "step_id": "w3",
+   "phase": "create",
+   "action": "f7_lookup",
+   "intent": "员工F7选择:过滤刘子章→选中019行→返回数据",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "员工=刘子章带回;F7中误点编号链接曾弹出员工详情预览,已退出,改用行选中方式"
+  },
+  {
+   "step_id": "w4",
+   "phase": "create",
+   "action": "f7_lookup",
+   "intent": "就任岗位F7选择:GW000096采购员→返回数据",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "岗位=GW000096带回;所属部门自动联动=BM000014采购部;必填项齐备"
+  },
+  {
+   "step_id": "w5",
+   "phase": "save",
+   "action": "click",
+   "intent": "写操作:点保存",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "提示「…019_GW000096_1…保存成功！」;编码自动生成;页签变为「员工任岗信息-修改」;保存能力验证通过"
+  },
+  {
+   "step_id": "w6",
+   "phase": "submit",
+   "action": "click",
+   "intent": "写操作:点提交",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "提示「提交成功！」;表单字段转只读;提交能力验证通过"
+  },
+  {
+   "step_id": "w7",
+   "phase": "audit",
+   "action": "click",
+   "intent": "写操作:点审核",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "提示「审核成功！」;审核能力验证通过"
+  },
+  {
+   "step_id": "w8",
+   "phase": "unaudit",
+   "action": "click_dropdown_item",
+   "intent": "写操作:审核分按钮下拉→反审核",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "提示「反审核成功！」;字段恢复可编辑;反审核能力验证通过"
+  },
+  {
+   "step_id": "w9",
+   "phase": "disable",
+   "action": "click_dropdown_item",
+   "intent": "写操作:业务操作下拉→禁用",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "提示「禁用成功！」;字段再次转只读;禁用能力验证通过"
+  },
+  {
+   "step_id": "w10",
+   "phase": "undisable",
+   "action": "click_dropdown_item",
+   "intent": "写操作:业务操作下拉→反禁用",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "提示「反禁用成功！」;反禁用能力验证通过;此时列表显示该记录状态为「重新审核」"
+  },
+  {
+   "step_id": "w11",
+   "phase": "delete",
+   "action": "click",
+   "intent": "写操作:列表勾选019_GW000096_1后点删除(第一次尝试)",
+   "ok": false,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "被拒:提示「崔亮亮使用业务单据:员工任岗信息业务操作-[019_GW000096_1-修改]冲突,请稍候再使用」——单据仍停留在修改页签占用编辑锁"
+  },
+  {
+   "step_id": "w12",
+   "phase": "unlock",
+   "action": "click_exit",
+   "intent": "释放编辑锁:切回表单页签点退出",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "单据页签关闭,回到列表页,行勾选保持(已选1行)"
+  },
+  {
+   "step_id": "w13",
+   "phase": "delete",
+   "action": "click",
+   "intent": "写操作:重试删除",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "提示「…删除成功！」;列表重渲染后019_GW000096_1不再出现;删除能力验证通过;测试数据已清理,未遗留脏数据"
+  },
+  {
+   "step_id": "w14",
+   "phase": "note",
+   "action": "observe",
+   "intent": "暂存能力核查",
+   "ok": false,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "暂存仅存在于隐藏工具栏模板(保存|暂存),BD_NEWSTAFF新增表单可见工具栏无暂存按钮,无法真实点击;列表中存在2条暂存状态存量数据,说明系统支持暂存数据态(inferred)"
+  }
+ ]
+}

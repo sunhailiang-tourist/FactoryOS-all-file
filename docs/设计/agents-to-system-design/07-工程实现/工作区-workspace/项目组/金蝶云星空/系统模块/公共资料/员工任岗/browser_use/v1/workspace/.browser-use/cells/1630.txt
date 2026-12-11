@@ -1,0 +1,2 @@
+保存 → []
+提交 → [{"txt": "提交", "x": 150, "y": 122, "cls": "k-item k-state-default kdmenuitem kdmenu"}, {"txt": "撤销", "x": 150, "y": 149, "cls": "k-item k-state-default k-last kdmenuitem"}]

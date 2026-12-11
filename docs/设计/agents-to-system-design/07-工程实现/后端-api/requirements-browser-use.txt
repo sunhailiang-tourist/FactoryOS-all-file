@@ -1,0 +1,3 @@
+# BrowserExplore 可选依赖（PLAT-BU-v1.0.2）
+# 安装：pip install -r requirements-browser-use.txt
+browser-use==1.0.2

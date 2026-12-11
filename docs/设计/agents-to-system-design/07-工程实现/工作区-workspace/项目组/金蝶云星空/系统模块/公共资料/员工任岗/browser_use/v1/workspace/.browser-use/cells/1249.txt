@@ -1,0 +1,2 @@
+{'x': 326, 'y': 345.625, 'cls': 'k-checkbox-label', 'checked': True}
+any checked now? False [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]

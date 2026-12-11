@@ -1,0 +1,1 @@
+[{"txt":"关键信息","tag":"SPAN","cls":"k-link","x":19,"y":130,"w":82,"h":31},{"txt":"员工信息","tag":"SPAN","cls":"k-link","x":103,"y":130,"w":82,"h":31},{"txt":"关键信息","tag":"SPAN","cls":"kd-fluid-ct-title-text","x":47,"y":164,"w":64,"h":24}]

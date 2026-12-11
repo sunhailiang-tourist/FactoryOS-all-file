@@ -1,0 +1,63 @@
+{
+  "fill": {
+    "ok": true,
+    "value": "成交价",
+    "visible": false
+  },
+  "menuScan": [
+    "销售管理",
+    "销售工作台"
+  ],
+  "panels": [
+    {
+      "cls": "k-list-container k-popup k-group k-reset",
+      "text": "应用菜单社区知识没有数据"
+    },
+    {
+      "cls": "kd-fullSearchList-header-searchresult-container",
+      "text": "搜索\n共0项"
+    },
+    {
+      "cls": "kd-fullSearchList-header-searchresult",
+      "text": "搜索\n共0项"
+    },
+    {
+      "cls": "kd-funllsearch-searchresult",
+      "text": "共0项"
+    }
+  ],
+  "interesting": [
+    {
+      "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+      "method": "POST",
+      "postData": "{\"ap0\":\"H4sIAAAAAAAAAytOLSrLTE41NTAAAOCUY68KAAAA\",\"ap1\":\"H4sIAAAAAAAAA3PyD473TczMC64sLknN9U3NK3VOLEoBAOZ97XsWAAAA\",\"ap2\":\"H4sIAAAAAAAAA%2FPJT0xxSSxJBAD0unHlCAAAAA%3D%3D\",\"ap3\":\"H4sIAAAAAAAAA1M1dVI1dQEAUlF5UwYAAAA%3D\",\"nonce\":\"\",\"v\":\"1.0\",\"format\":\"1\",\"sign\":\"\",\"timestamp\":\"\\\"2026-10-20T09:20:37.740Z"
+    },
+    {
+      "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+      "method": "POST",
+      "postData": "{\"ap0\":\"H4sIAAAAAAAAAytOLSrLTE41NTAAAOCUY68KAAAA\",\"ap1\":\"H4sIAAAAAAAAA3PyD473TczMC64sLknN9U3NK3VOLEoBAOZ97XsWAAAA\",\"ap2\":\"H4sIAAAAAAAAA3MuLS7Jz3UtS80rKQYAcZ0vBQwAAAA%3D\",\"ap3\":\"H4sIAAAAAAAAA61VXXOqOhT9NT62Q0BAHv0sItReQ4LlxYkkKDV8FGKr%2FfUnwV7t8TrndOZ2xGFn75WVtXeSTcccdHTdLwmFOanFkNTUJ8dyL6S3ow%2F%2FE"
+    }
+  ],
+  "reqs": [
+    {
+      "url": "http://58.210.201.106:8090/k3cloud/images/biz/default/MainConsole/H5CardLayout/CommFuncCard/fullsearch_search.png",
+      "method": "GET",
+      "postData": ""
+    },
+    {
+      "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+      "method": "POST",
+      "postData": "{\"ap0\":\"H4sIAAAAAAAAAytOLSrLTE41NTAAAOCUY68KAAAA\",\"ap1\":\"H4sIAAAAAAAAA3PyD473TczMC64sLknN9U3NK3VOLEoBAOZ97XsWAAAA\",\"ap2\":\"H4sIAAAAAAAAA%2FPJT0xxSSxJBAD0unHlCAAAAA%3D%3D\",\"ap3\":\"H4sIAAAAAAAAA1M1dVI1dQEAUlF5UwYAAAA%3D\",\"nonce\":\"\",\"v\":\"1.0\",\"format\":\"1\",\"sign\":\"\",\"timestamp\":\"\\\"2026-10-20T09:20:37.740Z"
+    },
+    {
+      "url": "http://58.210.201.106:8090/k3cloud/html5/content/themes/images/kd_icon_extend.png",
+      "method": "GET",
+      "postData": ""
+    },
+    {
+      "url": "http://58.210.201.106:8090/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+      "method": "POST",
+      "postData": "{\"ap0\":\"H4sIAAAAAAAAAytOLSrLTE41NTAAAOCUY68KAAAA\",\"ap1\":\"H4sIAAAAAAAAA3PyD473TczMC64sLknN9U3NK3VOLEoBAOZ97XsWAAAA\",\"ap2\":\"H4sIAAAAAAAAA3MuLS7Jz3UtS80rKQYAcZ0vBQwAAAA%3D\",\"ap3\":\"H4sIAAAAAAAAA61VXXOqOhT9NT62Q0BAHv0sItReQ4LlxYkkKDV8FGKr%2FfUnwV7t8TrndOZ2xGFn75WVtXeSTcccdHTdLwmFOanFkNTUJ8dyL6S3ow%2F%2FE"
+    }
+  ]
+}

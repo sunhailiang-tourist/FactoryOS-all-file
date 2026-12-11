@@ -1,0 +1,5 @@
+JINDIE_PASSWORD -> EMPTY
+ARW_WEB_PASSWORD -> EMPTY
+  PID COMMAND
+93563 /opt/homebrew/Cellar/python@3.14/3.14.10/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python -m adapters.browser_use.job_worker d90f81a8-5b1c-4b26-8b4d-7dfabc77fca7
+

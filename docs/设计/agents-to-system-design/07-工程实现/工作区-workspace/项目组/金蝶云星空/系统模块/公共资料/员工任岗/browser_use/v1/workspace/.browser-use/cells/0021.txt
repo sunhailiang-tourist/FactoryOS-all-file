@@ -1,0 +1,15 @@
+新增 {'bid': 3800, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color', 'attr_title': '', 'x': 56, 'y': 99}
+保存 {'bid': 3812, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color', 'attr_title': '', 'x': 120, 'y': 99}
+提交 {'bid': 3824, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color', 'attr_title': '', 'x': 184, 'y': 99}
+审核 {'bid': 3836, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kd-menubtn-di', 'attr_title': '', 'x': 257, 'y': 99}
+业务操作 {'bid': 3851, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color', 'attr_title': '', 'x': 346, 'y': 99}
+人员详细信息 {'bid': 3875, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-color', 'attr_title': '', 'x': 454, 'y': 99}
+列表 {'bid': 3909, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button kendo-color', 'attr_title': '', 'x': 538, 'y': 99}
+选项 {'bid': 3913, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton kendo-color', 'attr_title': '', 'x': 602, 'y': 99}
+退出 {'bid': 3933, 'tag': 'LI', 'cls': 'k-item k-state-default kdmenuitem kdmenuitem-button k-last kendo-color', 'attr_title': '', 'x': 666, 'y': 99}
+是否主岗位checkbox {'bid': 4619, 'tag': 'INPUT', 'cls': 'k-checkbox', 'attr_title': '', 'x': 138, 'y': 290}
+所属部门select {'bid': 4632, 'tag': 'SPAN', 'cls': 'k-select kd-editor-btn', 'attr_title': '', 'x': 612, 'y': 241}
+就任岗位select {'bid': 4663, 'tag': 'SPAN', 'cls': 'k-select kd-editor-btn', 'attr_title': '', 'x': 612, 'y': 266}
+任岗开始日期 {'bid': 4677, 'tag': 'INPUT', 'cls': 'k-input', 'attr_title': '', 'x': 528, 'y': 292}
+员工select {'bid': 4695, 'tag': 'SPAN', 'cls': 'k-select kd-editor-btn', 'attr_title': '', 'x': 297, 'y': 243}
+描述 {'bid': 4968, 'tag': 'TEXTAREA', 'cls': 'k-input', 'attr_title': '', 'x': 525, 'y': 438}

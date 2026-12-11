@@ -1,0 +1,1 @@
+[{'split': 'k-item k-state-default kdmenuitem kdmenuitem-splitbutton ken', 'box': [93, 76, 54, 46], 'subs': [{'t': '保存', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'hidden': True}, {'t': '暂存', 'x': 0, 'y': 0, 'w': 0, 'h': 0, 'hidden': True}]}]

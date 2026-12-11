@@ -1,0 +1,268 @@
+[ok] click [6661] button "select" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=JjhDJjMzdnUmMzM7JjMzOTVkNTI0ZzkuMmUxMS41NWc4LjpjYmMuN2Q5OGNmNzliOjVkJjMzLSYzM3RqZSYzMzsmMzNjODQ6ODlkNy5mMmNiLjVlMTouOmYxNi4yZzk1YmViOGY6OTQmMzMtJjMzbGZ6JjMzOyYzM3s1Mntpc2UyaG4xbHZoNXJ2cmZjcDJrMiYzMy0mMzNtZHEmMzM7JjhDJjMzR0RpbEhWSlBtZU5iam9EcG90bWYmMzM7Z2JtdGYtJjMzR0RpbEZvYmNtZmVUZnJTZnImMzM7Z2JtdGYtJjMzR0p0RWp0YmNtZmVIc2plU3B4RHBxeiYzMztnYm10Zi0mMzNHSnRFanRiY21mZURmbW1UZmR1anBvJjMzO2dibXRmLSYzM0dHamZtZUVqdGJjbWZlVGlweENwc2VmcyYzMztnYm10Zi0mMzNHTWp0dVJ2amRsR2ptdWZzQ2JkbFBtZSYzMztnYm10Zi0mMzNHSm5oR2ptZkRwbnFzZnR0JjMzO2dibXRmLSYzM0dUenR1Zm5VanF0U3ZtZiYzMzsmMzMmMzMtJjMzR1ZvQm1tcHhVYmNtZkRwbXZub0J2dXBJamVlZm8mMzM7Z2JtdGYtJjMzR0RpbFVwcG1DYnNHcG91TWJzaGZOcGVmJjMzO2dibXRmLSYzM0dWb0RpbEZvYmNtZmVUZnJTZnImMzM7Z2JtdGYtJjMzR0RtcHRmTVNVanF0JjMzO2dibXRmJjhFJjhF&custparam=
+[6552] file "51be8d26-4fb5-46ea-94bb-709005101346-FPHOTO-EDITOR_file" (hidden)
+[558] link "上海光梭未来"
+[560] link "孙海亮"
+[563] link "在线客服"
+[565] link "帮助"
+[567] link "消息"
+[534] textbox
+[535] textbox
+[536] textbox
+[573] tab
+[574] tab
+[5726] tab "员工任岗 - 新增" selected
+[7433] tab "员工任岗信息列表"
+[5974] menuitem
+[5767] menuitem "新增 "
+[5779] menuitem "保存"
+[5791] menuitem "提交 "
+[5803] menuitem "审核 "
+[5815] menuitem
+[5818] menuitem "业务操作 "
+[5839] menuitem
+[5842] menuitem "人员详细信息"
+[5876] menuitem "列表"
+[5880] menuitem "选项 "
+[5900] menuitem "退出"
+[6321] tab "关键信息" selected
+[6331] tab "员工信息"
+关键信息 业务员类型
+[6489] listbox
+[6545] generic "支持ctrl+v粘贴截图"
+创建组织
+[6575] textbox = "100" disabled
+上海光梭未来 *
+[6585] checkbox "是否主岗位" unchecked
+所属部门
+[6598] button "select"
+[6601] textbox
+* 使用组织
+[6616] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[6629] button "select"
+[6632] textbox
+* 员工任岗编码
+[6640] textbox "保存时自动生成" disabled
+任岗开始日期
+[6643] combobox = "2026/11/16" collapsed
+[6648] button "select"
+* 员工
+[6661] button "select"
+[6664] textbox
+* 员工信息 性别
+[6882] textbox disabled
+移动电话
+[6907] textbox disabled
+固定电话
+[6910] textbox disabled
+电子邮箱
+[6913] textbox disabled
+联系地址
+[6920] textbox disabled
+描述
+[6929] button "CN"
+[6934] textbox
+[537] textbox
+[538] textbox
+[539] textbox
+员工列表
+*[15012] button "Close"
+*[15372] menuitem
+*[15057] menuitem "返回数据 "
+*[15087] menuitem "过滤"
+*[15091] menuitem "刷新"
+*[15095] menuitem
+*[15098] menuitem "新增 "
+*[15110] menuitem "修改"
+*[15294] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[16220] combobox "员工编号" = "员工编号" collapsed
+*[16221] button "select"
+*[16288] listbox
+包含
+*[16325] textbox "请输入关键字后回车查询" focused
+*[16376] combobox "员工姓名" = "员工姓名" collapsed
+*[16377] button "select"
+*[16449] listbox
+包含
+*[16486] textbox "请输入关键字后回车查询"
+*[15745] link
+保存 重置
+*[17708] link "设置"
+*[17305] link "员工姓名"
+*[17713] link "设置"
+*[17351] link ""
+*[17309] link "员工编号"
+*[17718] link "设置"
+*[17313] link "主任岗岗位"
+*[17723] link "设置"
+*[17317] link "主任岗开始日期"
+*[17728] link "设置"
+*[17321] link "移动电话"
+*[17733] link "设置"
+*[17325] link "固定电话"
+*[17738] link "设置"
+*[17329] link "电子邮箱"
+*[17743] link "设置"
+*[17333] link "来源于s-HR"
+*[17748] link "设置"
+*[17337] link "数据状态"
+*[17753] link "设置"
+*[17341] link "禁用状态"
+*[17758] link "设置"
+*[17345] link "联系地址"
+*[17383] textbox "过滤条件"
+*[17408] textbox "过滤条件"
+*[17433] textbox "过滤条件"
+*[17458] textbox "过滤条件"
+*[17483] textbox "过滤条件"
+*[17508] textbox "过滤条件"
+*[17533] textbox "过滤条件"
+*[17558] textbox "过滤条件"
+... 74 lines cut here (bu.state(max=30000) or js(...))
+生产 2026/7/1 否 已审核 否
+苏杉
+*[19419] link "LX212"
+生产 2026/7/1 否 已审核 否
+商林豪
+*[19447] link "LX213"
+生产 2026/7/1 否 已审核 否
+刘子章
+*[19475] link "LX214"
+生产 2026/7/1 否 已审核 否
+周兵
+*[19503] link "LX215"
+生产 2026/7/1 否 已审核 否
+施发荣
+*[19531] link "LX216"
+生产 2026/7/1 否 已审核 否
+宋连彬
+*[19559] link "LX217"
+仓管员 2026/7/1 否 已审核 否
+汪永福
+*[19587] link "LX218"
+否 已审核 否
+卢师会
+*[19615] link "LX219"
+采购员 2026/7/1 否 已审核 否
+张忠孝
+*[19643] link "LX220"
+否 已审核 否
+杜成东
+*[19671] link "LX221"
+否 已审核 否
+朱永军
+*[19699] link "LX222"
+否 已审核 否
+第
+*[15825] textbox = "1"
+1 页 / 1 页
+每页显示
+*[15839] combobox = "200" collapsed
+*[15840] button "select"
+行/
+共35行
+[/state]
+[6934] textbox
+[537] textbox
+[538] textbox
+[539] textbox
+员工列表
+*[15012] button "Close"
+*[15372] menuitem
+*[15057] menuitem "返回数据 "
+*[15087] menuitem "过滤"
+*[15091] menuitem "刷新"
+*[15095] menuitem
+*[15098] menuitem "新增 "
+*[15110] menuitem "修改"
+*[15294] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[16220] combobox "员工编号" = "员工编号" collapsed
+*[16221] button "select"
+*[16288] listbox
+包含
+*[16325] textbox "请输入关键字后回车查询" focused
+*[16376] combobox "员工姓名" = "员工姓名" collapsed
+*[16377] button "select"
+*[16449] listbox
+包含
+*[16486] textbox "请输入关键字后回车查询"
+*[15745] link
+保存 重置
+*[17708] link "设置"
+*[17305] link "员工姓名"
+*[17713] link "设置"
+*[17351] link ""
+*[17309] link "员工编号"
+*[17718] link "设置"
+*[17313] link "主任岗岗位"
+*[17723] link "设置"
+*[17317] link "主任岗开始日期"
+*[17728] link "设置"
+*[17321] link "移动电话"
+*[17733] link "设置"
+*[17325] link "固定电话"
+*[17738] link "设置"
+*[17329] link "电子邮箱"
+*[17743] link "设置"
+*[17333] link "来源于s-HR"
+*[17748] link "设置"
+*[17337] link "数据状态"
+*[17753] link "设置"
+*[17341] link "禁用状态"
+*[17758] link "设置"
+*[17345] link "联系地址"
+*[17383] textbox "过滤条件"
+*[17408] textbox "过滤条件"
+*[17433] textbox "过滤条件"
+*[17458] textbox "过滤条件"
+*[17483] textbox "过滤条件"
+*[17508] textbox "过滤条件"
+*[17533] textbox "过滤条件"
+*[17558] textbox "过滤条件"
+... 74 lines cut here (bu.state(max=30000) or js(...))
+生产 2026/7/1 否 已审核 否
+苏杉
+*[19419] link "LX212"
+生产 2026/7/1 否 已审核 否
+商林豪
+*[19447] link "LX213"
+生产 2026/7/1 否 已审核 否
+刘子章
+*[19475] link "LX214"
+生产 2026/7/1 否 已审核 否
+周兵
+*[19503] link "LX215"
+生产 2026/7/1 否 已审核 否
+施发荣
+*[19531] link "LX216"
+生产 2026/7/1 否 已审核 否
+宋连彬
+*[19559] link "LX217"
+仓管员 2026/7/1 否 已审核 否
+汪永福
+*[19587] link "LX218"
+否 已审核 否
+卢师会
+*[19615] link "LX219"
+采购员 2026/7/1 否 已审核 否
+张忠孝
+*[19643] link "LX220"
+否 已审核 否
+杜成东
+*[19671] link "LX221"
+否 已审核 否
+朱永军
+*[19699] link "LX222"
+否 已审核 否
+第
+*[15825] textbox = "1"
+1 页 / 1 页
+每页显示
+*[15839] combobox = "200" collapsed
+*[15840] button "select"
+行/
+共35行
+[/state]

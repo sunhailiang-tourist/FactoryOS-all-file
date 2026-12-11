@@ -1,0 +1,71 @@
+[ok] click [4621] listbox -> page changed
+业务员类型 options: [{'text': '新增', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '新增', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '复制', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '保存', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '保存', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '暂存', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '提交', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '提交', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '撤销', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '审核', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '审核', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '反审核', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '业务操作', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '禁用', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '反禁用', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '分配', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '取消分配', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '文本翻译', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '人员详细信息', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '业务查询', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '前一', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '前一', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '首张', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '后一', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '后一', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '末张', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '列表', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '选项', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '打印', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '选项', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '附件', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '流式配置', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '退出', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '新增', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '复制', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '提交', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '撤销', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '审核', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '反审核', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '禁用', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '反禁用', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '分配', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '取消分配', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '文本翻译', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '应用菜单', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '社区知识', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '销售员', 'cx': 224, 'cy': 394, 'w': 162}, {'text': '采购员', 'cx': 224, 'cy': 418, 'w': 162}, {'text': '仓管员', 'cx': 224, 'cy': 441, 'w': 162}, {'text': '计划员', 'cx': 224, 'cy': 465, 'w': 162}, {'text': '财务人员', 'cx': 224, 'cy': 488, 'w': 162}, {'text': '质检员', 'cx': 224, 'cy': 512, 'w': 162}, {'text': '服务人员', 'cx': 224, 'cy': 536, 'w': 162}, {'text': '驾驶员', 'cx': 224, 'cy': 559, 'w': 162}, {'text': '程序员', 'cx': 224, 'cy': 583, 'w': 162}, {'text': '全部', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '修改', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '提交', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '撤销', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '审核', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '反审核', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '新增分组', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '编辑分组', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '删除分组', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '刷新', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '5', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '20', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '50', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '100', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '200', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '500', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '1000', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '1500', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '业务员类型', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '员工编码', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '员工', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '员工.员工编号', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '来源于s-HR', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '员工名称', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '人员', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '人员.编码', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '员工任岗编码', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '所属部门', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '所属部门.编码', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '就任岗位.编码', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '就任岗位', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '任岗开始日期', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '性别', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '性别.编码', 'cx': 0, 'cy': 0, 'w': 0}, {'text': 'HR职员任职', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '移动电话', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '固定电话', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '电子邮箱', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '联系地址', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '描述', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '禁用状态', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '数据状态', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '创建人', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '创建日期', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '修改人', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '修改日期', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '审核人', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '审核日期', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '禁用人', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '禁用日期', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '负责人岗位', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '等于', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '不等于', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '大于', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '大于等于', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '小于', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '小于等于', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '为空', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '不为空', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '类似于', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '包含', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '不包含', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '左包含', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '右包含', 'cx': 0, 'cy': 0, 'w': 0}, {'text': 'IN', 'cx': 0, 'cy': 0, 'w': 0}, {'text': 'NOT IN', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '不等于（含空）', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '不包含（含空）', 'cx': 0, 'cy': 0, 'w': 0}, {'text': 'NOT IN（含空）', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '业务员类型', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '员工编码', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '员工', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '员工.员工编号', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '来源于s-HR', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '员工名称', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '人员', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '人员.编码', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '员工任岗编码', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '所属部门', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '所属部门.编码', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '就任岗位.编码', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '就任岗位', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '任岗开始日期', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '性别', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '性别.编码', 'cx': 0, 'cy': 0, 'w': 0}, {'text': 'HR职员任职', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '移动电话', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '固定电话', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '电子邮箱', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '联系地址', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '描述', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '禁用状态', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '数据状态', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '创建人', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '创建日期', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '修改人', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '修改日期', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '审核人', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '审核日期', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '禁用人', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '禁用日期', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '负责人岗位', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '等于', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '不等于', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '大于', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '大于等于', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '小于', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '小于等于', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '为空', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '不为空', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '类似于', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '包含', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '不包含', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '左包含', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '右包含', 'cx': 0, 'cy': 0, 'w': 0}, {'text': 'IN', 'cx': 0, 'cy': 0, 'w': 0}, {'text': 'NOT IN', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '不等于（含空）', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '不包含（含空）', 'cx': 0, 'cy': 0, 'w': 0}, {'text': 'NOT IN（含空）', 'cx': 0, 'cy': 0, 'w': 0}, {'text': '组织部门', 'cx': 0, 'cy': 0, 'w': 0}]
+url ok: True
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=S11oS1hYPDtLWFhgS1hYKlcrKykpX1ZTWitfW1NaKiopU15fWl5TWFwrKV1fWy0oVl5bS1hYUktYWDowK0tYWGBLWFgtK14sXixdXVNeX14rU1osVilTKStbWlNYXyhfLSlaKVZXWi1LWFhSS1hYMixAS1hYYEtYWEFbOFopKFcoNStYOiotNio0Pi0%2BNzpWMUtYWFJLWFgzKjdLWFhgS11oS1hYbGkvMm17b3UzK3MoMDVpNjU6MyxLWFhgLSgzOixSS1hYbGkvMms1KCkzLCt5LDh4LDhLWFhgLSgzOixSS1hYbG86ajA6KCkzLCttOTAreDY%2BaTY3QEtYWGAtKDM6LFJLWFhsbzpqMDooKTMsK2ksMzN5LCo7MDY1S1hYYC0oMzosUktYWGxsMCwzK2owOigpMywreS82Pmg2OSssOUtYWGAtKDM6LFJLWFhscjA6O3c8MCoybDAzOyw5aCgqMnUzK0tYWGAtKDM6LFJLWFhsbzQubDAzLGk2NDc5LDo6S1hYYC0oMzosUktYWGx5QDo7LDR6MDc6eDwzLEtYWGBLWFhLWFhSS1hYbHs1ZzMzNj56KCkzLGk2Mzw0NWc8OzZuMCsrLDVLWFhgLSgzOixSS1hYbGkvMno2NjNoKDlsNjU7cig5LixzNissS1hYYC0oMzosUktYWGx7NWkvMms1KCkzLCt5LDh4LDhLWFhgLSgzOixSS1hYbGkzNjoscnh6MDc6S1hYYC0oMzosS11qS11q&custparam=
+[4684] file "3b474056-66ab-48d1-99e2-5c4af61e839f-FPHOTO-EDITOR_file" (hidden)
+[558] link "上海光梭未来"
+[560] link "孙海亮"
+[563] link "在线客服"
+[565] link "帮助"
+[567] link "消息"
+[534] textbox
+[535] textbox
+[536] textbox
+[573] tab
+[574] tab
+[3857] tab "员工任岗 - 新增" selected
+[13203] tab "员工任岗信息列表"
+[4105] menuitem
+[3898] menuitem "新增 "
+[3910] menuitem "保存"
+[3922] menuitem "提交 "
+[3934] menuitem "审核 "
+[3946] menuitem
+[3949] menuitem "业务操作 "
+[3970] menuitem
+[3973] menuitem "人员详细信息"
+[4007] menuitem "列表"
+[4011] menuitem "选项 "
+[4031] menuitem "退出"
+[4453] tab "关键信息" selected
+[4463] tab "员工信息" selected
+关键信息 业务员类型
+[4621] listbox focused
+[4677] generic "支持ctrl+v粘贴截图"
+创建组织
+[4707] textbox = "100" disabled
+上海光梭未来 *
+[4717] checkbox "是否主岗位" unchecked
+所属部门
+[4730] button "select"
+[4733] textbox
+* 使用组织
+[4748] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[4761] button "select"
+[4764] textbox
+* 员工任岗编码
+[4772] textbox "保存时自动生成" disabled
+任岗开始日期
+[4775] combobox = "2026/11/16" collapsed
+[4780] button "select"
+* 员工
+[4793] button "select"
+[4796] textbox
+* 员工信息 性别
+[5014] textbox disabled
+移动电话
+[5039] textbox disabled
+固定电话
+[5042] textbox disabled
+电子邮箱
+[5045] textbox disabled
+联系地址
+[5052] textbox disabled
+描述
+[5061] button "CN"
+[5066] textbox
+[537] textbox
+[538] textbox
+[539] textbox
+[/state]

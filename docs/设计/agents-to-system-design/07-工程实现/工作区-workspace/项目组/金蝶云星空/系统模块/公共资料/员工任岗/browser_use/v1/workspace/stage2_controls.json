@@ -1,0 +1,903 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗(BD_NEWSTAFF) 信息列表 + 单据表单",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+ "controls_found": [
+  {
+   "name": "过滤",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6100,
+    "page": "bd_newstaff_list",
+    "view": "打开过滤方案面板"
+   }
+  },
+  {
+   "name": "刷新",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6104,
+    "page": "bd_newstaff_list",
+    "verified": "点击后列表重载,15行"
+   }
+  },
+  {
+   "name": "新增(分按钮)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6111,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "新增-下拉:新增",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6116,
+    "page": "bd_newstaff_list",
+    "parent": "新增分按钮箭头(191,98)"
+   }
+  },
+  {
+   "name": "新增-下拉:复制",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6119,
+    "page": "bd_newstaff_list",
+    "parent": "新增分按钮箭头(191,98)"
+   }
+  },
+  {
+   "name": "删除",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6127,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "提交(分按钮)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6131,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "提交-下拉:提交",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6136,
+    "page": "bd_newstaff_list",
+    "parent": "提交分按钮箭头(319,98)"
+   }
+  },
+  {
+   "name": "审核(分按钮)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6140,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "审核-下拉:审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6145,
+    "page": "bd_newstaff_list",
+    "parent": "审核分按钮箭头(392,98)"
+   }
+  },
+  {
+   "name": "审核-下拉:反审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6148,
+    "page": "bd_newstaff_list",
+    "parent": "审核分按钮箭头(392,98)",
+    "ability": "反审核"
+   }
+  },
+  {
+   "name": "业务操作(分按钮)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6155,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "业务操作-下拉:禁用",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6160,
+    "page": "bd_newstaff_list",
+    "parent": "业务操作分按钮箭头(494,98)",
+    "ability": "禁用"
+   }
+  },
+  {
+   "name": "业务操作-下拉:反禁用",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6163,
+    "page": "bd_newstaff_list",
+    "parent": "业务操作分按钮箭头(494,98)",
+    "ability": "反禁用"
+   }
+  },
+  {
+   "name": "选项(分按钮)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6200,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "选项-下拉:选项",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6205,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "选项-下拉:打印",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6208,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "选项-下拉:预览",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6211,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "选项-下拉:引入",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6230,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "选项-下拉:引出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6241,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "选项-下拉:附件",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6258,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "选项-下拉:流式配置",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6261,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6271,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "快捷过滤-字段:员工任岗编码",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 7263,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "快捷过滤-关键字:员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 9562,
+    "page": "bd_newstaff_list",
+    "placeholder": "请输入关键字后回车查询"
+   }
+  },
+  {
+   "name": "快捷过滤-字段:员工名称",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 9616,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "快捷过滤-关键字:员工名称",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 9743,
+    "page": "bd_newstaff_list",
+    "placeholder": "请输入关键字后回车查询"
+   }
+  },
+  {
+   "name": "方案区:保存/重置/分组查询",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 6632,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "分组维度",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId": 6737,
+    "page": "bd_newstaff_list",
+    "value": "组织部门"
+   }
+  },
+  {
+   "name": "查询",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 6753,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "组织树-全部",
+   "role": "treeitem",
+   "locator": {
+    "backendNodeId": 8125,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "组织树-上海光梭未来",
+   "role": "treeitem",
+   "locator": {
+    "backendNodeId": 8133,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "组织树-业务部(BM000012)",
+   "role": "treeitem",
+   "locator": {
+    "backendNodeId": 8142,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "组织树-仓储部(BM000013)",
+   "role": "treeitem",
+   "locator": {
+    "backendNodeId": 8147,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "组织树-采购部(BM000014)",
+   "role": "treeitem",
+   "locator": {
+    "backendNodeId": 8152,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "组织树-财务部(BM000016)",
+   "role": "treeitem",
+   "locator": {
+    "backendNodeId": 8157,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "组织树-太仓制造部(BM000031)",
+   "role": "treeitem",
+   "locator": {
+    "backendNodeId": 8162,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "组织树-钣金生产部(BM000032)",
+   "role": "treeitem",
+   "locator": {
+    "backendNodeId": 8167,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "表头全选复选框",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 10277,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "列头设置链接(员工编码/员工/来源于s-HR/员工任岗编码/所属部门/就任岗位/HR职员任职/禁用状态/数据状态/负责人岗位)",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 10416,
+    "page": "bd_newstaff_list",
+    "pattern": "列头[设置]"
+   }
+  },
+  {
+   "name": "行复选框(0001行,首列中心325,355)",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 10945,
+    "page": "bd_newstaff_list",
+    "row": "0001_GW000093_1",
+    "note": "input隐藏,需点可见首列"
+   }
+  },
+  {
+   "name": "行链接:0001_GW000093_1(查看单据)",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 10955,
+    "page": "bd_newstaff_list",
+    "row": "0001 肖启波 业务部 销售员 已审核",
+    "ability": "查看"
+   }
+  },
+  {
+   "name": "行链接样例:0001_GW000095_1等15行(状态含暂存/审核中/重新审核/已审核/创建)",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 10984,
+    "page": "bd_newstaff_list",
+    "count": 15
+   }
+  },
+  {
+   "name": "页码输入框",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 6871,
+    "page": "bd_newstaff_list",
+    "value": "1"
+   }
+  },
+  {
+   "name": "每页显示行数(=15)",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 6885,
+    "page": "bd_newstaff_list"
+   }
+  },
+  {
+   "name": "过滤面板-Close",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 11552,
+    "page": "filter_dialog",
+    "dialog": "列表过滤-[员工任岗信息]"
+   }
+  },
+  {
+   "name": "过滤面板-保存",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 11663,
+    "page": "filter_dialog"
+   }
+  },
+  {
+   "name": "过滤面板-另存",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 11673,
+    "page": "filter_dialog"
+   }
+  },
+  {
+   "name": "过滤面板-复制",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 11682,
+    "page": "filter_dialog"
+   }
+  },
+  {
+   "name": "过滤面板-重置",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 11691,
+    "page": "filter_dialog"
+   }
+  },
+  {
+   "name": "过滤面板-修改",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 11700,
+    "page": "filter_dialog"
+   }
+  },
+  {
+   "name": "过滤面板-方案:默认方案",
+   "role": "treeitem",
+   "locator": {
+    "backendNodeId": 16037,
+    "page": "filter_dialog"
+   }
+  },
+  {
+   "name": "过滤面板-下次以此方案自动进入",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 11641,
+    "page": "filter_dialog",
+    "checked": false
+   }
+  },
+  {
+   "name": "过滤面板-页签:条件",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 11866,
+    "page": "filter_dialog",
+    "selected": true
+   }
+  },
+  {
+   "name": "过滤面板-页签:高级",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 11964,
+    "page": "filter_dialog"
+   }
+  },
+  {
+   "name": "过滤面板-页签:排序",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 12241,
+    "page": "filter_dialog"
+   }
+  },
+  {
+   "name": "过滤面板-页签:显示隐藏列",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 12374,
+    "page": "filter_dialog"
+   }
+  },
+  {
+   "name": "显示隐藏列-员工信息(锁定)",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 12632,
+    "page": "filter_dialog",
+    "checked": true,
+    "disabled": true
+   }
+  },
+  {
+   "name": "显示隐藏列-任职信息",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 12637,
+    "page": "filter_dialog"
+   }
+  },
+  {
+   "name": "显示隐藏列-其他信息",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 12642,
+    "page": "filter_dialog"
+   }
+  },
+  {
+   "name": "条件操作:新增行/删除行/全部删除/插入行/复制行",
+   "role": "buttons",
+   "locator": {
+    "page": "filter_dialog",
+    "note": "条件页签按钮组"
+   }
+  },
+  {
+   "name": "条件-数据状态",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId": 15476,
+    "page": "filter_dialog",
+    "value": "全部"
+   }
+  },
+  {
+   "name": "条件-禁用状态",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId": 15531,
+    "page": "filter_dialog",
+    "value": "全部"
+   }
+  },
+  {
+   "name": "条件-任职状态",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId": 15581,
+    "page": "filter_dialog",
+    "value": "全部"
+   }
+  },
+  {
+   "name": "过滤面板-取消",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 11603,
+    "page": "filter_dialog",
+    "verified": "点击后面板关闭"
+   }
+  },
+  {
+   "name": "过滤面板-确定",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 11608,
+    "page": "filter_dialog"
+   }
+  },
+  {
+   "name": "单据页签:员工任岗信息 - 修改",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 17891,
+    "page": "bd_newstaff_bill",
+    "record": "0001_GW000093_1"
+   }
+  },
+  {
+   "name": "表单-新增(分按钮)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 17947,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-下拉:新增",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 17952,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-下拉:复制",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 17955,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-保存",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 17959,
+    "page": "bd_newstaff_bill",
+    "ability": "保存"
+   }
+  },
+  {
+   "name": "表单-提交(分按钮)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 17971,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-下拉:提交",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 17976,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-下拉:撤销",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 17979,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-审核(分按钮)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 17983,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-下拉:审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 17988,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-下拉:反审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 17991,
+    "page": "bd_newstaff_bill",
+    "ability": "反审核"
+   }
+  },
+  {
+   "name": "表单-业务操作(分按钮)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 17998,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-下拉:禁用",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 18003,
+    "page": "bd_newstaff_bill",
+    "ability": "禁用"
+   }
+  },
+  {
+   "name": "表单-下拉:反禁用",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 18006,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-人员详细信息",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 18022,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-列表(切换)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 18056,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-选项(分按钮)",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 18060,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-下拉:附件",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 18073,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-下拉:流式配置",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 18076,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "表单-退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 18080,
+    "page": "bd_newstaff_bill",
+    "verified": "点击后关闭单据页签返回列表"
+   }
+  },
+  {
+   "name": "单据-页签:关键信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 18501,
+    "page": "bd_newstaff_bill",
+    "selected": true
+   }
+  },
+  {
+   "name": "单据-页签:员工信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 18511,
+    "page": "bd_newstaff_bill"
+   }
+  },
+  {
+   "name": "单据-业务员类型(listbox,只读)",
+   "role": "listbox",
+   "locator": {
+    "backendNodeId": 18669,
+    "page": "bd_newstaff_bill",
+    "disabled": true
+   }
+  },
+  {
+   "name": "单据-创建组织(=100 上海光梭未来)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 18755,
+    "page": "bd_newstaff_bill",
+    "disabled": true
+   }
+  },
+  {
+   "name": "单据-是否主岗位(=✓)",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 18765,
+    "page": "bd_newstaff_bill",
+    "checked": true,
+    "disabled": true
+   }
+  },
+  {
+   "name": "单据-所属部门(=BM000012 业务部)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 18781,
+    "page": "bd_newstaff_bill",
+    "disabled": true
+   }
+  },
+  {
+   "name": "单据-使用组织(=100)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 18796,
+    "page": "bd_newstaff_bill",
+    "disabled": true
+   }
+  },
+  {
+   "name": "单据-就任岗位(=GW000093 销售员)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 18812,
+    "page": "bd_newstaff_bill",
+    "disabled": true
+   }
+  },
+  {
+   "name": "单据-员工任岗编码(=0001_GW000093_1)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 18820,
+    "page": "bd_newstaff_bill",
+    "disabled": true
+   }
+  },
+  {
+   "name": "单据-任岗开始日期(=2024/12/31)",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 18823,
+    "page": "bd_newstaff_bill",
+    "disabled": true
+   }
+  },
+  {
+   "name": "单据-员工(=肖启波)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 18844,
+    "page": "bd_newstaff_bill",
+    "disabled": true
+   }
+  },
+  {
+   "name": "单据-员工信息区(性别/移动电话/固定电话/电子邮箱/联系地址/描述)",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 19062,
+    "page": "bd_newstaff_bill",
+    "disabled": true
+   }
+  }
+ ],
+ "steps": [
+  {
+   "step_id": "e1",
+   "phase": "verify",
+   "action": "read_state",
+   "intent": "确认列表页仍在且控件ID有效",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "员工任岗信息列表选中；工具栏 过滤/刷新/新增/删除/提交/审核/业务操作/选项/退出 可见"
+  },
+  {
+   "step_id": "e2",
+   "phase": "click_view",
+   "action": "click",
+   "intent": "点击查看类按钮「刷新」验证列表可用",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "列表重载成功，15行数据不变(暂存/已审核/审核中/重新审核/创建)，行ID刷新"
+  },
+  {
+   "step_id": "e3",
+   "phase": "enumerate",
+   "action": "click_dropdown_reveal",
+   "intent": "逐个展开工具栏分按钮下拉枚举隐藏操作",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "业务操作→禁用/反禁用；审核→审核/反审核；提交→提交；新增→新增/复制；选项→选项/打印/预览/引入/引出/附件/流式配置；均未执行业务动作"
+  },
+  {
+   "step_id": "e4",
+   "phase": "click_view",
+   "action": "click_and_close",
+   "intent": "点「过滤」打开过滤方案面板枚举后取消关闭",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "面板含 条件/高级/排序/显示隐藏列 页签、数据状态/禁用状态/任职状态 条件、方案(另存/复制/重置/修改)、取消/确定；点「取消」关闭，未改动方案"
+  },
+  {
+   "step_id": "e5",
+   "phase": "click_view",
+   "action": "click_row_link",
+   "intent": "点击行链接 0001_GW000093_1 查看单据(查看能力)",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "新开页签「员工任岗信息 - 修改」；单据字段(员工肖启波/业务部/销售员/0001_GW000093_1/2024-12-31)均只读展示；未做任何修改"
+  },
+  {
+   "step_id": "e6",
+   "phase": "enumerate",
+   "action": "click_dropdown_reveal",
+   "intent": "枚举单据表单级分按钮下拉",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "新增→新增/复制；保存(单按钮)；提交→提交/撤销；审核→审核/反审核；业务操作→禁用/反禁用；选项→选项/附件/流式配置"
+  },
+  {
+   "step_id": "e7",
+   "phase": "click_view",
+   "action": "click_exit",
+   "intent": "点「退出」关闭单据返回列表",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&custparam=",
+   "note": "单据页签关闭回到「员工任岗信息列表」；行选择状态已用坐标点击恢复为未勾选(已选0行)；工具栏模板另见 暂存/分配/取消分配/文本翻译/打印/预览/引出 等隐藏项(inferred)"
+  }
+ ]
+}

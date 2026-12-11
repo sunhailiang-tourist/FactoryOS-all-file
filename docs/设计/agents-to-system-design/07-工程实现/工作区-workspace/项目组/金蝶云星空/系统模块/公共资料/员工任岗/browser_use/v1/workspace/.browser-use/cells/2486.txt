@@ -1,0 +1,70 @@
+{"clicked": true, "box": [805, 440]}
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=fC86fCoqbWx8KioyfCoqKyouWyktWTAlWy4tXiUsLDBdJVpdKF0lKC5cLVwqWl5ZK1wvfCoqJHwqKmthXHwqKjJ8KipdMC5eLzArWSVeMSxdJSxdK1klWSlcLSVcKCtZKFktLl4wKS58KiokfCoqY11xfCoqMnwqKmRlXlpqaV9xYihcK3JjbG5oYWUoZWAoX3wqKiR8KipkW2h8KioyfC86fCoqPjtgYz9NQUdkXEVZYWY7Z2ZrZF18KioyXllka10kfCoqPjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPkFrPGFrWVpkXVw%2FamFcSmdvO2docXwqKjJeWWRrXSR8Kio%2BQWs8YWtZWmRdXDtdZGRLXVtsYWdmfCoqMl5ZZGtdJHwqKj4%2BYV1kXDxha1laZF1cS2BnbzpnalxdanwqKjJeWWRrXSR8Kio%2BRGFrbEltYVtjPmFkbF1qOllbY0dkXHwqKjJeWWRrXSR8Kio%2BQWVfPmFkXTtnZWhqXWtrfCoqMl5ZZGtdJHwqKj5LcWtsXWVMYWhrSm1kXXwqKjJ8Kip8KiokfCoqPk1mOWRkZ29MWVpkXTtnZG1lZjltbGdAYVxcXWZ8KioyXllka10kfCoqPjtgY0xnZ2Q6WWo%2BZ2ZsRFlqX11FZ1xdfCoqMl5ZZGtdJHwqKj5NZjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPjtkZ2tdREpMYWhrfCoqMl5ZZGtdfC88fC88&custparam=
+[77048] file "16003df3-13d5-44df-8561-b4f8bcd418d2-FPHOTO-EDITOR_file" (hidden)
+[72058] link "上海光梭未来"
+[72157] link "孙海亮"
+[72464] link "在线客服"
+[72479] link "帮助"
+[72494] link "消息"
+[72534] textbox
+[72535] textbox
+[72536] textbox
+[72556] tab
+[72663] tab
+*[76212] tab "员工任岗 - 新增" selected
+*[76469] menuitem
+*[76262] menuitem "新增 "
+*[76274] menuitem "保存 "
+*[76286] menuitem "提交 "
+*[76298] menuitem "审核 "
+*[76310] menuitem
+*[76313] menuitem "业务操作 "
+*[76334] menuitem
+*[76337] menuitem "人员详细信息"
+*[76371] menuitem "列表"
+*[76375] menuitem "选项 "
+*[76395] menuitem "退出"
+*[76817] tab "关键信息" selected
+*[76827] tab "员工信息"
+关键信息 业务员类型
+*[76985] listbox
+*[77041] generic "支持ctrl+v粘贴截图"
+创建组织
+*[77071] textbox = "100" disabled
+上海光梭未来 *
+*[77081] checkbox "是否主岗位" unchecked
+所属部门
+*[77094] button "select"
+*[77097] textbox
+* 使用组织
+*[77112] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+*[77125] button "select"
+*[77128] textbox
+* 员工任岗编码
+*[77136] textbox "保存时自动生成" disabled
+任岗开始日期
+*[77139] combobox = "2026/11/17" collapsed
+*[77144] button "select"
+* 员工
+*[77157] button "select"
+*[77160] textbox
+* 员工信息 性别
+*[77378] textbox disabled
+移动电话
+*[77403] textbox disabled
+固定电话
+*[77406] textbox disabled
+电子邮箱
+*[77409] textbox disabled
+联系地址
+*[77416] textbox disabled
+描述
+*[77425] button "CN"
+*[77430] textbox
+[72539] textbox
+[72540] textbox
+[72541] textbox
+[/state]
+form opened: True
+{"total": "", "rowsCount": 0, "rows": []}

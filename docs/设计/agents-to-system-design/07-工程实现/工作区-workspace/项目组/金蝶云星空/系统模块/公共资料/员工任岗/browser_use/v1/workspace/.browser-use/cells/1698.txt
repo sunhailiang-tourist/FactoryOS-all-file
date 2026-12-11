@@ -1,0 +1,215 @@
+[ok] type [60475] textbox "请输入关键字后回车查询" = "仓储部" +Enter -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=ei04eigoa2p6KCgweigoKiYqLVsrWSwjW1kqWiMqJlouIy8sWiYjLC0nKlcuK1knK1xXeigoInooKGlfWnooKDB6KChZLVwpLFxZLyMrWystIyomJ1wjWC5YKiNYWy0rLSwvWFdaLSZ6KCgieigoYVtveigoMHooKFxaJ2ApV3AnJ2NkWG1dW15ZXnBraipwJ3ooKCJ6KChiWWZ6KCgwei04eigoPDleYT1LP0ViWkNXX2Q5ZWRpYlt6KCgwXFdiaVsieigoPDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPD9pOl9pV1hiW1o9aF9aSGVtOWVmb3ooKDBcV2JpWyJ6KCg8P2k6X2lXWGJbWjlbYmJJW1lqX2VkeigoMFxXYmlbInooKDw8X1tiWjpfaVdYYltaSV5lbThlaFpbaHooKDBcV2JpWyJ6KCg8Ql9pakdrX1lhPF9ialtoOFdZYUViWnooKDBcV2JpWyJ6KCg8P2NdPF9iWzllY2ZoW2lpeigoMFxXYmlbInooKDxJb2lqW2NKX2ZpSGtiW3ooKDB6KCh6KCgieigoPEtkN2JiZW1KV1hiWzllYmtjZDdramU%2BX1paW2R6KCgwXFdiaVsieigoPDleYUplZWI4V2g8ZWRqQldoXVtDZVpbeigoMFxXYmlbInooKDxLZDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPDliZWlbQkhKX2ZpeigoMFxXYmlbei06ei06&custparam=
+[50900] file "4117ad05-e9b5-449d-93af-c497dc30e40f-FPHOTO-EDITOR_file" (hidden)
+[541] link "上海光梭未来"
+[543] link "孙海亮"
+[546] link "在线客服"
+[548] link "帮助"
+[550] link "消息"
+[517] textbox
+[518] textbox
+[519] textbox
+[556] tab
+[557] tab
+[7813] tab "员工任岗信息列表"
+[39843] tab "员工任岗信息列表"
+[50075] tab "员工任岗信息 - 新增" selected
+[50322] menuitem
+[50115] menuitem "新增 "
+[50127] menuitem "保存"
+[50139] menuitem "提交 "
+[50151] menuitem "审核 "
+[50163] menuitem
+[50166] menuitem "业务操作 "
+[50187] menuitem
+[50190] menuitem "人员详细信息"
+[50224] menuitem "列表"
+[50228] menuitem "选项 "
+[50248] menuitem "退出"
+[50669] tab "关键信息" selected
+[50679] tab "员工信息"
+关键信息 业务员类型
+[50837] listbox
+[50893] generic "支持ctrl+v粘贴截图"
+创建组织
+[50923] textbox = "100" disabled
+上海光梭未来 *
+[50933] checkbox "是否主岗位" unchecked
+所属部门
+[50946] button "select"
+[50949] textbox
+* 使用组织
+[50964] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[50977] button "select"
+[50980] textbox
+* 员工任岗编码
+[50988] textbox "保存时自动生成" disabled
+任岗开始日期
+[50991] combobox = "2026/11/17" collapsed
+[50996] button "select"
+* 员工
+[51009] button "select"
+[51012] textbox = "施发荣"
+施发荣 * 员工信息 性别
+[51230] textbox disabled
+移动电话
+[51255] textbox disabled
+固定电话
+[51258] textbox disabled
+电子邮箱
+[51261] textbox disabled
+联系地址
+[51268] textbox disabled
+描述
+[51277] button "CN"
+[51282] textbox
+[520] textbox
+[521] textbox
+[522] textbox
+部门列表
+[58826] button "Close"
+[59174] menuitem
+[58871] menuitem "返回数据 "
+[58901] menuitem "过滤"
+[58905] menuitem "刷新"
+[58909] menuitem
+[58912] menuitem "新增 "
+[58924] menuitem "修改"
+[59038] menuitem
+[59096] menuitem "退出"
+我的方案 默认方案 部门宽表默认方案 快捷过滤
+[60149] combobox "编码" = "编码" collapsed
+[60150] button "select"
+[60247] listbox
+包含
+*[62559] textbox "请输入关键字后回车查询"
+*[62610] combobox "名称" = "名称" collapsed
+*[62611] button "select"
+*[62713] listbox
+包含
+*[62750] textbox "请输入关键字后回车查询" = "仓储部"
+[59527] link
+保存 重置 分组查询
+[59621] textbox
+分组维度
+[59632] listbox
+部门分组
+[59648] link "查询"
+[59666] link "新增分组"
+[59676] link "编辑分组"
+[59685] link "删除分组"
+[59694] link "刷新"
+[60732] treeitem "全部" selected
+[59924] separator = "50"
+*[63877] link "设置"
+*[63544] link "编码"
+*[63882] link "设置"
+*[63548] link "助记码"
+*[63887] link "设置"
+*[63552] link "名称"
+*[63892] link "设置"
+*[63556] link "上级部门"
+*[63897] link "设置"
+*[63560] link "HR部门"
+*[63902] link "设置"
+*[63564] link "来源于s-HR"
+*[63907] link "设置"
+*[63568] link "数据状态"
+*[63912] link "设置"
+*[63572] link "禁用状态"
+*[63917] link "设置"
+*[63576] link "部门全称"
+*[63608] textbox "过滤条件"
+*[63633] textbox "过滤条件"
+*[63658] textbox "过滤条件"
+*[63683] textbox "过滤条件"
+*[63708] textbox "过滤条件"
+*[63733] textbox "过滤条件"
+*[63758] textbox "过滤条件"
+*[63783] textbox "过滤条件"
+*[63808] textbox "过滤条件"
+*[63974] link "BM000013"
+仓储部 否 否 已审核 否 仓储部
+第
+[59766] textbox = "1"
+1 页 / 1 页
+每页显示
+[59780] combobox = "200" collapsed
+[59781] button "select"
+行/
+共1行
+[/state]
+BM000013 link id: 63974
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=ei04eigoa2p6KCgweigoKiYqLVsrWSwjW1kqWiMqJlouIy8sWiYjLC0nKlcuK1knK1xXeigoInooKGlfWnooKDB6KChZLVwpLFxZLyMrWystIyomJ1wjWC5YKiNYWy0rLSwvWFdaLSZ6KCgieigoYVtveigoMHooKFxaJ2ApV3AnJ2NkWG1dW15ZXnBraipwJ3ooKCJ6KChiWWZ6KCgwei04eigoPDleYT1LP0ViWkNXX2Q5ZWRpYlt6KCgwXFdiaVsieigoPDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPD9pOl9pV1hiW1o9aF9aSGVtOWVmb3ooKDBcV2JpWyJ6KCg8P2k6X2lXWGJbWjlbYmJJW1lqX2VkeigoMFxXYmlbInooKDw8X1tiWjpfaVdYYltaSV5lbThlaFpbaHooKDBcV2JpWyJ6KCg8Ql9pakdrX1lhPF9ialtoOFdZYUViWnooKDBcV2JpWyJ6KCg8P2NdPF9iWzllY2ZoW2lpeigoMFxXYmlbInooKDxJb2lqW2NKX2ZpSGtiW3ooKDB6KCh6KCgieigoPEtkN2JiZW1KV1hiWzllYmtjZDdramU%2BX1paW2R6KCgwXFdiaVsieigoPDleYUplZWI4V2g8ZWRqQldoXVtDZVpbeigoMFxXYmlbInooKDxLZDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPDliZWlbQkhKX2ZpeigoMFxXYmlbei06ei06&custparam=
+[50900] file "4117ad05-e9b5-449d-93af-c497dc30e40f-FPHOTO-EDITOR_file" (hidden)
+[541] link "上海光梭未来"
+[543] link "孙海亮"
+[546] link "在线客服"
+[548] link "帮助"
+[550] link "消息"
+[517] textbox
+[518] textbox
+[519] textbox
+[556] tab
+[557] tab
+[7813] tab "员工任岗信息列表"
+[39843] tab "员工任岗信息列表"
+[50075] tab "员工任岗信息 - 新增" selected
+[50322] menuitem
+[50115] menuitem "新增 "
+[50127] menuitem "保存"
+[50139] menuitem "提交 "
+[50151] menuitem "审核 "
+*[50156] menuitem "审核"
+*[50159] menuitem "反审核"
+[50163] menuitem
+[50166] menuitem "业务操作 "
+[50187] menuitem
+[50190] menuitem "人员详细信息"
+[50224] menuitem "列表"
+[50228] menuitem "选项 "
+[50248] menuitem "退出"
+[50669] tab "关键信息" selected
+[50679] tab "员工信息"
+关键信息 业务员类型
+[50837] listbox
+[50893] generic "支持ctrl+v粘贴截图"
+创建组织
+[50923] textbox = "100" disabled
+上海光梭未来 *
+[50933] checkbox "是否主岗位" unchecked
+所属部门
+[50946] button "select"
+[50949] textbox = "BM000013" focused
+* 使用组织
+[50964] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[50977] button "select"
+[50980] textbox
+* 员工任岗编码
+[50988] textbox "保存时自动生成" disabled
+任岗开始日期
+[50991] combobox = "2026/11/17" collapsed
+[50996] button "select"
+* 员工
+[51009] button "select"
+[51012] textbox = "施发荣"
+施发荣 * 员工信息 性别
+[51230] textbox disabled
+移动电话
+[51255] textbox disabled
+固定电话
+[51258] textbox disabled
+电子邮箱
+[51261] textbox disabled
+联系地址
+[51268] textbox disabled
+描述
+[51277] button "CN"
+[51282] textbox
+[520] textbox
+[521] textbox
+[522] textbox
+[/state]
+['[50949] textbox = "BM000013" focused']

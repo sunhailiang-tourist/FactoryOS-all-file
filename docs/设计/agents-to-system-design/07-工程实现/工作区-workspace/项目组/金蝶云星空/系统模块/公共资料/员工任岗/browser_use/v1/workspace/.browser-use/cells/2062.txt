@@ -1,0 +1,3 @@
+(none)
+/Users/sunhailiang/.zshrc mentions: []
+login-shell env: (not set)

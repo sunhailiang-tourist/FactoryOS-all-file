@@ -1,0 +1,8 @@
+{
+  "project_id": "dda46030-3aa6-4030-8430-bea901fba221",
+  "functions": 3879,
+  "sop_ready": 1752,
+  "blocked": 2127,
+  "mode": "live_sql",
+  "dedupe_policy": "form_id_within_module"
+}

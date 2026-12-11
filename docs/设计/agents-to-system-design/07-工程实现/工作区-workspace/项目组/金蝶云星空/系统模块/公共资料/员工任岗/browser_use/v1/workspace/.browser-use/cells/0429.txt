@@ -1,0 +1,99 @@
+after esc: [{'text': '禁用', 'x': 334, 'y': 136, 'w': 75}, {'text': '反禁用', 'x': 334, 'y': 163, 'w': 75}, {'text': '分配', 'x': 0, 'y': 0, 'w': 0}, {'text': '取消分配', 'x': 0, 'y': 0, 'w': 0}, {'text': '文本翻译', 'x': 0, 'y': 0, 'w': 0}]
+[ok] click [4011] menuitem "选项 " -> page changed
+选项 dropdown: [{'text': '禁用', 'x': 0, 'y': 0, 'w': 0}, {'text': '反禁用', 'x': 0, 'y': 0, 'w': 0}, {'text': '分配', 'x': 0, 'y': 0, 'w': 0}, {'text': '取消分配', 'x': 0, 'y': 0, 'w': 0}, {'text': '文本翻译', 'x': 0, 'y': 0, 'w': 0}]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=S11oS1hYPDtLWFhgS1hYKlcrKykpX1ZTWitfW1NaKiopU15fWl5TWFwrKV1fWy0oVl5bS1hYUktYWDowK0tYWGBLWFgtK14sXixdXVNeX14rU1osVilTKStbWlNYXyhfLSlaKVZXWi1LWFhSS1hYMixAS1hYYEtYWEFbOFopKFcoNStYOiotNio0Pi0%2BNzpWMUtYWFJLWFgzKjdLWFhgS11oS1hYbGkvMm17b3UzK3MoMDVpNjU6MyxLWFhgLSgzOixSS1hYbGkvMms1KCkzLCt5LDh4LDhLWFhgLSgzOixSS1hYbG86ajA6KCkzLCttOTAreDY%2BaTY3QEtYWGAtKDM6LFJLWFhsbzpqMDooKTMsK2ksMzN5LCo7MDY1S1hYYC0oMzosUktYWGxsMCwzK2owOigpMywreS82Pmg2OSssOUtYWGAtKDM6LFJLWFhscjA6O3c8MCoybDAzOyw5aCgqMnUzK0tYWGAtKDM6LFJLWFhsbzQubDAzLGk2NDc5LDo6S1hYYC0oMzosUktYWGx5QDo7LDR6MDc6eDwzLEtYWGBLWFhLWFhSS1hYbHs1ZzMzNj56KCkzLGk2Mzw0NWc8OzZuMCsrLDVLWFhgLSgzOixSS1hYbGkvMno2NjNoKDlsNjU7cig5LixzNissS1hYYC0oMzosUktYWGx7NWkvMms1KCkzLCt5LDh4LDhLWFhgLSgzOixSS1hYbGkzNjoscnh6MDc6S1hYYC0oMzosS11qS11q&custparam=
+[4684] file "3b474056-66ab-48d1-99e2-5c4af61e839f-FPHOTO-EDITOR_file" (hidden)
+[558] link "上海光梭未来"
+[560] link "孙海亮"
+[563] link "在线客服"
+[565] link "帮助"
+[567] link "消息"
+[534] textbox
+[535] textbox
+[536] textbox
+[573] tab
+[574] tab
+[3857] tab "员工任岗 - 新增" selected
+[4105] menuitem
+[3898] menuitem "新增 "
+[3910] menuitem "保存"
+[3922] menuitem "提交 "
+[3934] menuitem "审核 "
+[3946] menuitem
+[3949] menuitem "业务操作 "
+[3970] menuitem
+[3973] menuitem "人员详细信息"
+[4007] menuitem "列表"
+[4011] menuitem "选项 "
+[4031] menuitem "退出"
+[4453] tab "关键信息" selected
+[4463] tab "员工信息"
+关键信息 业务员类型
+[4621] listbox
+[4677] generic "支持ctrl+v粘贴截图"
+创建组织
+[4707] textbox = "100" disabled
+上海光梭未来 *
+[4717] checkbox "是否主岗位" unchecked
+所属部门
+[4730] button "select"
+[4733] textbox
+* 使用组织
+[4748] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[4761] button "select"
+[4764] textbox
+* 员工任岗编码
+[4772] textbox "保存时自动生成" disabled
+任岗开始日期
+[4775] combobox = "2026/11/16" collapsed
+[4780] button "select"
+* 员工
+[4793] button "select"
+[4796] textbox
+* 员工信息 性别
+[5014] textbox disabled
+移动电话
+[5039] textbox disabled
+固定电话
+[5042] textbox disabled
+电子邮箱
+[5045] textbox disabled
+联系地址
+[5052] textbox disabled
+描述
+[5061] button "CN"
+[5066] textbox
+[537] textbox
+[538] textbox
+[539] textbox
+员工任岗选项参数
+*[5570] button "Close"
+*[5637] menuitem
+*[5615] menuitem "保存"
+*[5619] menuitem "初始化模板"
+*[5627] menuitem "退出"
+*[5701] tab "公共参数" selected
+*[6759] tab "单据体选中行合计字段"
+*[6902] tab "个性化参数"
+*[5885] checkbox "隐藏电子签章" unchecked
+*[5893] checkbox "F8自动携带关键字到快捷过滤" unchecked
+*[5901] checkbox "✓ 启用自动加载/保存界面调整" checked
+*[5906] generic "保存后自动新增" focused
+*[5909] checkbox "保存后自动新增" unchecked
+*[5917] checkbox "禁止基础资料下拉列表自动显示" unchecked
+*[5925] checkbox "保存后自动提交" unchecked
+*[5933] checkbox "批量填充只填充本列为空的行" unchecked
+单据控制
+*[5945] checkbox "提交后自动审核" unchecked
+文本字段聚焦选中模式
+*[5958] listbox
+默认
+*
+*[6004] checkbox "基础资料下拉列表定位首行" unchecked
+*[6012] checkbox "启用按视图自动加载/保存界面调整" unchecked
+*[6020] checkbox "块粘贴时，基础资料字段匹配不到数据则返回失败详情" unchecked
+*[6028] checkbox "模糊查询显示最近使用记录时，当前单据单独隔离记忆" unchecked
+*[6036] checkbox "块粘贴兼容表格中异常数据导致的换行问题" unchecked
+*[6044] checkbox "表头自动换行" unchecked
+[/state]

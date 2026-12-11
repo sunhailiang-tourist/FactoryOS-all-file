@@ -1,0 +1,157 @@
+[ok] type [23534] textbox "请输入关键字后回车查询" = "021" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=QVNeQU5OMjFBTk5WQU5OTn4gTlAgTiJJTiJSI0lQfU9MSX1PUVBJT35MTFBNUX0iT0xPQU5OSEFOTjAmIUFOTlZBTk5NflROUk5PIUl%2BfUwhSVAhflRJfk0jVUlOICBSIFBOfSF9I0xBTk5IQU5OKCI2QU5OVkFOTiojKCUkLzBMNDIzKjczNSYsJCUqfiV%2BI0FOTkhBTk4pIC1BTk5WQVNeQU5OYl8lKGNxZWspIWl9JitfLCswKSJBTk5WI30pMCJIQU5OYl8lKGErfX4pIiFvIi5uIi5BTk5WI30pMCJIQU5OYmUwYCYwfX4pIiFjLyYhbiw0XywtNkFOTlYjfSkwIkhBTk5iZTBgJjB9fikiIV8iKSlvIiAxJiwrQU5OViN9KTAiSEFOTmJiJiIpIWAmMH1%2BKSIhbyUsNF4sLyEiL0FOTlYjfSkwIkhBTk5iaCYwMW0yJiAoYiYpMSIvXn0gKGspIUFOTlYjfSkwIkhBTk5iZSokYiYpIl8sKi0vIjAwQU5OViN9KTAiSEFOTmJvNjAxIipwJi0wbjIpIkFOTlZBTk5BTk5IQU5OYnErXSkpLDRwfX4pIl8sKTIqK10yMSxkJiEhIitBTk5WI30pMCJIQU5OYl8lKHAsLClefS9iLCsxaH0vJCJpLCEiQU5OViN9KTAiSEFOTmJxK18lKGErfX4pIiFvIi5uIi5BTk5WI30pMCJIQU5OYl8pLDAiaG5wJi0wQU5OViN9KTAiQVNgQVNg&custparam=
+[8734] file "ec99543b-06b3-4cec-9485-fd98b0a3f344-FPHOTO-EDITOR_file" (hidden)
+[554] link "上海光梭未来"
+[556] link "孙海亮"
+[559] link "在线客服"
+[561] link "帮助"
+[563] link "消息"
+[530] textbox
+[531] textbox
+[532] textbox
+[569] tab
+[570] tab
+[3984] tab "员工任岗信息列表"
+[7909] tab "员工任岗信息 - 新增" selected
+[8156] menuitem
+[7949] menuitem "新增 "
+[7961] menuitem "保存"
+[7973] menuitem "提交 "
+[7985] menuitem "审核 "
+[7997] menuitem
+[8000] menuitem "业务操作 "
+[8021] menuitem
+[8024] menuitem "人员详细信息"
+[8058] menuitem "列表"
+[8062] menuitem "选项 "
+[8082] menuitem "退出"
+[8503] tab "关键信息" selected
+[8513] tab "员工信息"
+关键信息 业务员类型
+[8671] listbox
+[8727] generic "支持ctrl+v粘贴截图"
+创建组织
+[8757] textbox = "100" disabled
+上海光梭未来 *
+[8767] checkbox "是否主岗位" unchecked
+所属部门
+[8780] button "select"
+[8783] textbox
+* 使用组织
+[8798] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[8811] button "select"
+[8814] textbox
+* 员工任岗编码
+[8822] textbox "保存时自动生成" disabled
+任岗开始日期
+[8825] combobox = "2026/11/16" collapsed
+[8830] button "select"
+* 员工
+[8843] button "select"
+[8846] textbox
+* 员工信息 性别
+[9064] textbox disabled
+移动电话
+[9089] textbox disabled
+固定电话
+[9092] textbox disabled
+电子邮箱
+[9095] textbox disabled
+联系地址
+[9102] textbox disabled
+描述
+[9111] button "CN"
+[9116] textbox
+[533] textbox
+[534] textbox
+[535] textbox
+员工列表
+[11799] button "Close"
+[12160] menuitem
+[11845] menuitem "返回数据 "
+[11875] menuitem "过滤"
+[11879] menuitem "刷新"
+[11883] menuitem
+[11886] menuitem "新增 "
+[11898] menuitem "修改"
+[12024] menuitem
+[12082] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[12792] combobox "员工编号" = "员工编号" collapsed
+[12793] button "select"
+[12860] listbox
+包含
+*[25794] textbox "请输入关键字后回车查询" = "021"
+*[25845] combobox "员工姓名" = "员工姓名" collapsed
+*[25846] button "select"
+*[25918] listbox
+包含
+*[25955] textbox "请输入关键字后回车查询"
+[12533] link
+保存 重置
+[25434] link "设置"
+[25031] link "员工姓名"
+[25439] link "设置"
+[25035] link "员工编号"
+[25444] link "设置"
+[25039] link "主任岗岗位"
+[25449] link "设置"
+[25043] link "主任岗开始日期"
+[25454] link "设置"
+[25047] link "移动电话"
+[25459] link "设置"
+[25051] link "固定电话"
+[25464] link "设置"
+[25055] link "电子邮箱"
+[25469] link "设置"
+[25059] link "来源于s-HR"
+[25474] link "设置"
+[25063] link "数据状态"
+[25479] link "设置"
+[25067] link "禁用状态"
+[25484] link "设置"
+[25071] link "联系地址"
+[25109] textbox "过滤条件"
+[25134] textbox "过滤条件"
+[25159] textbox "过滤条件"
+[25184] textbox "过滤条件"
+[25209] textbox "过滤条件"
+[25234] textbox "过滤条件"
+[25259] textbox "过滤条件"
+[25284] textbox "过滤条件"
+[25309] textbox "过滤条件"
+[25334] textbox "过滤条件"
+[25359] textbox "过滤条件"
+很抱歉，暂时没有相关数据~
+第
+[12613] textbox = "0"
+0 页 / 0 页
+每页显示
+[12627] combobox = "200" collapsed
+[12628] button "select"
+行/
+共0行
+[/state]
+员工姓名" = "员工姓名" collapsed
+*[25846] button "select"
+*[25918] listbox
+包含
+*[25955] textbox "请输入关键字后回车查询"
+[12533] link
+保存 重置
+[25434] link "设置"
+[25031] link "员工姓名"
+[25439] link "设置"
+[25035] link "员工编号"
+[25444] link "设置"
+[25039] link "主任岗岗位"
+[25449] link "设置"
+[25043] link "主任岗开始日期"
+[25454] link "设置"
+[25047] link "移动电话"
+[25459] link "设置"
+[25051] link "固定电话"
+[25464] link "设置"
+[25055] link "电子邮箱"
+[25

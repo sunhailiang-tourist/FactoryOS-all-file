@@ -1,0 +1,14 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:SwitchOrg",
+  "capability_id": "SwitchOrg",
+  "display": "切换组织",
+  "job_id": "12e58ac6-0320-4a8e-a6ba-7aab8f026cbb",
+  "batch_id": "batch-450555c62dd0",
+  "schedule_state": "failed_no_block",
+  "round": 1,
+  "started_at": "2026-11-16T10:36:46.793624+00:00",
+  "finished_at": "2026-11-16T10:37:59.773023+00:00",
+  "result": "failed_no_block",
+  "note": "trace.status=failed; code=explore_agent_failed"
+}

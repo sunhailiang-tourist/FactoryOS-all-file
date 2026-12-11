@@ -1,0 +1,96 @@
+[ok] click [12985] tab "员工任岗信息列表" -> page changed
+filter inputs: [{'x': 437, 'y': 170, 'val': ''}, {'x': 437, 'y': 202, 'val': '肖启波'}, {'x': 0, 'y': 0, 'val': ''}, {'x': 0, 'y': 0, 'val': ''}, {'x': 0, 'y': 0, 'val': ''}, {'x': 0, 'y': 0, 'val': ''}, {'x': 0, 'y': 0, 'val': ''}, {'x': 0, 'y': 0, 'val': ''}]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhKChVUyIjISJ7IFQiI3sjKCYoeychI1R7JVImIiEnIShUJCcicyEhenMhIWJYU3MhISlzISEmJFBSJFMjUXsnflNQeyNTflB7KCBVJHsgICgmIFMgUiIoIlJzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=
+[5267] file "48e91a0c-7d5b-4eeb-bc06-4759c56b41d1-FPHOTO-EDITOR_file" (hidden)
+[17258] file "ef0e34e8-a53f-45d7-988f-dde9f795e298-FPHOTO-EDITOR_file" (hidden)
+[1058] link "上海光梭未来"
+[1060] link "孙海亮"
+[1063] link "在线客服"
+[1065] link "帮助"
+[1067] link "消息"
+[1036] textbox
+[1037] textbox
+[1038] textbox
+[1073] tab
+[1074] tab
+[4440] tab "员工任岗信息 - 修改"
+[12985] tab "员工任岗信息列表" selected
+[16408] tab "员工任岗信息 - 修改"
+*[13275] menuitem
+*[13035] menuitem "过滤"
+*[13039] menuitem "刷新"
+*[13043] menuitem
+*[13046] menuitem "新增 "
+*[13062] menuitem "删除"
+*[13066] menuitem "提交 "
+*[13075] menuitem "审核 "
+*[13087] menuitem
+*[13090] menuitem "业务操作 "
+*[13132] menuitem
+*[13135] menuitem "选项 "
+*[13206] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[14277] combobox "员工任岗编码" = "员工任岗编码" collapsed
+*[14278] button "select"
+*[14365] listbox
+包含
+*[27255] textbox "请输入关键字后回车查询"
+*[27306] combobox "员工名称" = "员工名称" collapsed
+*[27307] button "select"
+*[27399] listbox
+包含
+*[27436] textbox "请输入关键字后回车查询" = "肖启波"
+*[13567] link
+保存 重置 分组查询
+*[13661] textbox
+分组维度
+*[13672] listbox
+组织部门
+*[13688] link "查询"
+*[24561] treeitem "全部" expanded selected
+*[24576] treeitem "上海光梭未来" selected
+*[13964] separator = "50"
+*[28129] link "设置"
+*[28015] link
+*[27990] checkbox unchecked
+*[28134] link "设置"
+*[28019] link "员工编码"
+*[28139] link "设置"
+*[28023] link "员工"
+*[28144] link "设置"
+*[28027] link "来源于s-HR"
+*[28149] link "设置"
+*[28031] link "员工任岗编码"
+*[28154] link "设置"
+*[28035] link "所属部门"
+*[28159] link "设置"
+*[28039] link "就任岗位"
+*[28164] link "设置"
+*[28043] link "HR职员任职"
+*[28169] link "设置"
+*[28047] link "禁用状态"
+*[28174] link "设置"
+*[28051] link "数据状态"
+*[28179] link "设置"
+*[28055] link "负责人岗位"
+*[28281] checkbox unchecked
+0001 肖启波 否
+*[28291] link "0001_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[28307] checkbox unchecked
+0001 肖启波 否
+*[28320] link "0001_GW000095_1"
+仓储部 仓管员 否 是 审核中 否
+已选 0 行
+第
+*[13806] textbox = "1"
+1 页 / 1 页
+每页显示
+*[13820] combobox = "15" collapsed
+*[13821] button "select"
+行/
+共2行
+[1039] textbox
+[1040] textbox
+[1041] textbox
+[/state]

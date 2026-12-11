@@ -1,0 +1,7 @@
+{
+  "schema": "arw.prior.flags.v1",
+  "enabled": true,
+  "library": true,
+  "agent_search": true,
+  "notes": "手动真体验：关 SEARCH_FIXTURE；四渠道真联网"
+}

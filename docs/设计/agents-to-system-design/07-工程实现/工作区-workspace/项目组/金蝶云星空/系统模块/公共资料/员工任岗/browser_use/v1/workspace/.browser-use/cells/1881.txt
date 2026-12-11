@@ -1,0 +1,16 @@
+{'txt': '新增新增复制', 'x': 20, 'w': 71, 'disabled': False}
+{'txt': '保存保存暂存', 'x': 93, 'w': 54, 'disabled': False}
+{'txt': '提交提交撤销', 'x': 149, 'w': 71, 'disabled': False}
+{'txt': '审核审核反审核', 'x': 221, 'w': 71, 'disabled': False}
+{'txt': '', 'x': 294, 'w': 1, 'disabled': False}
+{'txt': '业务操作禁用反禁用分配取消分配文本翻译', 'x': 296, 'w': 100, 'disabled': False}
+{'txt': '', 'x': 397, 'w': 1, 'disabled': False}
+{'txt': '人员详细信息', 'x': 399, 'w': 111, 'disabled': False}
+{'txt': '列表', 'x': 511, 'w': 54, 'disabled': False}
+{'txt': '选项打印选项附件流式配置', 'x': 567, 'w': 71, 'disabled': False}
+{'txt': '退出', 'x': 639, 'w': 54, 'disabled': False}
+---submenus---
+保存 -> []
+提交 -> [{'txt': '提交', 'disabled': False}, {'txt': '撤销', 'disabled': False}]
+审核 -> [{'txt': '审核', 'disabled': False}, {'txt': '反审核', 'disabled': False}]
+业务操作 -> [{'txt': '禁用', 'disabled': False}, {'txt': '反禁用', 'disabled': False}]

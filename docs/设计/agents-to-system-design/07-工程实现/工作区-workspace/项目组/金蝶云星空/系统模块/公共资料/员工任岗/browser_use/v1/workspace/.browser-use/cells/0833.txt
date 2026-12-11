@@ -1,0 +1,2 @@
+{'found': True, 'x': 800, 'y': 449}
+row class after click: k-alt k-state-selected kd-state-selected

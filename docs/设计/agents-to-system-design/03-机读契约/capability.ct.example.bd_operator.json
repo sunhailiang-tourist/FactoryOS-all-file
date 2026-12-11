@@ -1,0 +1,863 @@
+{
+  "schema": "arw.capability.ct.v1",
+  "schema_version": "1.2.0",
+  "capability_id": "arw.lookup_bd_operator.bd_operator.07ea5a66",
+  "title": "业务员列表只读回查",
+  "summary": "按金蝶 FormId=BD_OPERATOR 只读查询业务员列表并返回结构化行。",
+  "description": "本能力对金蝶云星空公共资料「业务员列表」做只读查询。包内入口 index.run；默认 ARW_EQ_MODE=local_db 读一键 init 后的黄金种子；亦可 http_session 调 ExecuteBillQuery。禁止写单、禁止猜字段、禁止把本能力当销售订单价查询。",
+  "ownership": {
+    "project_name": "金蝶云星空",
+    "module_name": "公共资料",
+    "function_name": "业务员列表",
+    "system_label": "金蝶云星空",
+    "path": "项目组/金蝶云星空/公共资料/业务员列表",
+    "project_id": "0f512a7d-9854-45a5-b634-b19e608ef725",
+    "node_id": "07ea5a66-aaa9-4772-a7a3-0fe83d333b7d"
+  },
+  "taxonomy": {
+    "domain": "oa",
+    "system_layer": "erp",
+    "business_verb": "lookup_bd_operator",
+    "tags": [
+      "master_data",
+      "readonly",
+      "BD_OPERATOR",
+      "ExecuteBillQuery"
+    ]
+  },
+  "status": "package_ready",
+  "fidelity": "F1",
+  "risk_class": "R0_read",
+  "what_it_can_do": [
+    "按决议 FieldKeys 返回业务员结构化行",
+    "本地一键 init 后离线演示（local_db）",
+    "配置会话后对真源 ExecuteBillQuery 只读查询（http_session）",
+    "供 Agent/脚本经 register.json → index:run 调测"
+  ],
+  "what_it_cannot_do": [
+    "不能创建/修改/禁用业务员",
+    "不能查询销售订单成交价或其他 FormId",
+    "不能在缺凭证时假装已连金蝶",
+    "不能替代 R6 平台 MCP 挂载本身"
+  ],
+  "do_not_use_when": [
+    "用户要的是成交价/最新价/价目",
+    "用户要写操作或审批",
+    "FieldKeys 未决议且无黄金 fieldKeys"
+  ],
+  "composition": {
+    "composable_with": [
+      {
+        "capability_id_or_pattern": "arw.lookup_*.bd_*",
+        "reason": "同属主数据只读；可按 FNumber 关联",
+        "join_fields": [
+          "FNumber"
+        ]
+      }
+    ],
+    "requires_upstream": [],
+    "conflicts_with": [
+      "任何声称同一 FormId 但 FieldKeys 不同且未升版的能力"
+    ],
+    "suggested_chains": [
+      {
+        "name": "主数据核对",
+        "steps": [
+          "init_package",
+          "lookup_operators",
+          "compare_with_gold_optional"
+        ]
+      }
+    ]
+  },
+  "feature_points": [
+    {
+      "feature_id": "fp.init",
+      "name": "一键初始化",
+      "description": "创建 data/capability.sqlite 并写入 meta/字段/业务种子。",
+      "entry": {
+        "kind": "cli",
+        "target": "scripts/init_all.py",
+        "cwd_hint": "R5/代码包"
+      },
+      "api_refs": [
+        "api.local_db_schema"
+      ],
+      "inputs": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {}
+      },
+      "outputs": {
+        "type": "object",
+        "properties": {
+          "exit_code": {
+            "type": "integer"
+          },
+          "db_path": {
+            "type": "string"
+          }
+        }
+      },
+      "side_effects": "write_local_db",
+      "examples": [
+        {}
+      ]
+    },
+    {
+      "feature_id": "fp.lookup",
+      "name": "业务员列表查询",
+      "description": "主业务功能点：返回 ok/mode/field_keys/rows。",
+      "entry": {
+        "kind": "python_callable",
+        "target": "index.py",
+        "callable": "run",
+        "cwd_hint": "R5/代码包"
+      },
+      "api_refs": [
+        "api.package_run",
+        "api.eq_local_db",
+        "api.eq_http_session",
+        "api.eq_fixture"
+      ],
+      "inputs": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "form_id": {
+            "type": "string",
+            "description": "可选覆盖；默认 BD_OPERATOR"
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "default": 50
+          }
+        },
+        "required": []
+      },
+      "outputs": {
+        "type": "object",
+        "required": [
+          "ok",
+          "mode",
+          "capability_id",
+          "form_id",
+          "field_keys",
+          "rows"
+        ],
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "mode": {
+            "type": "string"
+          },
+          "capability_id": {
+            "type": "string"
+          },
+          "form_id": {
+            "type": "string"
+          },
+          "field_keys": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "FNumber": {
+                  "type": "string"
+                },
+                "FName": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "eq_meta": {
+            "type": "object"
+          },
+          "error": {
+            "type": "string"
+          }
+        }
+      },
+      "side_effects": "read_external",
+      "examples": [
+        {
+          "input": {
+            "limit": 20
+          },
+          "output_row_example": {
+            "FNumber": "011_GW000096_1",
+            "FName": "王立标"
+          }
+        }
+      ]
+    },
+    {
+      "feature_id": "fp.self_check",
+      "name": "包内自检",
+      "description": "local_db 出数且 field_keys 合同齐全。",
+      "entry": {
+        "kind": "cli",
+        "target": "scripts/self_check.py",
+        "cwd_hint": "R5/代码包"
+      },
+      "api_refs": [
+        "api.package_run",
+        "api.eq_local_db"
+      ],
+      "inputs": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {}
+      },
+      "outputs": {
+        "type": "object",
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "row_count": {
+            "type": "integer"
+          },
+          "mode": {
+            "type": "string"
+          }
+        }
+      },
+      "side_effects": "none",
+      "examples": []
+    }
+  ],
+  "apis": [
+    {
+      "api_id": "api.package_run",
+      "name": "包主入口 run",
+      "protocol": "python",
+      "direction": "inbound_package",
+      "operation": {
+        "method_or_callable": "run",
+        "path_or_module": "index.py",
+        "operation_id": "package_run"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "form_id": {
+            "type": "string"
+          },
+          "limit": {
+            "type": "integer"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "ok",
+          "rows",
+          "field_keys"
+        ]
+      },
+      "errors": [
+        {
+          "code": "eq_failed",
+          "when": "下游适配器失败",
+          "http_status": null
+        }
+      ],
+      "auth": {
+        "required": false,
+        "scheme": "none",
+        "env_vars": [],
+        "secret_policy": "no_plaintext_in_repo"
+      },
+      "notes": "AI 调测首选入口"
+    },
+    {
+      "api_id": "api.eq_local_db",
+      "name": "local_db 业务行读取",
+      "protocol": "local_db",
+      "direction": "local",
+      "operation": {
+        "method_or_callable": "execute_bill_query",
+        "path_or_module": "db/业务/execute_bill_query.py",
+        "operation_id": "eq_local_db"
+      },
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "form_id",
+          "field_keys"
+        ],
+        "properties": {
+          "form_id": {
+            "type": "string"
+          },
+          "field_keys": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "limit": {
+            "type": "integer"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "rows": {
+            "type": "array"
+          }
+        }
+      },
+      "errors": [
+        {
+          "code": "local_db_empty_or_uninitialized",
+          "when": "未 init 或无种子",
+          "http_status": null
+        }
+      ],
+      "auth": {
+        "required": false,
+        "scheme": "none",
+        "env_vars": [
+          "ARW_EQ_MODE"
+        ],
+        "secret_policy": "n/a"
+      },
+      "notes": "ARW_EQ_MODE=local_db"
+    },
+    {
+      "api_id": "api.eq_http_session",
+      "name": "ExecuteBillQuery HTTP 会话",
+      "protocol": "http",
+      "direction": "outbound_source",
+      "operation": {
+        "method_or_callable": "POST",
+        "path_or_module": "/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+        "operation_id": "ExecuteBillQuery"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "object",
+            "properties": {
+              "FormId": {
+                "type": "string"
+              },
+              "FieldKeys": {
+                "type": "string"
+              },
+              "Limit": {
+                "type": "integer"
+              },
+              "StartRow": {
+                "type": "integer"
+              },
+              "TopRowCount": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "FormId",
+              "FieldKeys"
+            ]
+          }
+        }
+      },
+      "output_schema": {
+        "type": "array",
+        "items": {
+          "type": "array",
+          "items": {}
+        },
+        "description": "二维数组，列序=FieldKeys"
+      },
+      "errors": [
+        {
+          "code": "http_session_base_url_missing",
+          "when": "缺 ARW_EQ_BASE_URL",
+          "http_status": null
+        },
+        {
+          "code": "http_session_credentials_missing",
+          "when": "缺 ARW_EQ_COOKIE",
+          "http_status": null
+        }
+      ],
+      "auth": {
+        "required": true,
+        "scheme": "cookie",
+        "env_vars": [
+          "ARW_EQ_BASE_URL",
+          "ARW_EQ_COOKIE",
+          "ARW_EQ_MODE"
+        ],
+        "secret_policy": "env_only_never_commit"
+      },
+      "notes": "真源只读；缺凭证必须失败不得假绿"
+    },
+    {
+      "api_id": "api.eq_fixture",
+      "name": "fixture / cdp_bridge 注入",
+      "protocol": "python",
+      "direction": "inbound_package",
+      "operation": {
+        "method_or_callable": "execute_bill_query",
+        "path_or_module": "db/业务/execute_bill_query.py",
+        "operation_id": "eq_fixture"
+      },
+      "input_schema": {
+        "type": "object",
+        "description": "经环境变量 ARW_EQ_FIXTURE_JSON 注入，非函数入参"
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "rows": {
+            "type": "array"
+          }
+        }
+      },
+      "errors": [
+        {
+          "code": "eq_fixture_missing",
+          "when": "未注入 JSON",
+          "http_status": null
+        }
+      ],
+      "auth": {
+        "required": false,
+        "scheme": "none",
+        "env_vars": [
+          "ARW_EQ_MODE",
+          "ARW_EQ_FIXTURE_JSON"
+        ],
+        "secret_policy": "n/a"
+      },
+      "notes": "单测与平台 CDP 核验通道"
+    },
+    {
+      "api_id": "api.local_db_schema",
+      "name": "叶包 SQLite 六表",
+      "protocol": "sql",
+      "direction": "local",
+      "operation": {
+        "method_or_callable": "executescript",
+        "path_or_module": "sql/001_schema.sql",
+        "operation_id": "init_schema"
+      },
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "errors": [],
+      "auth": {
+        "required": false,
+        "scheme": "none",
+        "env_vars": [],
+        "secret_policy": "n/a"
+      },
+      "notes": "cap_meta/endpoint/field/biz_row/invoke_log/schema_version"
+    }
+  ],
+  "field_dictionary": [
+    {
+      "key": "FNumber",
+      "label": "业务员编码",
+      "type": "string",
+      "required": true,
+      "source": "gold",
+      "used_by": [
+        "fp.lookup",
+        "api.eq_http_session",
+        "cap_biz_row"
+      ],
+      "example": "011_GW000096_1",
+      "nullable": false,
+      "business_meaning": "金蝶业务员编号·业务含义补充"
+    },
+    {
+      "key": "FName",
+      "label": "业务员名称",
+      "type": "string",
+      "required": true,
+      "source": "gold",
+      "used_by": [
+        "fp.lookup",
+        "api.eq_http_session",
+        "cap_biz_row"
+      ],
+      "example": "王立标",
+      "nullable": false,
+      "business_meaning": "业务员姓名·业务含义补充"
+    },
+    {
+      "key": "form_id",
+      "label": "表单标识",
+      "type": "string",
+      "required": true,
+      "source": "adjudication",
+      "used_by": [
+        "runtime",
+        "api.package_run"
+      ],
+      "example": "BD_OPERATOR",
+      "nullable": false,
+      "business_meaning": "金蝶 FormId"
+    },
+    {
+      "key": "limit",
+      "label": "返回行上限",
+      "type": "integer",
+      "required": false,
+      "source": "runtime",
+      "used_by": [
+        "fp.lookup"
+      ],
+      "example": 50,
+      "nullable": true,
+      "business_meaning": "查询截断·业务含义补充"
+    },
+    {
+      "key": "capability_id",
+      "label": "能力 ID",
+      "type": "string",
+      "required": true,
+      "source": "runtime",
+      "used_by": [
+        "register",
+        "ct",
+        "cap_meta"
+      ],
+      "example": "arw.lookup_bd_operator.bd_operator.07ea5a66",
+      "nullable": false,
+      "business_meaning": "稳定路由键·业务含义补充"
+    },
+    {
+      "key": "ARW_EQ_MODE",
+      "label": "适配器模式",
+      "type": "string",
+      "required": false,
+      "source": "runtime",
+      "used_by": [
+        "api.eq_local_db",
+        "api.eq_http_session",
+        "api.eq_fixture"
+      ],
+      "enum": [
+        "local_db",
+        "http_session",
+        "fixture",
+        "cdp_bridge"
+      ],
+      "example": "local_db",
+      "nullable": true,
+      "business_meaning": "执行端口选择·业务含义补充"
+    },
+    {
+      "key": "ARW_EQ_BASE_URL",
+      "label": "金蝶站点根",
+      "type": "string",
+      "required": false,
+      "source": "reserved",
+      "used_by": [
+        "api.eq_http_session"
+      ],
+      "example": "https://example.kingdee.com",
+      "nullable": true,
+      "business_meaning": "真源 Base URL；不入库"
+    },
+    {
+      "key": "ARW_EQ_COOKIE",
+      "label": "会话 Cookie",
+      "type": "string",
+      "required": false,
+      "source": "reserved",
+      "used_by": [
+        "api.eq_http_session"
+      ],
+      "example": "",
+      "nullable": true,
+      "business_meaning": "密钥仅环境变量·业务含义补充"
+    }
+  ],
+  "errors": [
+    {
+      "code": "local_db_empty_or_uninitialized",
+      "when": "未执行 init_all 或种子为空",
+      "recovery": "python scripts/init_all.py"
+    },
+    {
+      "code": "http_session_credentials_missing",
+      "when": "http_session 缺 Cookie",
+      "recovery": "设置 ARW_EQ_COOKIE 或改用 local_db"
+    },
+    {
+      "code": "eq_fixture_missing",
+      "when": "fixture 模式未注入",
+      "recovery": "注入 ARW_EQ_FIXTURE_JSON 或改 mode"
+    },
+    {
+      "code": "field_keys_unresolved",
+      "when": "平台生成时无法决议 FieldKeys",
+      "recovery": "补 R2/黄金 fieldKeys 后重跑 R5"
+    }
+  ],
+  "runtime": {
+    "language": "python",
+    "package_root": "R5/代码包",
+    "init": "scripts/init_all.py",
+    "modes": [
+      "local_db",
+      "http_session",
+      "fixture",
+      "cdp_bridge"
+    ],
+    "data_store": "data/capability.sqlite",
+    "requirements": "requirements.txt"
+  },
+  "invoke_contract": {
+    "primary_entry": {
+      "python": "index.py",
+      "callable": "run"
+    },
+    "mcp_projection": {
+      "name": "arw_lookup_bd_operator",
+      "title": "业务员列表只读回查",
+      "description": "按 BD_OPERATOR 只读查询业务员列表，返回 FNumber/FName 行。",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "limit": {
+            "type": "integer",
+            "description": "最大返回行数",
+            "default": 50
+          }
+        },
+        "required": []
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "rows": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    "openai_projection": {
+      "type": "function",
+      "function": {
+        "name": "arw_lookup_bd_operator",
+        "description": "按 BD_OPERATOR 只读查询业务员列表，返回 FNumber/FName 行。",
+        "parameters": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "limit": {
+              "type": "integer",
+              "description": "最大返回行数"
+            }
+          },
+          "required": []
+        },
+        "strict": true
+      }
+    },
+    "anthropic_projection": {
+      "name": "arw_lookup_bd_operator",
+      "description": "按 BD_OPERATOR 只读查询业务员列表，返回 FNumber/FName 行。不要用于成交价查询。",
+      "input_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "limit": {
+            "type": "integer",
+            "description": "最大返回行数"
+          }
+        },
+        "required": []
+      },
+      "strict": true,
+      "input_examples": [
+        {
+          "limit": 20
+        }
+      ]
+    }
+  },
+  "evidence_refs": [
+    "../R1/",
+    "../R3/",
+    "../R4/capability.draft.json",
+    "./register.json",
+    "./readme.md"
+  ],
+  "exports_for_ai": {
+    "layer": "hint",
+    "routing_hints": [
+      "业务员",
+      "业务员列表",
+      "BD_OPERATOR",
+      "lookup operator",
+      "主数据业务员"
+    ],
+    "slot_filling_order": [
+      "limit"
+    ],
+    "negative_examples": [
+      "查销售订单成交价",
+      "改业务员状态",
+      "导出全部客户"
+    ]
+  },
+  "source_system": {
+    "vendor": "金蝶云星空",
+    "form_id": "BD_OPERATOR",
+    "primary_endpoint_kind": "ExecuteBillQuery",
+    "endpoint_paths": [
+      "/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+      "/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.ExecuteBillQuery.common.kdsvc"
+    ]
+  },
+  "provenance": {
+    "generator": "arw.r5.capability_ct.v1.manual_example",
+    "generated_from": [
+      "../R1/gold/samples.json",
+      "../R2/source_adjudication.json",
+      "../R4/capability.draft.json",
+      "./register.json",
+      "./db/部署/runtime_config.py"
+    ],
+    "content_hash": "sha256:8a3a8f1f9ee6a08379b7c1e80e88e766bb18050266813dd9f1c823caafadf24c",
+    "inputs_digest": "bd_operator:FNumber,FName:gold4"
+  },
+  "dataflow": [],
+  "chains": [],
+  "integrity": {
+    "ok": true,
+    "checks": [
+      {
+        "id": "G_SCHEMA",
+        "ok": true,
+        "detail": "schema 1.2.0"
+      },
+      {
+        "id": "G_DOC",
+        "ok": true,
+        "detail": "doc+field business_meaning"
+      },
+      {
+        "id": "G_FIELDS",
+        "ok": true,
+        "detail": "FNumber,FName covered"
+      }
+    ],
+    "checked_at": "2026-10-28T00:00:00+00:00"
+  },
+  "generated_at": "2026-10-28T00:00:00+00:00",
+  "generator": "arw.r5.capability_ct.v1.manual_example",
+  "doc": {
+    "schema_ref": "arw.capability.ct.v1",
+    "schema_version": "1.2.0",
+    "how_to_read": "先读 ownership 与 summary，再读 feature_points 与 invoke_contract；exports_for_ai 仅 Hint；integrity.ok 为假则禁止注册。",
+    "layer_legend": {
+      "fact": "证据/代码机填；AI 调用必信",
+      "projection": "由 Fact 派生的 MCP/OpenAI/Anthropic 工具合同",
+      "hint": "路由暗示；不得改 inputSchema",
+      "integrity": "闸门结果；ok!=true 拒注册"
+    },
+    "section_index": [
+      {
+        "key": "doc",
+        "title": "阅读地图",
+        "layer": "fact"
+      },
+      {
+        "key": "ownership",
+        "title": "归属",
+        "layer": "fact"
+      },
+      {
+        "key": "taxonomy",
+        "title": "分类",
+        "layer": "fact"
+      },
+      {
+        "key": "what_it_can_do",
+        "title": "能做什么",
+        "layer": "fact"
+      },
+      {
+        "key": "feature_points",
+        "title": "功能点与入口",
+        "layer": "fact"
+      },
+      {
+        "key": "apis",
+        "title": "API 入出参",
+        "layer": "fact"
+      },
+      {
+        "key": "field_dictionary",
+        "title": "字段字典",
+        "layer": "fact"
+      },
+      {
+        "key": "invoke_contract",
+        "title": "AI 调用投影",
+        "layer": "projection"
+      },
+      {
+        "key": "exports_for_ai",
+        "title": "路由暗示",
+        "layer": "hint"
+      },
+      {
+        "key": "dataflow",
+        "title": "数据流",
+        "layer": "fact"
+      },
+      {
+        "key": "chains",
+        "title": "结构化链路",
+        "layer": "fact"
+      },
+      {
+        "key": "provenance",
+        "title": "溯源",
+        "layer": "fact"
+      },
+      {
+        "key": "integrity",
+        "title": "过闸证明",
+        "layer": "integrity"
+      }
+    ]
+  }
+}

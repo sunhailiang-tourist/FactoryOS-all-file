@@ -1,0 +1,84 @@
+[ok] click [2929] listbox -> page changed
+[{'t': '销售员', 'x': 224, 'y': 394}, {'t': '采购员', 'x': 224, 'y': 418}, {'t': '仓管员', 'x': 224, 'y': 441}, {'t': '计划员', 'x': 224, 'y': 465}, {'t': '财务人员', 'x': 224, 'y': 488}, {'t': '质检员', 'x': 224, 'y': 512}, {'t': '服务人员', 'x': 224, 'y': 536}, {'t': '驾驶员', 'x': 224, 'y': 559}, {'t': '程序员', 'x': 224, 'y': 583}]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=fjE8fiwsb25%2BLCw0fiwsMzAqKmAxLVsnXS9dKycuXDEsJzIrYGAnLi4zXCwwXi9bXTAxfiwsJn4sLG1jXn4sLDR%2BLCxeMi1bXVsvXCcsLjMtJy5fXV0nXFsyLSczLzFdK18zLCoxMmB%2BLCwmfiwsZV9zfiwsNH4sLGljL2gqcXBvZXBzay5hZSxtcmdkYnRvdH4sLCZ%2BLCxmXWp%2BLCw0fjE8fiwsQD1iZUFPQ0lmXkdbY2g9aWhtZl9%2BLCw0YFtmbV8mfiwsQD1iZT9oW1xmX15NX2tMX2t%2BLCw0YFtmbV8mfiwsQENtPmNtW1xmX15BbGNeTGlxPWlqc34sLDRgW2ZtXyZ%2BLCxAQ20%2BY21bXGZfXj1fZmZNX11uY2lofiwsNGBbZm1fJn4sLEBAY19mXj5jbVtcZl9eTWJpcTxpbF5fbH4sLDRgW2ZtXyZ%2BLCxARmNtbktvY11lQGNmbl9sPFtdZUlmXn4sLDRgW2ZtXyZ%2BLCxAQ2dhQGNmXz1pZ2psX21tfiwsNGBbZm1fJn4sLEBNc21uX2dOY2ptTG9mX34sLDR%2BLCx%2BLCwmfiwsQE9oO2ZmaXFOW1xmXz1pZm9naDtvbmlCY15eX2h%2BLCw0YFtmbV8mfiwsQD1iZU5paWY8W2xAaWhuRltsYV9HaV5ffiwsNGBbZm1fJn4sLEBPaD1iZT9oW1xmX15NX2tMX2t%2BLCw0YFtmbV8mfiwsQD1maW1fRkxOY2ptfiwsNGBbZm1ffjE%2BfjE%2B&custparam=
+[2992] file "d096128c-6cd9-4a36-b0f5-52bf1c52c7a8-FPHOTO-EDITOR_file" (hidden)
+[20649] file "fbb8e0d8-272b-4776-b624-0a677a1d58e4-FPHOTO-EDITOR_file" (hidden)
+[560] link "上海光梭未来"
+[562] link "孙海亮"
+[565] link "在线客服"
+[567] link "帮助"
+[569] link "消息"
+[536] textbox
+[537] textbox
+[538] textbox
+[575] tab
+[576] tab
+[2165] tab "员工任岗 - 新增" selected
+[3861] tab "员工任岗信息列表"
+[19804] tab "员工任岗信息 - 修改"
+[2413] menuitem
+[2206] menuitem "新增 "
+[2218] menuitem "保存"
+[2230] menuitem "提交 "
+[2242] menuitem "审核 "
+[2254] menuitem
+[2257] menuitem "业务操作 "
+[2278] menuitem
+[2281] menuitem "人员详细信息"
+[2315] menuitem "列表"
+[2319] menuitem "选项 "
+[2339] menuitem "退出"
+[2761] tab "关键信息" selected
+[2771] tab "员工信息" selected
+关键信息 业务员类型
+[2929] listbox
+[2985] generic "支持ctrl+v粘贴截图"
+创建组织
+[3015] textbox = "100" disabled
+上海光梭未来 *
+[3025] checkbox "是否主岗位" unchecked
+所属部门
+[3038] button "select"
+[3041] textbox
+* 使用组织
+[3056] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[3069] button "select"
+[3072] textbox
+* 员工任岗编码
+[3080] textbox "保存时自动生成" disabled
+任岗开始日期
+[3083] combobox = "2026/11/16" collapsed
+[3088] button "select"
+* 员工
+[3101] button "select"
+[3104] textbox
+* 员工信息 性别
+[3322] textbox disabled
+移动电话
+[3347] textbox disabled
+固定电话
+[3350] textbox disabled
+电子邮箱
+[3353] textbox disabled
+联系地址
+[3360] textbox disabled
+描述
+[3369] button "CN"
+[3374] textbox
+[539] textbox
+[540] textbox
+[541] textbox
+*[2953] listbox focused
+*[2946] listbox
+*[2963] option selected
+*[2965] option "销售员"
+*[2967] option "采购员"
+*[2969] option "仓管员"
+*[2971] option "计划员"
+*[2973] option "财务人员"
+*[2975] option "质检员"
+*[2977] option "服务人员"
+*[2979] option "驾驶员"
+*[2981] option "程序员"
+[/state]

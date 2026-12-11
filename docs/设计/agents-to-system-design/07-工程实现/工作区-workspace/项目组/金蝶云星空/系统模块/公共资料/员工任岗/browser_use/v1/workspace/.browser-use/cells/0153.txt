@@ -1,0 +1,4 @@
+[{'t': '员工任岗 - 新增', 'cls': 'k-tabstrip-items k-reset kdMainTabsHeaderExtend', 'x': 80, 'y': 46, 'w': 990},
+ {'t': '员工任岗 - 新增', 'cls': 'k-item k-state-default contentHeadEL kd_sortable k', 'x': 83, 'y': 46, 'w': 142},
+ {'t': '关键信息', 'cls': 'kd-mouseover-el kd-tabstrip-anchorpoint', 'x': 19, 'y': 124, 'w': 1160},
+ {'t': '关键信息', 'cls': 'k-widget k-header k-tabstrip k-floatwrap k-tabstri', 'x': 19, 'y': 130, 'w': 1160}]

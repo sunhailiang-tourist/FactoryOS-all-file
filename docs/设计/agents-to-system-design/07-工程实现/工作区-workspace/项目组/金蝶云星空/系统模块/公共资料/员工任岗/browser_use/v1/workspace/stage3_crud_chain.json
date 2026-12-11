@@ -1,0 +1,480 @@
+{
+ "page_title": "员工任岗信息列表（BD_NEWSTAFF，测试记录已完成全链路并删除清理）",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+ "steps": [
+  {
+   "step_id": "P3-S1",
+   "phase": "write",
+   "action": "click",
+   "intent": "读+写：打开「业务员类型」下拉并选择「销售员」",
+   "locator": {
+    "dropdown_bu_id": 4621,
+    "option_bu_id": 4657,
+    "option": "销售员"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "字段值变为 销售员（js 验证 dropdown 文本）"
+  },
+  {
+   "step_id": "P3-S2",
+   "phase": "read",
+   "action": "click",
+   "intent": "查询：打开「员工」F7 弹窗，用快捷过滤 员工编号 包含 LX218 查询",
+   "locator": {
+    "f7_button_bu_id": 4793,
+    "filter_field": "员工编号",
+    "keyword": "LX218"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "员工列表弹窗（共38行）过滤命中 LX218 汪永福；发现弹窗存在多层叠加窗口与被覆盖的「返回数据」按钮（需 js 派发 mousedown/mouseup/click 到 kdmenuitem-split 才能带回）"
+  },
+  {
+   "step_id": "P3-S3",
+   "phase": "write",
+   "action": "click",
+   "intent": "写：F7 选中 LX218 行并「返回数据」带回员工",
+   "locator": {
+    "row": "LX218 汪永福",
+    "return_data": "js dispatch on li.kdmenuitem-split(返回数据)"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "表单字段 员工=汪永福，同时 是否主岗位 被勾选"
+  },
+  {
+   "step_id": "P3-S4",
+   "phase": "write",
+   "action": "click",
+   "intent": "写：所属部门 F7 过滤 BM000015（工程部）→选行→返回数据",
+   "locator": {
+    "f7_button_bu_id": 4730,
+    "filter": "编码 包含 BM000015",
+    "row": "BM000015 工程部"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "所属部门=BM000015 工程部（列表共13行，过滤后1行）"
+  },
+  {
+   "step_id": "P3-S5",
+   "phase": "write",
+   "action": "click",
+   "intent": "写：就任岗位 F7（自动按所属部门过滤出 GW000094 工程师）→选行→返回数据",
+   "locator": {
+    "f7_button_bu_id": 4761,
+    "row": "GW000094 工程师 工程部"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "岗位列表共1行（携带部门上下文过滤）"
+  },
+  {
+   "step_id": "P3-S6",
+   "phase": "read",
+   "action": "click",
+   "intent": "查询：打开「更多▼」溢出菜单检查「暂存」能力是否可用",
+   "locator": {
+    "xy": [
+     1150,
+     99
+    ]
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "观察到：新增状态下 保存暂存(暂存) 菜单项 w=0 隐藏，不可执行（列表中存在他人保存的 数据状态=暂存 记录，说明该能力存在但当前状态/权限下入口隐藏）"
+  },
+  {
+   "step_id": "P3-S7",
+   "phase": "write",
+   "action": "click",
+   "intent": "写：点击「保存」保存新增记录",
+   "locator": {
+    "bu_id": 3910,
+    "role": "menuitem",
+    "name": "保存"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "提示「员工任岗编码为 LX218_GW000094_1 员工名称为 汪永福 的员工任岗信息，保存成功！」；编码自动生成；页签变 员工任岗信息 - 修改"
+  },
+  {
+   "step_id": "P3-S8",
+   "phase": "write",
+   "action": "click",
+   "intent": "写：点击「提交」提交记录",
+   "locator": {
+    "bu_id": 3922,
+    "role": "menuitem",
+    "name": "提交(主区)"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "提示「…提交成功！」；字段全部转为 disabled；提交/撤销 子菜单出现"
+  },
+  {
+   "step_id": "P3-S9",
+   "phase": "write",
+   "action": "click",
+   "intent": "写：点击「审核」审核记录",
+   "locator": {
+    "bu_id": 3934,
+    "role": "menuitem",
+    "name": "审核(主区)"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "提示「…审核成功！」"
+  },
+  {
+   "step_id": "P3-S10",
+   "phase": "write",
+   "action": "click",
+   "intent": "写：审核下拉中点「反审核」",
+   "locator": {
+    "bu_id": 3942,
+    "role": "menuitem",
+    "name": "反审核"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "提示「…反审核成功！」；字段恢复可编辑（数据状态回到 重新审核）"
+  },
+  {
+   "step_id": "P3-S11",
+   "phase": "write",
+   "action": "click",
+   "intent": "写：业务操作下拉中点「禁用」",
+   "locator": {
+    "menu_bu_id": 3949,
+    "item_bu_id": 3954,
+    "name": "禁用"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "提示「…禁用成功！」；字段转 disabled"
+  },
+  {
+   "step_id": "P3-S12",
+   "phase": "write",
+   "action": "click",
+   "intent": "写：业务操作下拉中点「反禁用」恢复",
+   "locator": {
+    "menu_bu_id": 3949,
+    "item_bu_id": 3957,
+    "name": "反禁用"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "提示「…反禁用成功！」；字段恢复可编辑"
+  },
+  {
+   "step_id": "P3-S13",
+   "phase": "read",
+   "action": "click",
+   "intent": "查询：切换到「列表」页签，快捷过滤 员工任岗编码 包含 LX218_GW000094_1",
+   "locator": {
+    "menu_bu_id": 4007,
+    "filter_combobox_bu_id": 47298,
+    "keyword_bu_id": 47423,
+    "keyword": "LX218_GW000094_1"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "命中1行：LX218 汪永福 LX218_GW000094_1 工程部 工程师 数据状态=重新审核"
+  },
+  {
+   "step_id": "P3-S14",
+   "phase": "write",
+   "action": "click",
+   "intent": "写：勾选行后点「删除」（第一次尝试）",
+   "locator": {
+    "delete_menu_bu_id": 46136,
+    "row_checkbox": "label.k-checkbox-label"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "两次观察：a) 首次勾选未生效提示「没有选择任何数据，请先选择数据！」；b) 勾选成功后再删除被拒：「孙海亮 使用业务单据 员工任岗信息 [LX218_GW000094_1-修改] 冲突」——因表单修改页签仍打开锁定记录"
+  },
+  {
+   "step_id": "P3-S15",
+   "phase": "write",
+   "action": "click",
+   "intent": "写：关闭表单「修改」页签（工具栏退出）解除单据锁",
+   "locator": {
+    "tab_bu_id": 3857,
+    "exit_menu_bu_id": 4031
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "修改页签关闭，仅剩列表页签"
+  },
+  {
+   "step_id": "P3-S16",
+   "phase": "write",
+   "action": "click",
+   "intent": "写：重新过滤→勾选行→点「删除」并确认",
+   "locator": {
+    "filter_keyword_bu_id": 14567,
+    "row_xy": [
+     326,
+     277
+    ],
+    "delete_menu_bu_id": 13280,
+    "confirm_bu_id": 52787
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "提示「…删除成功！」；列表变 共0行/暂时没有相关数据"
+  },
+  {
+   "step_id": "P3-S17",
+   "phase": "verify",
+   "action": "click",
+   "intent": "验证：点「刷新」重新查询确认记录已不存在",
+   "locator": {
+    "refresh_menu_bu_id": 13257,
+    "filter_kept": "LX218_GW000094_1"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+   "note": "刷新后 共0行 / 0页 / 「很抱歉，暂时没有相关数据~」；唯一含关键字的文本是过滤框自身，删除已持久化"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "业务员类型",
+   "role": "dropdown",
+   "locator": {
+    "bu_id": 4621,
+    "selected": "销售员",
+    "option_销售员_bu_id": 4657
+   },
+   "page": "BD_NEWSTAFF-form"
+  },
+  {
+   "name": "员工(F7)",
+   "role": "f7_select",
+   "locator": {
+    "button_bu_id": 4793,
+    "value": "汪永福(LX218)",
+    "f7_filter": "员工编号 包含",
+    "f7_close_bu_id": 16863
+   },
+   "page": "BD_NEWSTAFF-form"
+  },
+  {
+   "name": "所属部门(F7)",
+   "role": "f7_select",
+   "locator": {
+    "button_bu_id": 4730,
+    "textbox_bu_id": 4733,
+    "value": "BM000015 工程部"
+   },
+   "page": "BD_NEWSTAFF-form"
+  },
+  {
+   "name": "就任岗位(F7)",
+   "role": "f7_select",
+   "locator": {
+    "button_bu_id": 4761,
+    "textbox_bu_id": 4764,
+    "value": "GW000094 工程师"
+   },
+   "page": "BD_NEWSTAFF-form"
+  },
+  {
+   "name": "是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "bu_id": 4717,
+    "checked": true
+   },
+   "page": "BD_NEWSTAFF-form"
+  },
+  {
+   "name": "员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "bu_id": 4772,
+    "generated": "LX218_GW000094_1",
+    "disabled": true
+   },
+   "page": "BD_NEWSTAFF-form"
+  },
+  {
+   "name": "保存",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 3910,
+    "result": "保存成功，编码自动生成"
+   },
+   "page": "BD_NEWSTAFF-toolbar"
+  },
+  {
+   "name": "保存暂存(暂存)",
+   "role": "menuitem",
+   "locator": {
+    "hidden_in_overflow": true,
+    "w": 0
+   },
+   "page": "BD_NEWSTAFF-toolbar",
+   "note": "新增状态下入口隐藏，无法执行（参考能力-暂存 的可观测结论）"
+  },
+  {
+   "name": "提交(主区)",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 3922,
+    "sub": {
+     "提交_bu_id": 3927,
+     "撤销_bu_id": 3930
+    },
+    "result": "提交成功"
+   },
+   "page": "BD_NEWSTAFF-toolbar"
+  },
+  {
+   "name": "审核/反审核",
+   "role": "menuitem",
+   "locator": {
+    "审核_bu_id": 3934,
+    "审核项_bu_id": 3939,
+    "反审核项_bu_id": 3942,
+    "results": [
+     "审核成功",
+     "反审核成功"
+    ]
+   },
+   "page": "BD_NEWSTAFF-toolbar"
+  },
+  {
+   "name": "业务操作-禁用/反禁用",
+   "role": "menuitem",
+   "locator": {
+    "menu_bu_id": 3949,
+    "禁用_bu_id": 3954,
+    "反禁用_bu_id": 3957,
+    "results": [
+     "禁用成功",
+     "反禁用成功"
+    ],
+    "hidden_sub": [
+     "分配",
+     "取消分配",
+     "文本翻译"
+    ]
+   },
+   "page": "BD_NEWSTAFF-toolbar"
+  },
+  {
+   "name": "列表(切换)",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 4007
+   },
+   "page": "BD_NEWSTAFF-toolbar"
+  },
+  {
+   "name": "退出(关闭单据页签)",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 4031,
+    "effect": "解除记录编辑锁"
+   },
+   "page": "BD_NEWSTAFF-toolbar"
+  },
+  {
+   "name": "更多▼溢出菜单",
+   "role": "caret",
+   "locator": {
+    "xy": [
+     1150,
+     99
+    ]
+   },
+   "page": "BD_NEWSTAFF-toolbar"
+  },
+  {
+   "name": "F7弹窗-返回数据",
+   "role": "menuitem",
+   "locator": {
+    "css": "li.kdmenuitem-split(含span 返回数据)",
+    "method": "js dispatch mousedown/mouseup/click",
+    "note": "按钮被其它工具栏项覆盖，bu.click 报 Target covered"
+   },
+   "page": "F7-dialog"
+  },
+  {
+   "name": "F7弹窗-Close",
+   "role": "button",
+   "locator": {
+    "css": ".k-window .k-i-close",
+    "note": "多实例窗口需逐个关闭(.k-window 含 员工列表/员工-修改)"
+   },
+   "page": "F7-dialog"
+  },
+  {
+   "name": "列表-快捷过滤(员工任岗编码 包含)",
+   "role": "filter",
+   "locator": {
+    "combobox_bu_id": 14442,
+    "keyword_bu_id": 14567,
+    "tested_value": "LX218_GW000094_1"
+   },
+   "page": "BD_NEWSTAFF-list"
+  },
+  {
+   "name": "列表-删除",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 13280,
+    "preconditions": [
+     "勾选行复选框",
+     "关闭该记录的修改页签"
+    ],
+    "result": "删除成功"
+   },
+   "page": "BD_NEWSTAFF-list-toolbar"
+  },
+  {
+   "name": "列表-刷新",
+   "role": "menuitem",
+   "locator": {
+    "bu_id": 13257,
+    "result": "共0行"
+   },
+   "page": "BD_NEWSTAFF-list-toolbar"
+  },
+  {
+   "name": "列表-行复选框",
+   "role": "checkbox",
+   "locator": {
+    "css": "tr input[type=checkbox](label.k-checkbox-label 高度为0，需按坐标点击 checkbox 区域)",
+    "row_xy": [
+     326,
+     277
+    ]
+   },
+   "page": "BD_NEWSTAFF-list"
+  },
+  {
+   "name": "处理结果/提示-确定",
+   "role": "button",
+   "locator": {
+    "css": "button 确定(每次提示id变化)",
+    "note": "提示框常自动消失，点确定报 Target detached 属正常"
+   },
+   "page": "dialog"
+  },
+  {
+   "name": "记录锁冲突提示",
+   "role": "dialog",
+   "locator": {
+    "text": "“孙海亮”使用业务单据：“员工任岗信息”业务操作-“[员工任岗信息-LX218_GW000094_1-修改]”冲突，请稍候再使用。"
+   },
+   "page": "dialog"
+  }
+ ]
+}

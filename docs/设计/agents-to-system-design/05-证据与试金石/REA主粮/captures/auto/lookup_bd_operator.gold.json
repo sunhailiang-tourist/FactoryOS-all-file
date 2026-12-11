@@ -1,0 +1,45 @@
+{
+  "formId": "BD_OPERATOR",
+  "endpoint": "/k3cloud/Kingdee.BOS.ServiceFacade.ServicesStub.DynamicForm.DynamicFormService.Call.common.kdsvc",
+  "fieldKeys": "FNumber,FName",
+  "rows": [
+    {
+      "raw": [
+        "011_GW000096_1",
+        "王立标"
+      ],
+      "source": "har_response",
+      "formId": "BD_OPERATOR",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "ks1_GW000093_1",
+        "宋连海"
+      ],
+      "source": "har_response",
+      "formId": "BD_OPERATOR",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "004_GW000096_1",
+        "马腾"
+      ],
+      "source": "har_response",
+      "formId": "BD_OPERATOR",
+      "fieldKeys": "FNumber,FName"
+    },
+    {
+      "raw": [
+        "LX219_GW000096_1",
+        "卢师会"
+      ],
+      "source": "har_response",
+      "formId": "BD_OPERATOR",
+      "fieldKeys": "FNumber,FName"
+    }
+  ],
+  "source": "auto_from_har_response",
+  "har": "/Users/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/05-证据与试金石/REA主粮/har/lookup_bd_operator-BD_OPERATOR.har"
+}

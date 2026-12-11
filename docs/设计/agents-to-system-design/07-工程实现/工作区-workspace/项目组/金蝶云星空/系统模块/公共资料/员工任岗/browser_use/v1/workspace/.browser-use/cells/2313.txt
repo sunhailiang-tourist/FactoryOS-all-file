@@ -1,0 +1,2 @@
+提交▾ popup: [{"txt": "提交", "x": 180, "y": 136, "cls": "k-item k-state-default kdmenuitem kdmenu"}, {"txt": "撤销", "x": 180, "y": 163, "cls": "k-item k-state-default k-last kdmenuitem"}]
+审核▾ popup: [{"txt": "审核", "x": 259, "y": 136, "cls": "k-item k-state-default kdmenuitem kdmenu"}, {"txt": "反审核", "x": 259, "y": 163, "cls": "k-item k-state-default k-last kdmenuitem"}]

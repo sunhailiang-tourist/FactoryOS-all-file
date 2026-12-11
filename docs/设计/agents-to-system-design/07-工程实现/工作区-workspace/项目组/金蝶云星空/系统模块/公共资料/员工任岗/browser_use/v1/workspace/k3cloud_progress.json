@@ -1,0 +1,32 @@
+{
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formT",
+ "steps": [
+  {
+   "step_id": "S1",
+   "phase": "navigate",
+   "action": "navigate",
+   "intent": "打开系统入口 http://58.210.201.106:8090/k3cloud",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "登录页，用户名已预填 孙海亮"
+  },
+  {
+   "step_id": "S2",
+   "phase": "login",
+   "action": "fill_password+click_login",
+   "intent": "从 .env(web_password) 读取密码填入密码框并点击登录",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "首次点击弹出 警告提示：该帐号已登录在线，确认让对方下线；点 确认 后登录成功"
+  },
+  {
+   "step_id": "S3",
+   "phase": "enter",
+   "action": "confirm_logged_in",
+   "intent": "确认进入主控台主页(新版主页)，右上角账号 孙海亮",
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnnept",
+   "note": "formId=BOS_HtmlConsole 主页已加载"
+  }
+ ]
+}

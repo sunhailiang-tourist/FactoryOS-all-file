@@ -1,0 +1,13 @@
+Webid=SAL_ReceiveBillEntry classname=WebForm caption=收款单分录 - 新增 Level=
+controlid=FNUMBER classname=textfield  caption=收款单号 page=0
+controlid=FACCOUNTNUMBER classname=textfield  caption=账号 page=0
+controlid=FCOMMENT classname=textfield  caption=备注 page=0
+controlid=FNAME classname=textfield  caption=名称 page=0
+controlid=FDATE classname=datefield  caption=日期 page=0
+controlid=FSALEORGID classname=bosf7field  caption=销售组织 page=0
+controlid=FRECTOTALAMOUNTFOR classname=numberfield  caption=应收金额 page=0
+controlid=FREALRECAMOUNTFOR classname=numberfield  caption=实收金额 page=0
+controlid=FASSTOTALAMOUNTFOR classname=numberfield  caption=已关联金额 page=0
+controlid=FCUSTOMERID classname=bosf7field  caption=客户 page=0
+controlid=FCURRENCYID classname=bosf7field  caption=币别 page=0
+controlid=FSEQ classname=numberfield  caption=行号 page=0

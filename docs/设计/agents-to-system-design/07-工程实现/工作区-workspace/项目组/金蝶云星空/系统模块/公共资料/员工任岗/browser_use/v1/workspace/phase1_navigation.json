@@ -1,0 +1,607 @@
+{
+ "page_title": "金蝶云星空",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhUShVIlRQISF7IScnIXsjI1Une1AnUiJ7UVFRUVJRIichI1UncyEhenMhIWJYU3MhISlzISFTVVVUJyAnIXskJ1MleyNTIiR7J1MoIHsoVFUmfn4mUyYiVFBzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=",
+ "steps": [
+  {
+   "step_id": "s1",
+   "phase": "navigate",
+   "action": "goto_url",
+   "intent": "打开K3Cloud入口 http://58.210.201.106:8090/k3cloud",
+   "locator": {
+    "url": "http://58.210.201.106:8090/k3cloud"
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud",
+   "note": "显示登录页(金蝶·云账号, 上海光梭未来 数据中心), 用户名已预填 孙海亮"
+  },
+  {
+   "step_id": "s2",
+   "phase": "login",
+   "action": "fill_credentials_and_click",
+   "intent": "用 孙海亮 + 环境变量密码 登录",
+   "locator": {
+    "username_backendNodeId": 5,
+    "password_backendNodeId": 6,
+    "button_backendNodeId": 21
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhUShVIlRQISF7IScnIXsjI1Une1AnUiJ7UVFRUVJRIichI1UncyEhenMhIWJYU3MhISlzISFTVVVUJyAnIXskJ1MleyNTIiR7J1MoIHsoVFUmfn4mUyYiVFBzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=",
+   "note": "密码取自 ARW_WEB_PASSWORD(.env web_password), 未在结果中回显; 登录成功进入新版主页(BOS_HtmlConsole MainPageId)"
+  },
+  {
+   "step_id": "s3",
+   "phase": "navigate",
+   "action": "click 立即添加",
+   "intent": "打开主控台菜单以导航到 公共资料",
+   "locator": {
+    "link_backendNodeId": 2601
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhUShVIlRQISF7IScnIXsjI1Une1AnUiJ7UVFRUVJRIichI1UncyEhenMhIWJYU3MhISlzISFTVVVUJyAnIXskJ1MleyNTIiR7J1MoIHsoVFUmfn4mUyYiVFBzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=",
+   "note": "主控台菜单展开, 含 基础管理>公共资料 分组"
+  },
+  {
+   "step_id": "s4",
+   "phase": "enter",
+   "action": "click 员工任岗",
+   "intent": "进入目标功能 公共资料>员工任岗 (BD_NEWSTAFF)",
+   "locator": {
+    "link_backendNodeId": 4039
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhUShVIlRQISF7IScnIXsjI1Une1AnUiJ7UVFRUVJRIichI1UncyEhenMhIWJYU3MhISlzISFTVVVUJyAnIXskJ1MleyNTIiR7J1MoIHsoVFUmfn4mUyYiVFBzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=",
+   "note": "打开页签 员工任岗-新增; DOM 验证 data-kdformid=\"BD_NEWSTAFF\"; 工具栏含 新增/保存/提交/审核/列表/退出"
+  },
+  {
+   "step_id": "s5",
+   "phase": "navigate",
+   "action": "click 列表",
+   "intent": "切换到员工任岗信息列表以确认目标业务页",
+   "locator": {
+    "menuitem_backendNodeId": 4898
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhUShVIlRQISF7IScnIXsjI1Une1AnUiJ7UVFRUVJRIichI1UncyEhenMhIWJYU3MhISlzISFTVVVUJyAnIXskJ1MleyNTIiR7J1MoIHsoVFUmfn4mUyYiVFBzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=",
+   "note": "页签 员工任岗信息列表: 工具栏 过滤/刷新/新增/删除/提交/审核/业务操作/选项/退出; 列表已加载 15 行(肖启波/马腾/薛桂红等), 数据状态含 暂存/创建/已审核"
+  },
+  {
+   "step_id": "s6",
+   "phase": "read",
+   "action": "expand_submenus_and_verify_capabilities",
+   "intent": "盘点参考能力入口: 删除/查看/暂存/保存/提交/审核/反审核/禁用 及 同步",
+   "locator": {
+    "业务操作": 6555,
+    "审核": 6540
+   },
+   "ok": true,
+   "url_after": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhUShVIlRQISF7IScnIXsjI1Une1AnUiJ7UVFRUVJRIichI1UncyEhenMhIWJYU3MhISlzISFTVVVUJyAnIXskJ1MleyNTIiR7J1MoIHsoVFUmfn4mUyYiVFBzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=",
+   "note": "业务操作子菜单=禁用/反禁用; 审核子菜单=审核/反审核; 菜单栏文本含 查询>同步/s-HR同步/强制更新s-HR数据/s-HR同步日志(本轮重点:同步); 点击审核因未选数据被校验拦截(提示\"没有选择任何数据，请先选择数据！\"), 已点确定关闭, 未发生数据变更"
+  }
+ ],
+ "controls_found": [
+  {
+   "name": "用户名",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5,
+    "page": "login"
+   },
+   "value": "孙海亮",
+   "css": "input[aria-label=用户名]"
+  },
+  {
+   "name": "密码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 6,
+    "page": "login"
+   },
+   "state": "type=password; 已从环境变量读取填充(不回显)",
+   "css": "input[type=password]"
+  },
+  {
+   "name": "登录",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 21,
+    "page": "login"
+   },
+   "css": "button 登录"
+  },
+  {
+   "name": "立即添加",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 2601,
+    "page": "main"
+   },
+   "note": "打开主控台菜单(功能导航)"
+  },
+  {
+   "name": "主控台菜单 Close",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 2693,
+    "page": "main"
+   }
+  },
+  {
+   "name": "员工任岗",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 4039,
+    "page": "console-menu"
+   },
+   "path": "基础管理>公共资料",
+   "note": "打开 BD_NEWSTAFF 表单"
+  },
+  {
+   "name": "员工任岗明细",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 4048,
+    "page": "console-menu"
+   },
+   "path": "基础管理>公共资料"
+  },
+  {
+   "name": "员工任岗 - 新增",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 4748,
+    "page": "form"
+   },
+   "note": "表单页签, data-kdformid=BD_NEWSTAFF"
+  },
+  {
+   "name": "新增",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4789,
+    "page": "form-toolbar"
+   }
+  },
+  {
+   "name": "保存",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4801,
+    "page": "form-toolbar"
+   }
+  },
+  {
+   "name": "提交",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4813,
+    "page": "form-toolbar"
+   }
+  },
+  {
+   "name": "审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4825,
+    "page": "form-toolbar"
+   }
+  },
+  {
+   "name": "业务操作",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4840,
+    "page": "form-toolbar"
+   }
+  },
+  {
+   "name": "人员详细信息",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4864,
+    "page": "form-toolbar"
+   }
+  },
+  {
+   "name": "列表",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4898,
+    "page": "form-toolbar"
+   },
+   "note": "切换到列表视图"
+  },
+  {
+   "name": "选项",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4902,
+    "page": "form-toolbar"
+   }
+  },
+  {
+   "name": "退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 4922,
+    "page": "form-toolbar"
+   }
+  },
+  {
+   "name": "关键信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 5344,
+    "page": "form"
+   }
+  },
+  {
+   "name": "员工信息",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 5354,
+    "page": "form"
+   }
+  },
+  {
+   "name": "创建组织",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5598,
+    "page": "form-field"
+   },
+   "value": "100",
+   "state": "disabled"
+  },
+  {
+   "name": "是否主岗位",
+   "role": "checkbox",
+   "locator": {
+    "backendNodeId": 5608,
+    "page": "form-field"
+   },
+   "state": "unchecked"
+  },
+  {
+   "name": "所属部门",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 5621,
+    "page": "form-field"
+   },
+   "note": "F7选择按钮"
+  },
+  {
+   "name": "所属部门输入框",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5624,
+    "page": "form-field"
+   }
+  },
+  {
+   "name": "使用组织",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5639,
+    "page": "form-field"
+   },
+   "value": "100",
+   "state": "disabled"
+  },
+  {
+   "name": "就任岗位",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 5652,
+    "page": "form-field"
+   },
+   "note": "F7选择按钮"
+  },
+  {
+   "name": "就任岗位输入框",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5655,
+    "page": "form-field"
+   }
+  },
+  {
+   "name": "员工任岗编码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5663,
+    "page": "form-field"
+   },
+   "value": "保存时自动生成",
+   "state": "disabled"
+  },
+  {
+   "name": "任岗开始日期",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 5666,
+    "page": "form-field"
+   },
+   "value": "2026/11/17",
+   "state": "collapsed"
+  },
+  {
+   "name": "员工",
+   "role": "button",
+   "locator": {
+    "backendNodeId": 5684,
+    "page": "form-field"
+   },
+   "note": "F7选择按钮"
+  },
+  {
+   "name": "员工输入框",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5687,
+    "page": "form-field"
+   }
+  },
+  {
+   "name": "性别",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5905,
+    "page": "form-field"
+   },
+   "state": "disabled"
+  },
+  {
+   "name": "移动电话",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5930,
+    "page": "form-field"
+   }
+  },
+  {
+   "name": "固定电话",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5933,
+    "page": "form-field"
+   }
+  },
+  {
+   "name": "电子邮箱",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5936,
+    "page": "form-field"
+   }
+  },
+  {
+   "name": "联系地址",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5943,
+    "page": "form-field"
+   }
+  },
+  {
+   "name": "描述",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 5957,
+    "page": "form-field"
+   }
+  },
+  {
+   "name": "员工任岗信息列表",
+   "role": "tab",
+   "locator": {
+    "backendNodeId": 6450,
+    "page": "list"
+   },
+   "note": "列表页签"
+  },
+  {
+   "name": "过滤",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6500,
+    "page": "list-toolbar"
+   }
+  },
+  {
+   "name": "刷新",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6504,
+    "page": "list-toolbar"
+   }
+  },
+  {
+   "name": "新增",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6511,
+    "page": "list-toolbar"
+   },
+   "note": "子菜单含 新增/新增复制"
+  },
+  {
+   "name": "删除",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6527,
+    "page": "list-toolbar"
+   }
+  },
+  {
+   "name": "提交",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6531,
+    "page": "list-toolbar"
+   }
+  },
+  {
+   "name": "审核",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6540,
+    "page": "list-toolbar"
+   },
+   "submenu": "审核/反审核"
+  },
+  {
+   "name": "业务操作",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6555,
+    "page": "list-toolbar"
+   },
+   "submenu": "禁用(6560)/反禁用(6563)"
+  },
+  {
+   "name": "禁用",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6560,
+    "page": "list-toolbar-submenu"
+   }
+  },
+  {
+   "name": "反禁用",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6563,
+    "page": "list-toolbar-submenu"
+   }
+  },
+  {
+   "name": "选项",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6600,
+    "page": "list-toolbar"
+   }
+  },
+  {
+   "name": "退出",
+   "role": "menuitem",
+   "locator": {
+    "backendNodeId": 6671,
+    "page": "list-toolbar"
+   }
+  },
+  {
+   "name": "快捷过滤:员工任岗编码",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 7748,
+    "page": "list-filter"
+   },
+   "value": "员工任岗编码"
+  },
+  {
+   "name": "员工任岗编码关键字",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 7873,
+    "page": "list-filter"
+   },
+   "value": "请输入关键字后回车查询"
+  },
+  {
+   "name": "快捷过滤:员工名称",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 7924,
+    "page": "list-filter"
+   },
+   "value": "员工名称"
+  },
+  {
+   "name": "员工名称关键字",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 8054,
+    "page": "list-filter"
+   }
+  },
+  {
+   "name": "查询",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 7153,
+    "page": "list-filter"
+   }
+  },
+  {
+   "name": "分组树:全部",
+   "role": "treeitem",
+   "locator": {
+    "backendNodeId": 8567,
+    "page": "list-tree"
+   },
+   "state": "expanded selected"
+  },
+  {
+   "name": "分组树:上海光梭未来",
+   "role": "treeitem",
+   "locator": {
+    "backendNodeId": 8575,
+    "page": "list-tree"
+   }
+  },
+  {
+   "name": "列:员工任岗编码",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 8725,
+    "page": "list-header"
+   }
+  },
+  {
+   "name": "列:禁用状态",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 8741,
+    "page": "list-header"
+   }
+  },
+  {
+   "name": "列:数据状态",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 8745,
+    "page": "list-header"
+   },
+   "note": "行值观察到 暂存/创建/已审核"
+  },
+  {
+   "name": "行:0001_GW000093_1 肖启波",
+   "role": "link",
+   "locator": {
+    "backendNodeId": 9353,
+    "page": "list-row"
+   },
+   "note": "查看入口; checkbox 9343"
+  },
+  {
+   "name": "分页:页码",
+   "role": "textbox",
+   "locator": {
+    "backendNodeId": 7271,
+    "page": "list-pager"
+   },
+   "value": "1"
+  },
+  {
+   "name": "分页:每页行数",
+   "role": "combobox",
+   "locator": {
+    "backendNodeId": 7285,
+    "page": "list-pager"
+   },
+   "value": "15"
+  }
+ ]
+}

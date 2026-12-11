@@ -1,0 +1,2457 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>开发计划 · 任务时间线</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f0ea;
+      --bg-elev: #fffcf7;
+      --ink: #1a1f24;
+      --ink-soft: #5a646e;
+      --line: rgba(26, 31, 36, 0.1);
+      --line-strong: rgba(26, 31, 36, 0.18);
+      --accent: #0f6e56;
+      --accent-soft: rgba(15, 110, 86, 0.12);
+      --warn: #c45c26;
+      --warn-soft: rgba(196, 92, 38, 0.12);
+      --danger: #b42318;
+      --danger-soft: rgba(180, 35, 24, 0.1);
+      --done: #2f6b4f;
+      --done-soft: rgba(47, 107, 79, 0.12);
+      --pending: #6b7280;
+      --pending-soft: rgba(107, 114, 128, 0.12);
+      --active: #1d4f91;
+      --active-soft: rgba(29, 79, 145, 0.12);
+      --lead: #8a4b12;
+      --lead-soft: rgba(138, 75, 18, 0.12);
+      --shadow: 0 18px 50px rgba(26, 31, 36, 0.08);
+      --radius: 18px;
+      --font: "Outfit", "Noto Sans SC", system-ui, sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, monospace;
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; height: 100%; }
+    body {
+      font-family: var(--font);
+      color: var(--ink);
+      min-height: 100dvh;
+      background:
+        radial-gradient(1200px 600px at 10% -10%, rgba(15, 110, 86, 0.08), transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, rgba(196, 92, 38, 0.07), transparent 50%),
+        linear-gradient(180deg, #efebe3 0%, var(--bg) 40%, #ebe7df 100%);
+      background-attachment: fixed;
+    }
+
+    button, input, textarea, select { font: inherit; color: inherit; }
+    button { cursor: pointer; border: none; background: none; }
+    ::selection { background: var(--accent-soft); }
+
+    .app {
+      width: 100%;
+      max-width: none;
+      min-height: 100dvh;
+      margin: 0;
+      padding:
+        clamp(16px, 2.2vw, 28px)
+        clamp(12px, 2.4vw, 36px)
+        calc(clamp(28px, 4vw, 48px) + var(--safe-bottom));
+      display: flex;
+      flex-direction: column;
+      gap: clamp(14px, 1.8vw, 22px);
+    }
+
+    .hero { display: grid; gap: clamp(12px, 1.6vw, 18px); margin-bottom: 0; animation: rise 0.55s ease both; }
+    .hero-top {
+      display: flex; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; gap: clamp(12px, 2vw, 20px);
+    }
+    .brand { display: grid; gap: 0; flex: 1 1 min(280px, 100%); min-width: 0; align-content: center; }
+    h1 {
+      margin: 0; font-size: clamp(26px, 3.2vw, 42px); font-weight: 700;
+      letter-spacing: -0.03em; line-height: 1.1;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    body[data-view="home"] .hero-top {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+    }
+    body[data-view="home"] .brand {
+      grid-column: 2;
+      flex: 0 0 auto;
+      text-align: center;
+      justify-items: center;
+    }
+    body[data-view="home"] .hero-actions {
+      grid-column: 3;
+      justify-self: end;
+    }
+    body[data-view="home"] .hero-actions:empty {
+      min-height: 0;
+    }
+
+    .persist-bar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
+      padding: 10px 14px; border-radius: 14px; border: 1px solid var(--line);
+      background: rgba(255, 252, 247, 0.72); backdrop-filter: blur(8px);
+      font-size: 12px; color: var(--ink-soft);
+    }
+    body[data-view="project"] .persist-bar,
+    .persist-bar[hidden] { display: none !important; }
+    .persist-bar strong { color: var(--ink); font-weight: 600; }
+    .persist-dot {
+      width: 8px; height: 8px; border-radius: 50%; background: var(--done);
+      box-shadow: 0 0 0 3px var(--done-soft); flex: 0 0 auto;
+    }
+    .persist-dot.warn { background: var(--warn); box-shadow: 0 0 0 3px var(--warn-soft); }
+    .persist-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 44px; padding: 0 18px; border-radius: 999px;
+      font-weight: 600; font-size: 14px;
+      transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+    /* .btn 的 display 会盖掉原生 hidden，必须显式隐藏 */
+    .btn[hidden], button[hidden] { display: none !important; }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: var(--ink); color: #fff;
+      box-shadow: 0 10px 24px rgba(26, 31, 36, 0.18);
+    }
+    .btn-primary:hover { background: #2a323a; }
+    .btn-ghost {
+      background: rgba(255, 252, 247, 0.7);
+      border: 1px solid var(--line-strong); backdrop-filter: blur(8px);
+    }
+    .btn-ghost:hover { background: var(--bg-elev); }
+    .btn-danger { background: var(--danger-soft); color: var(--danger); }
+    .btn-sm { min-height: 36px; padding: 0 14px; font-size: 13px; }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr));
+      gap: clamp(8px, 1.2vw, 12px);
+    }
+    .stat {
+      background: rgba(255, 252, 247, 0.72); border: 1px solid var(--line);
+      border-radius: 14px; padding: clamp(12px, 1.4vw, 16px) clamp(12px, 1.6vw, 18px);
+      backdrop-filter: blur(10px); min-width: 0;
+    }
+    .stat b {
+      display: block; font-size: clamp(18px, 2vw, 24px); letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+    }
+    .stat span { font-size: 12px; color: var(--ink-soft); }
+
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+      margin-bottom: 0; animation: rise 0.55s ease 0.06s both;
+      width: 100%;
+    }
+    .search {
+      flex: 1 1 min(280px, 100%); min-height: 44px; padding: 0 16px; border-radius: 999px;
+      border: 1px solid var(--line-strong); background: rgba(255, 252, 247, 0.85); outline: none;
+      min-width: 0; width: 100%;
+    }
+    .search:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      min-height: 36px; padding: 0 14px; border-radius: 999px;
+      border: 1px solid var(--line); background: rgba(255, 252, 247, 0.55);
+      font-size: 13px; color: var(--ink-soft); font-weight: 500;
+    }
+    .chip.active { background: var(--ink); color: #fff; border-color: transparent; }
+
+    .board {
+      display: grid;
+      gap: clamp(12px, 1.6vw, 18px);
+      width: 100%;
+      flex: 1 1 auto;
+      align-content: start;
+    }
+    .empty {
+      text-align: center; padding: clamp(48px, 8vw, 88px) 24px; border: 1px dashed var(--line-strong);
+      border-radius: var(--radius); background: rgba(255, 252, 247, 0.5); color: var(--ink-soft);
+      width: 100%;
+    }
+    .empty strong { display: block; color: var(--ink); font-size: clamp(16px, 2vw, 18px); margin-bottom: 8px; }
+
+    .task {
+      position: relative; background: var(--bg-elev); border: 1px solid var(--line);
+      border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden;
+      animation: rise 0.45s ease both;
+      width: 100%;
+      min-width: 0;
+    }
+    .task.sealed {
+      background:
+        repeating-linear-gradient(-45deg, transparent, transparent 10px, rgba(47, 107, 79, 0.03) 10px, rgba(47, 107, 79, 0.03) 20px),
+        var(--bg-elev);
+    }
+    .task.sealed::after {
+      content: "已封存"; position: absolute; top: 18px; right: -28px;
+      transform: rotate(35deg); background: var(--done); color: #fff;
+      font-size: 11px; font-weight: 700; letter-spacing: 0.08em;
+      padding: 4px 36px; box-shadow: 0 6px 16px rgba(47, 107, 79, 0.25);
+      pointer-events: none;
+    }
+
+    .task-head {
+      display: flex; flex-wrap: wrap; gap: 12px 16px;
+      justify-content: space-between; align-items: flex-start;
+      padding: clamp(14px, 1.8vw, 22px) clamp(14px, 2vw, 24px) 12px;
+    }
+    .task-title-wrap { display: grid; gap: 6px; min-width: 0; flex: 1 1 min(280px, 100%); }
+    .task-title { margin: 0; font-size: clamp(17px, 1.8vw, 22px); letter-spacing: -0.02em; font-weight: 700; }
+    .task-meta {
+      display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+      color: var(--ink-soft); font-size: 13px;
+    }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600;
+    }
+    .pill::before {
+      content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor;
+    }
+    .pill-pending { background: var(--pending-soft); color: var(--pending); }
+    .pill-active { background: var(--active-soft); color: var(--active); }
+    .pill-done { background: var(--done-soft); color: var(--done); }
+    .pill-delayed { background: var(--warn-soft); color: var(--warn); }
+    .pill-sealed { background: var(--accent-soft); color: var(--accent); }
+    .task-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .timeline-wrap {
+      padding: 8px clamp(8px, 1.2vw, 16px) clamp(14px, 2vw, 22px);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin;
+      width: 100%;
+    }
+    .timeline {
+      position: relative;
+      width: 100%;
+      min-width: 0;
+      padding: clamp(20px, 2.4vw, 28px) clamp(8px, 1.4vw, 20px) 8px;
+    }
+    .rail {
+      position: absolute; left: clamp(8px, 1.4vw, 20px); right: clamp(8px, 1.4vw, 20px);
+      top: clamp(48px, 5.5vw, 56px); height: 3px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--line), var(--line-strong), var(--line));
+    }
+    .rail-progress {
+      position: absolute; left: 0; top: 0; bottom: 0; border-radius: inherit;
+      background: linear-gradient(90deg, var(--done), var(--accent));
+      transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nodes {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+      gap: clamp(8px, 1.2vw, 14px);
+      align-items: start;
+      width: 100%;
+    }
+    .node {
+      position: relative; display: grid; justify-items: stretch; gap: 10px;
+      padding-top: 8px; text-align: center; cursor: pointer;
+      border: none; background: transparent; width: 100%;
+      min-width: 0;
+      transition: transform 0.2s ease;
+    }
+    .node:hover { transform: translateY(-2px); }
+    .node:focus-visible {
+      outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 12px;
+    }
+    .node-dot {
+      position: relative; z-index: 1; width: 18px; height: 18px; border-radius: 50%;
+      background: var(--bg-elev); border: 3px solid var(--pending);
+      box-shadow: 0 0 0 4px rgba(255, 252, 247, 0.9);
+      transition: border-color 0.2s ease, transform 0.2s ease;
+      justify-self: center;
+    }
+    .node:hover .node-dot { transform: scale(1.12); }
+    .node[data-status="in_progress"] .node-dot {
+      border-color: var(--active); box-shadow: 0 0 0 4px var(--active-soft);
+    }
+    .node[data-status="done"] .node-dot { border-color: var(--done); background: var(--done); }
+    .node[data-status="delayed"] .node-dot {
+      border-color: var(--warn); background: var(--warn); animation: pulse 1.6s ease infinite;
+    }
+    .node-card {
+      width: 100%; max-width: none; padding: clamp(10px, 1.2vw, 14px); border-radius: 14px;
+      border: 1px solid var(--line); background: rgba(255, 252, 247, 0.92);
+      text-align: left; display: grid; gap: 7px;
+      min-width: 0;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .node:hover .node-card, .node:focus-visible .node-card {
+      border-color: rgba(15, 110, 86, 0.35);
+      box-shadow: 0 10px 24px rgba(26, 31, 36, 0.08);
+    }
+    .node[data-status="delayed"] .node-card {
+      border-color: rgba(196, 92, 38, 0.35);
+      background: linear-gradient(180deg, #fff8f3, #fffcf7);
+    }
+    .node[data-status="done"] .node-card { border-color: rgba(47, 107, 79, 0.28); }
+    .node-date {
+      font-family: var(--mono); font-size: 11px; color: var(--ink-soft); letter-spacing: -0.02em;
+    }
+    .node-deliverable {
+      font-size: 13px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em;
+    }
+    .person-row {
+      display: flex; align-items: flex-start; gap: 7px; min-width: 0;
+      font-size: 12px; color: var(--ink-soft); line-height: 1.35;
+    }
+    .person-row .meta { min-width: 0; }
+    .person-row .name {
+      color: var(--ink); font-weight: 600; display: block;
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    }
+    .tag {
+      display: inline-flex; align-items: center; padding: 1px 6px;
+      border-radius: 999px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em;
+    }
+    .tag-lead { background: var(--lead-soft); color: var(--lead); }
+    .tag-collab { background: var(--active-soft); color: var(--active); }
+    .avatar {
+      flex: 0 0 auto; width: 20px; height: 20px; margin-top: 1px;
+      border-radius: 50%; display: grid; place-items: center;
+      font-size: 10px; font-weight: 700; color: #fff; background: var(--ink);
+    }
+    .collab-stack { display: grid; gap: 5px; padding-top: 2px; border-top: 1px dashed var(--line); }
+    .stars { letter-spacing: 0.05em; color: var(--lead); font-size: 11px; }
+    .node-note {
+      font-size: 11px; color: var(--ink-soft); line-height: 1.4;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .node-status-label { font-size: 11px; font-weight: 600; color: var(--pending); }
+    .node[data-status="in_progress"] .node-status-label { color: var(--active); }
+    .node[data-status="done"] .node-status-label { color: var(--done); }
+    .node[data-status="delayed"] .node-status-label { color: var(--warn); }
+
+    .task-foot {
+      display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between;
+      align-items: center;
+      padding: 0 clamp(14px, 2vw, 24px) clamp(12px, 1.6vw, 18px);
+      color: var(--ink-soft); font-size: 12px;
+    }
+    .progress-text { font-variant-numeric: tabular-nums; }
+
+    .overlay {
+      position: fixed; inset: 0; background: rgba(18, 22, 26, 0.42);
+      backdrop-filter: blur(4px); z-index: 40; opacity: 0; pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+    .overlay.open { opacity: 1; pointer-events: auto; }
+
+    .drawer {
+      position: fixed; z-index: 50; right: 0; top: 0; bottom: 0;
+      width: min(480px, 100vw); background: var(--bg-elev);
+      box-shadow: -20px 0 60px rgba(0, 0, 0, 0.18);
+      transform: translateX(105%);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex; flex-direction: column;
+    }
+    .drawer.open { transform: translateX(0); }
+    .drawer-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; padding: 20px 22px 12px; border-bottom: 1px solid var(--line);
+    }
+    .drawer-head h2 { margin: 0; font-size: 18px; letter-spacing: -0.02em; }
+    .drawer-body {
+      flex: 1; overflow: auto; padding: 18px 22px 28px;
+      display: grid; gap: 14px; align-content: start;
+    }
+    .drawer-foot {
+      display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between;
+      padding: 14px 22px calc(16px + var(--safe-bottom));
+      border-top: 1px solid var(--line); background: rgba(255, 252, 247, 0.9);
+    }
+    .drawer-foot .right { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .field { display: grid; gap: 6px; }
+    .field label {
+      font-size: 12px; font-weight: 600; color: var(--ink-soft); letter-spacing: 0.02em;
+    }
+    .field input, .field textarea, .field select {
+      width: 100%; min-height: 44px; padding: 10px 12px; border-radius: 12px;
+      border: 1px solid var(--line-strong); background: #fff; outline: none;
+    }
+    .field textarea { min-height: 80px; resize: vertical; line-height: 1.5; }
+    .field input:focus, .field textarea:focus, .field select:focus {
+      border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .hint {
+      font-size: 12px; color: var(--ink-soft); line-height: 1.45;
+      padding: 10px 12px; border-radius: 12px; background: var(--accent-soft);
+    }
+    .hint.warn { background: var(--warn-soft); color: #8a3f16; }
+    .hint.lead { background: var(--lead-soft); color: #6b3a0e; }
+
+    .nodes-editor { display: grid; gap: 10px; }
+    .node-edit-row {
+      border: 1px solid var(--line); border-radius: 14px; padding: 12px;
+      display: grid; gap: 10px; background: #fff;
+    }
+    .node-edit-top {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    }
+    .node-edit-top strong { font-size: 13px; }
+
+    .modal {
+      position: fixed; z-index: 60; left: 50%; top: 50%;
+      width: min(720px, calc(100vw - 24px)); max-height: min(92dvh, 900px);
+      overflow: auto; transform: translate(-50%, -46%) scale(0.96);
+      opacity: 0; pointer-events: none; background: var(--bg-elev);
+      border-radius: 18px; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      padding: clamp(16px, 2vw, 24px); display: grid; gap: 14px;
+    }
+    .modal.open {
+      opacity: 1; pointer-events: auto;
+      transform: translate(-50%, -50%) scale(1);
+    }
+    .modal h3 { margin: 0; font-size: 18px; letter-spacing: -0.02em; }
+    .modal > p { margin: 0; color: var(--ink-soft); font-size: 14px; line-height: 1.5; }
+    .modal-actions {
+      display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap;
+      position: sticky; bottom: -8px; background: linear-gradient(180deg, transparent, var(--bg-elev) 30%);
+      padding-top: 8px;
+    }
+
+    .section-card {
+      border: 1px solid var(--line); border-radius: 14px; padding: 14px;
+      display: grid; gap: 12px; background: #fff;
+    }
+    .section-card h4 {
+      margin: 0; font-size: 13px; letter-spacing: 0.04em;
+      text-transform: uppercase; color: var(--ink-soft);
+    }
+    .lead-gate {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+      padding: 10px 12px; border-radius: 12px; background: var(--lead-soft);
+    }
+    .lead-gate label {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 13px; font-weight: 600; color: var(--lead); cursor: pointer;
+    }
+    .lead-gate input { width: 16px; height: 16px; accent-color: var(--lead); }
+    .collab-list { display: grid; gap: 12px; }
+    .collab-card {
+      border: 1px solid var(--line); border-radius: 14px; padding: 12px;
+      display: grid; gap: 10px; background: #faf8f4;
+    }
+    .collab-card header {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    }
+    .collab-card header strong { font-size: 13px; }
+    .rating-row {
+      display: flex; flex-wrap: wrap; gap: 6px;
+    }
+    .rate-btn {
+      min-height: 32px; padding: 0 10px; border-radius: 999px;
+      border: 1px solid var(--line); background: #fff;
+      font-size: 12px; font-weight: 600; color: var(--ink-soft);
+    }
+    .rate-btn.active {
+      background: var(--lead); color: #fff; border-color: transparent;
+    }
+    .locked-mask { opacity: 0.55; pointer-events: none; }
+
+    .toast {
+      position: fixed; z-index: 80; left: 50%;
+      bottom: calc(24px + var(--safe-bottom));
+      transform: translateX(-50%) translateY(20px);
+      background: var(--ink); color: #fff; padding: 12px 18px;
+      border-radius: 999px; font-size: 13px; font-weight: 500;
+      opacity: 0; pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      max-width: calc(100% - 32px); text-align: center;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* ——— Home grid (九宫格) & project detail ——— */
+    .view-home, .view-project {
+      display: none;
+      flex-direction: column;
+      gap: clamp(12px, 1.5vw, 18px);
+      width: 100%;
+      flex: 1 1 auto;
+      min-height: 0;
+      animation: rise 0.35s ease both;
+    }
+    .view-home.active, .view-project.active { display: flex; }
+    .view-home.active {
+      align-items: center;
+      justify-content: center;
+    }
+
+    .project-grid {
+      --grid-cols: 4;
+      --cell: clamp(200px, 22vw, 280px);
+      --gap: clamp(16px, 2.2vw, 28px);
+      display: grid;
+      grid-template-columns: repeat(var(--grid-cols), var(--cell));
+      gap: var(--gap);
+      width: max-content;
+      max-width: 100%;
+      margin: 0 auto;
+      align-content: center;
+      justify-content: center;
+      justify-items: stretch;
+    }
+    .project-card {
+      position: relative;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      gap: clamp(12px, 1.4vw, 18px);
+      aspect-ratio: 1 / 1;
+      width: var(--cell);
+      height: var(--cell);
+      min-height: 0;
+      padding: clamp(18px, 2.2vw, 28px);
+      border-radius: 22px;
+      border: 1px solid var(--line);
+      background:
+        linear-gradient(160deg, rgba(255,252,247,0.98), rgba(255,252,247,0.88)),
+        var(--bg-elev);
+      box-shadow: var(--shadow);
+      text-align: left;
+      cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      overflow: hidden;
+    }
+    .project-card::before {
+      content: "";
+      position: absolute;
+      inset: auto -20% -40% auto;
+      width: 140px; height: 140px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--accent-soft), transparent 70%);
+      pointer-events: none;
+    }
+    .project-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(15, 110, 86, 0.28);
+      box-shadow: 0 22px 50px rgba(26, 31, 36, 0.12);
+    }
+    .project-card:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+    .project-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      position: relative;
+      z-index: 1;
+    }
+    .project-card-index {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--ink-soft);
+      letter-spacing: 0.04em;
+    }
+    .project-card-edit {
+      width: 36px; height: 36px; border-radius: 12px;
+      display: grid; place-items: center;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.7);
+      color: var(--ink-soft);
+      font-size: 14px;
+      flex: 0 0 auto;
+    }
+    .project-card-edit:hover { color: var(--ink); background: #fff; }
+    .project-card h3 {
+      margin: 0;
+      font-size: clamp(20px, 2.2vw, 26px);
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      position: relative;
+      z-index: 1;
+    }
+    .project-card-summary {
+      margin: 8px 0 0;
+      color: var(--ink-soft);
+      font-size: clamp(13px, 1.35vw, 15px);
+      line-height: 1.5;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      position: relative;
+      z-index: 1;
+      min-height: 0;
+    }
+    .project-card-foot {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+      font-size: 13px;
+      color: var(--ink-soft);
+    }
+    .project-card-foot .pill { font-size: 12px; padding: 5px 11px; }
+    .project-card-add {
+      border-style: dashed;
+      background: rgba(255, 252, 247, 0.45);
+      box-shadow: none;
+      grid-template-rows: none;
+      align-content: center;
+      justify-items: center;
+      text-align: center;
+      color: var(--ink-soft);
+      gap: 6px;
+    }
+    .project-card-add::before { display: none; }
+    .project-card-add:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .project-card-add .plus {
+      font-size: clamp(36px, 4vw, 48px);
+      font-weight: 600;
+      line-height: 1;
+      color: inherit;
+    }
+    .project-card-add strong {
+      font-size: clamp(16px, 1.8vw, 20px);
+      color: inherit;
+    }
+
+    .project-pane {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(12px, 1.5vw, 18px);
+      width: 100%;
+    }
+    .project-pane-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px 16px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: rgba(255, 252, 247, 0.72);
+    }
+    .project-pane-head h2 {
+      margin: 0;
+      font-size: clamp(16px, 1.7vw, 20px);
+      letter-spacing: -0.02em;
+    }
+    .project-pane-head p {
+      margin: 4px 0 0;
+      color: var(--ink-soft);
+      font-size: 13px;
+      line-height: 1.45;
+      max-width: min(72ch, 100%);
+    }
+    .hero-actions .only-project { display: none; }
+    body[data-view="project"] .hero-actions .only-project { display: inline-flex; }
+
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 4px var(--warn-soft); }
+      50% { box-shadow: 0 0 0 8px rgba(196, 92, 38, 0.08); }
+    }
+
+    @media (max-width: 900px) {
+      .nodes {
+        grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr));
+      }
+    }
+
+    @media (max-width: 760px) {
+      .app {
+        width: 100%;
+        padding-left: max(12px, env(safe-area-inset-left));
+        padding-right: max(12px, env(safe-area-inset-right));
+      }
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-2 { grid-template-columns: 1fr; }
+      .task.sealed::after { top: 14px; right: -34px; font-size: 10px; }
+      .timeline-wrap { overflow-x: auto; }
+      .timeline { min-width: min(100%, 560px); }
+      .nodes {
+        grid-template-columns: repeat(auto-fit, minmax(148px, 1fr));
+        min-width: min(100%, 560px);
+      }
+      .drawer {
+        top: auto; height: min(92dvh, 780px); width: 100%;
+        border-radius: 20px 20px 0 0; transform: translateY(105%);
+      }
+      .drawer.open { transform: translateY(0); }
+      .modal { width: calc(100vw - 16px); max-height: 92dvh; }
+      .persist-actions { margin-left: 0; width: 100%; }
+      .persist-actions .btn { flex: 1 1 auto; }
+      .project-grid {
+        --cell: clamp(168px, 40vw, 240px);
+        --gap: 16px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .project-grid {
+        --cell: min(42vw, 200px);
+        --gap: 12px;
+        width: max-content;
+        max-width: 100%;
+      }
+      .stats { grid-template-columns: 1fr 1fr; }
+      .nodes {
+        grid-template-columns: 1fr;
+        min-width: 0;
+      }
+      .timeline { min-width: 0; }
+      .timeline-wrap { overflow-x: visible; }
+      .rail { display: none; }
+      .node { justify-items: stretch; }
+      .node-dot { display: none; }
+      .node-card { border-left: 3px solid var(--pending); }
+      .node[data-status="in_progress"] .node-card { border-left-color: var(--active); }
+      .node[data-status="done"] .node-card { border-left-color: var(--done); }
+      .node[data-status="delayed"] .node-card { border-left-color: var(--warn); }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">
+          <h1 id="heroTitle">项目列表</h1>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-ghost only-project" id="btnBackHome" type="button">← 项目列表</button>
+          <button class="btn btn-primary only-project" id="btnNewTask" type="button">+ 新建任务</button>
+        </div>
+      </div>
+      <div class="persist-bar" id="persistBar" aria-live="polite">
+        <span class="persist-dot" id="persistDot"></span>
+        <span id="persistText"><strong>自动持久化</strong> · 浏览器本地已启用</span>
+        <div class="persist-actions">
+          <button class="btn btn-ghost btn-sm" id="btnBindFile" type="button" hidden>新建数仓</button>
+          <button class="btn btn-ghost btn-sm" id="btnExport" type="button">导出备份</button>
+          <button class="btn btn-ghost btn-sm" id="btnImport" type="button">导入</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="view-home active" id="viewHome" aria-label="项目九宫格">
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <section class="view-project" id="viewProject" aria-label="项目详情" hidden>
+      <div id="projectDetail"></div>
+    </section>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <h2 id="drawerTitle">编辑任务</h2>
+      <button class="btn btn-ghost btn-sm" id="btnCloseDrawer" type="button">关闭</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-foot">
+      <button class="btn btn-danger btn-sm" id="btnDeleteTask" type="button">删除任务</button>
+      <div class="right">
+        <button class="btn btn-ghost btn-sm" id="btnCancelDrawer" type="button">取消</button>
+        <button class="btn btn-primary btn-sm" id="btnSaveTask" type="button">保存</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="modal" id="nodeModal" aria-hidden="true">
+    <h3 id="nodeModalTitle">编辑节点</h3>
+    <p id="nodeModalDesc">主负责人总揽交付；协作人由主责安排工作、评级与备注。</p>
+
+    <div class="field">
+      <label for="nmDeliverable">交付成果</label>
+      <input id="nmDeliverable" />
+    </div>
+    <div class="grid-2">
+      <div class="field">
+        <label for="nmDate">时间节点</label>
+        <input id="nmDate" type="date" />
+      </div>
+      <div class="field">
+        <label for="nmStatus">状态</label>
+        <select id="nmStatus">
+          <option value="pending">待开始</option>
+          <option value="in_progress">进行中</option>
+          <option value="done">已完成</option>
+          <option value="delayed">延期</option>
+        </select>
+      </div>
+    </div>
+    <div class="field">
+      <label for="nmNote">节点备注</label>
+      <textarea id="nmNote" placeholder="整体补充说明…"></textarea>
+    </div>
+
+    <div class="section-card">
+      <h4>主负责人</h4>
+      <div class="grid-2">
+        <div class="field">
+          <label for="nmLeadName">姓名</label>
+          <input id="nmLeadName" placeholder="主责姓名" />
+        </div>
+        <div class="field">
+          <label for="nmLeadRole">职责简介</label>
+          <input id="nmLeadRole" placeholder="统筹 / 验收 / 拍板" />
+        </div>
+      </div>
+    </div>
+
+    <div class="section-card">
+      <h4>协作分工台</h4>
+      <div class="lead-gate">
+        <label>
+          <input type="checkbox" id="nmActAsLead" />
+          我是本节点主负责人（解锁：安排协作、满意度、协作备注）
+        </label>
+      </div>
+      <div class="hint lead">未勾选时仍可查看协作名单；工作内容、评级与备注仅主负责人可改。</div>
+      <div class="collab-list" id="nmCollabList"></div>
+      <button class="btn btn-ghost btn-sm" id="btnAddCollab" type="button" style="justify-self:start">+ 添加协作负责人</button>
+    </div>
+
+    <div class="field" id="delayFields" hidden>
+      <label for="nmDelayReason">延期原因（必填）</label>
+      <textarea id="nmDelayReason" placeholder="说明延期原因与影响…"></textarea>
+      <div class="hint warn">延期必须写明主负责人与原因，才会保存。</div>
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn btn-ghost btn-sm" id="btnCancelNode" type="button">取消</button>
+      <button class="btn btn-danger btn-sm" id="btnDeleteNode" type="button">删除节点</button>
+      <button class="btn btn-primary btn-sm" id="btnSaveNode" type="button">保存节点</button>
+    </div>
+  </div>
+
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <h3 id="projectModalTitle">新增项目</h3>
+    <p>一个项目对应一个 Tab 与独立任务容器；多项目可共用本页。</p>
+    <div class="field">
+      <label for="pmName">项目名称</label>
+      <input id="pmName" placeholder="例如：制造 Agent / 平台交付" />
+    </div>
+    <div class="field">
+      <label for="pmSummary">项目简介</label>
+      <textarea id="pmSummary" placeholder="这个项目要交付什么…"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost btn-sm" id="btnCancelProject" type="button">取消</button>
+      <button class="btn btn-danger btn-sm" id="btnDeleteProject" type="button" hidden>删除项目</button>
+      <button class="btn btn-primary btn-sm" id="btnSaveProject" type="button">保存项目</button>
+    </div>
+  </div>
+
+  <input type="file" id="importFile" accept="application/json,.json" hidden />
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+    const STORAGE_KEY = "factoryos.dev-plan.timeline.v1";
+    const LEGACY_KEYS = [
+      "factoryos.manufacturing-agent.phase1.timeline.v3",
+      "factoryos.manufacturing-agent.phase1.timeline.v2",
+      "factoryos.manufacturing-agent.phase1.timeline.v1",
+    ];
+    const META_KEY = "factoryos.dev-plan.timeline.meta.v1";
+    const LEGACY_META_KEY = "factoryos.manufacturing-agent.phase1.timeline.meta.v1";
+    const FILE_HANDLE_DB = "factoryos.dev-plan.fs";
+    const LEGACY_FILE_HANDLE_DB = "factoryos.mfg.agent.phase1.fs";
+    const FILE_HANDLE_STORE = "handles";
+
+    const STATUS = {
+      pending: { label: "待开始", pill: "pill-pending" },
+      in_progress: { label: "进行中", pill: "pill-active" },
+      done: { label: "已完成", pill: "pill-done" },
+      delayed: { label: "延期", pill: "pill-delayed" },
+      sealed: { label: "已封存", pill: "pill-sealed" },
+    };
+
+    const SATISFACTION = [
+      { value: 1, label: "不满意" },
+      { value: 2, label: "一般" },
+      { value: 3, label: "良好" },
+      { value: 4, label: "优秀" },
+      { value: 5, label: "超预期" },
+    ];
+
+    const uid = () => crypto.randomUUID ? crypto.randomUUID() : `id_${Date.now()}_${Math.random().toString(16).slice(2)}`;
+    const today = () => new Date().toISOString().slice(0, 10);
+    const addDays = (base, n) => {
+      const d = new Date(base + "T00:00:00");
+      d.setDate(d.getDate() + n);
+      return d.toISOString().slice(0, 10);
+    };
+    const fmtDate = (iso) => {
+      if (!iso) return "—";
+      const [y, m, d] = iso.split("-");
+      return `${m}/${d}`;
+    };
+    const fmtDateLong = (iso) => {
+      if (!iso) return "—";
+      const [y, m, d] = iso.split("-");
+      return `${y}.${m}.${d}`;
+    };
+    const avatarColor = (name) => {
+      let h = 0;
+      for (const c of (name || "?")) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+      const hues = [160, 24, 210, 280, 40, 190];
+      return `hsl(${hues[h % hues.length]} 42% 38%)`;
+    };
+    const initial = (name) => ((name || "?").trim().slice(0, 1) || "?").toUpperCase();
+    const stars = (n) => n ? "★".repeat(n) + "☆".repeat(Math.max(0, 5 - n)) : "";
+
+    function emptyCollab(partial = {}) {
+      return {
+        id: uid(),
+        name: "",
+        role: "",
+        workContent: "",
+        satisfaction: 0,
+        leadNote: "",
+        ...partial,
+      };
+    }
+
+    function emptyNode(partial = {}) {
+      return normalizeNode({
+        id: uid(),
+        date: today(),
+        deliverable: "",
+        note: "",
+        status: "pending",
+        delayReason: "",
+        lead: { name: "", role: "" },
+        collaborators: [],
+        ...partial,
+      });
+    }
+
+    function normalizeCollab(c = {}) {
+      return {
+        id: c.id || uid(),
+        name: (c.name || "").trim(),
+        role: (c.role || "").trim(),
+        workContent: (c.workContent || "").trim(),
+        satisfaction: Number(c.satisfaction) || 0,
+        leadNote: (c.leadNote || "").trim(),
+      };
+    }
+
+    function normalizeNode(n = {}) {
+      const lead = n.lead
+        ? { name: (n.lead.name || "").trim(), role: (n.lead.role || "").trim() }
+        : { name: (n.owner || "").trim(), role: (n.role || "").trim() };
+      return {
+        id: n.id || uid(),
+        date: n.date || "",
+        deliverable: (n.deliverable || "").trim(),
+        note: (n.note || "").trim(),
+        status: n.status || "pending",
+        delayReason: (n.delayReason || "").trim(),
+        lead,
+        collaborators: Array.isArray(n.collaborators) ? n.collaborators.map(normalizeCollab) : [],
+      };
+    }
+
+    function normalizeTask(t = {}) {
+      return {
+        id: t.id || uid(),
+        title: t.title || "",
+        summary: t.summary || "",
+        owner: t.owner || "",
+        sealed: !!t.sealed,
+        createdAt: t.createdAt || new Date().toISOString(),
+        updatedAt: t.updatedAt || new Date().toISOString(),
+        nodes: sortNodes((t.nodes || []).map(normalizeNode)),
+      };
+    }
+
+    function leadName(node) {
+      return node?.lead?.name || "";
+    }
+
+    function peopleHay(node) {
+      return [
+        leadName(node),
+        node?.lead?.role,
+        ...(node?.collaborators || []).flatMap((c) => [c.name, c.role, c.workContent, c.leadNote]),
+      ].join(" ");
+    }
+
+    function emptyProject(partial = {}) {
+      return normalizeProject({
+        id: uid(),
+        name: "未命名项目",
+        summary: "",
+        createdAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString(),
+        filter: "all",
+        query: "",
+        tasks: [],
+        ...partial,
+      });
+    }
+
+    function normalizeProject(p = {}) {
+      return {
+        id: p.id || uid(),
+        name: (p.name || "未命名项目").trim() || "未命名项目",
+        summary: (p.summary || "").trim(),
+        createdAt: p.createdAt || new Date().toISOString(),
+        updatedAt: p.updatedAt || new Date().toISOString(),
+        filter: p.filter || "all",
+        query: p.query || "",
+        tasks: Array.isArray(p.tasks) ? p.tasks.map(normalizeTask) : [],
+      };
+    }
+
+    function normalizeWorkspace(raw) {
+      if (raw && Array.isArray(raw.projects)) {
+        const projects = raw.projects.map(normalizeProject);
+        if (!projects.length) {
+          const p = emptyProject({ name: "默认项目" });
+          return { version: 3, activeProjectId: p.id, projects: [p] };
+        }
+        const activeProjectId = projects.some((p) => p.id === raw.activeProjectId)
+          ? raw.activeProjectId
+          : projects[0].id;
+        return { version: 3, activeProjectId, projects };
+      }
+      if (Array.isArray(raw)) {
+        const p = emptyProject({
+          name: "默认项目",
+          summary: "由旧版任务列表自动迁移",
+          tasks: raw.map(normalizeTask),
+        });
+        return { version: 3, activeProjectId: p.id, projects: [p] };
+      }
+      return seedWorkspace();
+    }
+
+    function seedTasks() {
+      const t = today();
+      return [
+        normalizeTask({
+          title: "能力图闭环交付",
+          summary: "从摸路、缺口补跑到交付封存；节点内主责统筹、协作接单。",
+          owner: "项目组",
+          nodes: [
+            {
+              date: addDays(t, -7),
+              deliverable: "需求对齐纪要",
+              status: "done",
+              note: "确认范围边界与验收口径",
+              lead: { name: "产品", role: "范围锁定" },
+              collaborators: [
+                emptyCollab({ name: "业务", role: "场景补充", workContent: "整理一线场景清单", satisfaction: 4, leadNote: "覆盖完整" }),
+              ],
+            },
+            {
+              date: addDays(t, -3),
+              deliverable: "时间线原型",
+              status: "done",
+              note: "单页甘特演绎人责交付",
+              lead: { name: "设计", role: "交互与视觉" },
+              collaborators: [
+                emptyCollab({ name: "前端", role: "可行性评审", workContent: "评估组件与持久化方案", satisfaction: 5, leadNote: "方案可落地" }),
+              ],
+            },
+            {
+              date: t,
+              deliverable: "节点状态引擎",
+              status: "in_progress",
+              note: "主协分工 · 完成封存 · 延期留因",
+              lead: { name: "前端", role: "实现与持久化" },
+              collaborators: [
+                emptyCollab({ name: "测试", role: "用例设计", workContent: "覆盖延期/封存/多人分工路径", satisfaction: 0, leadNote: "" }),
+                emptyCollab({ name: "产品", role: "口径把关", workContent: "确认主责权限与评级字段", satisfaction: 0, leadNote: "" }),
+              ],
+            },
+            {
+              date: addDays(t, 5),
+              deliverable: "H5 验收包",
+              status: "pending",
+              note: "PC / 手机断点",
+              lead: { name: "测试", role: "双端走查" },
+              collaborators: [],
+            },
+            {
+              date: addDays(t, 10),
+              deliverable: "交付封存版",
+              status: "pending",
+              note: "按时间节点排序入库",
+              lead: { name: "项目组", role: "入库归档" },
+              collaborators: [],
+            },
+          ],
+        }),
+      ];
+    }
+
+    function seedWorkspace() {
+      const project = emptyProject({
+        name: "默认项目",
+        summary: "多项目共用本页；点进项目后管理时间线与分工。",
+        tasks: seedTasks(),
+      });
+      return { version: 3, activeProjectId: project.id, projects: [project] };
+    }
+
+    function loadMeta() {
+      try {
+        const raw = localStorage.getItem(META_KEY) || localStorage.getItem(LEGACY_META_KEY) || "{}";
+        return JSON.parse(raw) || {};
+      } catch { return {}; }
+    }
+    function saveMeta(patch) {
+      const next = { ...loadMeta(), ...patch };
+      localStorage.setItem(META_KEY, JSON.stringify(next));
+      return next;
+    }
+
+    function loadWorkspace() {
+      try {
+        let raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) {
+          for (const key of LEGACY_KEYS) {
+            const legacy = localStorage.getItem(key);
+            if (!legacy) continue;
+            const ws = normalizeWorkspace(JSON.parse(legacy));
+            saveLocal(ws);
+            return ws;
+          }
+          const data = seedWorkspace();
+          saveLocal(data);
+          return data;
+        }
+        return normalizeWorkspace(JSON.parse(raw));
+      } catch {
+        return seedWorkspace();
+      }
+    }
+
+    function saveLocal(data) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      saveMeta({ lastSavedAt: new Date().toISOString(), source: "localStorage" });
+    }
+
+    function openHandleDb(name = FILE_HANDLE_DB) {
+      return new Promise((resolve, reject) => {
+        const req = indexedDB.open(name, 1);
+        req.onupgradeneeded = () => {
+          const db = req.result;
+          if (!db.objectStoreNames.contains(FILE_HANDLE_STORE)) db.createObjectStore(FILE_HANDLE_STORE);
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+    async function storeFileHandle(handle) {
+      const db = await openHandleDb();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(FILE_HANDLE_STORE, "readwrite");
+        tx.objectStore(FILE_HANDLE_STORE).put(handle, "dataJson");
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => reject(tx.error);
+      });
+    }
+    async function readStoredFileHandle() {
+      for (const dbName of [FILE_HANDLE_DB, LEGACY_FILE_HANDLE_DB]) {
+        try {
+          const db = await openHandleDb(dbName);
+          const handle = await new Promise((resolve, reject) => {
+            const tx = db.transaction(FILE_HANDLE_STORE, "readonly");
+            const req = tx.objectStore(FILE_HANDLE_STORE).get("dataJson");
+            req.onsuccess = () => resolve(req.result || null);
+            req.onerror = () => reject(req.error);
+          });
+          if (handle) return handle;
+        } catch { /* try next */ }
+      }
+      return null;
+    }
+    async function clearStoredFileHandle() {
+      try {
+        const db = await openHandleDb();
+        return new Promise((resolve) => {
+          const tx = db.transaction(FILE_HANDLE_STORE, "readwrite");
+          tx.objectStore(FILE_HANDLE_STORE).delete("dataJson");
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => resolve();
+        });
+      } catch { /* ignore */ }
+    }
+    async function ensureFilePermission(handle, mode = "readwrite") {
+      if (!handle) return false;
+      const opts = { mode };
+      if ((await handle.queryPermission(opts)) === "granted") return true;
+      if ((await handle.requestPermission(opts)) === "granted") return true;
+      return false;
+    }
+    async function writeToBoundFile(data) {
+      if (!state.fileHandle) return false;
+      const ok = await ensureFilePermission(state.fileHandle, "readwrite");
+      if (!ok) return false;
+      const writable = await state.fileHandle.createWritable();
+      await writable.write(JSON.stringify(data, null, 2));
+      await writable.close();
+      saveMeta({ lastSavedAt: new Date().toISOString(), source: "file", fileName: state.fileHandle.name || "data.json" });
+      return true;
+    }
+    async function loadFromBoundFile(handle) {
+      const ok = await ensureFilePermission(handle, "readwrite");
+      if (!ok) return null;
+      const file = await handle.getFile();
+      const text = await file.text();
+      if (!text.trim()) return seedWorkspace();
+      return normalizeWorkspace(JSON.parse(text));
+    }
+
+    function sortNodes(nodes) {
+      return [...nodes].sort((a, b) => (a.date || "").localeCompare(b.date || "") || (a.deliverable || "").localeCompare(b.deliverable || ""));
+    }
+
+    function taskStatus(task) {
+      if (task.sealed) return "sealed";
+      const nodes = task.nodes || [];
+      if (nodes.some((n) => n.status === "delayed")) return "delayed";
+      if (nodes.length && nodes.every((n) => n.status === "done")) return "done";
+      if (nodes.some((n) => n.status === "in_progress" || n.status === "done")) return "in_progress";
+      return "pending";
+    }
+
+    function progress(task) {
+      const nodes = task.nodes || [];
+      if (!nodes.length) return { done: 0, total: 0, pct: 0 };
+      const done = nodes.filter((n) => n.status === "done").length;
+      return { done, total: nodes.length, pct: Math.round((done / nodes.length) * 100) };
+    }
+
+    function canSeal(task) {
+      const nodes = task.nodes || [];
+      return nodes.length > 0 && nodes.every((n) => n.status === "done");
+    }
+
+    const GRID_MAX = 16; // 4×4
+    const GRID_COLS_MAX = 4;
+
+    let state = {
+      workspace: loadWorkspace(),
+      view: "home", // home | project
+      editingTaskId: null,
+      editingNode: null,
+      editingProjectId: null,
+      draft: null,
+      fileHandle: null,
+      actAsLead: false,
+      hasDataFile: false,
+    };
+
+    Object.defineProperty(state, "tasks", {
+      get() {
+        const p = currentProject();
+        return p ? p.tasks : [];
+      },
+      set(v) {
+        const p = currentProject();
+        if (p) p.tasks = Array.isArray(v) ? v : [];
+      },
+    });
+
+    function currentProject() {
+      const ws = state.workspace;
+      return (ws.projects || []).find((p) => p.id === ws.activeProjectId) || ws.projects[0] || null;
+    }
+
+    function ensureActiveProject() {
+      const ws = state.workspace;
+      if (!ws.projects.length) {
+        const p = emptyProject({ name: "默认项目" });
+        ws.projects = [p];
+        ws.activeProjectId = p.id;
+      } else if (!ws.projects.some((p) => p.id === ws.activeProjectId)) {
+        ws.activeProjectId = ws.projects[0].id;
+      }
+      return currentProject();
+    }
+
+    const el = {
+      viewHome: document.getElementById("viewHome"),
+      viewProject: document.getElementById("viewProject"),
+      projectGrid: document.getElementById("projectGrid"),
+      projectDetail: document.getElementById("projectDetail"),
+      heroTitle: document.getElementById("heroTitle"),
+      overlay: document.getElementById("overlay"),
+      drawer: document.getElementById("drawer"),
+      drawerTitle: document.getElementById("drawerTitle"),
+      drawerBody: document.getElementById("drawerBody"),
+      nodeModal: document.getElementById("nodeModal"),
+      projectModal: document.getElementById("projectModal"),
+      toast: document.getElementById("toast"),
+      delayFields: document.getElementById("delayFields"),
+      importFile: document.getElementById("importFile"),
+      persistText: document.getElementById("persistText"),
+      persistDot: document.getElementById("persistDot"),
+      btnBindFile: document.getElementById("btnBindFile"),
+      nmCollabList: document.getElementById("nmCollabList"),
+      nmActAsLead: document.getElementById("nmActAsLead"),
+      btnAddCollab: document.getElementById("btnAddCollab"),
+    };
+
+    function projectPulse(project) {
+      const tasks = project.tasks || [];
+      const delayed = tasks.filter((t) => taskStatus(t) === "delayed").length;
+      const sealed = tasks.filter((t) => t.sealed).length;
+      const active = tasks.filter((t) => !t.sealed && taskStatus(t) !== "done").length;
+      if (delayed) return { label: "有延期", pill: "pill-delayed" };
+      if (tasks.length && sealed === tasks.length) return { label: "已封存", pill: "pill-sealed" };
+      if (active) return { label: "进行中", pill: "pill-active" };
+      if (tasks.length && tasks.every((t) => taskStatus(t) === "done")) return { label: "已完成", pill: "pill-done" };
+      return { label: "待开始", pill: "pill-pending" };
+    }
+
+    let toastTimer;
+    function toast(msg) {
+      el.toast.textContent = msg;
+      el.toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.toast.classList.remove("show"), 2200);
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#39;");
+    }
+
+    function fmtTime(iso) {
+      if (!iso) return "尚未写入";
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return "尚未写入";
+      const pad = (n) => String(n).padStart(2, "0");
+      return `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
+    }
+
+    function pageDirKey() {
+      return String(location.pathname || "").replace(/[^/]+$/, "");
+    }
+
+    function rememberWarehouseExists(exists = true) {
+      saveMeta({
+        warehouseExists: !!exists,
+        warehouseDir: pageDirKey(),
+        warehousePage: location.pathname || "",
+      });
+    }
+
+    function updatePersistUi(extra = "") {
+      const meta = loadMeta();
+      const bound = !!state.fileHandle;
+      const name = meta.fileName || state.fileHandle?.name || "data.json";
+      const when = fmtTime(meta.lastSavedAt);
+      const fileProto = location.protocol === "file:";
+      const needAction = !state.hasDataFile && !bound;
+      el.persistDot.classList.toggle("warn", needAction);
+      el.btnBindFile.hidden = !needAction;
+      el.btnBindFile.style.display = needAction ? "" : "none";
+      // file:// 下常读不到同目录文件：改为「连接数仓」；HTTP 下确认没有才「新建数仓」
+      el.btnBindFile.textContent = fileProto ? "连接数仓" : "新建数仓";
+      if (bound) {
+        el.persistText.innerHTML = `<strong>双写已开启</strong> · 浏览器 + ${escapeHtml(name)} · 最近保存 ${when}${extra ? " · " + escapeHtml(extra) : ""}`;
+      } else if (!state.hasDataFile && fileProto) {
+        el.persistText.innerHTML = `<strong>本地打开受限</strong> · 浏览器禁止直接读取同目录 data.json，请点「连接数仓」选中该文件${extra ? " · " + escapeHtml(extra) : ""}`;
+      } else if (!state.hasDataFile) {
+        el.persistText.innerHTML = `<strong>尚未建立数仓</strong> · 点击「新建数仓」生成同目录 data.json${extra ? " · " + escapeHtml(extra) : ""}`;
+      } else {
+        el.persistText.innerHTML = `<strong>数仓已就绪</strong> · data.json 存在 · 浏览器最近保存 ${when}${extra ? " · " + escapeHtml(extra) : ""}`;
+      }
+    }
+
+    function probeDataJsonOnce() {
+      const url = new URL("data.json", window.location.href).href;
+      return new Promise((resolve) => {
+        const xhr = new XMLHttpRequest();
+        xhr.open("GET", url, true);
+        xhr.onload = () => {
+          // file:// 成功时常见 status === 0
+          const httpOk = xhr.status >= 200 && xhr.status < 300;
+          const fileOk = location.protocol === "file:" && xhr.status === 0 && typeof xhr.responseText === "string";
+          if (!httpOk && !fileOk) {
+            resolve({ ok: false, text: "" });
+            return;
+          }
+          resolve({ ok: true, text: xhr.responseText || "" });
+        };
+        xhr.onerror = () => resolve({ ok: false, text: "" });
+        try { xhr.send(); } catch { resolve({ ok: false, text: "" }); }
+      });
+    }
+
+    async function detectDataFile() {
+      let found = false;
+      let text = "";
+
+      try {
+        const url = new URL("data.json", window.location.href);
+        const res = await fetch(url.href, { cache: "no-store", method: "GET" });
+        if (res.ok) {
+          found = true;
+          text = await res.text();
+        }
+      } catch { /* file:// 常会进这里 */ }
+
+      if (!found) {
+        const probed = await probeDataJsonOnce();
+        found = probed.ok;
+        text = probed.text || "";
+      }
+
+      // 仍失败时：同目录曾确认过存在，则信任（解决 file:// 误报）
+      if (!found) {
+        const meta = loadMeta();
+        if (meta.warehouseExists && meta.warehouseDir === pageDirKey()) {
+          found = true;
+        }
+      }
+
+      state.hasDataFile = found;
+      if (found) rememberWarehouseExists(true);
+
+      // 能读到内容则尽量用磁盘数仓校准（空壳不覆盖本地已有项目）
+      if (text.trim()) {
+        try {
+          const disk = normalizeWorkspace(JSON.parse(text));
+          const diskHas = (disk.projects || []).some((p) => (p.tasks || []).length > 0) || (disk.projects || []).length > 0;
+          const localHas = (state.workspace.projects || []).some((p) => (p.tasks || []).length > 0);
+          if (diskHas && !localHas) {
+            state.workspace = disk;
+            saveLocal(state.workspace);
+          }
+        } catch { /* ignore bad json */ }
+      }
+
+      updatePersistUi();
+    }
+
+    async function createDataWarehouse() {
+      try {
+        if (window.showSaveFilePicker) {
+          const handle = await window.showSaveFilePicker({
+            suggestedName: "data.json",
+            types: [{ description: "JSON", accept: { "application/json": [".json"] } }],
+          });
+          const ok = await ensureFilePermission(handle, "readwrite");
+          if (!ok) { toast("未获得文件写权限"); return; }
+          state.fileHandle = handle;
+          await storeFileHandle(handle);
+          state.hasDataFile = true;
+          rememberWarehouseExists(true);
+          saveMeta({ fileName: handle.name || "data.json", bound: true });
+          await writeToBoundFile(state.workspace);
+          updatePersistUi("数仓已创建");
+          toast("数仓 data.json 已创建并绑定");
+          return;
+        }
+        const blob = new Blob([JSON.stringify(state.workspace, null, 2)], { type: "application/json" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "data.json";
+        a.click();
+        URL.revokeObjectURL(a.href);
+        state.hasDataFile = true;
+        rememberWarehouseExists(true);
+        updatePersistUi();
+        toast("已下载 data.json，请放到本页面同目录后刷新");
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+        console.warn(err);
+        toast("新建数仓失败");
+      }
+    }
+
+    async function onWarehouseClick() {
+      if (state.hasDataFile || state.fileHandle) return;
+      // file://：优先连接已有 data.json；HTTP：新建
+      if (location.protocol === "file:") {
+        await bindDataFile();
+        return;
+      }
+      await createDataWarehouse();
+    }
+
+    async function persist() {
+      ensureActiveProject();
+      saveLocal(state.workspace);
+      let fileOk = false;
+      if (state.fileHandle) {
+        try { fileOk = await writeToBoundFile(state.workspace); }
+        catch (err) { console.warn(err); toast("磁盘写入失败，已保留浏览器副本"); }
+      }
+      updatePersistUi(fileOk ? "已同步磁盘" : "");
+      render();
+    }
+
+    async function bindDataFile() {
+      if (!window.showOpenFilePicker) {
+        toast("当前浏览器不支持绑定文件，请用导出/导入");
+        return;
+      }
+      try {
+        const handles = await window.showOpenFilePicker({
+          multiple: false,
+          types: [{ description: "JSON", accept: { "application/json": [".json"] } }],
+        });
+        const handle = handles[0];
+        if (!handle) return;
+        const ok = await ensureFilePermission(handle, "readwrite");
+        if (!ok) { toast("未获得文件读写权限"); return; }
+        let fromFile = null;
+        try { fromFile = await loadFromBoundFile(handle); }
+        catch { toast("读取 data.json 失败"); return; }
+        state.fileHandle = handle;
+        state.hasDataFile = true;
+        rememberWarehouseExists(true);
+        await storeFileHandle(handle);
+        saveMeta({ fileName: handle.name || "data.json", bound: true });
+        const localEmpty = !state.workspace.projects.some((p) => (p.tasks || []).length);
+        const fileHasData = (fromFile?.projects || []).some((p) => (p.tasks || []).length) || (fromFile?.projects || []).length > 1;
+        if (fileHasData && (localEmpty || confirm("检测到文件中有数据。\n确定：用文件覆盖当前页面\n取消：用当前页面覆盖文件"))) {
+          state.workspace = normalizeWorkspace(fromFile);
+          saveLocal(state.workspace);
+          toast("已从 data.json 载入");
+        } else {
+          await writeToBoundFile(state.workspace);
+          toast("已绑定并写入 data.json");
+        }
+        updatePersistUi();
+        render();
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+        console.warn(err);
+        toast("绑定失败");
+      }
+    }
+
+    async function restoreBoundFile() {
+      const handle = await readStoredFileHandle();
+      if (!handle) { updatePersistUi(); return; }
+      const ok = await ensureFilePermission(handle, "readwrite");
+      if (!ok) {
+        await clearStoredFileHandle();
+        state.fileHandle = null;
+        updatePersistUi("上次绑定需重新授权");
+        return;
+      }
+      state.fileHandle = handle;
+      state.hasDataFile = true;
+      saveMeta({ fileName: handle.name || "data.json", bound: true });
+      updatePersistUi("已恢复绑定");
+    }
+
+    function filteredTasks(project = currentProject()) {
+      if (!project) return [];
+      const q = (project.query || "").trim().toLowerCase();
+      const filter = project.filter || "all";
+      return (project.tasks || [])
+        .map((t) => normalizeTask(t))
+        .filter((t) => {
+          const st = taskStatus(t);
+          if (filter === "active" && (t.sealed || st === "done" || st === "sealed")) return false;
+          if (filter === "delayed" && st !== "delayed") return false;
+          if (filter === "sealed" && !t.sealed) return false;
+          if (!q) return true;
+          const hay = [
+            t.title, t.summary, t.owner,
+            ...(t.nodes || []).flatMap((n) => [n.deliverable, n.note, n.delayReason, peopleHay(n)]),
+          ].join(" ").toLowerCase();
+          return hay.includes(q);
+        })
+        .sort((a, b) => {
+          if (a.sealed !== b.sealed) return a.sealed ? 1 : -1;
+          const aDate = (a.nodes[0] && a.nodes[0].date) || "";
+          const bDate = (b.nodes[0] && b.nodes[0].date) || "";
+          return aDate.localeCompare(bDate);
+        });
+    }
+
+    function renderStats(statsEl, project) {
+      if (!statsEl || !project) return;
+      const all = project.tasks || [];
+      const sealed = all.filter((t) => t.sealed).length;
+      const delayed = all.filter((t) => taskStatus(t) === "delayed").length;
+      const active = all.filter((t) => !t.sealed && taskStatus(t) !== "done").length;
+      const collabs = all.reduce((s, t) => s + (t.nodes || []).reduce((x, n) => x + (n.collaborators || []).length, 0), 0);
+      statsEl.innerHTML = `
+        <div class="stat"><b>${all.length}</b><span>任务总数</span></div>
+        <div class="stat"><b>${active}</b><span>进行中</span></div>
+        <div class="stat"><b>${delayed}</b><span>含延期</span></div>
+        <div class="stat"><b>${sealed}</b><span>已封存 · ${collabs} 协作位</span></div>
+      `;
+    }
+
+    function renderPeopleBlock(n) {
+      const lead = n.lead || { name: "", role: "" };
+      const collabs = n.collaborators || [];
+      return `
+        <span class="person-row">
+          <span class="avatar" style="background:${avatarColor(lead.name)}">${escapeHtml(initial(lead.name))}</span>
+          <span class="meta">
+            <span class="tag tag-lead">主责</span>
+            <span class="name">${escapeHtml(lead.name || "未指定")}${lead.role ? " · " + escapeHtml(lead.role) : ""}</span>
+          </span>
+        </span>
+        ${collabs.length ? `
+          <span class="collab-stack">
+            ${collabs.map((c) => `
+              <span class="person-row">
+                <span class="avatar" style="background:${avatarColor(c.name)}">${escapeHtml(initial(c.name))}</span>
+                <span class="meta">
+                  <span class="tag tag-collab">协作</span>
+                  <span class="name">${escapeHtml(c.name || "未指定")}${c.role ? " · " + escapeHtml(c.role) : ""}</span>
+                  ${c.workContent ? `<span style="display:block;font-size:11px;color:var(--ink-soft)">${escapeHtml(c.workContent)}</span>` : ""}
+                  ${c.satisfaction ? `<span class="stars" title="${SATISFACTION.find((s) => s.value === c.satisfaction)?.label || ""}">${stars(c.satisfaction)}</span>` : ""}
+                </span>
+              </span>
+            `).join("")}
+          </span>
+        ` : `<span class="node-note">暂无协作人</span>`}
+      `;
+    }
+
+    function renderBoard(boardEl, project) {
+      if (!boardEl || !project) return;
+      const tasks = filteredTasks(project);
+      if (!tasks.length) {
+        boardEl.innerHTML = `
+          <div class="empty">
+            <strong>本项目暂无匹配任务</strong>
+            可新建任务，或切换筛选条件。
+          </div>`;
+        return;
+      }
+
+      boardEl.innerHTML = tasks.map((task, idx) => {
+        const st = taskStatus(task);
+        const pg = progress(task);
+        const nodes = task.nodes;
+        return `
+          <article class="task ${task.sealed ? "sealed" : ""}" style="animation-delay:${Math.min(idx * 0.04, 0.24)}s" data-id="${task.id}">
+            <div class="task-head">
+              <div class="task-title-wrap">
+                <h3 class="task-title">${escapeHtml(task.title)}</h3>
+                <div class="task-meta">
+                  <span class="pill ${STATUS[st].pill}">${STATUS[st].label}</span>
+                  <span>任务总责 ${escapeHtml(task.owner || "未指定")}</span>
+                  <span>${nodes.length} 个节点</span>
+                </div>
+                ${task.summary ? `<div style="color:var(--ink-soft);font-size:13px;line-height:1.45;max-width:min(72ch,100%)">${escapeHtml(task.summary)}</div>` : ""}
+              </div>
+              <div class="task-actions">
+                ${!task.sealed ? `<button class="btn btn-ghost btn-sm" data-act="add-node" type="button">+ 节点</button>` : ""}
+                ${!task.sealed && canSeal(task) ? `<button class="btn btn-primary btn-sm" data-act="seal" type="button">入库封存</button>` : ""}
+                ${task.sealed ? `<button class="btn btn-ghost btn-sm" data-act="unseal" type="button">解除封存</button>` : ""}
+                <button class="btn btn-ghost btn-sm" data-act="edit" type="button">${task.sealed ? "查看" : "编辑任务"}</button>
+              </div>
+            </div>
+            <div class="timeline-wrap">
+              <div class="timeline">
+                <div class="rail"><div class="rail-progress" style="width:${pg.pct}%"></div></div>
+                <div class="nodes">
+                  ${nodes.map((n) => `
+                    <button class="node" type="button" data-act="edit-node" data-node="${n.id}" data-status="${n.status}" title="点击编辑节点与分工">
+                      <span class="node-dot" aria-hidden="true"></span>
+                      <span class="node-card">
+                        <span class="node-date">${fmtDateLong(n.date)}</span>
+                        <span class="node-deliverable">${escapeHtml(n.deliverable || "未命名交付")}</span>
+                        ${renderPeopleBlock(n)}
+                        ${n.note ? `<span class="node-note">${escapeHtml(n.note)}</span>` : ""}
+                        ${n.status === "delayed" && n.delayReason ? `<span class="node-note" style="color:var(--warn)">延期：${escapeHtml(n.delayReason)}</span>` : ""}
+                        <span class="node-status-label">${STATUS[n.status]?.label || n.status}</span>
+                      </span>
+                    </button>
+                  `).join("")}
+                </div>
+              </div>
+            </div>
+            <div class="task-foot">
+              <span class="progress-text">进度 ${pg.done}/${pg.total} · ${pg.pct}%</span>
+              <span>更新于 ${fmtDateLong((task.updatedAt || "").slice(0, 10))}</span>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function setView(view) {
+      state.view = view === "project" ? "project" : "home";
+      document.body.setAttribute("data-view", state.view);
+      el.viewHome.classList.toggle("active", state.view === "home");
+      el.viewProject.classList.toggle("active", state.view === "project");
+      el.viewHome.hidden = state.view !== "home";
+      el.viewProject.hidden = state.view !== "project";
+      const persistBar = document.getElementById("persistBar");
+      if (persistBar) persistBar.hidden = state.view !== "home";
+    }
+
+    function enterProject(projectId) {
+      if (!state.workspace.projects.some((p) => p.id === projectId)) return;
+      state.workspace.activeProjectId = projectId;
+      setView("project");
+      persist();
+    }
+
+    function backToHome() {
+      setView("home");
+      closeDrawer();
+      closeNodeModal();
+      persist();
+    }
+
+    function gridColCap() {
+      if (window.matchMedia("(max-width: 480px)").matches) return Math.min(2, GRID_COLS_MAX);
+      if (window.matchMedia("(max-width: 760px)").matches) return Math.min(3, GRID_COLS_MAX);
+      return GRID_COLS_MAX;
+    }
+
+    function renderHomeGrid() {
+      const projects = state.workspace.projects || [];
+      const showAdd = projects.length < GRID_MAX;
+      const cellCount = projects.length + (showAdd ? 1 : 0);
+      const cols = Math.min(gridColCap(), Math.max(1, cellCount));
+      el.projectGrid.style.setProperty("--grid-cols", String(cols));
+
+      const cards = projects.slice(0, GRID_MAX).map((p, idx) => {
+        const pulse = projectPulse(p);
+        const taskCount = (p.tasks || []).length;
+        const nodeCount = (p.tasks || []).reduce((s, t) => s + (t.nodes || []).length, 0);
+        return `
+          <button class="project-card" type="button" data-enter-project="${p.id}">
+            <div class="project-card-top">
+              <span class="project-card-index">${String(idx + 1).padStart(2, "0")}</span>
+              <span class="project-card-edit" data-edit-project="${p.id}" title="编辑项目" role="button">✎</span>
+            </div>
+            <div>
+              <h3>${escapeHtml(p.name)}</h3>
+              <p class="project-card-summary">${escapeHtml(p.summary || "暂无简介，进入后可补充与编排任务。")}</p>
+            </div>
+            <div class="project-card-foot">
+              <span class="pill ${pulse.pill}">${pulse.label}</span>
+              <span>${taskCount} 任务</span>
+              <span>${nodeCount} 节点</span>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      const addCard = showAdd ? `
+        <button class="project-card project-card-add" type="button" id="btnGridNewProject">
+          <span class="plus">+</span>
+          <strong>新增项目</strong>
+        </button>
+      ` : "";
+
+      el.projectGrid.innerHTML = `${cards}${addCard}`;
+    }
+
+    function renderProjectDetail() {
+      const project = ensureActiveProject();
+      if (!project) {
+        el.projectDetail.innerHTML = `<div class="empty"><strong>还没有项目</strong>请返回列表新增。</div>`;
+        return;
+      }
+      el.heroTitle.textContent = project.name;
+
+      el.projectDetail.innerHTML = `
+        <div class="project-pane" data-project-pane="${project.id}">
+          <div class="project-pane-head">
+            <div>
+              <h2>${escapeHtml(project.name)}</h2>
+              <p>${escapeHtml(project.summary || "暂无简介 · 可点「编辑项目」补充")}</p>
+            </div>
+            <button class="btn btn-ghost btn-sm" type="button" data-edit-project="${project.id}">编辑项目</button>
+          </div>
+          <div class="stats" data-stats></div>
+          <div class="toolbar">
+            <input class="search" data-search type="search" placeholder="搜索本项目任务 / 主责 / 协作 / 交付物…" value="${escapeHtml(project.query || "")}" />
+            <div class="chips" data-filters>
+              <button class="chip ${(project.filter || "all") === "all" ? "active" : ""}" data-filter="all" type="button">全部</button>
+              <button class="chip ${project.filter === "active" ? "active" : ""}" data-filter="active" type="button">进行中</button>
+              <button class="chip ${project.filter === "delayed" ? "active" : ""}" data-filter="delayed" type="button">有延期</button>
+              <button class="chip ${project.filter === "sealed" ? "active" : ""}" data-filter="sealed" type="button">已封存</button>
+            </div>
+          </div>
+          <main class="board" data-board></main>
+        </div>
+      `;
+      renderStats(el.projectDetail.querySelector("[data-stats]"), project);
+      renderBoard(el.projectDetail.querySelector("[data-board]"), project);
+    }
+
+    function openProjectModal(projectId = null) {
+      if (!projectId && (state.workspace.projects || []).length >= GRID_MAX) {
+        toast(`最多 ${GRID_MAX} 个项目（4×4）`);
+        return;
+      }
+      state.editingProjectId = projectId;
+      const project = projectId
+        ? state.workspace.projects.find((p) => p.id === projectId)
+        : null;
+      document.getElementById("projectModalTitle").textContent = project ? "编辑项目" : "新增项目";
+      document.getElementById("pmName").value = project?.name || "";
+      document.getElementById("pmSummary").value = project?.summary || "";
+      document.getElementById("btnDeleteProject").hidden = !project || state.workspace.projects.length <= 1;
+      el.projectModal.classList.add("open");
+      el.overlay.classList.add("open");
+      el.projectModal.setAttribute("aria-hidden", "false");
+      document.getElementById("pmName").focus();
+    }
+
+    function closeProjectModal() {
+      el.projectModal.classList.remove("open");
+      el.projectModal.setAttribute("aria-hidden", "true");
+      state.editingProjectId = null;
+      if (!el.drawer.classList.contains("open") && !el.nodeModal.classList.contains("open")) {
+        el.overlay.classList.remove("open");
+      }
+    }
+
+    function saveProjectModal() {
+      const name = document.getElementById("pmName").value.trim();
+      const summary = document.getElementById("pmSummary").value.trim();
+      if (!name) { toast("请填写项目名称"); return; }
+
+      if (state.editingProjectId) {
+        const project = state.workspace.projects.find((p) => p.id === state.editingProjectId);
+        if (!project) return;
+        project.name = name;
+        project.summary = summary;
+        project.updatedAt = new Date().toISOString();
+        toast("项目已更新");
+        closeProjectModal();
+        persist();
+      } else {
+        if ((state.workspace.projects || []).length >= GRID_MAX) {
+          toast(`最多 ${GRID_MAX} 个项目（4×4）`);
+          return;
+        }
+        const project = emptyProject({ name, summary, tasks: [] });
+        state.workspace.projects.push(project);
+        state.workspace.activeProjectId = project.id;
+        toast("项目已加入宫格");
+        closeProjectModal();
+        setView("home");
+        persist();
+      }
+    }
+
+    function deleteProjectFromModal() {
+      if (!state.editingProjectId) return;
+      if (state.workspace.projects.length <= 1) {
+        toast("至少保留一个项目");
+        return;
+      }
+      if (!confirm("确定删除该项目及其全部任务？此操作不可撤销。")) return;
+      const id = state.editingProjectId;
+      state.workspace.projects = state.workspace.projects.filter((p) => p.id !== id);
+      if (state.workspace.activeProjectId === id) {
+        state.workspace.activeProjectId = state.workspace.projects[0].id;
+        setView("home");
+      }
+      closeProjectModal();
+      persist();
+      toast("项目已删除");
+    }
+
+    function render() {
+      setView(state.view);
+      if (state.view === "home") {
+        el.heroTitle.textContent = "项目列表";
+        renderHomeGrid();
+      } else {
+        renderProjectDetail();
+      }
+    }
+
+    /* ——— Drawer ——— */
+    function openDrawer(taskId) {
+      const task = taskId
+        ? structuredClone(normalizeTask(state.tasks.find((t) => t.id === taskId)))
+        : normalizeTask({
+            title: "",
+            summary: "",
+            owner: "",
+            nodes: [emptyNode({ lead: { name: "", role: "" } })],
+          });
+      if (!task || (taskId && !state.tasks.find((t) => t.id === taskId))) return;
+      state.editingTaskId = task.id;
+      state.draft = task;
+      el.drawerTitle.textContent = taskId ? (task.sealed ? "查看任务" : "编辑任务") : "新建任务";
+      paintDrawer();
+      el.drawer.classList.add("open");
+      el.overlay.classList.add("open");
+      el.drawer.setAttribute("aria-hidden", "false");
+      document.getElementById("btnDeleteTask").hidden = !taskId || !!task.sealed;
+      document.getElementById("btnSaveTask").hidden = !!task.sealed;
+    }
+
+    function paintDrawer() {
+      const t = state.draft;
+      const locked = !!t.sealed;
+      el.drawerBody.innerHTML = `
+        <div class="field">
+          <label for="dfTitle">任务名称</label>
+          <input id="dfTitle" value="${escapeHtml(t.title)}" ${locked ? "disabled" : ""} placeholder="例如：能力图闭环交付" />
+        </div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="dfOwner">任务总责</label>
+            <input id="dfOwner" value="${escapeHtml(t.owner || "")}" ${locked ? "disabled" : ""} placeholder="整条任务的总负责人" />
+          </div>
+          <div class="field">
+            <label>当前状态</label>
+            <input value="${STATUS[taskStatus(t)].label}" disabled />
+          </div>
+        </div>
+        <div class="field">
+          <label for="dfSummary">任务简介</label>
+          <textarea id="dfSummary" ${locked ? "disabled" : ""} placeholder="一句话说明目标与边界…">${escapeHtml(t.summary || "")}</textarea>
+        </div>
+        <div class="hint">节点内再设「主负责人 + 协作负责人」。细分工、评级请点时间线上的节点进入分工台。</div>
+        <div class="nodes-editor">
+          ${t.nodes.map((n, i) => `
+            <div class="node-edit-row" data-node-id="${n.id}">
+              <div class="node-edit-top">
+                <strong>节点 ${i + 1} · ${fmtDate(n.date)} · 主责 ${escapeHtml(leadName(n) || "未指定")}</strong>
+                <div style="display:flex;gap:6px;flex-wrap:wrap">
+                  ${!locked ? `<button class="btn btn-ghost btn-sm" data-open-node="${n.id}" type="button">分工台</button>` : ""}
+                  ${!locked ? `<button class="btn btn-danger btn-sm" data-remove-node="${n.id}" type="button">移除</button>` : ""}
+                </div>
+              </div>
+              <div class="grid-2">
+                <div class="field">
+                  <label>时间</label>
+                  <input type="date" data-k="date" value="${escapeHtml(n.date || "")}" ${locked ? "disabled" : ""} />
+                </div>
+                <div class="field">
+                  <label>状态</label>
+                  <select data-k="status" ${locked ? "disabled" : ""}>
+                    ${["pending", "in_progress", "done", "delayed"].map((s) => `<option value="${s}" ${n.status === s ? "selected" : ""}>${STATUS[s].label}</option>`).join("")}
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label>交付成果</label>
+                <input data-k="deliverable" value="${escapeHtml(n.deliverable || "")}" ${locked ? "disabled" : ""} />
+              </div>
+              <div class="grid-2">
+                <div class="field">
+                  <label>主负责人</label>
+                  <input data-k="leadName" value="${escapeHtml(n.lead?.name || "")}" ${locked ? "disabled" : ""} />
+                </div>
+                <div class="field">
+                  <label>主责职责</label>
+                  <input data-k="leadRole" value="${escapeHtml(n.lead?.role || "")}" ${locked ? "disabled" : ""} />
+                </div>
+              </div>
+              <div style="font-size:12px;color:var(--ink-soft)">协作 ${ (n.collaborators || []).length } 人${(n.collaborators || []).length ? "：" + escapeHtml((n.collaborators || []).map((c) => c.name || "?").join("、")) : ""}</div>
+            </div>
+          `).join("")}
+        </div>
+        ${!locked ? `<button class="btn btn-ghost btn-sm" id="btnAddNodeInDrawer" type="button" style="justify-self:start">+ 添加节点</button>` : ""}
+      `;
+
+      if (!locked) {
+        el.drawerBody.querySelector("#dfTitle").addEventListener("input", (e) => { state.draft.title = e.target.value; });
+        el.drawerBody.querySelector("#dfOwner").addEventListener("input", (e) => { state.draft.owner = e.target.value; });
+        el.drawerBody.querySelector("#dfSummary").addEventListener("input", (e) => { state.draft.summary = e.target.value; });
+        el.drawerBody.querySelectorAll(".node-edit-row").forEach((row) => {
+          const id = row.getAttribute("data-node-id");
+          const node = state.draft.nodes.find((n) => n.id === id);
+          row.querySelectorAll("[data-k]").forEach((input) => {
+            input.addEventListener("input", () => {
+              const k = input.getAttribute("data-k");
+              if (k === "leadName") node.lead.name = input.value;
+              else if (k === "leadRole") node.lead.role = input.value;
+              else node[k] = input.value;
+              if (k === "date") {
+                state.draft.nodes = sortNodes(state.draft.nodes);
+                paintDrawer();
+              }
+            });
+          });
+          const openBtn = row.querySelector("[data-open-node]");
+          if (openBtn) openBtn.addEventListener("click", () => {
+            // 先把 draft 暂存到 tasks 镜像，再开 modal 编辑该节点
+            syncDraftIntoTasksTemp();
+            openNodeModal(state.draft.id, id, { fromDraft: true });
+          });
+          const rm = row.querySelector("[data-remove-node]");
+          if (rm) rm.addEventListener("click", () => {
+            if (state.draft.nodes.length <= 1) { toast("至少保留一个节点"); return; }
+            state.draft.nodes = state.draft.nodes.filter((n) => n.id !== id);
+            paintDrawer();
+          });
+        });
+        const addBtn = document.getElementById("btnAddNodeInDrawer");
+        if (addBtn) addBtn.addEventListener("click", () => {
+          state.draft.nodes.push(emptyNode({ lead: { name: state.draft.owner || "", role: "" } }));
+          state.draft.nodes = sortNodes(state.draft.nodes);
+          paintDrawer();
+        });
+      }
+    }
+
+    function syncDraftIntoTasksTemp() {
+      if (!state.draft) return;
+      const idx = state.tasks.findIndex((t) => t.id === state.draft.id);
+      const copy = structuredClone(state.draft);
+      if (idx >= 0) state.tasks[idx] = copy;
+      else state.tasks.unshift(copy);
+    }
+
+    function closeDrawer() {
+      el.drawer.classList.remove("open");
+      el.overlay.classList.remove("open");
+      el.drawer.setAttribute("aria-hidden", "true");
+      state.editingTaskId = null;
+      state.draft = null;
+    }
+
+    function validateDraft(draft) {
+      if (!draft.title.trim()) return "请填写任务名称";
+      if (!draft.nodes.length) return "请至少添加一个节点";
+      for (const n of draft.nodes) {
+        if (!n.date) return "每个节点都需要时间";
+        if (!n.deliverable.trim()) return "每个节点都需要交付成果";
+        if (!leadName(n)) return `节点「${n.deliverable || "未命名"}」需要主负责人`;
+        if (n.status === "delayed") {
+          if (!leadName(n)) return "延期节点必须填写主负责人";
+          if (!n.delayReason.trim()) return "延期节点必须填写原因";
+        }
+        for (const c of n.collaborators || []) {
+          if (!c.name.trim()) return "协作负责人姓名不能为空";
+        }
+      }
+      return null;
+    }
+
+    function saveDraft() {
+      const err = validateDraft(state.draft);
+      if (err) { toast(err); return; }
+      ensureActiveProject();
+      state.draft.nodes = sortNodes(state.draft.nodes.map(normalizeNode));
+      state.draft.updatedAt = new Date().toISOString();
+      const idx = state.tasks.findIndex((t) => t.id === state.draft.id);
+      if (idx >= 0) state.tasks[idx] = structuredClone(state.draft);
+      else state.tasks.unshift(structuredClone(state.draft));
+      const project = currentProject();
+      if (project) project.updatedAt = new Date().toISOString();
+      persist();
+      closeDrawer();
+      toast("已保存");
+    }
+
+    /* ——— Node modal + collab desk ——— */
+    function paintCollabList() {
+      const draft = state.editingNode?.draft;
+      if (!draft) return;
+      const locked = state.editingNode.locked;
+      const canLeadEdit = state.actAsLead && !locked;
+      const list = draft.collaborators || [];
+
+      el.nmCollabList.innerHTML = list.length ? list.map((c, i) => `
+        <div class="collab-card" data-collab-id="${c.id}">
+          <header>
+            <strong>协作 ${i + 1}</strong>
+            ${!locked ? `<button class="btn btn-danger btn-sm" data-rm-collab="${c.id}" type="button" ${canLeadEdit ? "" : "disabled"}>移除</button>` : ""}
+          </header>
+          <div class="grid-2">
+            <div class="field">
+              <label>协作负责人</label>
+              <input data-ck="name" value="${escapeHtml(c.name)}" ${locked || !canLeadEdit ? "disabled" : ""} placeholder="姓名" />
+            </div>
+            <div class="field">
+              <label>职责简介</label>
+              <input data-ck="role" value="${escapeHtml(c.role)}" ${locked || !canLeadEdit ? "disabled" : ""} placeholder="例如：联调 / 文档" />
+            </div>
+          </div>
+          <div class="field ${canLeadEdit || locked ? "" : "locked-mask"}">
+            <label>主责安排的工作内容</label>
+            <textarea data-ck="workContent" ${locked || !canLeadEdit ? "disabled" : ""} placeholder="写清交付物、截止与验收点…">${escapeHtml(c.workContent)}</textarea>
+          </div>
+          <div class="field ${canLeadEdit || locked ? "" : "locked-mask"}">
+            <label>主责满意度评级</label>
+            <div class="rating-row">
+              ${SATISFACTION.map((s) => `
+                <button class="rate-btn ${c.satisfaction === s.value ? "active" : ""}" type="button" data-rate="${s.value}" ${locked || !canLeadEdit ? "disabled" : ""}>${s.label}</button>
+              `).join("")}
+            </div>
+          </div>
+          <div class="field ${canLeadEdit || locked ? "" : "locked-mask"}">
+            <label>主责对协作人备注</label>
+            <textarea data-ck="leadNote" ${locked || !canLeadEdit ? "disabled" : ""} placeholder="过程评价、风险、下次改进…">${escapeHtml(c.leadNote)}</textarea>
+          </div>
+        </div>
+      `).join("") : `<div class="hint">暂无协作人。主负责人勾选身份后可添加并安排工作。</div>`;
+
+      el.btnAddCollab.disabled = locked || !state.actAsLead;
+
+      el.nmCollabList.querySelectorAll(".collab-card").forEach((card) => {
+        const id = card.getAttribute("data-collab-id");
+        const collab = draft.collaborators.find((c) => c.id === id);
+        card.querySelectorAll("[data-ck]").forEach((input) => {
+          input.addEventListener("input", () => {
+            collab[input.getAttribute("data-ck")] = input.value;
+          });
+        });
+        card.querySelectorAll("[data-rate]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            if (!state.actAsLead || locked) return;
+            collab.satisfaction = Number(btn.getAttribute("data-rate"));
+            paintCollabList();
+          });
+        });
+        const rm = card.querySelector("[data-rm-collab]");
+        if (rm) rm.addEventListener("click", () => {
+          if (!state.actAsLead || locked) return;
+          draft.collaborators = draft.collaborators.filter((c) => c.id !== id);
+          paintCollabList();
+        });
+      });
+    }
+
+    function openNodeModal(taskId, nodeId, opts = {}) {
+      const task = state.tasks.find((t) => t.id === taskId) || state.draft;
+      if (!task) return;
+      let node = (task.nodes || []).find((n) => n.id === nodeId);
+      const isNew = nodeId === "__new__";
+      if (isNew) {
+        node = emptyNode({ lead: { name: task.owner || "", role: "" } });
+        state.editingNode = { taskId: task.id, nodeId: node.id, isNew: true, locked: !!task.sealed, draft: structuredClone(node), fromDraft: !!opts.fromDraft };
+      } else {
+        if (!node) return;
+        state.editingNode = { taskId: task.id, nodeId, isNew: false, locked: !!task.sealed, draft: structuredClone(normalizeNode(node)), fromDraft: !!opts.fromDraft };
+      }
+
+      const d = state.editingNode.draft;
+      state.actAsLead = false;
+      el.nmActAsLead.checked = false;
+
+      document.getElementById("nodeModalTitle").textContent = isNew ? "新增节点" : (task.sealed ? "查看节点" : "编辑节点 · 分工台");
+      document.getElementById("nmDeliverable").value = d.deliverable || "";
+      document.getElementById("nmDate").value = d.date || "";
+      document.getElementById("nmStatus").value = d.status || "pending";
+      document.getElementById("nmNote").value = d.note || "";
+      document.getElementById("nmLeadName").value = d.lead?.name || "";
+      document.getElementById("nmLeadRole").value = d.lead?.role || "";
+      document.getElementById("nmDelayReason").value = d.delayReason || "";
+      toggleDelayFields();
+
+      const locked = !!task.sealed;
+      ["nmDeliverable", "nmDate", "nmStatus", "nmNote", "nmLeadName", "nmLeadRole", "nmDelayReason"].forEach((id) => {
+        document.getElementById(id).disabled = locked;
+      });
+      el.nmActAsLead.disabled = locked;
+      document.getElementById("btnSaveNode").hidden = locked;
+      document.getElementById("btnDeleteNode").hidden = locked || isNew;
+
+      paintCollabList();
+      el.nodeModal.classList.add("open");
+      el.overlay.classList.add("open");
+      el.nodeModal.setAttribute("aria-hidden", "false");
+    }
+
+    function toggleDelayFields() {
+      el.delayFields.hidden = document.getElementById("nmStatus").value !== "delayed";
+    }
+
+    function closeNodeModal() {
+      el.nodeModal.classList.remove("open");
+      el.nodeModal.setAttribute("aria-hidden", "true");
+      const fromDraft = state.editingNode?.fromDraft;
+      state.editingNode = null;
+      state.actAsLead = false;
+      if (!el.drawer.classList.contains("open")) el.overlay.classList.remove("open");
+      if (fromDraft && state.draft) paintDrawer();
+    }
+
+    function collectNodeFromModal() {
+      const draft = state.editingNode.draft;
+      draft.deliverable = document.getElementById("nmDeliverable").value.trim();
+      draft.date = document.getElementById("nmDate").value;
+      draft.status = document.getElementById("nmStatus").value;
+      draft.note = document.getElementById("nmNote").value.trim();
+      draft.lead = {
+        name: document.getElementById("nmLeadName").value.trim(),
+        role: document.getElementById("nmLeadRole").value.trim(),
+      };
+      draft.delayReason = document.getElementById("nmDelayReason").value.trim();
+      draft.collaborators = (draft.collaborators || []).map(normalizeCollab);
+      return normalizeNode(draft);
+    }
+
+    function saveNodeModal() {
+      const task = state.tasks.find((t) => t.id === state.editingNode.taskId);
+      if (!task || task.sealed) return;
+      const draft = collectNodeFromModal();
+      if (!draft.date) { toast("请选择时间节点"); return; }
+      if (!draft.deliverable) { toast("请填写交付成果"); return; }
+      if (!draft.lead.name) { toast("请填写主负责人"); return; }
+      if (draft.status === "delayed") {
+        if (!draft.delayReason) { toast("延期须填写原因"); return; }
+      } else {
+        draft.delayReason = "";
+      }
+      for (const c of draft.collaborators) {
+        if (!c.name) { toast("协作负责人姓名不能为空"); return; }
+        if (c.satisfaction || c.leadNote || c.workContent) {
+          // 有主责字段内容时提示需以主责身份操作过——已由 UI 锁定，这里再兜底
+        }
+      }
+
+      if (state.editingNode.isNew) task.nodes.push(draft);
+      else {
+        const i = task.nodes.findIndex((n) => n.id === draft.id);
+        if (i >= 0) task.nodes[i] = draft;
+      }
+      task.nodes = sortNodes(task.nodes.map(normalizeNode));
+      task.updatedAt = new Date().toISOString();
+
+      if (state.draft && state.draft.id === task.id) {
+        state.draft = structuredClone(normalizeTask(task));
+      }
+
+      persist();
+      closeNodeModal();
+      toast("节点与分工已更新");
+    }
+
+    function deleteNodeModal() {
+      const task = state.tasks.find((t) => t.id === state.editingNode.taskId);
+      if (!task || task.sealed) return;
+      if (task.nodes.length <= 1) { toast("至少保留一个节点"); return; }
+      task.nodes = task.nodes.filter((n) => n.id !== state.editingNode.nodeId);
+      task.updatedAt = new Date().toISOString();
+      if (state.draft && state.draft.id === task.id) state.draft = structuredClone(normalizeTask(task));
+      persist();
+      closeNodeModal();
+      toast("节点已删除");
+    }
+
+    function sealTask(id) {
+      const task = state.tasks.find((t) => t.id === id);
+      if (!task) return;
+      if (!canSeal(task)) { toast("全部节点完成后方可封存"); return; }
+      task.nodes = sortNodes(task.nodes.map(normalizeNode));
+      task.sealed = true;
+      task.updatedAt = new Date().toISOString();
+      persist();
+      toast("已按时间节点入库封存");
+    }
+
+    function unsealTask(id) {
+      const task = state.tasks.find((t) => t.id === id);
+      if (!task) return;
+      task.sealed = false;
+      task.updatedAt = new Date().toISOString();
+      persist();
+      toast("已解除封存，可继续编辑");
+    }
+
+    function deleteTask(id) {
+      if (!confirm("确定删除该任务？此操作不可撤销。")) return;
+      state.tasks = state.tasks.filter((t) => t.id !== id);
+      persist();
+      closeDrawer();
+      toast("任务已删除");
+    }
+
+    /* ——— Events ——— */
+    el.projectGrid.addEventListener("click", (e) => {
+      const editBtn = e.target.closest("[data-edit-project]");
+      if (editBtn) {
+        e.preventDefault();
+        e.stopPropagation();
+        openProjectModal(editBtn.getAttribute("data-edit-project"));
+        return;
+      }
+      if (e.target.closest("#btnGridNewProject")) {
+        openProjectModal(null);
+        return;
+      }
+      const card = e.target.closest("[data-enter-project]");
+      if (!card) return;
+      enterProject(card.getAttribute("data-enter-project"));
+    });
+
+    el.projectDetail.addEventListener("click", (e) => {
+      const editProject = e.target.closest("[data-edit-project]");
+      if (editProject) {
+        openProjectModal(editProject.getAttribute("data-edit-project"));
+        return;
+      }
+
+      const filterBtn = e.target.closest("[data-filter]");
+      if (filterBtn) {
+        const project = currentProject();
+        if (!project) return;
+        project.filter = filterBtn.getAttribute("data-filter");
+        persist();
+        return;
+      }
+
+      const taskEl = e.target.closest(".task");
+      if (!taskEl) return;
+      const taskId = taskEl.getAttribute("data-id");
+      const actBtn = e.target.closest("[data-act]");
+      if (!actBtn) return;
+      const act = actBtn.getAttribute("data-act");
+      if (act === "edit") openDrawer(taskId);
+      if (act === "add-node") openNodeModal(taskId, "__new__");
+      if (act === "edit-node") openNodeModal(taskId, actBtn.getAttribute("data-node"));
+      if (act === "seal") sealTask(taskId);
+      if (act === "unseal") unsealTask(taskId);
+    });
+
+    el.projectDetail.addEventListener("input", (e) => {
+      const search = e.target.closest("[data-search]");
+      if (!search) return;
+      const project = currentProject();
+      if (!project) return;
+      project.query = search.value;
+      const pane = el.projectDetail.querySelector("[data-project-pane]");
+      renderStats(pane?.querySelector("[data-stats]"), project);
+      renderBoard(pane?.querySelector("[data-board]"), project);
+      saveLocal(state.workspace);
+      updatePersistUi();
+    });
+
+    document.getElementById("btnBackHome").addEventListener("click", () => backToHome());
+    document.getElementById("btnNewTask").addEventListener("click", () => {
+      if (state.view !== "project") {
+        toast("请先进入项目");
+        return;
+      }
+      ensureActiveProject();
+      openDrawer(null);
+    });
+    document.getElementById("btnCloseDrawer").addEventListener("click", closeDrawer);
+    document.getElementById("btnCancelDrawer").addEventListener("click", closeDrawer);
+    document.getElementById("btnSaveTask").addEventListener("click", saveDraft);
+    document.getElementById("btnDeleteTask").addEventListener("click", () => {
+      if (state.editingTaskId) deleteTask(state.editingTaskId);
+    });
+    el.overlay.addEventListener("click", () => {
+      if (el.projectModal.classList.contains("open")) closeProjectModal();
+      else if (el.nodeModal.classList.contains("open")) closeNodeModal();
+      else closeDrawer();
+    });
+
+    document.getElementById("btnCancelProject").addEventListener("click", closeProjectModal);
+    document.getElementById("btnSaveProject").addEventListener("click", saveProjectModal);
+    document.getElementById("btnDeleteProject").addEventListener("click", deleteProjectFromModal);
+
+    document.getElementById("nmStatus").addEventListener("change", toggleDelayFields);
+    el.nmActAsLead.addEventListener("change", () => {
+      state.actAsLead = el.nmActAsLead.checked;
+      if (state.actAsLead && !document.getElementById("nmLeadName").value.trim()) {
+        toast("请先填写主负责人姓名");
+        el.nmActAsLead.checked = false;
+        state.actAsLead = false;
+      }
+      paintCollabList();
+    });
+    el.btnAddCollab.addEventListener("click", () => {
+      if (!state.actAsLead || state.editingNode?.locked) {
+        toast("请先勾选「我是本节点主负责人」");
+        return;
+      }
+      state.editingNode.draft.collaborators.push(emptyCollab());
+      paintCollabList();
+    });
+
+    document.getElementById("btnCancelNode").addEventListener("click", closeNodeModal);
+    document.getElementById("btnSaveNode").addEventListener("click", saveNodeModal);
+    document.getElementById("btnDeleteNode").addEventListener("click", deleteNodeModal);
+
+    document.getElementById("btnExport").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(state.workspace, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `workspace-${today()}.json`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+      toast("工作区备份已下载");
+    });
+
+    document.getElementById("btnImport").addEventListener("click", () => el.importFile.click());
+    el.importFile.addEventListener("change", async () => {
+      const file = el.importFile.files?.[0];
+      if (!file) return;
+      try {
+        const text = await file.text();
+        const data = JSON.parse(text);
+        state.workspace = normalizeWorkspace(data);
+        setView("home");
+        await persist();
+        toast("导入成功，已持久化");
+      } catch {
+        toast("导入失败，请检查 JSON");
+      }
+      el.importFile.value = "";
+    });
+
+    el.btnBindFile.addEventListener("click", () => onWarehouseClick());
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        if (el.projectModal.classList.contains("open")) closeProjectModal();
+        else if (el.nodeModal.classList.contains("open")) closeNodeModal();
+        else if (el.drawer.classList.contains("open")) closeDrawer();
+        else if (state.view === "project") backToHome();
+      }
+    });
+
+    window.addEventListener("resize", () => {
+      if (state.view === "home") renderHomeGrid();
+    });
+
+    setView("home");
+    updatePersistUi();
+    render();
+    detectDataFile().finally(() => restoreBoundFile());
+  </script>
+</body>
+</html>

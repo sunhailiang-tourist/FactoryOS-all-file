@@ -1,0 +1,13 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:None",
+  "capability_id": "None",
+  "display": "None",
+  "job_id": "d67d5be2-548a-4ed9-bbf7-9ff191e7fe31",
+  "batch_id": "batch-b6ac473304fc",
+  "schedule_state": "blocked",
+  "round": 2,
+  "started_at": "2026-11-17T06:42:41.731066+00:00",
+  "finished_at": "2026-11-17T07:00:54.368579+00:00",
+  "result": "still_open"
+}

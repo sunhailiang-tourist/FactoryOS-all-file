@@ -1,0 +1,154 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=biEsbnt7X15ue3skbnt7S35OIH1PSyN2I017TXZ9eX1QdiIiS092IEt%2BfHl9UE1MICNLbnt7dW57e11TTm57eyRue3tLTnp9en57eXYjTFBNdn0gfX12IlBPe3ZOIn1LeSNQTH4gTVBue3t1bnt7VU9jbnt7JG57e1x7ZFtZTVJjXGFPXU9jYF9dVnl6U2FZYW57e3Vue3tWTVpue3skbiEsbnt7MC1SVTE%2FMzlWTjdLU1gtWVhdVk9ue3skUEtWXU91bnt7MC1SVS9YS0xWT049T1s8T1tue3skUEtWXU91bnt7MDNdLlNdS0xWT04xXFNOPFlhLVlaY257eyRQS1ZdT3Vue3swM10uU11LTFZPTi1PVlY9T01eU1lYbnt7JFBLVl1PdW57ezAwU09WTi5TXUtMVk9OPVJZYSxZXE5PXG57eyRQS1ZdT3Vue3swNlNdXjtfU01VMFNWXk9cLEtNVTlWTm57eyRQS1ZdT3Vue3swM1dRMFNWTy1ZV1pcT11dbnt7JFBLVl1PdW57ezA9Y11eT1c%2BU1pdPF9WT257eyRue3tue3t1bnt7MD9YK1ZWWWE%2BS0xWTy1ZVl9XWCtfXlkyU05OT1hue3skUEtWXU91bnt7MC1SVT5ZWVYsS1wwWVheNktcUU83WU5Pbnt7JFBLVl1PdW57ezA%2FWC1SVS9YS0xWT049T1s8T1tue3skUEtWXU91bnt7MC1WWV1PNjw%2BU1pdbnt7JFBLVl1PbiEubiEu&custparam=
+[50239] file "ac923f2d-b4c5-4726-850b-4133f204ed84-FPHOTO-EDITOR_file" (hidden)
+[552] link "上海光梭未来"
+[554] link "孙海亮"
+[557] link "在线客服"
+[559] link "帮助"
+[561] link "消息"
+[528] textbox
+[529] textbox
+[530] textbox
+[567] tab
+[568] tab
+[26073] tab "员工任岗信息列表"
+[49414] tab "员工任岗信息 - 新增" selected
+[49661] menuitem
+[49454] menuitem "新增 "
+[49466] menuitem "保存"
+[49478] menuitem "提交 "
+[49490] menuitem "审核 "
+[49502] menuitem
+[49505] menuitem "业务操作 "
+[49526] menuitem
+[49529] menuitem "人员详细信息"
+[49563] menuitem "列表"
+[49567] menuitem "选项 "
+[49587] menuitem "退出"
+[50008] tab "关键信息" selected
+[50018] tab "员工信息"
+关键信息 业务员类型
+[50176] listbox
+[50232] generic "支持ctrl+v粘贴截图"
+创建组织
+[50262] textbox = "100" disabled
+上海光梭未来 *
+[50272] checkbox "是否主岗位" unchecked
+所属部门
+[50285] button "select"
+[50288] textbox
+* 使用组织
+[50303] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[50316] button "select"
+[50319] textbox
+* 员工任岗编码
+[50327] textbox "保存时自动生成" disabled
+任岗开始日期
+[50330] combobox = "2026/11/16" collapsed
+[50335] button "select"
+* 员工
+[50348] button "select"
+[50351] textbox = "周兵"
+周兵 * 员工信息 性别
+[50569] textbox disabled
+移动电话
+[50594] textbox disabled
+固定电话
+[50597] textbox disabled
+电子邮箱
+[50600] textbox disabled
+联系地址
+[50607] textbox disabled
+描述
+[50616] button "CN"
+[50621] textbox
+[531] textbox
+[532] textbox
+[533] textbox
+部门列表
+*[62033] button "Close"
+*[62381] menuitem
+*[62078] menuitem "返回数据 "
+*[62108] menuitem "过滤"
+*[62112] menuitem "刷新"
+*[62116] menuitem
+*[62119] menuitem "新增 "
+*[62131] menuitem "修改"
+*[62303] menuitem "退出"
+我的方案 默认方案 部门宽表默认方案 快捷过滤
+*[63445] combobox "编码" = "编码" collapsed
+*[63446] button "select"
+*[63543] listbox
+包含
+*[63580] textbox "请输入关键字后回车查询" focused
+*[63634] combobox "名称" = "名称" collapsed
+*[63635] button "select"
+*[63734] listbox
+包含
+*[63771] textbox "请输入关键字后回车查询"
+*[62734] link
+保存 重置 分组查询
+*[62828] textbox
+分组维度
+*[62839] listbox
+部门分组
+*[62855] link "查询"
+*[62873] link "新增分组"
+*[62883] link "编辑分组"
+*[62892] link "删除分组"
+*[62901] link "刷新"
+*[64510] treeitem "全部" selected
+*[63131] separator = "50"
+*[64943] link "设置"
+*[64610] link "编码"
+*[64948] link "设置"
+*[64614] link "助记码"
+*[64953] link "设置"
+*[64618] link "名称"
+*[64958] link "设置"
+*[64622] link "上级部门"
+*[64963] link "设置"
+*[64657] link ""
+*[64626] link "HR部门"
+*[64968] link "设置"
+*[64630] link "来源于s-HR"
+*[64973] link "设置"
+*[64634] link "数据状态"
+*[64978] link "设置"
+*[64638] link "禁用状态"
+*[64983] link "设置"
+*[64642] link "部门全称"
+*[64674] textbox "过滤条件"
+... 14 lines cut here (bu.state(max=30000) or js(...))
+*[65328] link "BM000015"
+工程部 否 否 已审核 否 工程部
+*[65348] link "BM000016"
+财务部 否 否 已审核 否 财务部
+*[65368] link "BM000026"
+制造部 否 否 已审核 否 制造部
+*[65388] link "BM000031"
+太仓制造部 否 否 已审核 否 太仓制造部
+*[65408] link "BM000032"
+钣金生产部 否 否 已审核 否 钣金生产部
+*[65428] link "BM000033"
+管理部 否 否 已审核 否 管理部
+*[65448] link "BM000034"
+财务一部 财务部 否 否 已审核 否 财务部/财务一部
+*[65468] link "BM000035"
+财务二部 财务部 否 否 已审核 否 财务部/财务二部
+*[65488] link "BM000036"
+总经办 管理部 否 否 已审核 否 管理部/总经办
+*[65508] link "BM000037"
+秘书处 管理部 否 否 已审核 否 管理部/秘书处
+第
+*[62973] textbox = "1"
+1 页 / 1 页
+每页显示
+*[62987] combobox = "200" collapsed
+*[62988] button "select"
+行/
+共13行
+[/state]
+部门列表? True | prompt? False
+focused search: 63580
+search boxes: ['63580', '63771']

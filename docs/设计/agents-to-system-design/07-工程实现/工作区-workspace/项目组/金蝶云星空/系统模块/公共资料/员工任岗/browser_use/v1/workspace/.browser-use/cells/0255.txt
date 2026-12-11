@@ -1,0 +1,138 @@
+[ok] click [3983] menuitem "人员详细信息" -> page changed
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/.browser-use/screenshots/0015.jpg
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=dik0diQkZ2Z2JCQsdiQkWCcoJyQrJ1V%2BJ1NVK34mVVhXflQrVSh%2BV1hXKldUV1RVJCkmdiQkfXYkJGVbVnYkJCx2JCRVV1UjV1gmJH5YK1ZYfiYnJlV%2BKydXVH4oJVMqJisjU1coKlV2JCR9diQkXVdrdiQkLHYkJGpebCNeXFRsIyJZVGRiXWRgWiRfY1hlVXYkJH12JCReVWJ2JCQsdik0diQkODVaXTlHO0FeVj9TW2A1YWBlXld2JCQsWFNeZVd9diQkODVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODtlNltlU1ReV1Y5ZFtWRGFpNWFia3YkJCxYU15lV312JCQ4O2U2W2VTVF5XVjVXXl5FV1VmW2FgdiQkLFhTXmVXfXYkJDg4W1deVjZbZVNUXldWRVphaTRhZFZXZHYkJCxYU15lV312JCQ4PltlZkNnW1VdOFteZldkNFNVXUFeVnYkJCxYU15lV312JCQ4O19ZOFteVzVhX2JkV2VldiQkLFhTXmVXfXYkJDhFa2VmV19GW2JlRGdeV3YkJCx2JCR2JCR9diQkOEdgM15eYWlGU1ReVzVhXmdfYDNnZmE6W1ZWV2B2JCQsWFNeZVd9diQkODVaXUZhYV40U2Q4YWBmPlNkWVc%2FYVZXdiQkLFhTXmVXfXYkJDhHYDVaXTdgU1ReV1ZFV2NEV2N2JCQsWFNeZVd9diQkODVeYWVXPkRGW2JldiQkLFhTXmVXdik2dik2&custparam=
+[4694] file "c96af0e5-639c-494f-a07b-7d1f4fb32077-FPHOTO-EDITOR_file" (hidden)
+[11280] file "dc0b5cdc-7979-4dbf-9f45-4c26b08d6acd-FPHOTO-EDITOR_file" (hidden)
+[552] link "上海光梭未来"
+[554] link "孙海亮"
+[557] link "在线客服"
+[559] link "帮助"
+[561] link "消息"
+[528] textbox
+[529] textbox
+[530] textbox
+[567] tab
+[568] tab
+[3857] tab "员工任岗 - 新增" selected
+[4115] menuitem
+[3908] menuitem "新增 "
+[3920] menuitem "保存"
+[3932] menuitem "提交 "
+[3944] menuitem "审核 "
+[3956] menuitem
+[3959] menuitem "业务操作 "
+[3980] menuitem
+[3983] menuitem "人员详细信息"
+[4017] menuitem "列表"
+[4021] menuitem "选项 "
+[4041] menuitem "退出"
+[4463] tab "关键信息" selected
+[4473] tab "员工信息"
+关键信息 业务员类型
+[4631] listbox
+[4687] generic "支持ctrl+v粘贴截图"
+创建组织
+[4717] textbox = "100" disabled
+上海光梭未来 *
+[4727] checkbox "是否主岗位" unchecked
+所属部门
+[4740] button "select"
+[4743] textbox
+* 使用组织
+[4758] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[4771] button "select"
+[4774] textbox
+* 员工任岗编码
+[4782] textbox "保存时自动生成" disabled
+任岗开始日期
+[4785] combobox = "2026/11/16" collapsed
+[4790] button "select"
+* 员工
+[4803] button "select"
+[4806] textbox = "肖启波"
+肖启波 * 员工信息 性别
+[5024] textbox disabled
+移动电话
+[5049] textbox disabled
+固定电话
+[5052] textbox disabled
+电子邮箱
+[5055] textbox disabled
+联系地址
+[5062] textbox disabled
+描述
+[5071] button "CN"
+[5076] textbox
+[531] textbox
+[532] textbox
+[533] textbox
+*[10765] generic "人员详细信息(公共) - 查看 Close 姓名 CN 肖启波 肖启波 * 编码 0001 性别 婚姻状况 曾用名 CN 支持ctrl+v粘贴截图 出生日期   select 参加工作日期   select 年龄" focused
+*[10771] button "Close"
+*[10971] menuitem
+*[10832] menuitem "修改"
+*[10836] menuitem "保存"
+*[10875] menuitem
+*[10908] menuitem "列表"
+*[10912] menuitem "退出"
+*[11213] button "CN"
+*[11216] textbox = "肖启波" disabled
+*[11222] textbox = "0001" disabled
+*[11233] textbox disabled
+*[11250] textbox disabled
+*[11264] button "CN"
+*[11267] textbox disabled
+*[11273] generic "支持ctrl+v粘贴截图"
+*[11296] combobox collapsed disabled
+*[11301] button "select"
+*[11308] combobox collapsed disabled
+*[11313] button "select"
+*[11328] textbox = "0" disabled
+*[11359] tab "人员详细信息" selected
+*[11865] tab "任岗信息"
+基本信息 民族
+*[11499] textbox disabled
+固定电话
+*[11504] textbox disabled
+证件信息 电子邮箱
+*[11511] textbox disabled
+最高学历
+*[11522] textbox disabled
+籍贯
+*[11534] button "CN"
+*[11537] textbox disabled
+国籍
+*[11551] textbox disabled
+移动电话
+*[11556] textbox disabled
+血型
+*[11567] textbox disabled
+联系地址
+*[11578] button "CN"
+*[11583] textbox disabled
+身高(厘米)
+*[11597] textbox = "0" disabled
+出生地
+*[11609] button "CN"
+*[11612] textbox disabled
+*[11642] link "新增行"
+*[11650] link "删除行"
+*[12683] link "设置"
+*[12598] link "序号 "
+*[12688] link "设置"
+是否有效
+*[12693] link "设置"
+*[12602] link "国家地区 *"
+*[12698] link "设置"
+*[12607] link "证件类型 *"
+*[12703] link "设置"
+*[12612] link "证件号码 *"
+*[12708] link "设置"
+是否主证件
+*[12713] link "设置"
+*[12617] link "生效日期"
+*[12718] link "设置"
+*[12621] link "失效日期"
+*[12723] link "设置"
+*[12625] link "描述"
+[/state]

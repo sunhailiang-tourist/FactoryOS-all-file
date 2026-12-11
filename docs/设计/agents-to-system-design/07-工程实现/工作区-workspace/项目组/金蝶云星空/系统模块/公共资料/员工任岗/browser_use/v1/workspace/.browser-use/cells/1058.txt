@@ -1,0 +1,9 @@
+{'cls': 'k-window-title', 'txt': '字段必录提示'}
+{'cls': 'k-icon k-i-arrowhead-s', 'txt': '设置'}
+{'cls': 'kd-colheader-label kd-colheader-label-th', 'txt': '序号'}
+{'cls': 'k-icon k-i-arrowhead-s', 'txt': '设置'}
+{'cls': 'kd-colheader-label kd-colheader-label-th', 'txt': '所在位置'}
+{'cls': 'k-icon k-i-arrowhead-s', 'txt': '设置'}
+{'cls': 'kd-grid-header-link kd-grid-header-link-', 'txt': '字段名称'}
+{'cls': 'k-icon k-i-arrowhead-s', 'txt': '设置'}
+{'cls': 'kd-colheader-label kd-colheader-label-th', 'txt': '问题描述'}

@@ -1,0 +1,19 @@
+{
+  "project_id": "df976126-1b35-49c4-8391-3d89740547f7",
+  "node_id": "38f3d207-1e5b-467c-b90f-d4345dfaff85",
+  "name": "区域格式列表",
+  "path": "金蝶云星空/基础资料/公共资料/区域格式列表",
+  "verb": "lookup_bd_regionalsettings",
+  "form_id": "BD_RegionalSettings",
+  "confuse_with": "机器标为可独立候选（有 FormId+查询类语义）；开拆前请人确认",
+  "provenance": {
+    "source": "sql:T_META_CONSOLEDETAIL:BD_RegionalSettings",
+    "confidence": "catalog_metadata",
+    "candidate_closed_loop": true,
+    "note": "candidates≠truth；须人工升待命"
+  },
+  "probe": {},
+  "reconcile": {},
+  "lifecycle": "standby",
+  "promoted_by": "actor_it"
+}

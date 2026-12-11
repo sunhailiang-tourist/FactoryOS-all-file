@@ -1,0 +1,12 @@
+{'t': '', 'cls': 'kdmenuitem kdmenuitem-splitbut', 'ico': 'k-i-arrow-s', 'x': 1133, 'y': 76, 'w': 46}
+{'t': '新增', 'cls': 'kdmenuitem kdmenuitem-splitbut', 'ico': 'k-i-arrow-s', 'x': 20, 'y': 76, 'w': 71}
+{'t': '保存', 'cls': 'kdmenuitem kdmenuitem-splitbut', 'ico': 'k-i-arrow-s kd-ui-hiddenElem', 'x': 93, 'y': 76, 'w': 54}
+{'t': '提交', 'cls': 'kdmenuitem kdmenuitem-splitbut', 'ico': 'k-i-arrow-s', 'x': 149, 'y': 76, 'w': 71}
+{'t': '审核', 'cls': 'kdmenuitem kdmenuitem-splitbut', 'ico': 'k-i-arrow-s', 'x': 221, 'y': 76, 'w': 71}
+{'t': '', 'cls': 'kdmenuitem kdmenuitem-separato', 'ico': '', 'x': 294, 'y': 93, 'w': 1}
+{'t': '业务操作', 'cls': 'kdmenuitem kdmenuitem-splitbut', 'ico': 'k-i-arrow-s', 'x': 296, 'y': 76, 'w': 100}
+{'t': '', 'cls': 'kdmenuitem kdmenuitem-separato', 'ico': '', 'x': 397, 'y': 93, 'w': 1}
+{'t': '人员详细信息', 'cls': 'kdmenuitem kdmenuitem-button k', 'ico': '', 'x': 399, 'y': 76, 'w': 111}
+{'t': '列表', 'cls': 'kdmenuitem kdmenuitem-button k', 'ico': '', 'x': 511, 'y': 76, 'w': 54}
+{'t': '选项', 'cls': 'kdmenuitem kdmenuitem-splitbut', 'ico': 'k-i-arrow-s', 'x': 567, 'y': 76, 'w': 71}
+{'t': '退出', 'cls': 'kdmenuitem kdmenuitem-button k', 'ico': '', 'x': 639, 'y': 76, 'w': 54}

@@ -1,0 +1,807 @@
+{
+  "schema_version": "arw.cfm.function_map.v1",
+  "leaf_ref": {
+    "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+    "node_id": "9a6a3801-efe9-45fc-b5dc-ef4c3d24b607",
+    "project_name": "金蝶云星空",
+    "module_name": "公共资料",
+    "function_name": "员工任岗",
+    "artifact_root": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗"
+  },
+  "capabilities": [
+    {
+      "capability_id": "Delete",
+      "origin": "from_prior",
+      "display": "删除",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "required",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.Delete"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.Delete"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.Delete"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "View",
+      "origin": "from_prior",
+      "display": "查看",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.View"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.View"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.View"
+        }
+      ],
+      "evidence": "verified_ok",
+      "align_result": "sync"
+    },
+    {
+      "capability_id": "Draft",
+      "origin": "from_prior",
+      "display": "暂存",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.Draft"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.Draft"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.Draft"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "Save",
+      "origin": "from_prior",
+      "display": "保存",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "required",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.Save"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.Save"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.Save"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "Submit",
+      "origin": "from_prior",
+      "display": "提交",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "required",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.Submit"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.Submit"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.Submit"
+        }
+      ],
+      "evidence": "verified_ok",
+      "align_result": "sync"
+    },
+    {
+      "capability_id": "Audit",
+      "origin": "from_prior",
+      "display": "审核",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "required",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.Audit"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.Audit"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.Audit"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "UnAudit",
+      "origin": "from_prior",
+      "display": "反审核",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "required",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.UnAudit"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.UnAudit"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.UnAudit"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "Forbid",
+      "origin": "from_prior",
+      "display": "禁用",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.Forbid"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.Forbid"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.Forbid"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "Enable",
+      "origin": "from_prior",
+      "display": "反禁用",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.Enable"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.Enable"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.Enable"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "Allocate",
+      "origin": "from_prior",
+      "display": "分配",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.Allocate"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.Allocate"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.Allocate"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "CancelAllocate",
+      "origin": "from_prior",
+      "display": "取消分配",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.CancelAllocate"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.CancelAllocate"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.CancelAllocate"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "CancelAssign",
+      "origin": "from_prior",
+      "display": "撤销",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.CancelAssign"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.CancelAssign"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.CancelAssign"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "DoNothing",
+      "origin": "from_prior",
+      "display": "同步",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "required",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.DoNothing"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.DoNothing"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.DoNothing"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "None",
+      "origin": "from_prior",
+      "display": "None",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.None"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.None"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.None"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "ValidateUser",
+      "origin": "from_prior",
+      "display": "登录",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.ValidateUser"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.ValidateUser"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.ValidateUser"
+        }
+      ],
+      "evidence": "verified_ok",
+      "align_result": "sync"
+    },
+    {
+      "capability_id": "BatchSave",
+      "origin": "from_prior",
+      "display": "批量保存",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.BatchSave"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.BatchSave"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.BatchSave"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "ExecuteBillQuery",
+      "origin": "from_prior",
+      "display": "单据查询",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.ExecuteBillQuery"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.ExecuteBillQuery"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.ExecuteBillQuery"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "BillQuery",
+      "origin": "from_prior",
+      "display": "单据查询(json)",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.BillQuery"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.BillQuery"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.BillQuery"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "QueryBusinessInfo",
+      "origin": "from_prior",
+      "display": "元数据查询",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.QueryBusinessInfo"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.QueryBusinessInfo"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.QueryBusinessInfo"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "WorkflowAudit",
+      "origin": "from_prior",
+      "display": "工作流审批",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.WorkflowAudit"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.WorkflowAudit"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.WorkflowAudit"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "SwitchOrg",
+      "origin": "from_prior",
+      "display": "切换组织",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/包.json",
+          "channel": "resource_map",
+          "pointer": "op_hints.SwitchOrg"
+        },
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.SwitchOrg"
+        },
+        {
+          "rel_path": "先验/印证包/v1.json",
+          "channel": "corroboration",
+          "pointer": "BD_NEWSTAFF.SwitchOrg"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "ShowDetails",
+      "origin": "from_prior",
+      "display": "人员详细信息",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "required",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.ShowDetails"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "lookup",
+      "origin": "from_prior",
+      "display": "只读查询(BD_NEWSTAFF)",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "required",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.lookup"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "main_chain",
+      "origin": "from_prior",
+      "display": "单据主链",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "required",
+      "sources": [
+        {
+          "rel_path": "先验/资源图/v1/缺口台账.json",
+          "channel": "gap_ledger",
+          "pointer": "ops.main_chain"
+        }
+      ],
+      "evidence": "hypothesized",
+      "align_result": "prior_only"
+    },
+    {
+      "capability_id": "suggest:aefedf758da48868",
+      "origin": "ai_suggested",
+      "display": "查询",
+      "role_in_flow": "hint_only",
+      "scope": "leaf_business",
+      "priority": "optional",
+      "enrichment": {
+        "gap_reason": "真实层未见该能力字面，说明文档出现",
+        "rationale": "文档「注册文档.md」含「查询」，高概率为本叶能力",
+        "confidence": "medium",
+        "based_on": [
+          {
+            "rel_path": "注册文档.md",
+            "quote_span": "le\": \"只读查询(BD_NEWS",
+            "channel": "doc"
+          }
+        ]
+      },
+      "evidence": "hypothesized",
+      "align_result": "suggest_only"
+    }
+  ],
+  "observed_only": [
+    {
+      "display": "工具栏-新增(▾)",
+      "evidence": "seen"
+    },
+    {
+      "display": "工具栏-保存(▾)",
+      "evidence": "seen"
+    },
+    {
+      "display": "工具栏-提交(▾)",
+      "evidence": "seen"
+    },
+    {
+      "display": "工具栏-审核(▾)",
+      "evidence": "seen"
+    },
+    {
+      "display": "工具栏-业务操作(▾)",
+      "evidence": "seen"
+    },
+    {
+      "display": "工具栏-人员详细信息",
+      "evidence": "seen"
+    },
+    {
+      "display": "工具栏-业务查询(查看态显示)",
+      "evidence": "seen"
+    },
+    {
+      "display": "工具栏-列表",
+      "evidence": "seen"
+    },
+    {
+      "display": "工具栏-选项(▾)",
+      "evidence": "seen"
+    },
+    {
+      "display": "工具栏-退出",
+      "evidence": "seen"
+    },
+    {
+      "display": "工具栏右侧-更多(»)",
+      "evidence": "seen"
+    },
+    {
+      "display": "处理结果对话框(操作反馈)",
+      "evidence": "seen"
+    },
+    {
+      "display": "列表工具栏-过滤",
+      "evidence": "seen"
+    },
+    {
+      "display": "列表工具栏-刷新",
+      "evidence": "seen"
+    },
+    {
+      "display": "列表工具栏-新增(▾)",
+      "evidence": "seen"
+    },
+    {
+      "display": "列表工具栏-删除",
+      "evidence": "seen"
+    },
+    {
+      "display": "列表工具栏-提交(▾)",
+      "evidence": "seen"
+    },
+    {
+      "display": "列表工具栏-审核(▾)",
+      "evidence": "seen"
+    },
+    {
+      "display": "列表工具栏-业务操作(▾)",
+      "evidence": "seen"
+    },
+    {
+      "display": "列表工具栏-选项(▾)",
+      "evidence": "seen"
+    },
+    {
+      "display": "列表工具栏-退出",
+      "evidence": "seen"
+    },
+    {
+      "display": "快捷过滤-过滤方案(方案切换)",
+      "evidence": "seen"
+    },
+    {
+      "display": "快捷过滤-字段1+操作(包含)+关键字",
+      "evidence": "seen"
+    },
+    {
+      "display": "快捷过滤-字段2(员工名称)+包含+关键字",
+      "evidence": "seen"
+    },
+    {
+      "display": "过滤方案-保存/重置",
+      "evidence": "seen"
+    },
+    {
+      "display": "分组查询-分组维度(组织部门)",
+      "evidence": "seen"
+    },
+    {
+      "display": "分组查询-组织部门树",
+      "evidence": "seen"
+    },
+    {
+      "display": "分组查询-查询按钮",
+      "evidence": "seen"
+    },
+    {
+      "display": "表格-全选复选框",
+      "evidence": "seen"
+    },
+    {
+      "display": "表格-列头",
+      "evidence": "seen"
+    },
+    {
+      "display": "表格-单据编号链接(行点击查看)",
+      "evidence": "seen"
+    },
+    {
+      "display": "表格-数据状态实际值(单据主链证据)",
+      "evidence": "seen"
+    },
+    {
+      "display": "表格-禁用状态列",
+      "evidence": "seen"
+    },
+    {
+      "display": "分页控件",
+      "evidence": "seen"
+    },
+    {
+      "display": "页签右键菜单",
+      "evidence": "seen"
+    },
+    {
+      "display": "用户菜单(孙海亮)",
+      "evidence": "seen"
+    },
+    {
+      "display": "主控台菜单面板(全屏功能导航)",
+      "evidence": "seen"
+    }
+  ],
+  "coverage_real": 0.125,
+  "hit_ai": 0.0,
+  "conflicts": [],
+  "generated_at": "2026-11-17T07:37:46.280730+00:00"
+}

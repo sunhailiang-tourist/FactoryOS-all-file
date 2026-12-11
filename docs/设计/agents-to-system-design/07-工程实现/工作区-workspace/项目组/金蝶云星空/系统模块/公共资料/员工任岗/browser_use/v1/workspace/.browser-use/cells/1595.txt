@@ -1,0 +1,3 @@
+hover items: []
+[]
+submenu never opened — 暂存 attempt recorded as unavailable via UI automation

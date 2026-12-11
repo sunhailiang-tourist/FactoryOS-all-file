@@ -1,0 +1,2 @@
+row/lab: {'row': [311, 268, 1028], 'lab': [317, 276, 0]}
+checked: {'checked': True, 'counter': '已选 1 行'}

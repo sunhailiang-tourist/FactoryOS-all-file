@@ -1,0 +1,4 @@
+[state]  | about:blank
+(nothing in the accessibility tree: the page is blank, or a popup, often in a cross-origin iframe, hides it; screenshot() to see it)
+[/state]
+

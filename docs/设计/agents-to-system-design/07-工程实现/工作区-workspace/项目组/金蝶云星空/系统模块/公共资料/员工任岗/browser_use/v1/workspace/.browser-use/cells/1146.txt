@@ -1,0 +1,3 @@
+{'frames': [{'src': 'http://58.210.201.106:8090/k3cloud', 'name': 'childframename', 'id': 'childframe'}],
+ 'bodyLen': 20322,
+ 'url': 'http://58.210.201.106:8090/k3cloud'}

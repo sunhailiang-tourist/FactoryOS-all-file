@@ -1,0 +1,3 @@
+/Users/sunhailiang/sunhailiang/hasen-project ERR name 'shlex' is not defined
+/Users/sunhailiang ERR name 'shlex' is not defined
+done

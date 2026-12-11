@@ -1,0 +1,12 @@
+---
+total 72
+drwxr-xr-x@  7 sunhailiang  staff    224 Nov 16 17:43 .
+drwxr-xr-x@  3 sunhailiang  staff     96 Nov 16 14:20 ..
+-rw-------@  1 sunhailiang  staff  25170 Nov 16 17:43 explore_trace.json
+-rw-r--r--@  1 sunhailiang  staff   5514 Nov 16 17:43 prior_compare.json
+drwxr-xr-x@  4 sunhailiang  staff    128 Nov 16 14:21 rea_transfer
+drwxr-xr-x@ 28 sunhailiang  staff    896 Nov 16 17:43 workspace
+drwxr-xr-x@ 12 sunhailiang  staff    384 Nov 16 17:43 能力图
+---
+
+

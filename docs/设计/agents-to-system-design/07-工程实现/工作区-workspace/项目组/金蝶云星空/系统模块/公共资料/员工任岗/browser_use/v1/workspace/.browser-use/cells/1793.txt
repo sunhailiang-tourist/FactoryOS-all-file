@@ -1,0 +1,38 @@
+[
+{
+"pt": [
+274,
+97
+],
+"tag": "SPAN",
+"cls": "k-link",
+"txt": "提交"
+},
+{
+"pt": [
+280,
+90
+],
+"tag": "SPAN",
+"cls": "kdmenuitem-content  ",
+"txt": "提交"
+},
+{
+"pt": [
+274,
+80
+],
+"tag": "SPAN",
+"cls": "k-link",
+"txt": "提交"
+},
+{
+"pt": [
+300,
+90
+],
+"tag": "SPAN",
+"cls": "kdmenuitem-content  ",
+"txt": "提交"
+}
+]

@@ -1,0 +1,17 @@
+{
+  "expect_form_id": "BD_NEWSTAFF",
+  "expect_endpoint": "/k3cloud/Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.ExecuteBillQuery.common.kdsvc",
+  "observed_form_ids": [
+    "BD_NEWSTAFF"
+  ],
+  "observed_field_keys": [
+    "FNumber,FName"
+  ],
+  "endpoint_ok": true,
+  "banned_hit": [],
+  "ok": true,
+  "reason": "",
+  "auto_bound": true,
+  "capture_via": "fallback_existing_har",
+  "rea_confirmed": true
+}

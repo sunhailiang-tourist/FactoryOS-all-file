@@ -1,0 +1,147 @@
+[ok] click [24936] link "LX218" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cSQvcX5%2BYmFxfn4ncX5%2BflAkISQhUn55UFIkUnkhJCJOeSUiJX15TiZ8ICVPISUjTiFTcX5%2BeHF%2BfmBWUXF%2Bfidxfn4kfFJSfE9QUHlSJlNSeSEgUiV5JU8mIHl8IVJQU1EhJiJOJCJxfn54cX5%2BWFJmcX5%2BJ3F%2BflpfVWZ8VFVgXWJZXX1TVVJkW2JgYFFeUHF%2Bfnhxfn5ZUF1xfn4ncSQvcX5%2BMzBVWDRCNjxZUTpOVlswXFtgWVJxfn4nU05ZYFJ4cX5%2BMzBVWDJbTk9ZUlFAUl4%2FUl5xfn4nU05ZYFJ4cX5%2BMzZgMVZgTk9ZUlE0X1ZRP1xkMFxdZnF%2BfidTTllgUnhxfn4zNmAxVmBOT1lSUTBSWVlAUlBhVlxbcX5%2BJ1NOWWBSeHF%2BfjMzVlJZUTFWYE5PWVJRQFVcZC9cX1FSX3F%2BfidTTllgUnhxfn4zOVZgYT5iVlBYM1ZZYVJfL05QWDxZUXF%2BfidTTllgUnhxfn4zNlpUM1ZZUjBcWl1fUmBgcX5%2BJ1NOWWBSeHF%2BfjNAZmBhUlpBVl1gP2JZUnF%2Bfidxfn5xfn54cX5%2BM0JbLllZXGRBTk9ZUjBcWWJaWy5iYVw1VlFRUltxfn4nU05ZYFJ4cX5%2BMzBVWEFcXFkvTl8zXFthOU5fVFI6XFFScX5%2BJ1NOWWBSeHF%2BfjNCWzBVWDJbTk9ZUlFAUl4%2FUl5xfn4nU05ZYFJ4cX5%2BMzBZXGBSOT9BVl1gcX5%2BJ1NOWWBScSQxcSQx&custparam=
+[6608] file "87343e05-e53c-4829-955d-dd74f83d155f-FPHOTO-EDITOR_file" (hidden)
+[15322] file "d2d17ce5-2749-42ba-b64e-4ce0dcc7849f-FPHOTO-EDITOR_file" (hidden)
+[25949] file "5725a072-e532-43b7-8f17-417a4095a3e5-FPHOTO-EDITOR_file" (hidden)
+[2470] link "上海光梭未来"
+[2472] link "孙海亮"
+[2475] link "在线客服"
+[2477] link "帮助"
+[2479] link "消息"
+[2447] textbox
+[2448] textbox
+[2449] textbox
+[2485] tab
+[2486] tab
+[5781] tab "员工任岗 - 新增" selected
+[11057] tab "员工任岗信息列表"
+[14476] tab "员工任岗信息 - 修改"
+[6029] menuitem
+[5822] menuitem "新增 "
+[5834] menuitem "保存"
+[5846] menuitem "提交 "
+[5858] menuitem "审核 "
+[5870] menuitem
+[5873] menuitem "业务操作 "
+[5894] menuitem
+[5897] menuitem "人员详细信息"
+[5931] menuitem "列表"
+[5935] menuitem "选项 "
+[5955] menuitem "退出"
+[6377] tab "关键信息" selected
+[6387] tab "员工信息"
+关键信息 业务员类型
+[6545] listbox
+[6601] generic "支持ctrl+v粘贴截图"
+创建组织
+[6631] textbox = "100" disabled
+上海光梭未来 *
+[6641] checkbox "是否主岗位" unchecked
+所属部门
+[6654] button "select"
+[6657] textbox
+* 使用组织
+[6672] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[6685] button "select"
+[6688] textbox
+* 员工任岗编码
+[6696] textbox "保存时自动生成" disabled
+任岗开始日期
+[6699] combobox = "2026/11/17" collapsed
+[6704] button "select"
+* 员工
+[6717] button "select"
+[6720] textbox
+* 员工信息 性别
+[6938] textbox disabled
+移动电话
+[6963] textbox disabled
+固定电话
+[6966] textbox disabled
+电子邮箱
+[6969] textbox disabled
+联系地址
+[6976] textbox disabled
+描述
+[6985] button "CN"
+[6990] textbox
+[2450] textbox
+[2451] textbox
+[2452] textbox
+员工列表
+[20375] button "Close"
+[20735] menuitem
+[20420] menuitem "返回数据 "
+[20450] menuitem "过滤"
+[20454] menuitem "刷新"
+[20458] menuitem
+[20461] menuitem "新增 "
+[20473] menuitem "修改"
+[20657] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[21587] combobox "员工编号" = "员工编号" collapsed
+[21588] button "select"
+[21655] listbox
+包含
+[21692] textbox "请输入关键字后回车查询"
+[21743] combobox "员工姓名" = "员工姓名" collapsed
+[21744] button "select"
+[21816] listbox
+包含
+[21853] textbox "请输入关键字后回车查询"
+[21108] link
+保存 重置
+[23057] link "设置"
+[22654] link "员工姓名"
+[23062] link "设置"
+[22658] link "员工编号"
+[23067] link "设置"
+[22662] link "主任岗岗位"
+[23072] link "设置"
+[22666] link "主任岗开始日期"
+[23077] link "设置"
+[22670] link "移动电话"
+[23082] link "设置"
+[22674] link "固定电话"
+[23087] link "设置"
+[22678] link "电子邮箱"
+[23092] link "设置"
+[22682] link "来源于s-HR"
+[23097] link "设置"
+[22686] link "数据状态"
+[23102] link "设置"
+[22690] link "禁用状态"
+[23107] link "设置"
+[22694] link "联系地址"
+[22732] textbox "过滤条件"
+[22757] textbox "过滤条件"
+... 131 lines cut here (bu.state(max=30000) or js(...))
+*[25519] menuitem
+*[25522] menuitem "前一 "
+*[25534] menuitem "后一 "
+*[25546] menuitem "列表"
+*[25550] menuitem "选项 "
+*[25567] menuitem "退出"
+*[25915] button "CN"
+*[25918] textbox = "汪永福" disabled
+*[25933] textbox = "100" disabled
+*[25942] generic "支持ctrl+v粘贴截图"
+*[25965] textbox = "LX218" disabled
+*[25982] textbox = "100" disabled
+*[26015] tab "基本信息" selected
+*[26240] tab "员工任岗信息"
+*[26525] tab "财务信息"
+移动电话
+*[26146] textbox disabled
+固定电话
+*[26149] textbox disabled
+电子邮箱
+*[26152] textbox disabled
+描述
+*[26161] button "CN"
+*[26166] textbox disabled
+联系地址
+*[26178] button "CN"
+*[26183] textbox disabled
+[/state]

@@ -1,0 +1,2 @@
+[{'targetId': '4CF11B14DF95E63B57B505245A7A1A4C', 'target_id': '4CF11B14DF95E63B57B505245A7A1A4C', 'title': 'about:blank', 'url': 'about:blank'}]
+{'url': 'about:blank', 'title': '', 'w': 1200, 'h': 728, 'sx': 0, 'sy': 0, 'pw': 1200, 'ph': 728}

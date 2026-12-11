@@ -1,0 +1,1 @@
+{"tabs": [{"txt": "员工任岗 - 新增", "sel": true}, {"txt": "", "sel": false}, {"txt": "新增", "sel": false}, {"txt": "保存", "sel": false}, {"txt": "提交", "sel": false}, {"txt": "审核", "sel": false}, {"txt": "业务操作", "sel": false}, {"txt": "人员详细信息", "sel": false}, {"txt": "列表", "sel": false}, {"txt": "选项", "sel": false}, {"txt": "退出", "sel": false}], "guoLvCount": 0}

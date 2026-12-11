@@ -1,0 +1,8 @@
+{'text': '禁用', 'id': '', 'vis': False, 'disp': 'border-width: 0px;'}
+{'text': '反禁用', 'id': '', 'vis': False, 'disp': 'border-width: 0px;'}
+{'text': '分配', 'id': '', 'vis': False, 'disp': 'border-width: 0px; display: none;'}
+{'text': '取消分配', 'id': '', 'vis': False, 'disp': 'border-width: 0px; display: none;'}
+{'text': '分配日志查询', 'id': '', 'vis': False, 'disp': 'border-width: 0px; display: none;'}
+{'text': '同步', 'id': '', 'vis': False, 'disp': 'border-width: 0px; display: none;'}
+{'text': '批改', 'id': '', 'vis': False, 'disp': 'border-width: 0px; display: none;'}
+{'text': '文本翻译', 'id': '', 'vis': False, 'disp': 'border-width: 0px; display: none;'}

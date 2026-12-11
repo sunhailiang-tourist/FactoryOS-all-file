@@ -1,0 +1,21 @@
+{'txt': '员工任岗 - 新增', 'x': 83, 'y': 46, 'w': 142, 'vis': True}
+{'txt': '员工任岗 - 新增', 'x': 229, 'y': 46, 'w': 142, 'vis': True}
+{'txt': '员工任岗 - 新增', 'x': 374, 'y': 46, 'w': 142, 'vis': True}
+{'txt': '员工任岗 - 新增', 'x': 520, 'y': 46, 'w': 142, 'vis': True}
+{'txt': '我的', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '员工服务人人资产人人报销', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '人人资产', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '人人报销', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '财务会计总账智能会计平台应收款管理应付款管理出纳管理票据管理网上银行开放银行费用', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '总账', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '智能会计平台', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '应收款管理', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '应付款管理', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '出纳管理', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '票据管理', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '网上银行', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '开放银行', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '费用管理', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '报表', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+{'txt': '电子会计档案集成', 'x': 0, 'y': 0, 'w': 0, 'vis': False}
+/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/workspace/.browser-use/screenshots/0086.jpg

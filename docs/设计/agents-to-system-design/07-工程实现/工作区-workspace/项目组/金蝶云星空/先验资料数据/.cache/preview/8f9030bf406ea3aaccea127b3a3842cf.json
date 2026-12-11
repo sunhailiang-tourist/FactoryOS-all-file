@@ -1,0 +1,798 @@
+{
+  "version": 1,
+  "cached_at": "2026-11-04T07:47:34+00:00",
+  "url": "https://github.com/deep-project/kingdee",
+  "channel": "github",
+  "payload": {
+    "enabled": true,
+    "ok": true,
+    "fetch_failed": false,
+    "committed": false,
+    "channel": "github",
+    "fetch_mode": "github_bundle",
+    "source_url": "https://github.com/deep-project/kingdee",
+    "resolved_url": "https://github.com/deep-project/kingdee",
+    "github_bundle": {
+      "ok": true,
+      "engine": "arw_github",
+      "provider": "github",
+      "source_url": "https://github.com/deep-project/kingdee",
+      "resolved_url": "https://github.com/deep-project/kingdee",
+      "owner": "deep-project",
+      "repo": "kingdee",
+      "default_branch": "main",
+      "eligible_full_bundle": true,
+      "bundle_mode": "full",
+      "skip_reason": null,
+      "cache_rel_path": ".cache/github/deep-project__kingdee",
+      "library_rel_path": "library/GitHub/deep-project__kingdee",
+      "commit_sha": "2c9f6969e63edcadd5b10899f099a8bc58c8d903",
+      "tree": {
+        "version": 1,
+        "root": [
+          {
+            "name": "adapters",
+            "path": "adapters",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "FetcherHTTP.go",
+                "path": "adapters/FetcherHTTP.go",
+                "type": "file",
+                "size": 1825,
+                "sha": "808565bedcf3371f98a61994696aed43f3da55ab",
+                "previewable": true,
+                "language": "go"
+              },
+              {
+                "name": "LoginByAppSecret.go",
+                "path": "adapters/LoginByAppSecret.go",
+                "type": "file",
+                "size": 1353,
+                "sha": "381f4a80a25578d393cc7200a9dec16ad90e844d",
+                "previewable": true,
+                "language": "go"
+              },
+              {
+                "name": "LoginBySign.go",
+                "path": "adapters/LoginBySign.go",
+                "type": "file",
+                "size": 1808,
+                "sha": "152c07fe2f190fa1aaa0679991bc5eb97aee1d94",
+                "previewable": true,
+                "language": "go"
+              },
+              {
+                "name": "LoginByValidateUser.go",
+                "path": "adapters/LoginByValidateUser.go",
+                "type": "file",
+                "size": 1309,
+                "sha": "37f72ce200a4f65bd6ae59c81ff392cc0b36bc02",
+                "previewable": true,
+                "language": "go"
+              }
+            ]
+          },
+          {
+            "name": "pkg",
+            "path": "pkg",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "client",
+                "path": "pkg/client",
+                "type": "dir",
+                "size": 0,
+                "sha": "",
+                "previewable": true,
+                "language": "",
+                "children": [
+                  {
+                    "name": "client.go",
+                    "path": "pkg/client/client.go",
+                    "type": "file",
+                    "size": 7221,
+                    "sha": "ccdb1f5fbb3c585dd2894ec89d0d5c724b19a7b5",
+                    "previewable": true,
+                    "language": "go"
+                  },
+                  {
+                    "name": "model.go",
+                    "path": "pkg/client/model.go",
+                    "type": "file",
+                    "size": 5638,
+                    "sha": "d9778b2c8794a3d1621a8cfc611cc4a9931384e3",
+                    "previewable": true,
+                    "language": "go"
+                  }
+                ]
+              },
+              {
+                "name": "consts",
+                "path": "pkg/consts",
+                "type": "dir",
+                "size": 0,
+                "sha": "",
+                "previewable": true,
+                "language": "",
+                "children": [
+                  {
+                    "name": "serviceName.go",
+                    "path": "pkg/consts/serviceName.go",
+                    "type": "file",
+                    "size": 4758,
+                    "sha": "0a6bc7439c2e5cef9a78078d1d529e765354a785",
+                    "previewable": true,
+                    "language": "go"
+                  }
+                ]
+              },
+              {
+                "name": "core",
+                "path": "pkg/core",
+                "type": "dir",
+                "size": 0,
+                "sha": "",
+                "previewable": true,
+                "language": "",
+                "children": [
+                  {
+                    "name": "core.go",
+                    "path": "pkg/core/core.go",
+                    "type": "file",
+                    "size": 3340,
+                    "sha": "73c0b80d57de02537b3249994c9c532c63b0c0b5",
+                    "previewable": true,
+                    "language": "go"
+                  },
+                  {
+                    "name": "fetcher.go",
+                    "path": "pkg/core/fetcher.go",
+                    "type": "file",
+                    "size": 118,
+                    "sha": "79bafce4b3d2722599b582ffd8fbf89e572a1e83",
+                    "previewable": true,
+                    "language": "go"
+                  },
+                  {
+                    "name": "model.go",
+                    "path": "pkg/core/model.go",
+                    "type": "file",
+                    "size": 1014,
+                    "sha": "382567170e8160658a995fd831bb1c1300be1893",
+                    "previewable": true,
+                    "language": "go"
+                  },
+                  {
+                    "name": "session.go",
+                    "path": "pkg/core/session.go",
+                    "type": "file",
+                    "size": 414,
+                    "sha": "d9d78d729e2e226fbb7a8ec079c86284b3f57f3b",
+                    "previewable": true,
+                    "language": "go"
+                  },
+                  {
+                    "name": "utils.go",
+                    "path": "pkg/core/utils.go",
+                    "type": "file",
+                    "size": 317,
+                    "sha": "609353994f5fc716190828d36473068f86da2140",
+                    "previewable": true,
+                    "language": "go"
+                  }
+                ]
+              },
+              {
+                "name": "methods",
+                "path": "pkg/methods",
+                "type": "dir",
+                "size": 0,
+                "sha": "",
+                "previewable": true,
+                "language": "",
+                "children": [
+                  {
+                    "name": "methods.go",
+                    "path": "pkg/methods/methods.go",
+                    "type": "file",
+                    "size": 299,
+                    "sha": "ec2ab6e457885c37ce56dc393808e8d3d002bc86",
+                    "previewable": true,
+                    "language": "go"
+                  },
+                  {
+                    "name": "z_attachment.go",
+                    "path": "pkg/methods/z_attachment.go",
+                    "type": "file",
+                    "size": 1432,
+                    "sha": "f43c8d138b6084b70949c3e8229e293dadd0c8c8",
+                    "previewable": true,
+                    "language": "go"
+                  },
+                  {
+                    "name": "z_BillQuery.go",
+                    "path": "pkg/methods/z_BillQuery.go",
+                    "type": "file",
+                    "size": 1823,
+                    "sha": "9f466a8fa3146ff4f789aaa6d03aa0abd9f719db",
+                    "previewable": true,
+                    "language": "go"
+                  },
+                  {
+                    "name": "z_QueryGroupInfo.go",
+                    "path": "pkg/methods/z_QueryGroupInfo.go",
+                    "type": "file",
+                    "size": 1637,
+                    "sha": "3f972c9348fc8e9f189ef501279ab640ef4f0ca7",
+                    "previewable": true,
+                    "language": "go"
+                  }
+                ]
+              },
+              {
+                "name": "pool",
+                "path": "pkg/pool",
+                "type": "dir",
+                "size": 0,
+                "sha": "",
+                "previewable": true,
+                "language": "",
+                "children": [
+                  {
+                    "name": "pool.go",
+                    "path": "pkg/pool/pool.go",
+                    "type": "file",
+                    "size": 978,
+                    "sha": "b4c59450cfb867419ca8a1acc924bdee49965346",
+                    "previewable": true,
+                    "language": "go"
+                  }
+                ]
+              },
+              {
+                "name": "utils",
+                "path": "pkg/utils",
+                "type": "dir",
+                "size": 0,
+                "sha": "",
+                "previewable": true,
+                "language": "",
+                "children": [
+                  {
+                    "name": "utils.go",
+                    "path": "pkg/utils/utils.go",
+                    "type": "file",
+                    "size": 1196,
+                    "sha": "2fb2bba818b4849c6fcbe8754bd266714126024c",
+                    "previewable": true,
+                    "language": "go"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "test",
+            "path": "test",
+            "type": "dir",
+            "size": 0,
+            "sha": "",
+            "previewable": true,
+            "language": "",
+            "children": [
+              {
+                "name": "login_test.go",
+                "path": "test/login_test.go",
+                "type": "file",
+                "size": 1567,
+                "sha": "77d3f495a1561c63e8706befb0de415d4d5c8cc7",
+                "previewable": true,
+                "language": "go"
+              },
+              {
+                "name": "other_test.go",
+                "path": "test/other_test.go",
+                "type": "file",
+                "size": 380,
+                "sha": "bb00bb9b832fb0485341b6ba2ae6c8e842cd3a0e",
+                "previewable": true,
+                "language": "go"
+              },
+              {
+                "name": "pool_test.go",
+                "path": "test/pool_test.go",
+                "type": "file",
+                "size": 1418,
+                "sha": "40f55371f009b3ae8ab423d1f84072359e3f5fe8",
+                "previewable": true,
+                "language": "go"
+              },
+              {
+                "name": "view_test.go",
+                "path": "test/view_test.go",
+                "type": "file",
+                "size": 588,
+                "sha": "a28697ecc8892c53a9311b3f48b7e8619a31dc9d",
+                "previewable": true,
+                "language": "go"
+              }
+            ]
+          },
+          {
+            "name": ".gitignore",
+            "path": ".gitignore",
+            "type": "file",
+            "size": 5,
+            "sha": "4c49bd78f1d08f2bc09fa0bd8191ed38b7dce5e3",
+            "previewable": true,
+            "language": "text"
+          },
+          {
+            "name": "go.mod",
+            "path": "go.mod",
+            "type": "file",
+            "size": 234,
+            "sha": "4755d63d18cad1121a5d74e8be945f554dff4f37",
+            "previewable": true,
+            "language": "text"
+          },
+          {
+            "name": "go.sum",
+            "path": "go.sum",
+            "type": "file",
+            "size": 672,
+            "sha": "80c6f9838583c8e4f8c0edc62be7e34c6e1fc6a6",
+            "previewable": true,
+            "language": "text"
+          },
+          {
+            "name": "kingdee.go",
+            "path": "kingdee.go",
+            "type": "file",
+            "size": 508,
+            "sha": "f8c70b9555aefcb1273c8b883027836d293c6f45",
+            "previewable": true,
+            "language": "go"
+          },
+          {
+            "name": "README.md",
+            "path": "README.md",
+            "type": "file",
+            "size": 7823,
+            "sha": "b2f50676b277f27ebde6f2a64aa384c5058ab1af",
+            "previewable": true,
+            "language": "markdown"
+          }
+        ],
+        "file_count": 27,
+        "truncated": false
+      },
+      "files_materialized": [
+        {
+          "path": "README.md",
+          "bytes": 7823,
+          "sha256": "8b0df2e10e4d19bb21ee22266ccc1250390a5c33300b2df638e4d282af8a9c52"
+        }
+      ],
+      "zipball": {
+        "present": true,
+        "rel_path": ".cache/github/deep-project__kingdee/_repo.zip",
+        "bytes": 26939,
+        "content_type": "application/zip"
+      },
+      "markdown_summary": "# deep-project/kingdee\n\n- branch: `main`\n- commit: `2c9f6969e63e`\n- files(in tree): 27\n- zip_bytes: 26939\n- description: Kingdee Golang SDK / 金蝶云星空 Golang SDK\n\n## README\n\n# Kingdee Golang SDK\n金蝶云星空企业版 Golang SDK,通过webapi实现。在金蝶云星空企业版8.x版本测试通过。\n\n## 项目亮点 / Features\n+ 内置30+操作方法\n+ 可直接根据服务名请求\n+ 支持三种登录方式\n+ 支持定时刷新session\n+ 支持被动刷新session\n+ 可后置登录接口\n+ 可使用池并发执行\n\n## 使用 / Usage\n```go\ngo get github.com/deep-project/kingdee\n```\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\n\t\"github.com/deep-project/kingdee\"\n\t\"github.com/deep-project/kingdee/adapters\"\n)\n\nfunc main() {\n\tcli, err := kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\", &adapters.LoginBySign{\n\t\tAccountID:  \"ACCOUNT_ID\",\n\t\tUsername:   \"USER_NAME\",\n\t\tAppID:      \"APP_ID\",\n\t\tAppSecret:  \"APP_SECRET\",\n\t\tLanguageID: \"LANGUAGE_ID\",\n\t})\n\tif err != nil {\n\t\treturn\n\t}\n\traw, err := cli.View(\"STK_InStock\", map[string]any{\"Number\": \"CGRK00019\"})\n\tif err != nil {\n\t\treturn\n\t}\n\tfmt.Println(string(raw))\n}\n```\n\n### 内置方法\n> 基本上内置了大部分方法，如果有缺失或新需求，可以提pr,也可以告诉我加上。也可以看下面的“直接根据服务名称调用”\n#### 默认基础方法\n```go\n// 获取账套列表(获取数据中心列表)\ncli.GetDataCenterList() \n// 查看\ncli.View(formid string, data any)\n// 保存\ncli.Save(formid string, data any)\n// 批量保存\ncli.BatchSave(formid string, data any)\n// 弹性域保存\ncli.FlexSave(formid string, data any)\n// 暂存\ncli.Draft(formid string, data any)\n// 删除\ncli.Delete(formid string, data any)\n// 提交\ncli.Submit(formid string, data any)\n// 审核\ncli.Audit(formid string, data any)\n// 反审核\ncli.UnAudit(formid string, data any)\n// 下推\ncli.Push(formid string, data any)\n// 撤销\ncli.CancelAssign(formid string, data any)\n// 单据查询\ncli.ExecuteBillQuery(data any)\n// 单据查询(json)\ncli.BillQuery(data any)\n// 操作\ncli.ExecuteOperation(formid string, operateNumber string, data any)\ncli.ExcuteOperation(formid string, operateNumber string, data any)\n// 元数据查询（查询单据信息）\ncli.QueryBusinessInfo(data any)\n// 工作流审批\ncli.WorkflowAudit(data any)\n// 切换组织\ncli.SwitchOrg(data any)\n// 上传附件\ncli.AttachmentUpLoad(data any)\n// 下载附件\ncli.AttachmentDownLoad(data any)\n// 分配\ncli.Allocate(formid string, data any)\n// 取消分配\ncli.CancelAllocate(formid string, data any)\n// 拆单\ncli.Disassembly(formid string, data any)\n// 分组保存\ncli.GroupSave(formid string, data any)\n// 分组信息查询\ncli.QueryGroupInfo(formid string, data any)\n// 分组删除\ncli.GroupDelete(formid string, data any)\n// 查询报表数据\ncli.GetSysReportData(formid string, data any)\n// 发送消息\ncli.SendMsg(data any)\n// 获取即时库存(官方自定义版本)\ncli.GetInventoryData(data any)\n\n```\n#### 上层封装方法\n```go\n\nimport (\n\t\"github.com/deep-project/kingdee/pkg/methods\"\n)\n\nm := methods.New(client)\n\n// 根据附件ID下载附件 (内部实现了轮询逻辑)\nm.AttachmentDownLoad(fileId string)\n\n// 通用单据列表查询 (内部实现了翻页逻辑)\nm.BillQuery(opt methods.BillQueryOptions)\nmethods.BillQuery[T](m, opt) // 可以自定义返回列表的类型\n\n```\n\n#### 直接根据服务名称调用\n>如果内置方法无法满足需求，亦可以直接通过服务名请求结果。\n```go\ncli.Core.Call(\"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.CancelAllocate.common.kdsvc\" , map[string]any{\"data\": data})\n```\n\n### 支持三种登录方式\n>官方推荐的是sign登录方式，更安全。\n\n#### 1.通过sign登录\n```go\n\n&adapters.LoginBySign{\n  AccountID:  \"ACCOUNT_ID\",\n  Username:   \"USER_NAME\",\n  AppID:      \"APP_ID\",\n  AppSecret:  \"APP_SECRET\",\n  LanguageID: \"LANGUAGE_ID\",\n}\n```\n#### 2.通过appSecret登录\n```go\n&adapters.LoginByAppSecret{\n  AccountID:  \"ACCOUNT_ID\",\n  Username:   \"USER_NAME\",\n  AppID:      \"APP_ID\",\n  AppSecret:  \"APP_SECRET\",\n  LanguageID: \"LANGUAGE_ID\",\n}\n```\n#### 3.通过账号密码登录\n```go\n&adapters.LoginByValidateUser{\n  AccountID:  \"ACCOUNT_ID\",\n  Username:   \"USER_NAME\",\n  Password:   \"USER_PASSWORD\",\n  LanguageID: \"LANGUAGE_ID\",\n}\n```\n### 支持定时刷新session\n>可设置每隔多久刷新一次session，防止过期。默认15分钟（因为金蝶服务端默认20分钟过期），可以在配置设置。根据金蝶内部规则，如果20分钟内请求不闲置的话，session是会自动续期的。但以防万一，启用定时刷新更保险一些。\n```go\ncli, _ := kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\", &adapters.LoginBySign{})\n// 每30分钟刷新一次session\ncli.Core.SetRefreshSessionInterval(30 * time.Minute)\n```\n\n\n### 支持被动刷新session\n>如果访问接口发现已经过期，则刷新session再次请求。默认重试1次，可以在配置设置。\n```go\ncli, _ := kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\", &adapters.LoginBySign{})\n// 过期时重试3次\ncli.Core.SetSessionExpiredRetryCount(3)\n```\n\n### 可后置登录接口\n>如果初始需要通过免登录的GetDataCenterList()接口获取账套列表，可以先不设置登录接口，拿到账套信息后再设置\n```go\ncli, _ := kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\",nil)\n\n// 先获取账套信息\naccountInfoBytes,_ :=cli.GetDataCenterList()\n\n// 再用完善的信息设置登录接口\ncli.Core.SetSession(&adapters.LoginByValidateUser{\n  AccountID:  \"ACCOUNT_ID\",\n  Username:   \"USER_NAME\",\n  Password:   \"USER_PASSWORD\",\n  LanguageID: \"LANGUAGE_ID\",\n})\n\n// 进行其他操作\ncli.View(\"STK_InStock\", map[string]any{\"Number\": \"CGRK00019\"})\n```\n\n### 使用池并发执行\n> 因为金蝶云星空的请求默认是同步模式，也就是说，一个session多次访问时，是同步请求，所以要实现并发执行，就要创建多个client携带不同的session去请求。\n\n##### 创建不同的客户端池\n```go\n\nimport (\n\t\"sync\"\n\n\t\"github.com/deep-project/kingdee\"\n\t\"github.com/deep-project/kingdee/adapters\"\n\t\"github.com/deep-project/kingdee/pkg/client\"\n\t\"github.com/deep-project/kingdee/pkg/pool\"\n)\n\nfunc main() {\n\n\t// 创建5个客户端\n\t// 金蝶建议的并发是3-5个\n\tbaseURL := \"http://127.0.0.1:9010/K3Cloud/\"\n\tclient_1, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\tclient_2, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\tclient_3, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\tclient_4, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\tclient_5, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\n\tvar p = pool.New([]*client.Client{client_1, client_2, client_3, client_4, client_5})\n\tdefer p.Close()\n\tvar wg sync.WaitGroup\n\n\tfor range 100 {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\t// 只有存在空闲client时，才会被Get到\n\t\t\t// 否则会停在这里等待\n\t\t\tclient := p.Get()\n\t\t\t// 用完必须归还，否则资源耗尽程序卡死\n\t\t\tdefer p.Put(client)\n\t\t\t// 调用金蝶接口\n\t\t\tclient.View(\"STK_InStock\", map[string]any{\"Number\": \"CGRK00019\"})\n\t\t}()\n\t}\n\twg.Wait()\n\n}\n\n```\n\n##### 创建N个客户端池\n```go\n\nimport (\n\t\"sync\"\n\n\t\"github.com/deep-project/kingdee\"\n\t\"github.com/deep-project/kingdee/adapters\"\n\t\"github.com/deep-project/kingdee/pkg/client\"\n\t\"github.com/deep-project/kingdee/pkg/pool\"\n)\n\nfunc main() {\n\n\t// 一次性创建5个client池\n\tp,_ := pool.NewBySize(5, func(i int) (*client.Client, error) {\n\t\treturn kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\", &adapters.LoginBySign{})\n\t})\n\tdefer p.Close()\n\tvar wg sync.WaitGroup\n\tfor range 100 {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\t// 只有存在空闲client时，才会被Get到\n\t\t\t// 否则会停在这里等待\n\t\t\tclient := p.Get()\n\t\t\t// 用完必须归还，否则资源耗尽程序卡死\n\t\t\tdefer p.Put(client)\n\t\t\t// 调用金蝶接口\n\t\t\tclient.View(\"STK_InStock\", map[string]any{\"Number\": \"CGRK00019\"})\n\t\t}()\n\t}\n\twg.Wait()\n\n}\n\n```\n\n## 依赖 / Dependencies\n[tidwall/gjson](https://github.com/tidwall/gjson)",
+      "error": null,
+      "detail": null,
+      "from_cache": true
+    },
+    "preview": {
+      "name": "deep-project__kingdee",
+      "folder": "GitHub",
+      "mime": "application/x-arw-github-repo",
+      "preview_kind": "github_repo",
+      "bytes": 26939,
+      "body_excerpt": "# deep-project/kingdee\n\n- branch: `main`\n- commit: `2c9f6969e63e`\n- files(in tree): 27\n- zip_bytes: 26939\n- description: Kingdee Golang SDK / 金蝶云星空 Golang SDK\n\n## README\n\n# Kingdee Golang SDK\n金蝶云星空企业版 Golang SDK,通过webapi实现。在金蝶云星空企业版8.x版本测试通过。\n\n## 项目亮点 / Features\n+ 内置30+操作方法\n+ 可直接根据服务名请求\n+ 支持三种登录方式\n+ 支持定时刷新session\n+ 支持被动刷新session\n+ 可后置登录接口\n+ 可使用池并发执行\n\n## 使用 / Usage\n```go\ngo get github.com/deep-project/kingdee\n```\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\n\t\"github.com/deep-project/kingdee\"\n\t\"github.com/deep-project/kingdee/adapters\"\n)\n\nfunc main() {\n\tcli, err := kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\", &adapters.LoginBySign{\n\t\tAccountID:  \"ACCOUNT_ID\",\n\t\tUsername:   \"USER_NAME\",\n\t\tAppID:      \"APP_ID\",\n\t\tAppSecret:  \"APP_SECRET\",\n\t\tLanguageID: \"LANGUAGE_ID\",\n\t})\n\tif err != nil {\n\t\treturn\n\t}\n\traw, err := cli.View(\"STK_InStock\", map[string]any{\"Number\": \"CGRK00019\"})\n\tif err != nil {\n\t\treturn\n\t}\n\tfmt.Println(string(raw))\n}\n```\n\n### 内置方法\n> 基本上内置了大部分方法，如果有缺失或新需求，可以提pr,也可以告诉我加上。也可以看下面的“直接根据服务名称调用”\n#### 默认基础方法\n```go\n// 获取账套列表(获取数据中心列表)\ncli.GetDataCenterList() \n// 查看\ncli.View(formid string, data any)\n// 保存\ncli.Save(formid string, data any)\n// 批量保存\ncli.BatchSave(formid string, data any)\n// 弹性域保存\ncli.FlexSave(formid string, data any)\n// 暂存\ncli.Draft(formid string, data any)\n// 删除\ncli.Delete(formid string, data any)\n// 提交\ncli.Submit(formid string, data any)\n// 审核\ncli.Audit(formid string, data any)\n// 反审核\ncli.UnAudit(formid string, data any)\n// 下推\ncli.Push(formid string, data any)\n// 撤销\ncli.CancelAssign(formid string, data any)\n// 单据查询\ncli.ExecuteBillQuery(data any)\n// 单据查询(json)\ncli.BillQuery(data any)\n// 操作\ncli.ExecuteOperation(formid string, operateNumber string, data any)\ncli.ExcuteOperation(formid string, operateNumber string, data any)\n// 元数据查询（查询单据信息）\ncli.QueryBusinessInfo(data any)\n// 工作流审批\ncli.WorkflowAudit(data any)\n// 切换组织\ncli.SwitchOrg(data any)\n// 上传附件\ncli.AttachmentUpLoad(data any)\n// 下载附件\ncli.AttachmentDownLoad(data any)\n// 分配\ncli.Allocate(formid string, data any)\n// 取消分配\ncli.CancelAllocate(formid string, data any)\n// 拆单\ncli.Disassembly(formid string, data any)\n// 分组保存\ncli.GroupSave(formid string, data any)\n// 分组信息查询\ncli.QueryGroupInfo(formid string, data any)\n// 分组删除\ncli.GroupDelete(formid string, data any)\n// 查询报表数据\ncli.GetSysReportData(formid string, data any)\n// 发送消息\ncli.SendMsg(data any)\n// 获取即时库存(官方自定义版本)\ncli.GetInventoryData(data any)\n\n```\n#### 上层封装方法\n```go\n\nimport (\n\t\"github.com/deep-project/kingdee/pkg/methods\"\n)\n\nm := methods.New(client)\n\n// 根据附件ID下载附件 (内部实现了轮询逻辑)\nm.AttachmentDownLoad(fileId string)\n\n// 通用单据列表查询 (内部实现了翻页逻辑)\nm.BillQuery(opt methods.BillQueryOptions)\nmethods.BillQuery[T](m, opt) // 可以自定义返回列表的类型\n\n```\n\n#### 直接根据服务名称调用\n>如果内置方法无法满足需求，亦可以直接通过服务名请求结果。\n```go\ncli.Core.Call(\"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.CancelAllocate.common.kdsvc\" , map[string]any{\"data\": data})\n```\n\n### 支持三种登录方式\n>官方推荐的是sign登录方式，更安全。\n\n#### 1.通过sign登录\n```go\n\n&adapters.LoginBySign{\n  AccountID:  \"ACCOUNT_ID\",\n  Username:   \"USER_NAME\",\n  AppID:      \"APP_ID\",\n  AppSecret:  \"APP_SECRET\",\n  LanguageID: \"LANGUAGE_ID\",\n}\n```\n#### 2.通过appSecret登录\n```go\n&adapters.LoginByAppSecret{\n  AccountID:  \"ACCOUNT_ID\",\n  Username:   \"USER_NAME\",\n  AppID:      \"APP_ID\",\n  AppSecret:  \"APP_SECRET\",\n  LanguageID: \"LANGUAGE_ID\",\n}\n```\n#### 3.通过账号密码登录\n```go\n&adapters.LoginByValidateUser{\n  AccountID:  \"ACCOUNT_ID\",\n  Username:   \"USER_NAME\",\n  Password:   \"USER_PASSWORD\",\n  LanguageID: \"LANGUAGE_ID\",\n}\n```\n### 支持定时刷新session\n>可设置每隔多久刷新一次session，防止过期。默认15分钟（因为金蝶服务端默认20分钟过期），可以在配置设置。根据金蝶内部规则，如果20分钟内请求不闲置的话，session是会自动续期的。但以防万一，启用定时刷新更保险一些。\n```go\ncli, _ := kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\", &adapters.LoginBySign{})\n// 每30分钟刷新一次session\ncli.Core.SetRefreshSessionInterval(30 * time.Minute)\n```\n\n\n### 支持被动刷新session\n>如果访问接口发现已经过期，则刷新session再次请求。默认重试1次，可以在配置设置。\n```go\ncli, _ := kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\", &adapters.LoginBySign{})\n// 过期时重试3次\ncli.Core.SetSessionExpiredRetryCount(3)\n```\n\n### 可后置登录接口\n>如果初始需要通过免登录的GetDataCenterList()接口获取账套列表，可以先不设置登录接口，拿到账套信息后再设置\n```go\ncli, _ := kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\",nil)\n\n// 先获取账套信息\naccountInfoBytes,_ :=cli.GetDataCenterList()\n\n// 再用完善的信息设置登录接口\ncli.Core.SetSession(&adapters.LoginByValidateUser{\n  AccountID:  \"ACCOUNT_ID\",\n  Username:   \"USER_NAME\",\n  Password:   \"USER_PASSWORD\",\n  LanguageID: \"LANGUAGE_ID\",\n})\n\n// 进行其他操作\ncli.View(\"STK_InStock\", map[string]any{\"Number\": \"CGRK00019\"})\n```\n\n### 使用池并发执行\n> 因为金蝶云星空的请求默认是同步模式，也就是说，一个session多次访问时，是同步请求，所以要实现并发执行，就要创建多个client携带不同的session去请求。\n\n##### 创建不同的客户端池\n```go\n\nimport (\n\t\"sync\"\n\n\t\"github.com/deep-project/kingdee\"\n\t\"github.com/deep-project/kingdee/adapters\"\n\t\"github.com/deep-project/kingdee/pkg/client\"\n\t\"github.com/deep-project/kingdee/pkg/pool\"\n)\n\nfunc main() {\n\n\t// 创建5个客户端\n\t// 金蝶建议的并发是3-5个\n\tbaseURL := \"http://127.0.0.1:9010/K3Cloud/\"\n\tclient_1, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\tclient_2, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\tclient_3, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\tclient_4, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\tclient_5, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\n\tvar p = pool.New([]*client.Client{client_1, client_2, client_3, client_4, client_5})\n\tdefer p.Close()\n\tvar wg sync.WaitGroup\n\n\tfor range 100 {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\t// 只有存在空闲client时，才会被Get到\n\t\t\t// 否则会停在这里等待\n\t\t\tclient := p.Get()\n\t\t\t// 用完必须归还，否则资源耗尽程序卡死\n\t\t\tdefer p.Put(client)\n\t\t\t// 调用金蝶接口\n\t\t\tclient.View(\"STK_InStock\", map[string]any{\"Number\": \"CGRK00019\"})\n\t\t}()\n\t}\n\twg.Wait()\n\n}\n\n```\n\n##### 创建N个客户端池\n```go\n\nimport (\n\t\"sync\"\n\n\t\"github.com/deep-project/kingdee\"\n\t\"github.com/deep-project/kingdee/adapters\"\n\t\"github.com/deep-project/kingdee/pkg/client\"\n\t\"github.com/deep-project/kingdee/pkg/pool\"\n)\n\nfunc main() {\n\n\t// 一次性创建5个client池\n\tp,_ := pool.NewBySize(5, func(i int) (*client.Client, error) {\n\t\treturn kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\", &adapters.LoginBySign{})\n\t})\n\tdefer p.Close()\n\tvar wg sync.WaitGroup\n\tfor range 100 {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\t// 只有存在空闲client时，才会被Get到\n\t\t\t// 否则会停在这里等待\n\t\t\tclient := p.Get()\n\t\t\t// 用完必须归还，否则资源耗尽程序卡死\n\t\t\tdefer p.Put(client)\n\t\t\t// 调用金蝶接口\n\t\t\tclient.View(\"STK_InStock\", map[string]any{\"Number\": \"CGRK00019\"})\n\t\t}()\n\t}\n\twg.Wait()\n\n}\n\n```\n\n## 依赖 / Dependencies\n[tidwall/gjson](https://github.com/tidwall/gjson)",
+      "source_url": "https://github.com/deep-project/kingdee",
+      "resolved_url": "https://github.com/deep-project/kingdee",
+      "channel": "github",
+      "fetch_mode": "github_bundle",
+      "github_bundle": {
+        "ok": true,
+        "engine": "arw_github",
+        "provider": "github",
+        "source_url": "https://github.com/deep-project/kingdee",
+        "resolved_url": "https://github.com/deep-project/kingdee",
+        "owner": "deep-project",
+        "repo": "kingdee",
+        "default_branch": "main",
+        "eligible_full_bundle": true,
+        "bundle_mode": "full",
+        "skip_reason": null,
+        "cache_rel_path": ".cache/github/deep-project__kingdee",
+        "library_rel_path": "library/GitHub/deep-project__kingdee",
+        "commit_sha": "2c9f6969e63edcadd5b10899f099a8bc58c8d903",
+        "tree": {
+          "version": 1,
+          "root": [
+            {
+              "name": "adapters",
+              "path": "adapters",
+              "type": "dir",
+              "size": 0,
+              "sha": "",
+              "previewable": true,
+              "language": "",
+              "children": [
+                {
+                  "name": "FetcherHTTP.go",
+                  "path": "adapters/FetcherHTTP.go",
+                  "type": "file",
+                  "size": 1825,
+                  "sha": "808565bedcf3371f98a61994696aed43f3da55ab",
+                  "previewable": true,
+                  "language": "go"
+                },
+                {
+                  "name": "LoginByAppSecret.go",
+                  "path": "adapters/LoginByAppSecret.go",
+                  "type": "file",
+                  "size": 1353,
+                  "sha": "381f4a80a25578d393cc7200a9dec16ad90e844d",
+                  "previewable": true,
+                  "language": "go"
+                },
+                {
+                  "name": "LoginBySign.go",
+                  "path": "adapters/LoginBySign.go",
+                  "type": "file",
+                  "size": 1808,
+                  "sha": "152c07fe2f190fa1aaa0679991bc5eb97aee1d94",
+                  "previewable": true,
+                  "language": "go"
+                },
+                {
+                  "name": "LoginByValidateUser.go",
+                  "path": "adapters/LoginByValidateUser.go",
+                  "type": "file",
+                  "size": 1309,
+                  "sha": "37f72ce200a4f65bd6ae59c81ff392cc0b36bc02",
+                  "previewable": true,
+                  "language": "go"
+                }
+              ]
+            },
+            {
+              "name": "pkg",
+              "path": "pkg",
+              "type": "dir",
+              "size": 0,
+              "sha": "",
+              "previewable": true,
+              "language": "",
+              "children": [
+                {
+                  "name": "client",
+                  "path": "pkg/client",
+                  "type": "dir",
+                  "size": 0,
+                  "sha": "",
+                  "previewable": true,
+                  "language": "",
+                  "children": [
+                    {
+                      "name": "client.go",
+                      "path": "pkg/client/client.go",
+                      "type": "file",
+                      "size": 7221,
+                      "sha": "ccdb1f5fbb3c585dd2894ec89d0d5c724b19a7b5",
+                      "previewable": true,
+                      "language": "go"
+                    },
+                    {
+                      "name": "model.go",
+                      "path": "pkg/client/model.go",
+                      "type": "file",
+                      "size": 5638,
+                      "sha": "d9778b2c8794a3d1621a8cfc611cc4a9931384e3",
+                      "previewable": true,
+                      "language": "go"
+                    }
+                  ]
+                },
+                {
+                  "name": "consts",
+                  "path": "pkg/consts",
+                  "type": "dir",
+                  "size": 0,
+                  "sha": "",
+                  "previewable": true,
+                  "language": "",
+                  "children": [
+                    {
+                      "name": "serviceName.go",
+                      "path": "pkg/consts/serviceName.go",
+                      "type": "file",
+                      "size": 4758,
+                      "sha": "0a6bc7439c2e5cef9a78078d1d529e765354a785",
+                      "previewable": true,
+                      "language": "go"
+                    }
+                  ]
+                },
+                {
+                  "name": "core",
+                  "path": "pkg/core",
+                  "type": "dir",
+                  "size": 0,
+                  "sha": "",
+                  "previewable": true,
+                  "language": "",
+                  "children": [
+                    {
+                      "name": "core.go",
+                      "path": "pkg/core/core.go",
+                      "type": "file",
+                      "size": 3340,
+                      "sha": "73c0b80d57de02537b3249994c9c532c63b0c0b5",
+                      "previewable": true,
+                      "language": "go"
+                    },
+                    {
+                      "name": "fetcher.go",
+                      "path": "pkg/core/fetcher.go",
+                      "type": "file",
+                      "size": 118,
+                      "sha": "79bafce4b3d2722599b582ffd8fbf89e572a1e83",
+                      "previewable": true,
+                      "language": "go"
+                    },
+                    {
+                      "name": "model.go",
+                      "path": "pkg/core/model.go",
+                      "type": "file",
+                      "size": 1014,
+                      "sha": "382567170e8160658a995fd831bb1c1300be1893",
+                      "previewable": true,
+                      "language": "go"
+                    },
+                    {
+                      "name": "session.go",
+                      "path": "pkg/core/session.go",
+                      "type": "file",
+                      "size": 414,
+                      "sha": "d9d78d729e2e226fbb7a8ec079c86284b3f57f3b",
+                      "previewable": true,
+                      "language": "go"
+                    },
+                    {
+                      "name": "utils.go",
+                      "path": "pkg/core/utils.go",
+                      "type": "file",
+                      "size": 317,
+                      "sha": "609353994f5fc716190828d36473068f86da2140",
+                      "previewable": true,
+                      "language": "go"
+                    }
+                  ]
+                },
+                {
+                  "name": "methods",
+                  "path": "pkg/methods",
+                  "type": "dir",
+                  "size": 0,
+                  "sha": "",
+                  "previewable": true,
+                  "language": "",
+                  "children": [
+                    {
+                      "name": "methods.go",
+                      "path": "pkg/methods/methods.go",
+                      "type": "file",
+                      "size": 299,
+                      "sha": "ec2ab6e457885c37ce56dc393808e8d3d002bc86",
+                      "previewable": true,
+                      "language": "go"
+                    },
+                    {
+                      "name": "z_attachment.go",
+                      "path": "pkg/methods/z_attachment.go",
+                      "type": "file",
+                      "size": 1432,
+                      "sha": "f43c8d138b6084b70949c3e8229e293dadd0c8c8",
+                      "previewable": true,
+                      "language": "go"
+                    },
+                    {
+                      "name": "z_BillQuery.go",
+                      "path": "pkg/methods/z_BillQuery.go",
+                      "type": "file",
+                      "size": 1823,
+                      "sha": "9f466a8fa3146ff4f789aaa6d03aa0abd9f719db",
+                      "previewable": true,
+                      "language": "go"
+                    },
+                    {
+                      "name": "z_QueryGroupInfo.go",
+                      "path": "pkg/methods/z_QueryGroupInfo.go",
+                      "type": "file",
+                      "size": 1637,
+                      "sha": "3f972c9348fc8e9f189ef501279ab640ef4f0ca7",
+                      "previewable": true,
+                      "language": "go"
+                    }
+                  ]
+                },
+                {
+                  "name": "pool",
+                  "path": "pkg/pool",
+                  "type": "dir",
+                  "size": 0,
+                  "sha": "",
+                  "previewable": true,
+                  "language": "",
+                  "children": [
+                    {
+                      "name": "pool.go",
+                      "path": "pkg/pool/pool.go",
+                      "type": "file",
+                      "size": 978,
+                      "sha": "b4c59450cfb867419ca8a1acc924bdee49965346",
+                      "previewable": true,
+                      "language": "go"
+                    }
+                  ]
+                },
+                {
+                  "name": "utils",
+                  "path": "pkg/utils",
+                  "type": "dir",
+                  "size": 0,
+                  "sha": "",
+                  "previewable": true,
+                  "language": "",
+                  "children": [
+                    {
+                      "name": "utils.go",
+                      "path": "pkg/utils/utils.go",
+                      "type": "file",
+                      "size": 1196,
+                      "sha": "2fb2bba818b4849c6fcbe8754bd266714126024c",
+                      "previewable": true,
+                      "language": "go"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "test",
+              "path": "test",
+              "type": "dir",
+              "size": 0,
+              "sha": "",
+              "previewable": true,
+              "language": "",
+              "children": [
+                {
+                  "name": "login_test.go",
+                  "path": "test/login_test.go",
+                  "type": "file",
+                  "size": 1567,
+                  "sha": "77d3f495a1561c63e8706befb0de415d4d5c8cc7",
+                  "previewable": true,
+                  "language": "go"
+                },
+                {
+                  "name": "other_test.go",
+                  "path": "test/other_test.go",
+                  "type": "file",
+                  "size": 380,
+                  "sha": "bb00bb9b832fb0485341b6ba2ae6c8e842cd3a0e",
+                  "previewable": true,
+                  "language": "go"
+                },
+                {
+                  "name": "pool_test.go",
+                  "path": "test/pool_test.go",
+                  "type": "file",
+                  "size": 1418,
+                  "sha": "40f55371f009b3ae8ab423d1f84072359e3f5fe8",
+                  "previewable": true,
+                  "language": "go"
+                },
+                {
+                  "name": "view_test.go",
+                  "path": "test/view_test.go",
+                  "type": "file",
+                  "size": 588,
+                  "sha": "a28697ecc8892c53a9311b3f48b7e8619a31dc9d",
+                  "previewable": true,
+                  "language": "go"
+                }
+              ]
+            },
+            {
+              "name": ".gitignore",
+              "path": ".gitignore",
+              "type": "file",
+              "size": 5,
+              "sha": "4c49bd78f1d08f2bc09fa0bd8191ed38b7dce5e3",
+              "previewable": true,
+              "language": "text"
+            },
+            {
+              "name": "go.mod",
+              "path": "go.mod",
+              "type": "file",
+              "size": 234,
+              "sha": "4755d63d18cad1121a5d74e8be945f554dff4f37",
+              "previewable": true,
+              "language": "text"
+            },
+            {
+              "name": "go.sum",
+              "path": "go.sum",
+              "type": "file",
+              "size": 672,
+              "sha": "80c6f9838583c8e4f8c0edc62be7e34c6e1fc6a6",
+              "previewable": true,
+              "language": "text"
+            },
+            {
+              "name": "kingdee.go",
+              "path": "kingdee.go",
+              "type": "file",
+              "size": 508,
+              "sha": "f8c70b9555aefcb1273c8b883027836d293c6f45",
+              "previewable": true,
+              "language": "go"
+            },
+            {
+              "name": "README.md",
+              "path": "README.md",
+              "type": "file",
+              "size": 7823,
+              "sha": "b2f50676b277f27ebde6f2a64aa384c5058ab1af",
+              "previewable": true,
+              "language": "markdown"
+            }
+          ],
+          "file_count": 27,
+          "truncated": false
+        },
+        "files_materialized": [
+          {
+            "path": "README.md",
+            "bytes": 7823,
+            "sha256": "8b0df2e10e4d19bb21ee22266ccc1250390a5c33300b2df638e4d282af8a9c52"
+          }
+        ],
+        "zipball": {
+          "present": true,
+          "rel_path": ".cache/github/deep-project__kingdee/_repo.zip",
+          "bytes": 26939,
+          "content_type": "application/zip"
+        },
+        "markdown_summary": "# deep-project/kingdee\n\n- branch: `main`\n- commit: `2c9f6969e63e`\n- files(in tree): 27\n- zip_bytes: 26939\n- description: Kingdee Golang SDK / 金蝶云星空 Golang SDK\n\n## README\n\n# Kingdee Golang SDK\n金蝶云星空企业版 Golang SDK,通过webapi实现。在金蝶云星空企业版8.x版本测试通过。\n\n## 项目亮点 / Features\n+ 内置30+操作方法\n+ 可直接根据服务名请求\n+ 支持三种登录方式\n+ 支持定时刷新session\n+ 支持被动刷新session\n+ 可后置登录接口\n+ 可使用池并发执行\n\n## 使用 / Usage\n```go\ngo get github.com/deep-project/kingdee\n```\n```go\npackage main\n\nimport (\n\t\"fmt\"\n\n\t\"github.com/deep-project/kingdee\"\n\t\"github.com/deep-project/kingdee/adapters\"\n)\n\nfunc main() {\n\tcli, err := kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\", &adapters.LoginBySign{\n\t\tAccountID:  \"ACCOUNT_ID\",\n\t\tUsername:   \"USER_NAME\",\n\t\tAppID:      \"APP_ID\",\n\t\tAppSecret:  \"APP_SECRET\",\n\t\tLanguageID: \"LANGUAGE_ID\",\n\t})\n\tif err != nil {\n\t\treturn\n\t}\n\traw, err := cli.View(\"STK_InStock\", map[string]any{\"Number\": \"CGRK00019\"})\n\tif err != nil {\n\t\treturn\n\t}\n\tfmt.Println(string(raw))\n}\n```\n\n### 内置方法\n> 基本上内置了大部分方法，如果有缺失或新需求，可以提pr,也可以告诉我加上。也可以看下面的“直接根据服务名称调用”\n#### 默认基础方法\n```go\n// 获取账套列表(获取数据中心列表)\ncli.GetDataCenterList() \n// 查看\ncli.View(formid string, data any)\n// 保存\ncli.Save(formid string, data any)\n// 批量保存\ncli.BatchSave(formid string, data any)\n// 弹性域保存\ncli.FlexSave(formid string, data any)\n// 暂存\ncli.Draft(formid string, data any)\n// 删除\ncli.Delete(formid string, data any)\n// 提交\ncli.Submit(formid string, data any)\n// 审核\ncli.Audit(formid string, data any)\n// 反审核\ncli.UnAudit(formid string, data any)\n// 下推\ncli.Push(formid string, data any)\n// 撤销\ncli.CancelAssign(formid string, data any)\n// 单据查询\ncli.ExecuteBillQuery(data any)\n// 单据查询(json)\ncli.BillQuery(data any)\n// 操作\ncli.ExecuteOperation(formid string, operateNumber string, data any)\ncli.ExcuteOperation(formid string, operateNumber string, data any)\n// 元数据查询（查询单据信息）\ncli.QueryBusinessInfo(data any)\n// 工作流审批\ncli.WorkflowAudit(data any)\n// 切换组织\ncli.SwitchOrg(data any)\n// 上传附件\ncli.AttachmentUpLoad(data any)\n// 下载附件\ncli.AttachmentDownLoad(data any)\n// 分配\ncli.Allocate(formid string, data any)\n// 取消分配\ncli.CancelAllocate(formid string, data any)\n// 拆单\ncli.Disassembly(formid string, data any)\n// 分组保存\ncli.GroupSave(formid string, data any)\n// 分组信息查询\ncli.QueryGroupInfo(formid string, data any)\n// 分组删除\ncli.GroupDelete(formid string, data any)\n// 查询报表数据\ncli.GetSysReportData(formid string, data any)\n// 发送消息\ncli.SendMsg(data any)\n// 获取即时库存(官方自定义版本)\ncli.GetInventoryData(data any)\n\n```\n#### 上层封装方法\n```go\n\nimport (\n\t\"github.com/deep-project/kingdee/pkg/methods\"\n)\n\nm := methods.New(client)\n\n// 根据附件ID下载附件 (内部实现了轮询逻辑)\nm.AttachmentDownLoad(fileId string)\n\n// 通用单据列表查询 (内部实现了翻页逻辑)\nm.BillQuery(opt methods.BillQueryOptions)\nmethods.BillQuery[T](m, opt) // 可以自定义返回列表的类型\n\n```\n\n#### 直接根据服务名称调用\n>如果内置方法无法满足需求，亦可以直接通过服务名请求结果。\n```go\ncli.Core.Call(\"Kingdee.BOS.WebApi.ServicesStub.DynamicFormService.CancelAllocate.common.kdsvc\" , map[string]any{\"data\": data})\n```\n\n### 支持三种登录方式\n>官方推荐的是sign登录方式，更安全。\n\n#### 1.通过sign登录\n```go\n\n&adapters.LoginBySign{\n  AccountID:  \"ACCOUNT_ID\",\n  Username:   \"USER_NAME\",\n  AppID:      \"APP_ID\",\n  AppSecret:  \"APP_SECRET\",\n  LanguageID: \"LANGUAGE_ID\",\n}\n```\n#### 2.通过appSecret登录\n```go\n&adapters.LoginByAppSecret{\n  AccountID:  \"ACCOUNT_ID\",\n  Username:   \"USER_NAME\",\n  AppID:      \"APP_ID\",\n  AppSecret:  \"APP_SECRET\",\n  LanguageID: \"LANGUAGE_ID\",\n}\n```\n#### 3.通过账号密码登录\n```go\n&adapters.LoginByValidateUser{\n  AccountID:  \"ACCOUNT_ID\",\n  Username:   \"USER_NAME\",\n  Password:   \"USER_PASSWORD\",\n  LanguageID: \"LANGUAGE_ID\",\n}\n```\n### 支持定时刷新session\n>可设置每隔多久刷新一次session，防止过期。默认15分钟（因为金蝶服务端默认20分钟过期），可以在配置设置。根据金蝶内部规则，如果20分钟内请求不闲置的话，session是会自动续期的。但以防万一，启用定时刷新更保险一些。\n```go\ncli, _ := kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\", &adapters.LoginBySign{})\n// 每30分钟刷新一次session\ncli.Core.SetRefreshSessionInterval(30 * time.Minute)\n```\n\n\n### 支持被动刷新session\n>如果访问接口发现已经过期，则刷新session再次请求。默认重试1次，可以在配置设置。\n```go\ncli, _ := kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\", &adapters.LoginBySign{})\n// 过期时重试3次\ncli.Core.SetSessionExpiredRetryCount(3)\n```\n\n### 可后置登录接口\n>如果初始需要通过免登录的GetDataCenterList()接口获取账套列表，可以先不设置登录接口，拿到账套信息后再设置\n```go\ncli, _ := kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\",nil)\n\n// 先获取账套信息\naccountInfoBytes,_ :=cli.GetDataCenterList()\n\n// 再用完善的信息设置登录接口\ncli.Core.SetSession(&adapters.LoginByValidateUser{\n  AccountID:  \"ACCOUNT_ID\",\n  Username:   \"USER_NAME\",\n  Password:   \"USER_PASSWORD\",\n  LanguageID: \"LANGUAGE_ID\",\n})\n\n// 进行其他操作\ncli.View(\"STK_InStock\", map[string]any{\"Number\": \"CGRK00019\"})\n```\n\n### 使用池并发执行\n> 因为金蝶云星空的请求默认是同步模式，也就是说，一个session多次访问时，是同步请求，所以要实现并发执行，就要创建多个client携带不同的session去请求。\n\n##### 创建不同的客户端池\n```go\n\nimport (\n\t\"sync\"\n\n\t\"github.com/deep-project/kingdee\"\n\t\"github.com/deep-project/kingdee/adapters\"\n\t\"github.com/deep-project/kingdee/pkg/client\"\n\t\"github.com/deep-project/kingdee/pkg/pool\"\n)\n\nfunc main() {\n\n\t// 创建5个客户端\n\t// 金蝶建议的并发是3-5个\n\tbaseURL := \"http://127.0.0.1:9010/K3Cloud/\"\n\tclient_1, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\tclient_2, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\tclient_3, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\tclient_4, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\tclient_5, _ := kingdee.New(baseURL, &adapters.LoginBySign{})\n\n\tvar p = pool.New([]*client.Client{client_1, client_2, client_3, client_4, client_5})\n\tdefer p.Close()\n\tvar wg sync.WaitGroup\n\n\tfor range 100 {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\t// 只有存在空闲client时，才会被Get到\n\t\t\t// 否则会停在这里等待\n\t\t\tclient := p.Get()\n\t\t\t// 用完必须归还，否则资源耗尽程序卡死\n\t\t\tdefer p.Put(client)\n\t\t\t// 调用金蝶接口\n\t\t\tclient.View(\"STK_InStock\", map[string]any{\"Number\": \"CGRK00019\"})\n\t\t}()\n\t}\n\twg.Wait()\n\n}\n\n```\n\n##### 创建N个客户端池\n```go\n\nimport (\n\t\"sync\"\n\n\t\"github.com/deep-project/kingdee\"\n\t\"github.com/deep-project/kingdee/adapters\"\n\t\"github.com/deep-project/kingdee/pkg/client\"\n\t\"github.com/deep-project/kingdee/pkg/pool\"\n)\n\nfunc main() {\n\n\t// 一次性创建5个client池\n\tp,_ := pool.NewBySize(5, func(i int) (*client.Client, error) {\n\t\treturn kingdee.New(\"http://127.0.0.1:9010/K3Cloud/\", &adapters.LoginBySign{})\n\t})\n\tdefer p.Close()\n\tvar wg sync.WaitGroup\n\tfor range 100 {\n\t\twg.Add(1)\n\t\tgo func() {\n\t\t\tdefer wg.Done()\n\t\t\t// 只有存在空闲client时，才会被Get到\n\t\t\t// 否则会停在这里等待\n\t\t\tclient := p.Get()\n\t\t\t// 用完必须归还，否则资源耗尽程序卡死\n\t\t\tdefer p.Put(client)\n\t\t\t// 调用金蝶接口\n\t\t\tclient.View(\"STK_InStock\", map[string]any{\"Number\": \"CGRK00019\"})\n\t\t}()\n\t}\n\twg.Wait()\n\n}\n\n```\n\n## 依赖 / Dependencies\n[tidwall/gjson](https://github.com/tidwall/gjson)",
+        "error": null,
+        "detail": null,
+        "from_cache": true
+      }
+    },
+    "expand": {
+      "followed_ok": 0,
+      "followed": [],
+      "pages_extra": 0
+    },
+    "from_cache": true
+  }
+}

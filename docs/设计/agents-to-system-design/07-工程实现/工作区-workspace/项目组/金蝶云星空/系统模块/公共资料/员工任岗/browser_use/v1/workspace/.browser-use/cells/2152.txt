@@ -1,0 +1,3 @@
+stage1_entry_result_v2.json password -> len=36 alnum=False
+stage1_entry_checkpoint.json password -> len=36 alnum=False
+meta: {"object_key": "BD_NEWSTAFF", "module": "公共资料", "function": "员工任岗", "login_user": "孙海亮", "password_source": "adapters/browser_use/.env 的 JINDIE_PASSWORD（os.environ 初值为空，读取后注入 os.environ；明文未输出）", "notes": "本轮只做进入与确认，未做任何数据增删改；列表页加载即目标业务页确认"}

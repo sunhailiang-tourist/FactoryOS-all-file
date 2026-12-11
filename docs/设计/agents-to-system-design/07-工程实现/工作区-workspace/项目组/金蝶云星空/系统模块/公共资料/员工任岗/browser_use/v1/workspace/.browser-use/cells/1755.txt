@@ -1,0 +1,195 @@
+[ok] click [9804] menuitem "列表" -> page changed
+[
+{
+"tag": "SPAN",
+"txt": "0001_GW000093_1",
+"title": "",
+"x": 639,
+"y": 338,
+"w": 99,
+"h": 34
+},
+{
+"tag": "A",
+"txt": "0001_GW000093_1",
+"title": "",
+"x": 641,
+"y": 338,
+"w": 95,
+"h": 34
+},
+{
+"tag": "SPAN",
+"txt": "0001_GW000095_1",
+"title": "",
+"x": 639,
+"y": 373,
+"w": 99,
+"h": 34
+},
+{
+"tag": "A",
+"txt": "0001_GW000095_1",
+"title": "",
+"x": 641,
+"y": 373,
+"w": 95,
+"h": 34
+},
+{
+"tag": "SPAN",
+"txt": "004_GW000096_1",
+"title": "",
+"x": 639,
+"y": 408,
+"w": 99,
+"h": 34
+},
+{
+"tag": "A",
+"txt": "004_GW000096_1",
+"title": "",
+"x": 641,
+"y": 408,
+"w": 95,
+"h": 34
+}
+]
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=P1FcP0xMMC8%2FTExUP0xMIU58T1BTUEtHfUxKTUdOTSAgR3tKT1BHSlNTTFJNUFN9UXtTP0xMRj9MTC4kfj9MTFQ%2FTEx7e1N9S0t%2BUEdNTlNLR059UyBHeyFKIEchS0xLU35Tfkx8fH0%2FTExGP0xMJiA0P0xMVD9MTCorfU0kKTMxLzNLJzAmKyMhTXt8IDIlIT9MTEY%2FTEwnfSs%2FTExUP1FcP0xMYF0jJmFvY2knfmd7JCldKikuJyA%2FTExUIXsnLiBGP0xMYF0jJl8pe3wnIH5tICxsICw%2FTExUIXsnLiBGP0xMYGMuXiQue3wnIH5hLSR%2BbCoyXSorND9MTFQheycuIEY%2FTExgYy5eJC57fCcgfl0gJydtIH0vJCopP0xMVCF7Jy4gRj9MTGBgJCAnfl4kLnt8JyB%2BbSMqMlwqLX4gLT9MTFQheycuIEY%2FTExgZiQuL2swJH0mYCQnLyAtXHt9Jmknfj9MTFQheycuIEY%2FTExgYygiYCQnIF0qKCstIC4uP0xMVCF7Jy4gRj9MTGBtNC4vIChuJCsubDAnID9MTFQ%2FTEw%2FTExGP0xMYG8pWycnKjJue3wnIF0qJzAoKVswLypiJH5%2BICk%2FTExUIXsnLiBGP0xMYF0jJm4qKidcey1gKikvZnstIiBnKn4gP0xMVCF7Jy4gRj9MTGBvKV0jJl8pe3wnIH5tICxsICw%2FTExUIXsnLiBGP0xMYF0nKi4gZmxuJCsuP0xMVCF7Jy4gP1FeP1Fe&custparam=
+[7132] file "02ec9203-f3d6-41a3-a6cd-5bd1343c37f9-FPHOTO-EDITOR_file" (hidden)
+[10480] file "f2ff59b8-a8a4-485c-b0d2-f8a14b36be0c-FPHOTO-EDITOR_file" (hidden)
+[534] link "上海光梭未来"
+[536] link "孙海亮"
+[539] link "在线客服"
+[541] link "帮助"
+[543] link "消息"
+[510] textbox
+[511] textbox
+[512] textbox
+[549] tab
+[550] tab
+[6123] tab "员工任岗 - 新增"
+[9473] tab "员工任岗 - 新增"
+*[15702] tab "员工任岗信息列表" selected
+*[15992] menuitem
+*[15752] menuitem "过滤"
+*[15756] menuitem "刷新"
+*[15760] menuitem
+*[15763] menuitem "新增 "
+*[15779] menuitem "删除"
+*[15783] menuitem "提交 "
+*[15792] menuitem "审核 "
+*[15804] menuitem
+*[15807] menuitem "业务操作 "
+*[15849] menuitem
+*[15852] menuitem "选项 "
+*[15923] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[16941] combobox "员工任岗编码" = "员工任岗编码" collapsed
+*[16942] button "select"
+*[17029] listbox
+包含
+*[17066] textbox "请输入关键字后回车查询" focused
+*[17117] combobox "员工名称" = "员工名称" collapsed
+*[17118] button "select"
+*[17210] listbox
+包含
+*[17247] textbox "请输入关键字后回车查询"
+*[16284] link
+保存 重置 分组查询
+*[16378] textbox
+分组维度
+*[16389] listbox
+组织部门
+*[16405] link "查询"
+*[17807] treeitem "全部" expanded selected
+*[17815] treeitem "上海光梭未来" expanded selected
+*[17824] treeitem "业务部（BM000012）" selected
+*[17829] treeitem "仓储部（BM000013）" selected
+*[17834] treeitem "采购部（BM000014）" selected
+*[17839] treeitem "财务部（BM000016）" selected
+*[17844] treeitem "太仓制造部（BM000031）" selected
+*[17849] treeitem "钣金生产部（BM000032）" selected
+*[16681] separator = "50"
+*[18058] link "设置"
+*[17944] link
+*[17919] checkbox unchecked
+*[18063] link "设置"
+*[17948] link "员工编码"
+*[18068] link "设置"
+*[17952] link "员工"
+*[18073] link "设置"
+*[17956] link "来源于s-HR"
+*[18078] link "设置"
+*[17960] link "员工任岗编码"
+*[18083] link "设置"
+*[17964] link "所属部门"
+*[18088] link "设置"
+*[17968] link "就任岗位"
+*[18093] link "设置"
+*[17972] link "HR职员任职"
+*[18098] link "设置"
+*[17976] link "禁用状态"
+*[18103] link "设置"
+*[17980] link "数据状态"
+*[18108] link "设置"
+*[17984] link "负责人岗位"
+*[18535] checkbox unchecked
+X 否
+*[18545] link
+否 否 暂存 否
+*[18561] checkbox unchecked
+否
+*[18571] link
+否 否 暂存 否
+*[18587] checkbox unchecked
+0001 肖启波 否
+*[18597] link "0001_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[18613] checkbox unchecked
+0001 肖启波 否
+*[18626] link "0001_GW000095_1"
+仓储部 仓管员 否 是 审核中 否
+*[18648] checkbox unchecked
+004 马腾 否
+*[18658] link "004_GW000096_1"
+采购部 采购员 否 否 已审核 否
+*[18674] checkbox unchecked
+005 薛桂红 否
+*[18684] link "005_GW000097_1"
+财务部 财务经理 否 否 已审核 否
+*[18700] checkbox unchecked
+006 洪忠 否
+... 15 lines cut here (bu.state(max=30000) or js(...))
+HB001 杜成萍 否
+*[18814] link "HB001_GW000101_1"
+财务部 会计 否 否 已审核 否
+*[18830] checkbox unchecked
+JM01 陈玲玲 否
+*[18840] link "JM01_GW000095_1"
+仓储部 仓管员 否 否 已审核 否
+*[18856] checkbox unchecked
+ks1 宋连海 否
+*[18866] link "ks1_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[18882] checkbox unchecked
+KS102 陈波 否
+*[18892] link "KS102_GW000096_1"
+采购部 采购员 否 否 已审核 否
+*[18908] checkbox unchecked
+LX205 吴月 否
+*[18918] link "LX205_GW000095_1"
+仓储部 仓管员 否 否 已审核 否
+已选 0 行
+第
+*[16523] textbox = "1"
+1 页 / * 页
+每页显示
+*[16537] combobox = "15" collapsed
+*[16538] button "select"
+行/
+共*行
+[513] textbox
+[514] textbox
+[515] textbox
+[/state]

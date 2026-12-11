@@ -1,0 +1,17 @@
+agents-to-system-design | SQL_SERVER_DB_URL | value_set: True | mentions_target_ip: True
+agents-to-system-design | SQL_SERVER_DB_USER | value_set: True | mentions_target_ip: False
+agents-to-system-design | SQL_SERVER_DB_PWD | value_set: True | mentions_target_ip: False
+agents-to-system-design | SQL_SERVER_DB_NAME | value_set: True | mentions_target_ip: False
+agents-to-system-design | web_url | value_set: True | mentions_target_ip: True
+agents-to-system-design | web_user | value_set: True | mentions_target_ip: False
+agents-to-system-design | web_password | value_set: True | mentions_target_ip: False
+sql-to-system-design | SQL_SERVER_DB_URL | value_set: True | mentions_target_ip: True
+sql-to-system-design | SQL_SERVER_DB_USER | value_set: True | mentions_target_ip: False
+sql-to-system-design | SQL_SERVER_DB_PWD | value_set: True | mentions_target_ip: False
+agents-to-system-design | SQL_SERVER_DB_URL | value_set: True | mentions_target_ip: False
+agents-to-system-design | SQL_SERVER_DB_USER | value_set: False | mentions_target_ip: False
+agents-to-system-design | SQL_SERVER_DB_PWD | value_set: False | mentions_target_ip: False
+agents-to-system-design | SQL_SERVER_DB_NAME | value_set: False | mentions_target_ip: False
+agents-to-system-design | WEB_URL | value_set: True | mentions_target_ip: False
+agents-to-system-design | WEB_USER | value_set: False | mentions_target_ip: False
+agents-to-system-design | WEB_PASSWORD | value_set: False | mentions_target_ip: False

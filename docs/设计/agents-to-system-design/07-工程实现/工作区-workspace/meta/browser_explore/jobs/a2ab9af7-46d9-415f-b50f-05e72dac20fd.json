@@ -1,0 +1,119 @@
+{
+  "job_id": "a2ab9af7-46d9-415f-b50f-05e72dac20fd",
+  "type": "browser_explore",
+  "status": "completed",
+  "error_code": null,
+  "created_at": "2026-11-17T01:49:21.956971+00:00",
+  "updated_at": "2026-11-17T02:18:58.368587+00:00",
+  "leaf_dir": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗",
+  "artifact_ref": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/browser_use/v1/explore_trace.json",
+  "cancel_requested": false,
+  "infra": {
+    "cdp": {
+      "cdp_url": "http://127.0.0.1:9222",
+      "probe_ok": true,
+      "probe_bytes": 256
+    },
+    "llm": {
+      "provider": "openai_compatible",
+      "model": "glm-5.3-flash",
+      "api_key_env": "OPENAI_API_KEY",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "reasoning": "high",
+      "has_api_key": true,
+      "shared_with_cursor_byok": true
+    }
+  },
+  "spec": {
+    "leaf_ref": {
+      "project_id": "c4551af4-75ad-453d-9532-b06f4a4ed06d",
+      "node_id": "9a6a3801-efe9-45fc-b5dc-ef4c3d24b607",
+      "project_name": "金蝶云星空",
+      "module_name": "公共资料",
+      "function_name": "员工任岗",
+      "artifact_root": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗"
+    },
+    "target": {
+      "start_url": "http://58.210.201.106:8090/k3cloud",
+      "allowed_domains": [
+        "58.210.201.106"
+      ],
+      "hints": [
+        "系统入口：http://58.210.201.106:8090/k3cloud",
+        "本轮重点验证 只读查询(BD_NEWSTAFF)",
+        "模块：公共资料",
+        "功能：员工任岗",
+        "object_key=BD_NEWSTAFF",
+        "参考能力：删除",
+        "参考能力：查看",
+        "参考能力：暂存",
+        "参考能力：保存",
+        "参考能力：提交",
+        "参考能力：审核",
+        "参考能力：反审核",
+        "参考能力：禁用",
+        "若未登录：用账号「孙海亮」与 .env 中密码登录后进入目标功能"
+      ],
+      "credentials_ref": "adapter_dotenv_site_login",
+      "credentials": {
+        "username": "孙海亮"
+      }
+    },
+    "policy": {
+      "phases": [
+        "enter",
+        "enumerate",
+        "crud"
+      ],
+      "max_steps": 180,
+      "allow_mutations": true,
+      "timeout_sec": 2400
+    },
+    "expect_intents": [
+      "delete",
+      "read",
+      "create"
+    ],
+    "expect_controls": [
+      "FSTAFFID",
+      "FMASTERID",
+      "FNUMBER",
+      "FPERSONID",
+      "FPOSTID",
+      "FFIRSTCARDID",
+      "FISHR",
+      "FSTARTDATE",
+      "FCREATEORGID",
+      "FUSEORGID",
+      "FCREATORID",
+      "FCREATEDATE",
+      "FMODIFIERID",
+      "FMODIFYDATE",
+      "FAUDITORID",
+      "FAUDITDATE"
+    ],
+    "compare_enabled": true,
+    "browser": {
+      "cdp_url": "http://127.0.0.1:9222",
+      "keep_alive": true
+    },
+    "llm": {
+      "provider": "openai_compatible",
+      "model": "glm-5.3-flash",
+      "api_key_env": "OPENAI_API_KEY",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "reasoning": "high",
+      "shared_with_cursor_byok": true,
+      "dotenv_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/后端-api/adapters/browser_use/.env"
+    }
+  },
+  "worker_mode": "subprocess",
+  "worker_pid": 69129,
+  "heartbeat_at": "2026-11-17T02:18:58.365367+00:00",
+  "worker_log": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/meta/browser_explore/jobs/a2ab9af7-46d9-415f-b50f-05e72dac20fd.worker.log",
+  "phase": "finished",
+  "worker_alive": false,
+  "note": "",
+  "message_zh": "摸路 Agent 执行失败",
+  "success": true
+}

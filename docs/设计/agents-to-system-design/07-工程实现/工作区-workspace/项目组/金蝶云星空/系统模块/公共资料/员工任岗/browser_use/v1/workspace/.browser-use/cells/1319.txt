@@ -1,0 +1,73 @@
+提交 at 201 99
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=cyYxcyEhZGNzISEpcyEhUShVIlRQISF7IScnIXsjI1Une1AnUiJ7UVFRUVJRIichI1UncyEhenMhIWJYU3MhISlzISFTVVVUJyAnIXskJ1MleyNTIiR7J1MoIHsoVFUmfn4mUyYiVFBzISF6cyEhWlRocyEhKXMhISNjYyFmWVRoY2hRWFpZYF1gZiRTVlFkZXMhIXpzISFbUl9zISEpcyYxcyEhNTJXWjZEOD5bUzxQWF0yXl1iW1RzISEpVVBbYlR6cyEhNTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNThiM1hiUFFbVFM2YVhTQV5mMl5faHMhISlVUFtiVHpzISE1OGIzWGJQUVtUUzJUW1tCVFJjWF5dcyEhKVVQW2JUenMhITU1WFRbUzNYYlBRW1RTQldeZjFeYVNUYXMhISlVUFtiVHpzISE1O1hiY0BkWFJaNVhbY1RhMVBSWj5bU3MhISlVUFtiVHpzISE1OFxWNVhbVDJeXF9hVGJicyEhKVVQW2JUenMhITVCaGJjVFxDWF9iQWRbVHMhISlzISFzISF6cyEhNURdMFtbXmZDUFFbVDJeW2RcXTBkY143WFNTVF1zISEpVVBbYlR6cyEhNTJXWkNeXlsxUGE1Xl1jO1BhVlQ8XlNUcyEhKVVQW2JUenMhITVEXTJXWjRdUFFbVFNCVGBBVGBzISEpVVBbYlR6cyEhNTJbXmJUO0FDWF9icyEhKVVQW2JUcyYzcyYz&custparam=
+[5575] file "abe5e5a9-7de1-45da-b081-e17e7c27b0dc-FPHOTO-EDITOR_file" (hidden)
+[539] link "上海光梭未来"
+[545] link "孙海亮"
+[546] link "在线客服"
+[547] link "帮助"
+[548] link "消息"
+[530] textbox
+[531] textbox
+[532] textbox
+[553] tab
+[1085] tab
+[4748] tab "员工任岗信息 - 修改" selected
+[13685] tab "员工任岗信息列表"
+[4996] menuitem
+[4789] menuitem "新增 "
+[4801] menuitem "保存 "
+[4813] menuitem "提交 "
+[4825] menuitem "审核 "
+[4837] menuitem
+[4840] menuitem "业务操作 "
+[4861] menuitem
+[4864] menuitem "人员详细信息"
+[4898] menuitem "列表"
+[4902] menuitem "选项 "
+[4922] menuitem "退出"
+[5344] tab "关键信息" selected
+[5354] tab "员工信息" selected
+关键信息 业务员类型
+[5512] listbox disabled
+[5568] generic "支持ctrl+v粘贴截图"
+创建组织
+[5598] textbox = "100" disabled
+上海光梭未来 *
+[5608] checkbox "是否主岗位" unchecked disabled
+是否主岗位 所属部门
+[5624] textbox = "BM000013" disabled
+仓储部 * 使用组织
+[5639] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[5655] textbox = "GW000095" disabled
+仓管员 * 员工任岗编码
+[5663] textbox "保存时自动生成" = "0001_GW000095_1" disabled
+任岗开始日期
+[5666] combobox = "2026/11/17" collapsed disabled
+[5671] button "select"
+* 员工
+[5687] textbox = "肖启波" disabled
+肖启波 * 员工信息 性别
+[5905] textbox disabled
+移动电话
+[5930] textbox disabled
+固定电话
+[5933] textbox disabled
+电子邮箱
+[5936] textbox disabled
+联系地址
+[5943] textbox disabled
+描述
+[5952] button "CN"
+[5957] textbox = "browser_use自动化测试记录" disabled
+browser_use自动化测试记录
+[533] textbox
+[534] textbox
+[535] textbox
+[/state]
+提交后 dialogs: []
+[4789] 新增  disabled= None
+[4801] 保存  disabled= None
+[4813] 提交  disabled= None
+[4825] 审核  disabled= None
+[4840] 业务操作  disabled= None

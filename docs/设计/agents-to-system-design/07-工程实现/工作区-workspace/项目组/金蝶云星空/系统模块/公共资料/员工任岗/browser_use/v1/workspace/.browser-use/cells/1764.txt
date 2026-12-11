@@ -1,0 +1,3 @@
+10598 box: [140, 233.1875, 285.1875, 233.1875, 285.1875, 252.1875, 140, 252.1875]
+10598 node: SPAN ['class', 'ui-poplistedit-displayname', 'style', 'height: 19px; width: 145.195px; font-size: 12px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; line-height: 19px;', 'title', '']
+[{"v": "100", "x": 140, "y": 208}, {"v": "100", "x": 455, "y": 206}, {"v": "2026/11/17", "x": 455, "y": 281}, {"v": "马腾", "x": 140, "y": 233}]

@@ -1,0 +1,7 @@
+{
+  "phase": "catalog_only",
+  "functions": 3879,
+  "modules": 901,
+  "precheck_restored_leaves": 0,
+  "note": "仅目录；须跑 L1 才有独立 SOP 数"
+}

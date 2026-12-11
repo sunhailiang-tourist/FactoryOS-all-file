@@ -1,0 +1,3 @@
+blocking items after wait: 2
+after hide, visible blocking: 0
+element at list-tab pos: SPAN.k-link

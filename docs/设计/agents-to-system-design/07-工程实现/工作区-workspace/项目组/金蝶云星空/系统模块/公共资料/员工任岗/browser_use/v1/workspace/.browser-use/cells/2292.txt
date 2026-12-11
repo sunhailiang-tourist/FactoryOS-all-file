@@ -1,0 +1,63 @@
+[ok] type [14] textbox "用户名" = "崔亮亮" -> page changed
+[ok] type [13] textbox "密码" = "123456b." -> page changed
+[ok] click [26] button "登录" -> navigated to http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=MUNOMT4%2BIiExPj5GMT4%2BPW5Bcj1BPT45bm1vQjlAP0FuOURxcUQ5Pm89cm9EPURvP0NvMT4%2BODE%2BPiB1cDE%2BPkYxPj5EQjxDRTxvbTk%2FbURxOUBubkE5RG4%2FQjlCbnBAPnJFPHJEb0AxPj44MT4%2Bd3EmMT4%2BRjE%2BPnV1dnInIj0iciJzInp9eiUgdX13fHN4bTE%2BPjgxPj54b3wxPj5GMUNOMT4%2BUk90d1NhVVt4cFltdXpPe3ogeHExPj5Gcm14IHE4MT4%2BUk90d1F6bW54cXBfcX1ecX0xPj5Gcm14IHE4MT4%2BUlUgUHUgbW54cXBTfnVwXnskT3t8JjE%2BPkZybXggcTgxPj5SVSBQdSBtbnhxcE9xeHhfcW8hdXt6MT4%2BRnJteCBxODE%2BPlJSdXF4cFB1IG1ueHFwX3R7JE57fnBxfjE%2BPkZybXggcTgxPj5SWHUgIV0idW93UnV4IXF%2BTm1vd1t4cDE%2BPkZybXggcTgxPj5SVXlzUnV4cU97eXx%2BcSAgMT4%2BRnJteCBxODE%2BPlJfJiAhcXlgdXwgXiJ4cTE%2BPkYxPj4xPj44MT4%2BUmF6TXh4eyRgbW54cU97eCJ5ek0iIXtUdXBwcXoxPj5Gcm14IHE4MT4%2BUk90d2B7e3hObX5Se3ohWG1%2Bc3FZe3BxMT4%2BRnJteCBxODE%2BPlJhek90d1F6bW54cXBfcX1ecX0xPj5Gcm14IHE4MT4%2BUk94eyBxWF5gdXwgMT4%2BRnJteCBxMUNQMUNQ&custparam=
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=MUNOMT4%2BIiExPj5GMT4%2BPW5Bcj1BPT45bm1vQjlAP0FuOURxcUQ5Pm89cm9EPURvP0NvMT4%2BODE%2BPiB1cDE%2BPkYxPj5EQjxDRTxvbTk%2FbURxOUBubkE5RG4%2FQjlCbnBAPnJFPHJEb0AxPj44MT4%2Bd3EmMT4%2BRjE%2BPnV1dnInIj0iciJzInp9eiUgdX13fHN4bTE%2BPjgxPj54b3wxPj5GMUNOMT4%2BUk90d1NhVVt4cFltdXpPe3ogeHExPj5Gcm14IHE4MT4%2BUk90d1F6bW54cXBfcX1ecX0xPj5Gcm14IHE4MT4%2BUlUgUHUgbW54cXBTfnVwXnskT3t8JjE%2BPkZybXggcTgxPj5SVSBQdSBtbnhxcE9xeHhfcW8hdXt6MT4%2BRnJteCBxODE%2BPlJSdXF4cFB1IG1ueHFwX3R7JE57fnBxfjE%2BPkZybXggcTgxPj5SWHUgIV0idW93UnV4IXF%2BTm1vd1t4cDE%2BPkZybXggcTgxPj5SVXlzUnV4cU97eXx%2BcSAgMT4%2BRnJteCBxODE%2BPlJfJiAhcXlgdXwgXiJ4cTE%2BPkYxPj4xPj44MT4%2BUmF6TXh4eyRgbW54cU97eCJ5ek0iIXtUdXBwcXoxPj5Gcm14IHE4MT4%2BUk90d2B7e3hObX5Se3ohWG1%2Bc3FZe3BxMT4%2BRnJteCBxODE%2BPlJhek90d1F6bW54cXBfcX1ecX0xPj5Gcm14IHE4MT4%2BUk94eyBxWF5gdXwgMT4%2BRnJteCBxMUNQMUNQ&custparam= | loading: 1
+(nothing in the accessibility tree: the page is blank, or a popup, often in a cross-origin iframe, hides it; screenshot() to see it)
+[/state]
+KjJ8KiouWTEpKl5bWSVbLi0oJSwuWTAlWlkwKiVcWV1eLl4uKS4xXVp8KiokfCoqY11xfCoqMnwqKmRlXlpqaV9xYihcK3JjbG5oYWUoZWAoX3wqKiR8KipkW2h8KioyfC86fCoqPjtgYz9NQUdkXEVZYWY7Z2ZrZF18KioyXllka10kfCoqPjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPkFrPGFrWVpkXVw%2FamFcSmdvO2docXwqKjJeWWRrXSR8Kio%2BQWs8YWtZWmRdXDtdZGRLXVtsYWdmfCoqMl5ZZGtdJHwqKj4%2BYV1kXDxha1laZF1cS2BnbzpnalxdanwqKjJeWWRrXSR8Kio%2BRGFrbEltYVtjPmFkbF1qOllbY0dkXHwqKjJeWWRrXSR8Kio%2BQWVfPmFkXTtnZWhqXWtrfCoqMl5ZZGtdJHwqKj5LcWtsXWVMYWhrSm1kXXwqKjJ8Kip8KiokfCoqPk1mOWRkZ29MWVpkXTtnZG1lZjltbGdAYVxcXWZ8KioyXllka10kfCoqPjtgY0xnZ2Q6WWo%2BZ2ZsRFlqX11FZ1xdfCoqMl5ZZGtdJHwqKj5NZjtgYz1mWVpkXVxLXWlKXWl8KioyXllka10kfCoqPjtkZ2tdREpMYWhrfCoqMl5ZZGtdfC88fC88&custparam=
+*[449] link "上海光梭未来"
+*[451] link "孙海亮"
+*[454] link "在线客服"
+*[456] link "帮助"
+*[458] link "消息"
+*[427] textbox
+*[428] textbox
+*[429] textbox
+*[464] tab selected
+*[465] tab
+新版主页
+*[469] link "切换方案"
+*[440] link "编辑方案"
+常用功能
+*[737] link "展开"
+暂无内容
+*[756] link "立即添加"
+人人报销
+*[798] link
+*[800] link "展开"
+取数时间：11-17 14:00 0 未还款的费用申请单 0 未还款的出差申请单 0 审核中的差旅费报销单 待办任务
+*[859] link "查看全部(0)"
+*[862] link
+*[864] link "展开"
+很抱歉，暂时没有相关数据~
+待处理监控消息
+*[903] link "查看全部(0)"
+*[906] link
+*[908] link "展开"
+很抱歉，暂时没有相关数据~
+企业新闻
+*[950] link "更多动态"
+*[953] link "展开"
+*[967] listbox
+*[968] option "用EBC，向管理要效益 未来40年，我们要靠什么？我们更应该靠管理 01-05 18:06 · Administrator"
+*[974] option "企业自建新闻指引 帮助用户快速掌握企业新闻的发布方法 01-05 18:05 · Administrator"
+热门活动
+*[1002] link
+*[1005] link
+外部链接
+*[1040] link "展开"
+*[1043] link "查看全部"
+权限管理 基础资料分配 金蝶云星空安全防护专题 玩转金蝶云星空客户端 我的成长
+*[1082] link "更多>"
+很抱歉，暂时没有相关数据~ ©1993-2026 金蝶国际软件集团有限公司版权所有
+*[474] link "|"
+*[476] link "金蝶云社区"
+*[478] link "关于我们"
+*[480] link "在线体验"
+*[482] link "|"
+*[484] link "|"
+*[486] link "客服热线 4008-836-836"
+*[430] textbox
+*[431] textbox
+*[432] textbox
+[/state]

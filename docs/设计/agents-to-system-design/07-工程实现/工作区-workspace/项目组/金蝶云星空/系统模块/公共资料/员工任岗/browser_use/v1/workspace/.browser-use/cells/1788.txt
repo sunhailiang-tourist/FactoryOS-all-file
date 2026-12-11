@@ -1,0 +1,138 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=P1FcP0xMMC8%2FTExUP0xMIU58T1BTUEtHfUxKTUdOTSAgR3tKT1BHSlNTTFJNUFN9UXtTP0xMRj9MTC4kfj9MTFQ%2FTEx7e1N9S0t%2BUEdNTlNLR059UyBHeyFKIEchS0xLU35Tfkx8fH0%2FTExGP0xMJiA0P0xMVD9MTCorfU0kKTMxLzNLJzAmKyMhTXt8IDIlIT9MTEY%2FTEwnfSs%2FTExUP1FcP0xMYF0jJmFvY2knfmd7JCldKikuJyA%2FTExUIXsnLiBGP0xMYF0jJl8pe3wnIH5tICxsICw%2FTExUIXsnLiBGP0xMYGMuXiQue3wnIH5hLSR%2BbCoyXSorND9MTFQheycuIEY%2FTExgYy5eJC57fCcgfl0gJydtIH0vJCopP0xMVCF7Jy4gRj9MTGBgJCAnfl4kLnt8JyB%2BbSMqMlwqLX4gLT9MTFQheycuIEY%2FTExgZiQuL2swJH0mYCQnLyAtXHt9Jmknfj9MTFQheycuIEY%2FTExgYygiYCQnIF0qKCstIC4uP0xMVCF7Jy4gRj9MTGBtNC4vIChuJCsubDAnID9MTFQ%2FTEw%2FTExGP0xMYG8pWycnKjJue3wnIF0qJzAoKVswLypiJH5%2BICk%2FTExUIXsnLiBGP0xMYF0jJm4qKidcey1gKikvZnstIiBnKn4gP0xMVCF7Jy4gRj9MTGBvKV0jJl8pe3wnIH5tICxsICw%2FTExUIXsnLiBGP0xMYF0nKi4gZmxuJCsuP0xMVCF7Jy4gP1FeP1Fe&custparam=
+[7132] file "02ec9203-f3d6-41a3-a6cd-5bd1343c37f9-FPHOTO-EDITOR_file" (hidden)
+[10480] file "f2ff59b8-a8a4-485c-b0d2-f8a14b36be0c-FPHOTO-EDITOR_file" (hidden)
+[19956] file "8eca2b5d-d6f4-4c56-9fdb-c8362b5a45d8-FPHOTO-EDITOR_file" (hidden)
+[534] link "上海光梭未来"
+[536] link "孙海亮"
+[539] link "在线客服"
+[541] link "帮助"
+[543] link "消息"
+[510] textbox
+[511] textbox
+[512] textbox
+[549] tab
+[550] tab
+[6123] tab "员工任岗 - 新增"
+[9473] tab "员工任岗信息 - 修改"
+[15702] tab "员工任岗信息列表" selected
+[19110] tab "员工任岗信息 - 修改"
+[15992] menuitem
+[15752] menuitem "过滤"
+[15756] menuitem "刷新"
+[15760] menuitem
+[15763] menuitem "新增 "
+[15779] menuitem "删除"
+[15783] menuitem "提交 "
+[15792] menuitem "审核 "
+[15804] menuitem
+[15807] menuitem "业务操作 "
+[15849] menuitem
+[15852] menuitem "选项 "
+[15923] menuitem "退出"
+我的方案 默认方案 快捷过滤
+[16941] combobox "员工任岗编码" = "员工任岗编码" collapsed
+[16942] button "select"
+[17029] listbox
+包含
+*[36678] textbox "请输入关键字后回车查询"
+*[36729] combobox "员工名称" = "员工名称" collapsed
+*[36730] button "select"
+*[36822] listbox
+包含
+*[36859] textbox "请输入关键字后回车查询"
+[16284] link
+保存 重置 分组查询
+[16378] textbox
+分组维度
+[16389] listbox
+组织部门
+[16405] link "查询"
+[17807] treeitem "全部" expanded selected
+[17815] treeitem "上海光梭未来" expanded selected
+[17824] treeitem "业务部（BM000012）" selected
+[17829] treeitem "仓储部（BM000013）" selected
+[17834] treeitem "采购部（BM000014）" selected
+[17839] treeitem "财务部（BM000016）" selected
+[17844] treeitem "太仓制造部（BM000031）" selected
+[17849] treeitem "钣金生产部（BM000032）" selected
+[16681] separator = "50"
+*[35385] link "设置"
+*[35271] link
+*[35246] checkbox unchecked
+*[35390] link "设置"
+*[35275] link "员工编码"
+*[35395] link "设置"
+*[35279] link "员工"
+*[35400] link "设置"
+*[35283] link "来源于s-HR"
+*[35405] link "设置"
+*[35287] link "员工任岗编码"
+*[35410] link "设置"
+*[35291] link "所属部门"
+*[35415] link "设置"
+*[35295] link "就任岗位"
+*[35420] link "设置"
+*[35299] link "HR职员任职"
+*[35425] link "设置"
+*[35303] link "禁用状态"
+*[35430] link "设置"
+*[35307] link "数据状态"
+*[35435] link "设置"
+*[35311] link "负责人岗位"
+*[35862] checkbox unchecked
+X 否
+*[35872] link
+否 否 暂存 否
+*[35888] checkbox unchecked
+否
+*[35898] link
+否 否 暂存 否
+*[35914] checkbox unchecked
+0001 肖启波 否
+*[35924] link "0001_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[35940] checkbox unchecked
+0001 肖启波 否
+*[35953] link "0001_GW000095_1"
+仓储部 仓管员 否 是 审核中 否
+*[35975] checkbox checked
+004 马腾 否
+*[35985] link "004_GW000095_1"
+仓储部 仓管员 否 否 创建 否
+*[36001] checkbox unchecked
+004 马腾 否
+*[36011] link "004_GW000096_1"
+... 17 lines cut here (bu.state(max=30000) or js(...))
+*[36131] checkbox unchecked
+220 刘站业 否
+*[36141] link "220_GW000123_1"
+钣金生产部 生产 否 否 已审核 否
+*[36157] checkbox unchecked
+HB001 杜成萍 否
+*[36167] link "HB001_GW000101_1"
+财务部 会计 否 否 已审核 否
+*[36183] checkbox unchecked
+JM01 陈玲玲 否
+*[36193] link "JM01_GW000095_1"
+仓储部 仓管员 否 否 已审核 否
+*[36209] checkbox unchecked
+ks1 宋连海 否
+*[36219] link "ks1_GW000093_1"
+业务部 销售员 否 否 已审核 否
+*[36235] checkbox unchecked
+KS102 陈波 否
+*[36245] link "KS102_GW000096_1"
+采购部 采购员 否 否 已审核 否
+已选 0 行
+第
+[16523] textbox = "1"
+1 页 / * 页
+每页显示
+[16537] combobox = "15" collapsed
+[16538] button "select"
+行/
+共*行
+[513] textbox
+[514] textbox
+[515] textbox
+[/state]

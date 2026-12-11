@@ -1,0 +1,16 @@
+{
+  "project_id": "50a94cee-f2d8-4f8c-96ed-0f777bf3d6ae",
+  "module_id": null,
+  "function_id": "494dab82-5491-4faf-954f-c06592df8b75",
+  "scope": "function",
+  "scope_functions": 1,
+  "functions": 1,
+  "sop_ready_leaves": 1,
+  "blocked_leaves": 0,
+  "sop_ready": 1332,
+  "blocked": 1617,
+  "mode": "live_sql",
+  "dedupe_policy": "form_id_within_module",
+  "catalog_phase": "structure_prechecked",
+  "unique_form_ids_checked": 1
+}

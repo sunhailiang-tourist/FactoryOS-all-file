@@ -1,0 +1,55 @@
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=P1FcP0xMMC8%2FTExUP0xMIU58T1BTUEtHfUxKTUdOTSAgR3tKT1BHSlNTTFJNUFN9UXtTP0xMRj9MTC4kfj9MTFQ%2FTEx7e1N9S0t%2BUEdNTlNLR059UyBHeyFKIEchS0xLU35Tfkx8fH0%2FTExGP0xMJiA0P0xMVD9MTCorfU0kKTMxLzNLJzAmKyMhTXt8IDIlIT9MTEY%2FTEwnfSs%2FTExUP1FcP0xMYF0jJmFvY2knfmd7JCldKikuJyA%2FTExUIXsnLiBGP0xMYF0jJl8pe3wnIH5tICxsICw%2FTExUIXsnLiBGP0xMYGMuXiQue3wnIH5hLSR%2BbCoyXSorND9MTFQheycuIEY%2FTExgYy5eJC57fCcgfl0gJydtIH0vJCopP0xMVCF7Jy4gRj9MTGBgJCAnfl4kLnt8JyB%2BbSMqMlwqLX4gLT9MTFQheycuIEY%2FTExgZiQuL2swJH0mYCQnLyAtXHt9Jmknfj9MTFQheycuIEY%2FTExgYygiYCQnIF0qKCstIC4uP0xMVCF7Jy4gRj9MTGBtNC4vIChuJCsubDAnID9MTFQ%2FTEw%2FTExGP0xMYG8pWycnKjJue3wnIF0qJzAoKVswLypiJH5%2BICk%2FTExUIXsnLiBGP0xMYF0jJm4qKidcey1gKikvZnstIiBnKn4gP0xMVCF7Jy4gRj9MTGBvKV0jJl8pe3wnIH5tICxsICw%2FTExUIXsnLiBGP0xMYF0nKi4gZmxuJCsuP0xMVCF7Jy4gP1FeP1Fe&custparam=
+[534] link "上海光梭未来"
+[536] link "孙海亮"
+[539] link "在线客服"
+[541] link "帮助"
+[543] link "消息"
+[510] textbox
+[511] textbox
+[512] textbox
+[549] tab selected
+[550] tab
+*[812] generic "新版主页 切换方案 编辑方案 常用功能 展开 暂无内容 立即添加" focused
+[554] link "切换方案"
+[523] link "编辑方案"
+[559] link "展开"
+[905] link "立即添加"
+人人报销
+[564] link
+[565] link "展开"
+取数时间：11-17 10:00 0 未还款的费用申请单 0 未还款的出差申请单 0 审核中的差旅费报销单 待办任务
+[583] link "查看全部(0)"
+[585] link
+[586] link "展开"
+很抱歉，暂时没有相关数据~
+待处理监控消息
+[591] link "查看全部(0)"
+[593] link
+[594] link "展开"
+很抱歉，暂时没有相关数据~
+企业新闻
+[604] link "更多动态"
+[606] link "展开"
+[1089] listbox
+[1090] option "用EBC，向管理要效益 未来40年，我们要靠什么？我们更应该靠管理 01-05 18:06 · Administrator"
+[1096] option "企业自建新闻指引 帮助用户快速掌握企业新闻的发布方法 01-05 18:05 · Administrator"
+热门活动
+[1124] link
+[1127] link
+外部链接
+[611] link "展开"
+[613] link "查看全部"
+权限管理 基础资料分配 金蝶云星空安全防护专题 玩转金蝶云星空客户端 我的成长
+[618] link "更多>"
+很抱歉，暂时没有相关数据~ ©1993-2026 金蝶国际软件集团有限公司版权所有
+[627] link "|"
+[629] link "金蝶云社区"
+[631] link "关于我们"
+[633] link "在线体验"
+[635] link "|"
+[637] link "|"
+[639] link "客服热线 4008-836-836"
+[513] textbox
+[514] textbox
+[515] textbox
+[/state]

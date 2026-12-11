@@ -1,0 +1,3 @@
+[]
+total cands 0
+pw_len_now 0

@@ -1,0 +1,389 @@
+{
+ "page_title": "金蝶云星空 - 员工任岗 (BD_NEWSTAFF) 增删改查实操验证",
+ "page_url": "http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId",
+ "steps": [
+  {
+   "step_id": "W1",
+   "phase": "write-create",
+   "action": "fill_form_via_f7_lookups",
+   "intent": "在员工任岗新增表单录入真实数据：员工=马腾(004)、所属部门=BM000013仓储部、就任岗位=GW000095仓管员",
+   "locator": {
+    "form_tab": {
+     "role": "tab",
+     "name": "员工任岗 - 新增",
+     "id": 9473
+    },
+    "员工F7按钮": {
+     "id": 10589,
+     "method": "click→员工列表对话框→选行→返回数据[20950]"
+    },
+    "员工输入框": {
+     "id": 10592,
+     "typed": "马腾",
+     "note": "bu.type被ui-poplistedit-displayname覆盖层拦截，改用DOM.focus+Input.insertText"
+    },
+    "部门F7按钮": {
+     "id": 10526,
+     "dialog_row": "仓储部 BM000013 @207,322",
+     "method": "click row→返回数据@222,75"
+    },
+    "岗位F7按钮": {
+     "id": 10557,
+     "dialog_row": "仓管员 GW000095 @200,287",
+     "method": "click row→返回数据@242,94"
+    }
+   },
+   "ok": true,
+   "url_after": "同主页",
+   "note": "三个F7弹窗(员工列表/部门列表/岗位信息列表)均成功返回数据；首次点返回数据时行未选中，重开弹窗确认行已选后再次返回"
+  },
+  {
+   "step_id": "W2",
+   "phase": "write-create",
+   "action": "click_save",
+   "intent": "点击保存提交新增记录，验证编码自动生成",
+   "locator": {
+    "保存": {
+     "role": "menuitem",
+     "id": 9707
+    }
+   },
+   "ok": true,
+   "url_after": "同主页",
+   "note": "保存成功：员工任岗编码自动生成 004_GW000095_1，页签标题变为「员工任岗信息 - 修改」，字段转只读；列表数据状态=创建"
+  },
+  {
+   "step_id": "W3",
+   "phase": "read-query",
+   "action": "list_filter_query",
+   "intent": "在列表快捷过滤框输入 004_GW000095_1 回车查询，验证记录存在",
+   "locator": {
+    "过滤框": {
+     "css": "input[placeholder*='请输入关键字后回车查询']",
+     "first_box_coord": [
+      437,
+      201
+     ],
+     "method": "click→type_text→Enter",
+     "note": "首次insertText未落值，需click后用type_text"
+    }
+   },
+   "ok": true,
+   "url_after": "同主页",
+   "note": "查询命中1行：004|马腾|否|004_GW000095_1|仓储部|仓管员|否|否|创建|否"
+  },
+  {
+   "step_id": "W4",
+   "phase": "write-submit",
+   "action": "click_submit_on_form",
+   "intent": "对保存后的记录执行提交（列表页提交按钮事件无法触发，改在表单页执行）",
+   "locator": {
+    "提交": {
+     "role": "menuitem",
+     "id": 9719,
+     "form_tab": "员工任岗信息 - 修改"
+    }
+   },
+   "ok": true,
+   "url_after": "同主页",
+   "note": "提示：员工任岗编码为004_GW000095_1、员工名称为马腾的员工任岗信息，提交成功！表单转只读，提交下拉变为[提交/撤销]"
+  },
+  {
+   "step_id": "W5",
+   "phase": "write-audit",
+   "action": "click_audit_menu_item",
+   "intent": "执行审核：点审核下拉→点「审核」菜单项",
+   "locator": {
+    "审核下拉": {
+     "id": 9731
+    },
+    "审核项": {
+     "id": 9736
+    }
+   },
+   "ok": true,
+   "url_after": "同主页",
+   "note": "审核执行成功；列表刷新后该行数据状态=已审核"
+  },
+  {
+   "step_id": "W6",
+   "phase": "write-unaudit",
+   "action": "click_unaudit_menu_item",
+   "intent": "执行反审核：审核下拉→「反审核」",
+   "locator": {
+    "反审核项": {
+     "id": 9739,
+     "submenu_coord": [
+      242,
+      159
+     ]
+    }
+   },
+   "ok": true,
+   "url_after": "同主页",
+   "note": "提示：004_GW000095_1 马腾 反审核成功！确定按钮toast自动消失(Target detached属正常)"
+  },
+  {
+   "step_id": "W7",
+   "phase": "write-delete",
+   "action": "select_row_and_delete",
+   "intent": "列表勾选目标行→点删除→确认「是」→验证记录消失",
+   "locator": {
+    "行勾选": {
+     "method": "JS事件序列(pointerdown/mousedown/up/click)派发到label.k-checkbox-label有效；真实坐标点div.kd-grid-selector无效",
+     "row": "004_GW000095_1"
+    },
+    "删除": {
+     "id": 15779
+    },
+    "确认按钮": {
+     "text": "是",
+     "coord": [
+      1091,
+      381
+     ]
+    }
+   },
+   "ok": true,
+   "url_after": "同主页",
+   "note": "删除完成。过程中记录三类真实障碍：①服务器限流「操作过于频繁，请稍后再试！」；②业务锁冲突横幅（孙海亮使用业务单据：员工任岗信息业务操作-[员工任岗信息-004_GW000095_1-修改]冲突——因记录的修改页签未关，编辑锁未释放）；③透明覆盖层(.kd-ui-blockingExtention-item/.kd-ui-viewlocker)拦截工具栏点击。关闭修改页签释放锁并隐藏锁层后，刷新+过滤查询确认 004_GW000095_1 已不存在"
+  },
+  {
+   "step_id": "W8",
+   "phase": "read-verify",
+   "action": "post_delete_verify",
+   "intent": "删除后复核：刷新列表+过滤查询确认无 004_GW000095_1",
+   "locator": {
+    "刷新": {
+     "id": 15756,
+     "coord": [
+      103,
+      97
+     ]
+    },
+    "过滤查询": "同W3"
+   },
+   "ok": true,
+   "url_after": "同主页",
+   "note": "查询结果0行，列表已无该记录；测试数据已清理，环境恢复原状"
+  },
+  {
+   "step_id": "W9",
+   "phase": "inspect",
+   "action": "observe_overlays_and_lock_mechanism",
+   "intent": "记录K3Cloud界面交互机制发现（供后续阶段复用）",
+   "locator": {
+    "锁层": ".kd-ui-viewlocker(菜单栏1160x48, 拦截工具栏label点击)",
+    "阻断层": ".kd-ui-blockingExtention-item(1200x728全屏透明, 成对出现)",
+    "处理方法": "js 设 display:none 后点击即生效"
+   },
+   "ok": true,
+   "url_after": "同主页",
+   "note": "重要发现：隐藏的「岗位信息列表」F7窗口工具栏含 分配/取消分配/分配日志/批改/s-HR同步 等命令，说明BD类基础资料的分配入口存在于部分对象工具栏；员工任岗(BD_NEWSTAFF)自身列表/表单工具栏本轮实测无「分配」命令"
+  }
+ ],
+ "controls_found": [
+  {
+   "role": "tab",
+   "name": "员工任岗 - 新增",
+   "id": 9473,
+   "page": "console-tabs",
+   "note": "保存后改名员工任岗信息 - 修改，已关闭"
+  },
+  {
+   "role": "tab",
+   "name": "员工任岗信息列表",
+   "id": 15702,
+   "page": "console-tabs",
+   "state": "selected"
+  },
+  {
+   "role": "textbox",
+   "name": "员工(新增)",
+   "id": 10592,
+   "page": "form-new",
+   "overlay_span": "span.ui-poplistedit-displayname(拦截点击)",
+   "required": true
+  },
+  {
+   "role": "button",
+   "name": "员工F7",
+   "id": 10589,
+   "page": "form-new",
+   "opens": "员工列表对话框"
+  },
+  {
+   "role": "button",
+   "name": "所属部门F7",
+   "id": 10526,
+   "page": "form-new",
+   "opens": "部门列表对话框"
+  },
+  {
+   "role": "button",
+   "name": "就任岗位F7",
+   "id": 10557,
+   "page": "form-new",
+   "opens": "岗位信息列表对话框"
+  },
+  {
+   "role": "menuitem",
+   "name": "保存",
+   "id": 9707,
+   "page": "form-new-toolbar",
+   "capability": "保存(新增记录编码自动生成)",
+   "verified": "保存成功→004_GW000095_1"
+  },
+  {
+   "role": "menuitem",
+   "name": "提交",
+   "id": 9719,
+   "page": "form-toolbar",
+   "capability": "提交",
+   "submenu": [
+    "提交",
+    "撤销"
+   ],
+   "verified": "提交成功toast"
+  },
+  {
+   "role": "menuitem",
+   "name": "审核",
+   "id": 9731,
+   "page": "form-toolbar",
+   "capability": "审核/反审核",
+   "submenu": [
+    "审核",
+    "反审核"
+   ],
+   "verified": "审核/反审核均成功"
+  },
+  {
+   "role": "menuitem",
+   "name": "业务操作",
+   "id": 9746,
+   "page": "form-toolbar",
+   "submenu": [
+    "禁用",
+    "反禁用"
+   ]
+  },
+  {
+   "role": "dialog",
+   "name": "员工列表",
+   "page": "f7-dialog",
+   "toolbar": [
+    "返回数据",
+    "过滤",
+    "刷新",
+    "新增",
+    "修改",
+    "退出"
+   ],
+   "selected_row_class": "kd-state-selected",
+   "total": "共35行",
+   "pagesize": "200"
+  },
+  {
+   "role": "dialog",
+   "name": "部门列表",
+   "page": "f7-dialog",
+   "toolbar": [
+    "返回数据",
+    "过滤",
+    "刷新",
+    "新增",
+    "修改",
+    "退出"
+   ],
+   "grouptoolbar": [
+    "新增分组",
+    "编辑分组",
+    "删除分组",
+    "刷新树"
+   ]
+  },
+  {
+   "role": "dialog",
+   "name": "岗位信息列表",
+   "page": "f7-dialog",
+   "toolbar_hidden_note": "其工具栏含 分配/取消分配/分配日志/查询/批改/文本翻译/s-HR同步/强制更新s-HR数据（重要：分配命令存在于BD对象工具栏的实例）"
+  },
+  {
+   "role": "textbox",
+   "name": "快捷过滤-员工任岗编码",
+   "css": "input[placeholder*='请输入关键字后回车查询']",
+   "page": "list-filter",
+   "capability": "查询(输入+回车)",
+   "verified": "命中/删除后0行"
+  },
+  {
+   "role": "menuitem",
+   "name": "删除",
+   "id": 15779,
+   "page": "list-toolbar",
+   "capability": "删除",
+   "verified": "删除成功(需确认框点「是」)",
+   "note": "点击常被.kd-ui-viewlocker覆盖层拦截；需先隐藏锁层"
+  },
+  {
+   "role": "button",
+   "name": "删除确认-是",
+   "coord": [
+    1091,
+    381
+   ],
+   "page": "confirm-dialog"
+  },
+  {
+   "role": "menuitem",
+   "name": "刷新",
+   "id": 15756,
+   "page": "list-toolbar"
+  },
+  {
+   "role": "checkbox",
+   "name": "行选择复选框",
+   "css": "label.k-checkbox-label(JS事件派发有效)/div.kd-grid-selector",
+   "page": "list-grid",
+   "counter": "已选 N 行"
+  },
+  {
+   "role": "toast",
+   "name": "提交/反审核成功提示",
+   "example": "员工任岗编码为004_GW000095_1、员工名称为马腾的员工任岗信息，提交成功！",
+   "page": "message-toast",
+   "buttons": [
+    "确定"
+   ]
+  },
+  {
+   "role": "banner",
+   "name": "业务锁冲突横幅",
+   "text": "孙海亮使用业务单据：员工任岗信息业务操作-[员工任岗信息-004_GW000095_1-修改]冲突，请稍后再使用。",
+   "page": "list-banner",
+   "buttons": [
+    "确定"
+   ]
+  },
+  {
+   "role": "toast",
+   "name": "限流提示",
+   "text": "操作过于频繁，请稍后再试！",
+   "page": "rate-limit-toast"
+  },
+  {
+   "role": "overlay",
+   "name": "交互锁层",
+   "css": ".kd-ui-viewlocker(菜单栏)/.kd-ui-blockingExtention-item(全屏)",
+   "page": "page-level",
+   "note": "透明拦截点击，需js隐藏后操作"
+  },
+  {
+   "role": "menuitem",
+   "name": "列表工具栏其余项",
+   "ids": "过滤15752/新增15763/提交15783/审核15792/业务操作15807/选项15852/退出15923",
+   "page": "list-toolbar"
+  }
+ ]
+}

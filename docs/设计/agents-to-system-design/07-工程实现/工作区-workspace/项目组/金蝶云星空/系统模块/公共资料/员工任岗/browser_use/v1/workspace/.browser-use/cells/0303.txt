@@ -1,0 +1,4 @@
+{'ph': '', 'val': '', 'dis': False, 'x': 258, 'y': 182, 'w': 126, 'cls': 'defaultQuikerRowEmptyShow kd-defaultQuik'}
+{'ph': '', 'val': '', 'dis': False, 'x': 388, 'y': 182, 'w': 99, 'cls': 'defaultQuikerRowEmptyShow kd-defaultQuik'}
+{'ph': '请输入关键字后回车查询', 'val': '', 'dis': True, 'x': 492, 'y': 182, 'w': 266, 'cls': 'defaultQuikerRowEmptyShow kd-defaultQuik'}
+{'ph': '', 'val': '', 'dis': False, 'x': 899, 'y': 243, 'w': 124, 'cls': 'kd-Filterquicker-content-addCondition-in'}

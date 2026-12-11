@@ -1,0 +1,8 @@
+(anon) vis: True box: [19, 76, 1160, 45] names: ||新增|保存|提交|审核||业务操作||人员详细信息|业务查询|前一|后一|列表|选项|退出
+(anon) vis: False box: [0, 0, 0, 0] names: |100 上海光梭未来
+(anon) vis: False box: [0, 0, 0, 0] names: 个人信息（孙海亮）|上传头像|修改密码|undefined|我的权限|我的设置|我的任务|主控台菜单显示模式|个性主页|
+(anon) vis: False box: [0, 0, 0, 0] names: 智能助手|在线客服
+(anon) vis: False box: [0, 0, 0, 0] names: 帮助中心|新手引导
+kd-maintab-context-menu vis: False box: [0, 0, 0, 0] names: 关闭当前页签|关闭其他页签|关闭右侧页签|关闭左侧页签|关闭所有页签
+(anon) vis: True box: [175, 127, 850, 45] names: ||打开|引出全部记录|引出失败记录|退出
+(anon) vis: False box: [0, 0, 0, 0] names: |复制|块选择|取消块选择

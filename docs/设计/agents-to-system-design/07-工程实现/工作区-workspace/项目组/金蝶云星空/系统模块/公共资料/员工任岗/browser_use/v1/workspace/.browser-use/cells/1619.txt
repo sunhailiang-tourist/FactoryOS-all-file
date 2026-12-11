@@ -1,0 +1,22 @@
+S1 | navigate | 打开系统入口 http://58.210.201.106:8090/k3cloud | ok: True
+   note: 加载出金蝶云星空登录页，含用户名/密码输入框与登录按钮
+S2 | fill | 填入用户名「孙海亮」 | ok: True
+   note: #user 已预填「孙海亮」
+S3 | fill_secret | 从 .env(web_password，映射 JINDIE_PASSWORD/ARW_WEB_PASSWORD) 读取密码填入 #password；明文未输出 | ok: True
+   note: fill_input 写入 9 位密码；验证码框不可见无需输入
+S4 | click | 点击「登录」按钮(backendNodeId=21) | ok: True
+   note: 弹出「该帐号已登录在线，确认让对方下线」确认框
+S5 | confirm_dialog | 点击「确认」踢掉旧在线会话继续登录 | ok: True
+   note: 登录成功，进入「新版主页」，右上角显示「孙海亮」
+S6 | click | 点击顶部应用九宫格图标打开功能菜单 | ok: True
+   note: 菜单展示 我的/员工服务/财务会计/… 及主数据、公共资料等功能分组
+S7 | click | 在「公共资料」分组点击「员工任岗」进入目标业务页 | ok: True
+   note: 打开「员工任岗 - 新增」单据页（SPA 内嵌 tab，URL 不变）；页面 DOM 中确认 data-kdformid="BD_NEWSTAFF"
+
+=== stage1_enter_target steps ===
+S1 | navigate | 打开系统入口 http://58.210.201.106:8090/k3cloud | ok: True
+S2 | type | 密码框填入 .env 中的密码（web_password，读取后设为 JINDIE_PASSWORD 环境变量，未在轨迹输出明文） | ok: True
+S3 | click | 点击登录按钮提交登录 | ok: True
+S4 | click | 在已在线警告框点击「确认」，挤掉旧会话继续登录 | ok: True
+S5 | click | 点击顶部「主控台菜单」宫格图标，展开功能菜单 | ok: True
+S6 | click | 点击 基础管理→基础资料→公共资料 分组下的「员工任岗」进入目标功能 | ok: True

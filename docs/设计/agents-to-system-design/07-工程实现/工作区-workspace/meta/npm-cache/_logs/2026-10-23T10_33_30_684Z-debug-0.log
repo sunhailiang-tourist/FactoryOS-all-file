@@ -1,0 +1,22 @@
+0 verbose cli /opt/homebrew/Cellar/node@22/22.22.0/bin/node /opt/homebrew/Cellar/node@22/22.22.0/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@10.9.4
+2 info using node@v22.22.0
+3 silly config load:file:/opt/homebrew/Cellar/node@22/22.22.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/后端-api/.npmrc
+5 silly config load:file:/Users/aixiaoxiang/.npmrc
+6 silly config load:file:/opt/homebrew/etc/npmrc
+7 verbose title npm exec rea-agents@latest inspect-web-network-capture /Users/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/05-证据与试金石/REA主粮/har/lookup_bd_operator-BD_OPERATOR.har har --json
+8 verbose argv "exec" "--yes" "--cache" "/Users/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/meta/npm-cache" "--" "rea-agents@latest" "inspect-web-network-capture" "/Users/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/05-证据与试金石/REA主粮/har/lookup_bd_operator-BD_OPERATOR.har" "har" "--json"
+9 verbose logfile logs-max:10 dir:/Users/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/meta/npm-cache/_logs/2026-10-23T10_33_30_684Z-
+10 verbose logfile /Users/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/meta/npm-cache/_logs/2026-10-23T10_33_30_684Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 http fetch GET 200 https://registry.npmjs.org/rea-agents 923ms (cache revalidated)
+14 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+15 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+16 verbose cwd /Users/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/后端-api
+17 verbose os Darwin 25.3.0
+18 verbose node v22.22.0
+19 verbose npm  v10.9.4
+20 verbose exit 1
+21 verbose code 1

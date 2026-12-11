@@ -1,0 +1,1069 @@
+{
+  "schema": "arw.ci.full_flow_node_trace.v1",
+  "started_at": "2026-11-12T01:20:21.040876+00:00",
+  "nodes": {
+    "N0": {
+      "env": {
+        "ARW_CAPTURE_DRAIN": "1",
+        "ARW_WEB_REA_ALLOW_WRITES": "1",
+        "ARW_WEB_REA_DEEP": "1",
+        "ARW_WEB_REA_CDP": "http://127.0.0.1:9222",
+        "ARW_WEB_REA_ENABLED": "1",
+        "ARW_WEB_REA_TIERS": "L0,L1,L2,L3,L4,L5",
+        "ARW_CAPTURE_DRAIN_MAX_OPS": "40",
+        "ARW_CAPTURE_DRAIN_BUDGET_SEC": "1200"
+      },
+      "rea_local": {
+        "rea_bin": "/opt/homebrew/bin/rea",
+        "cdp_endpoint": "http://127.0.0.1:9222",
+        "prefer_connect": true,
+        "scenario_enabled": true
+      },
+      "infra": {
+        "ok": true,
+        "reason": "",
+        "rea_bin": "/opt/homebrew/lib/node_modules/rea-agents/scripts/rea.mjs",
+        "cdp": "http://127.0.0.1:9222",
+        "target_id": "DBFD77AE929AE9AFE182FBF9BEE9949B"
+      },
+      "locate_module_exists": true,
+      "api_docs": "ARW_HTTP_ERROR"
+    },
+    "N1": {
+      "start_response_code": "ARW_OK",
+      "job_id": "b1612698-beb1-4dec-b37d-387f8a2d36b7",
+      "status": "running"
+    },
+    "N1b": {
+      "final_status": "needs_human",
+      "poll_samples": [
+        {
+          "t": 80.2,
+          "status": "running",
+          "capture_mode": null,
+          "infra_ok": null,
+          "attempted": null,
+          "captured": null,
+          "deferred": null,
+          "failed": null,
+          "drain_stopped_reason": null,
+          "blocked_n": null
+        },
+        {
+          "t": 84.2,
+          "status": "running",
+          "capture_mode": null,
+          "infra_ok": null,
+          "attempted": null,
+          "captured": null,
+          "deferred": null,
+          "failed": null,
+          "drain_stopped_reason": null,
+          "blocked_n": null
+        },
+        {
+          "t": 88.2,
+          "status": "running",
+          "capture_mode": null,
+          "infra_ok": null,
+          "attempted": null,
+          "captured": null,
+          "deferred": null,
+          "failed": null,
+          "drain_stopped_reason": null,
+          "blocked_n": null
+        },
+        {
+          "t": 92.2,
+          "status": "running",
+          "capture_mode": null,
+          "infra_ok": null,
+          "attempted": null,
+          "captured": null,
+          "deferred": null,
+          "failed": null,
+          "drain_stopped_reason": null,
+          "blocked_n": null
+        },
+        {
+          "t": 96.2,
+          "status": "running",
+          "capture_mode": null,
+          "infra_ok": null,
+          "attempted": null,
+          "captured": null,
+          "deferred": null,
+          "failed": null,
+          "drain_stopped_reason": null,
+          "blocked_n": null
+        },
+        {
+          "t": 100.2,
+          "status": "running",
+          "capture_mode": null,
+          "infra_ok": null,
+          "attempted": null,
+          "captured": null,
+          "deferred": null,
+          "failed": null,
+          "drain_stopped_reason": null,
+          "blocked_n": null
+        },
+        {
+          "t": 104.2,
+          "status": "running",
+          "capture_mode": null,
+          "infra_ok": null,
+          "attempted": null,
+          "captured": null,
+          "deferred": null,
+          "failed": null,
+          "drain_stopped_reason": null,
+          "blocked_n": null
+        },
+        {
+          "t": 108.3,
+          "status": "running",
+          "capture_mode": null,
+          "infra_ok": null,
+          "attempted": null,
+          "captured": null,
+          "deferred": null,
+          "failed": null,
+          "drain_stopped_reason": null,
+          "blocked_n": null
+        },
+        {
+          "t": 112.3,
+          "status": "running",
+          "capture_mode": null,
+          "infra_ok": null,
+          "attempted": null,
+          "captured": null,
+          "deferred": null,
+          "failed": null,
+          "drain_stopped_reason": null,
+          "blocked_n": null
+        },
+        {
+          "t": 116.3,
+          "status": "running",
+          "capture_mode": null,
+          "infra_ok": null,
+          "attempted": null,
+          "captured": null,
+          "deferred": null,
+          "failed": null,
+          "drain_stopped_reason": null,
+          "blocked_n": null
+        },
+        {
+          "t": 120.3,
+          "status": "running",
+          "capture_mode": null,
+          "infra_ok": null,
+          "attempted": null,
+          "captured": null,
+          "deferred": null,
+          "failed": null,
+          "drain_stopped_reason": null,
+          "blocked_n": null
+        },
+        {
+          "t": 124.3,
+          "status": "needs_human",
+          "capture_mode": "full_capture",
+          "infra_ok": true,
+          "attempted": 22,
+          "captured": 0,
+          "deferred": 19,
+          "failed": 3,
+          "drain_stopped_reason": "queue_exhausted",
+          "blocked_n": 22
+        }
+      ],
+      "result_keys": [
+        "project_id",
+        "node_id",
+        "phase",
+        "verb",
+        "progress",
+        "progress_current",
+        "progress_message",
+        "status",
+        "job_id",
+        "form_id",
+        "evidence_dir",
+        "artifacts",
+        "capability_units",
+        "adjudication",
+        "blockers",
+        "flow_notice",
+        "compare_notice",
+        "message",
+        "next"
+      ]
+    },
+    "N2_inputs": {
+      "leaf": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗",
+      "flow_present": true,
+      "flow_nodes": 3,
+      "flow_side_ops": 4,
+      "plan_queue_len": 22,
+      "plan_by_status": {
+        "failed": 3,
+        "deferred": 19
+      },
+      "ledger_ops": 24,
+      "ledger_summary": {
+        "total": 24,
+        "ready": 0,
+        "blocked": 0,
+        "catalog_miss": false,
+        "suggested_closure": "unknown",
+        "leaf_next_hints": [],
+        "gold_samples_min": 2,
+        "clickable_constructible_ratio": 0.0,
+        "text_only_count": 24,
+        "required_total": 9,
+        "optional_total": 15
+      }
+    },
+    "N3_drain": {
+      "capture_mode": "full_capture",
+      "infra_ok": true,
+      "infra": {
+        "ok": true,
+        "reason": "",
+        "rea_bin": "/opt/homebrew/lib/node_modules/rea-agents/scripts/rea.mjs",
+        "cdp": "http://127.0.0.1:9222",
+        "target_id": "DBFD77AE929AE9AFE182FBF9BEE9949B"
+      },
+      "required_total": 0,
+      "attempted": 22,
+      "captured": 0,
+      "deferred": 19,
+      "failed": 3,
+      "drain_stopped_reason": "queue_exhausted",
+      "capture_drain": {
+        "enabled": true,
+        "attempted": 22,
+        "captured": 0,
+        "failed": 3,
+        "skipped": 0,
+        "deferred": 19,
+        "stopped_reason": "queue_exhausted",
+        "remaining_pending": 0,
+        "allow_writes": true,
+        "capture_mode": "full_capture"
+      },
+      "capture_fallback_reason": "live_capture_deferred_to_drain"
+    },
+    "N4_per_op": {
+      "scenario_dirs": 22,
+      "locate_ok": 3,
+      "locate_fail": 19,
+      "ops": [
+        {
+          "op_id": "Allocate",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "Audit",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": true,
+          "locate_reason": "",
+          "locate_upgraded": {
+            "selector": "#d2b2fc54-73f1-4af8-84e3-aea62ea48492-BILLMENU_TOOLBAR > ul > li:nth-of-type(6)",
+            "role": "menuitem",
+            "name": "审核",
+            "text": "审核"
+          },
+          "skip_reason": "cdp_no_target_fallback_launch"
+        },
+        {
+          "op_id": "BatchSave",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "BillQuery",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "CancelAllocate",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "CancelAssign",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "Delete",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "DoNothing",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "Draft",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "Enable",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "ExecuteBillQuery",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "Forbid",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "None",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "QueryBusinessInfo",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "Save",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "ShowDetails",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "Submit",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "SwitchOrg",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "UnAudit",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": true,
+          "locate_reason": "",
+          "locate_upgraded": {
+            "selector": "#d2b2fc54-73f1-4af8-84e3-aea62ea48492-BILLMENU_TOOLBAR > ul > li:nth-of-type(6)",
+            "role": "menuitem",
+            "name": "审核",
+            "text": "审核"
+          },
+          "skip_reason": "cdp_no_target_fallback_launch"
+        },
+        {
+          "op_id": "ValidateUser",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        },
+        {
+          "op_id": "View",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": true,
+          "locate_reason": "",
+          "locate_upgraded": {
+            "selector": "#dc1a0472-51e4-4802-bd41-d097b54df529-FBTNGETMORE_c",
+            "text": "查看全部(0)"
+          },
+          "skip_reason": "cdp_no_target_fallback_launch"
+        },
+        {
+          "op_id": "WorkflowAudit",
+          "files": [
+            "skip.json",
+            "locate.json",
+            "scenario.skip.json"
+          ],
+          "locate_ok": false,
+          "locate_reason": "locate_failed",
+          "locate_upgraded": null,
+          "skip_reason": "locate_failed"
+        }
+      ]
+    },
+    "N5_corroboration": {
+      "pack_present": true,
+      "pack_openapi": "exact",
+      "pack_sql": "miss",
+      "corr_file_count": 3,
+      "corr_names": [
+        "Audit.json",
+        "View.json",
+        "UnAudit.json"
+      ],
+      "job_corroboration_summary": {
+        "ok": 0,
+        "failed": 0,
+        "skipped": 1,
+        "limitations": [],
+        "captured": 0,
+        "blocked": 22
+      },
+      "report_reasons": [
+        "web_rea_unavailable:no_target",
+        "locate_failed",
+        "l1_skipped_no_cdp_or_target",
+        "l3_enabled_but_no_target",
+        "l4_enabled_but_no_pcap"
+      ],
+      "bindings_projected": 0
+    },
+    "N6_bindings": {
+      "unit_bindings_present": true,
+      "binding_count_approx": 2,
+      "units_summary": {
+        "total": 6,
+        "ready": 0,
+        "blocked": 0,
+        "discovered": 6
+      },
+      "capability_units_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/capability_units.json"
+    },
+    "N7_agent_prior": {
+      "corroboration_pack_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/先验/印证包/v1.json",
+      "corroboration_pack_meta": {
+        "openapi": "exact",
+        "sql": "miss",
+        "rules": "miss"
+      },
+      "ops_with_prior_hints": [],
+      "prior_hints_count": 0,
+      "forbid_note": "印证不得免证写 binding；以 skip/locate/captured 为准"
+    },
+    "N8_closure": {
+      "g1_present": [
+        "capture_mode",
+        "infra_ok",
+        "required_total",
+        "attempted",
+        "captured",
+        "deferred",
+        "failed",
+        "blocked_ops",
+        "corroboration_summary",
+        "drain_stopped_reason"
+      ],
+      "g1_missing": [],
+      "blocked_ops": [
+        {
+          "op_id": "Audit",
+          "status": "failed",
+          "reason": "cdp_no_target_fallback_launch",
+          "lane": "required"
+        },
+        {
+          "op_id": "DoNothing",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "required"
+        },
+        {
+          "op_id": "ShowDetails",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "required"
+        },
+        {
+          "op_id": "UnAudit",
+          "status": "failed",
+          "reason": "cdp_no_target_fallback_launch",
+          "lane": "required"
+        },
+        {
+          "op_id": "Delete",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "required"
+        },
+        {
+          "op_id": "Save",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "required"
+        },
+        {
+          "op_id": "Submit",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "required"
+        },
+        {
+          "op_id": "BillQuery",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "optional"
+        },
+        {
+          "op_id": "ExecuteBillQuery",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "optional"
+        },
+        {
+          "op_id": "QueryBusinessInfo",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "optional"
+        },
+        {
+          "op_id": "View",
+          "status": "failed",
+          "reason": "cdp_no_target_fallback_launch",
+          "lane": "optional"
+        },
+        {
+          "op_id": "Allocate",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "optional"
+        },
+        {
+          "op_id": "CancelAllocate",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "optional"
+        },
+        {
+          "op_id": "CancelAssign",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "optional"
+        },
+        {
+          "op_id": "Enable",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "optional"
+        },
+        {
+          "op_id": "Forbid",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "optional"
+        },
+        {
+          "op_id": "None",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "optional"
+        },
+        {
+          "op_id": "SwitchOrg",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "optional"
+        },
+        {
+          "op_id": "ValidateUser",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "optional"
+        },
+        {
+          "op_id": "WorkflowAudit",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "optional"
+        },
+        {
+          "op_id": "BatchSave",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "optional"
+        },
+        {
+          "op_id": "Draft",
+          "status": "deferred",
+          "reason": "locate_failed",
+          "lane": "optional"
+        }
+      ],
+      "job_status": "needs_human",
+      "blockers": [
+        "live_capture_deferred_to_drain"
+      ],
+      "pending_ops": [],
+      "captured_ops": [],
+      "live_verify": null
+    },
+    "N9_platform_generic": {
+      "hits": []
+    }
+  },
+  "verdicts": [
+    {
+      "node": "N0",
+      "ok": true,
+      "msg": "API docs HTTP 200",
+      "evidence": null
+    },
+    {
+      "node": "N0",
+      "ok": true,
+      "msg": "InfraGate ok=True reason= target=DBFD77AE929AE9AFE182FBF9BEE9949B",
+      "evidence": {
+        "ok": true,
+        "reason": "",
+        "rea_bin": "/opt/homebrew/lib/node_modules/rea-agents/scripts/rea.mjs",
+        "cdp": "http://127.0.0.1:9222",
+        "target_id": "DBFD77AE929AE9AFE182FBF9BEE9949B"
+      }
+    },
+    {
+      "node": "N0",
+      "ok": true,
+      "msg": "locate_before_click 模块存在=True",
+      "evidence": null
+    },
+    {
+      "node": "N1",
+      "ok": true,
+      "msg": "code=ARW_OK job_id=b1612698-beb1-4dec-b37d-387f8a2d36b7",
+      "evidence": {
+        "start_response_code": "ARW_OK",
+        "job_id": "b1612698-beb1-4dec-b37d-387f8a2d36b7",
+        "status": "running"
+      }
+    },
+    {
+      "node": "N1b",
+      "ok": true,
+      "msg": "终态 status=needs_human",
+      "evidence": null
+    },
+    {
+      "node": "N2",
+      "ok": true,
+      "msg": "flow_nodes=3 side_ops=4 queue=22 by_status={'failed': 3, 'deferred': 19}",
+      "evidence": {
+        "leaf": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗",
+        "flow_present": true,
+        "flow_nodes": 3,
+        "flow_side_ops": 4,
+        "plan_queue_len": 22,
+        "plan_by_status": {
+          "failed": 3,
+          "deferred": 19
+        },
+        "ledger_ops": 24,
+        "ledger_summary": {
+          "total": 24,
+          "ready": 0,
+          "blocked": 0,
+          "catalog_miss": false,
+          "suggested_closure": "unknown",
+          "leaf_next_hints": [],
+          "gold_samples_min": 2,
+          "clickable_constructible_ratio": 0.0,
+          "text_only_count": 24,
+          "required_total": 9,
+          "optional_total": 15
+        }
+      }
+    },
+    {
+      "node": "N3",
+      "ok": true,
+      "msg": "mode=full_capture infra_ok=True attempted=22 captured=0 deferred=19 failed=3 stop=queue_exhausted",
+      "evidence": {
+        "capture_mode": "full_capture",
+        "infra_ok": true,
+        "infra": {
+          "ok": true,
+          "reason": "",
+          "rea_bin": "/opt/homebrew/lib/node_modules/rea-agents/scripts/rea.mjs",
+          "cdp": "http://127.0.0.1:9222",
+          "target_id": "DBFD77AE929AE9AFE182FBF9BEE9949B"
+        },
+        "required_total": 0,
+        "attempted": 22,
+        "captured": 0,
+        "deferred": 19,
+        "failed": 3,
+        "drain_stopped_reason": "queue_exhausted",
+        "capture_drain": {
+          "enabled": true,
+          "attempted": 22,
+          "captured": 0,
+          "failed": 3,
+          "skipped": 0,
+          "deferred": 19,
+          "stopped_reason": "queue_exhausted",
+          "remaining_pending": 0,
+          "allow_writes": true,
+          "capture_mode": "full_capture"
+        },
+        "capture_fallback_reason": "live_capture_deferred_to_drain"
+      }
+    },
+    {
+      "node": "N4",
+      "ok": true,
+      "msg": "scenario_dirs=22 locate_ok=3 locate_fail=19",
+      "evidence": {
+        "sample": [
+          {
+            "op_id": "Allocate",
+            "files": [
+              "skip.json",
+              "locate.json",
+              "scenario.skip.json"
+            ],
+            "locate_ok": false,
+            "locate_reason": "locate_failed",
+            "locate_upgraded": null,
+            "skip_reason": "locate_failed"
+          },
+          {
+            "op_id": "Audit",
+            "files": [
+              "skip.json",
+              "locate.json",
+              "scenario.skip.json"
+            ],
+            "locate_ok": true,
+            "locate_reason": "",
+            "locate_upgraded": {
+              "selector": "#d2b2fc54-73f1-4af8-84e3-aea62ea48492-BILLMENU_TOOLBAR > ul > li:nth-of-type(6)",
+              "role": "menuitem",
+              "name": "审核",
+              "text": "审核"
+            },
+            "skip_reason": "cdp_no_target_fallback_launch"
+          },
+          {
+            "op_id": "BatchSave",
+            "files": [
+              "skip.json",
+              "locate.json",
+              "scenario.skip.json"
+            ],
+            "locate_ok": false,
+            "locate_reason": "locate_failed",
+            "locate_upgraded": null,
+            "skip_reason": "locate_failed"
+          },
+          {
+            "op_id": "BillQuery",
+            "files": [
+              "skip.json",
+              "locate.json",
+              "scenario.skip.json"
+            ],
+            "locate_ok": false,
+            "locate_reason": "locate_failed",
+            "locate_upgraded": null,
+            "skip_reason": "locate_failed"
+          },
+          {
+            "op_id": "CancelAllocate",
+            "files": [
+              "skip.json",
+              "locate.json",
+              "scenario.skip.json"
+            ],
+            "locate_ok": false,
+            "locate_reason": "locate_failed",
+            "locate_upgraded": null,
+            "skip_reason": "locate_failed"
+          },
+          {
+            "op_id": "CancelAssign",
+            "files": [
+              "skip.json",
+              "locate.json",
+              "scenario.skip.json"
+            ],
+            "locate_ok": false,
+            "locate_reason": "locate_failed",
+            "locate_upgraded": null,
+            "skip_reason": "locate_failed"
+          },
+          {
+            "op_id": "Delete",
+            "files": [
+              "skip.json",
+              "locate.json",
+              "scenario.skip.json"
+            ],
+            "locate_ok": false,
+            "locate_reason": "locate_failed",
+            "locate_upgraded": null,
+            "skip_reason": "locate_failed"
+          },
+          {
+            "op_id": "DoNothing",
+            "files": [
+              "skip.json",
+              "locate.json",
+              "scenario.skip.json"
+            ],
+            "locate_ok": false,
+            "locate_reason": "locate_failed",
+            "locate_upgraded": null,
+            "skip_reason": "locate_failed"
+          }
+        ]
+      }
+    },
+    {
+      "node": "N5",
+      "ok": true,
+      "msg": "pack=True corr_files=3 summary={'ok': 0, 'failed': 0, 'skipped': 1, 'limitations': [], 'captured': 0, 'blocked': 22}",
+      "evidence": {
+        "pack_present": true,
+        "pack_openapi": "exact",
+        "pack_sql": "miss",
+        "corr_file_count": 3,
+        "corr_names": [
+          "Audit.json",
+          "View.json",
+          "UnAudit.json"
+        ],
+        "job_corroboration_summary": {
+          "ok": 0,
+          "failed": 0,
+          "skipped": 1,
+          "limitations": [],
+          "captured": 0,
+          "blocked": 22
+        },
+        "report_reasons": [
+          "web_rea_unavailable:no_target",
+          "locate_failed",
+          "l1_skipped_no_cdp_or_target",
+          "l3_enabled_but_no_target",
+          "l4_enabled_but_no_pcap"
+        ],
+        "bindings_projected": 0
+      }
+    },
+    {
+      "node": "N6",
+      "ok": true,
+      "msg": "bindings_present=True approx_count=2 units_summary={'total': 6, 'ready': 0, 'blocked': 0, 'discovered': 6}",
+      "evidence": {
+        "unit_bindings_present": true,
+        "binding_count_approx": 2,
+        "units_summary": {
+          "total": 6,
+          "ready": 0,
+          "blocked": 0,
+          "discovered": 6
+        },
+        "capability_units_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/R1/capability_units.json"
+      }
+    },
+    {
+      "node": "N7",
+      "ok": true,
+      "msg": "pack_path=/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/先验/印证包/v1.json prior_hints_ops=0",
+      "evidence": {
+        "corroboration_pack_path": "/Users/sunhailiang/sunhailiang/hasen-project/FactoryOS/docs/设计/agents-to-system-design/07-工程实现/工作区-workspace/项目组/金蝶云星空/系统模块/公共资料/员工任岗/先验/印证包/v1.json",
+        "corroboration_pack_meta": {
+          "openapi": "exact",
+          "sql": "miss",
+          "rules": "miss"
+        },
+        "ops_with_prior_hints": [],
+        "prior_hints_count": 0,
+        "forbid_note": "印证不得免证写 binding；以 skip/locate/captured 为准"
+      }
+    },
+    {
+      "node": "N8",
+      "ok": true,
+      "msg": "G1 missing=[] pending=0 captured_ops=0 status=needs_human",
+      "evidence": {
+        "missing": [],
+        "pending": []
+      }
+    },
+    {
+      "node": "N9",
+      "ok": true,
+      "msg": "平台核心专属符号 hits=[]",
+      "evidence": null
+    }
+  ],
+  "summary": {
+    "hard_env_ok": true,
+    "job_finished": true,
+    "full_capture_mode": true,
+    "infra_ok": true,
+    "attempted": 22,
+    "captured": 0,
+    "locate_ok": 3,
+    "pending_remaining": 0,
+    "g1_complete": true,
+    "platform_generic": true,
+    "dod_d1_required_all_attempted": true,
+    "dod_capture_success_any": false,
+    "fail_verdicts": [],
+    "overall": "ORCH_LIVE_BUT_ZERO_CAPTURE",
+    "overall_reason": "编排已跑 attempted=22 captured=0 locate_ok=3；页内可点控件未升级成功或目标页无对应按钮（需开单页），不得宣称全量达标"
+  },
+  "finished_at": "2026-11-12T01:22:25.951347+00:00"
+}

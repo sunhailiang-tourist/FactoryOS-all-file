@@ -1,0 +1,8 @@
+{
+  "schema": "arw.web_rea.defaults.v1",
+  "note": "代码默认已 on+全档；本文件仅作运维说明真源，不参与运行时读取。关闸用 ARW_WEB_REA_ENABLED=0 或项目 enabled:false。",
+  "enabled_default": true,
+  "tiers_default": ["L0", "L1", "L2", "L3", "L4", "L5"],
+  "vendor_default": "",
+  "updated_at": "2026-11-06"
+}

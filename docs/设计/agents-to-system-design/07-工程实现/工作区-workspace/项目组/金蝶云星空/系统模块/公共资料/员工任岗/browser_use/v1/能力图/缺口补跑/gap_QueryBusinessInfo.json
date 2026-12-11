@@ -1,0 +1,14 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:QueryBusinessInfo",
+  "capability_id": "QueryBusinessInfo",
+  "display": "元数据查询",
+  "job_id": "bd1d8306-5d00-4dd9-8d59-07d1609cd0a4",
+  "batch_id": "batch-450555c62dd0",
+  "schedule_state": "failed_no_block",
+  "round": 1,
+  "started_at": "2026-11-16T10:33:43.887006+00:00",
+  "finished_at": "2026-11-16T10:36:46.767304+00:00",
+  "result": "failed_no_block",
+  "note": "trace.status=failed; code=explore_agent_failed"
+}

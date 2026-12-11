@@ -1,0 +1,76 @@
+[ok] click [50248] menuitem "退出" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=ei04eigoa2p6KCgweigoKiYqLVsrWSwjW1kqWiMqJlouIy8sWiYjLC0nKlcuK1knK1xXeigoInooKGlfWnooKDB6KChZLVwpLFxZLyMrWystIyomJ1wjWC5YKiNYWy0rLSwvWFdaLSZ6KCgieigoYVtveigoMHooKFxaJ2ApV3AnJ2NkWG1dW15ZXnBraipwJ3ooKCJ6KChiWWZ6KCgwei04eigoPDleYT1LP0ViWkNXX2Q5ZWRpYlt6KCgwXFdiaVsieigoPDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPD9pOl9pV1hiW1o9aF9aSGVtOWVmb3ooKDBcV2JpWyJ6KCg8P2k6X2lXWGJbWjlbYmJJW1lqX2VkeigoMFxXYmlbInooKDw8X1tiWjpfaVdYYltaSV5lbThlaFpbaHooKDBcV2JpWyJ6KCg8Ql9pakdrX1lhPF9ialtoOFdZYUViWnooKDBcV2JpWyJ6KCg8P2NdPF9iWzllY2ZoW2lpeigoMFxXYmlbInooKDxJb2lqW2NKX2ZpSGtiW3ooKDB6KCh6KCgieigoPEtkN2JiZW1KV1hiWzllYmtjZDdramU%2BX1paW2R6KCgwXFdiaVsieigoPDleYUplZWI4V2g8ZWRqQldoXVtDZVpbeigoMFxXYmlbInooKDxLZDleYTtkV1hiW1pJW2dIW2d6KCgwXFdiaVsieigoPDliZWlbQkhKX2ZpeigoMFxXYmlbei06ei06&custparam=
+[50900] file "4117ad05-e9b5-449d-93af-c497dc30e40f-FPHOTO-EDITOR_file" (hidden)
+[541] link "上海光梭未来"
+[543] link "孙海亮"
+[546] link "在线客服"
+[548] link "帮助"
+[550] link "消息"
+[517] textbox
+[518] textbox
+[519] textbox
+[556] tab
+[557] tab
+[7813] tab "员工任岗信息列表"
+[39843] tab "员工任岗信息列表"
+[50075] tab "员工任岗信息 - 新增" selected
+[50322] menuitem
+[50115] menuitem "新增 "
+[50127] menuitem "保存"
+[50139] menuitem "提交 "
+[50151] menuitem "审核 "
+[50163] menuitem
+[50166] menuitem "业务操作 "
+[50187] menuitem
+[50190] menuitem "人员详细信息"
+[50224] menuitem "列表"
+[50228] menuitem "选项 "
+[50248] menuitem "退出"
+[50669] tab "关键信息" selected
+[50679] tab "员工信息"
+关键信息 业务员类型
+[50837] listbox
+[50893] generic "支持ctrl+v粘贴截图"
+创建组织
+[50923] textbox = "100" disabled
+上海光梭未来 *
+[50933] checkbox "是否主岗位" unchecked
+所属部门
+[50946] button "select"
+[50949] textbox = "BM000013"
+仓储部 * 使用组织
+[50964] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[50977] button "select"
+[50980] textbox = "GW000095"
+仓管员 * 员工任岗编码
+[50988] textbox "保存时自动生成" disabled
+任岗开始日期
+[50991] combobox = "2026/11/17" collapsed
+[50996] button "select"
+* 员工
+[51009] button "select"
+[51012] textbox = "施发荣"
+施发荣 * 员工信息 性别
+[51230] textbox disabled
+移动电话
+[51255] textbox disabled
+固定电话
+[51258] textbox disabled
+电子邮箱
+[51261] textbox disabled
+联系地址
+[51268] textbox disabled
+描述
+[51277] button "CN"
+[51282] textbox
+内容已经修改，是否保存？
+*[66579] button "是"
+*[66581] button "否"
+*[66583] button "取消"
+[520] textbox
+[521] textbox
+[522] textbox
+[/state]
+tabs: ['[7813] tab "员工任岗信息列表"', '[39843] tab "员工任岗信息列表"', '[50075] tab "员工任岗信息 - 新增" selected', '[50669] tab "关键信息" selected', '[50679] tab "员工信息"']
+[]

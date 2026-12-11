@@ -1,0 +1,65 @@
+{
+ "points": [
+  {
+   "x": 95,
+   "tag": "SPAN",
+   "cls": "k-link"
+  },
+  {
+   "x": 100,
+   "tag": "SPAN",
+   "cls": "k-link"
+  },
+  {
+   "x": 105,
+   "tag": "SPAN",
+   "cls": "k-link"
+  },
+  {
+   "x": 110,
+   "tag": "SPAN",
+   "cls": "kdmenuitem-content  "
+  },
+  {
+   "x": 115,
+   "tag": "SPAN",
+   "cls": "kdmenuitem-content  "
+  },
+  {
+   "x": 120,
+   "tag": "SPAN",
+   "cls": "kdmenuitem-content  "
+  },
+  {
+   "x": 125,
+   "tag": "SPAN",
+   "cls": "kdmenuitem-content  "
+  },
+  {
+   "x": 130,
+   "tag": "SPAN",
+   "cls": "kdmenuitem-content  "
+  },
+  {
+   "x": 135,
+   "tag": "SPAN",
+   "cls": "k-link"
+  },
+  {
+   "x": 140,
+   "tag": "SPAN",
+   "cls": "k-link"
+  },
+  {
+   "x": 145,
+   "tag": "SPAN",
+   "cls": "k-link"
+  },
+  {
+   "x": 150,
+   "tag": "SPAN",
+   "cls": "k-link"
+  }
+ ],
+ "liHtml": ""
+}

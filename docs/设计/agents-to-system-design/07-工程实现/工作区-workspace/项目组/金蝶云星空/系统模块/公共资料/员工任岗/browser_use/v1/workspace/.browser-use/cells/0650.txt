@@ -1,0 +1,173 @@
+[ok] click [6629] button "select" -> page changed
+[state] 金蝶云星空 | http://58.210.201.106:8090/k3cloud/html5/dform.aspx?formId=BOS_HtmlConsole&formType=mobileform&pageId=MainPageId&_cnneptstate_=JjhDJjMzdnUmMzM7JjMzOTVkNTI0ZzkuMmUxMS41NWc4LjpjYmMuN2Q5OGNmNzliOjVkJjMzLSYzM3RqZSYzMzsmMzNjODQ6ODlkNy5mMmNiLjVlMTouOmYxNi4yZzk1YmViOGY6OTQmMzMtJjMzbGZ6JjMzOyYzM3s1Mntpc2UyaG4xbHZoNXJ2cmZjcDJrMiYzMy0mMzNtZHEmMzM7JjhDJjMzR0RpbEhWSlBtZU5iam9EcG90bWYmMzM7Z2JtdGYtJjMzR0RpbEZvYmNtZmVUZnJTZnImMzM7Z2JtdGYtJjMzR0p0RWp0YmNtZmVIc2plU3B4RHBxeiYzMztnYm10Zi0mMzNHSnRFanRiY21mZURmbW1UZmR1anBvJjMzO2dibXRmLSYzM0dHamZtZUVqdGJjbWZlVGlweENwc2VmcyYzMztnYm10Zi0mMzNHTWp0dVJ2amRsR2ptdWZzQ2JkbFBtZSYzMztnYm10Zi0mMzNHSm5oR2ptZkRwbnFzZnR0JjMzO2dibXRmLSYzM0dUenR1Zm5VanF0U3ZtZiYzMzsmMzMmMzMtJjMzR1ZvQm1tcHhVYmNtZkRwbXZub0J2dXBJamVlZm8mMzM7Z2JtdGYtJjMzR0RpbFVwcG1DYnNHcG91TWJzaGZOcGVmJjMzO2dibXRmLSYzM0dWb0RpbEZvYmNtZmVUZnJTZnImMzM7Z2JtdGYtJjMzR0RtcHRmTVNVanF0JjMzO2dibXRmJjhFJjhF&custparam=
+[6552] file "51be8d26-4fb5-46ea-94bb-709005101346-FPHOTO-EDITOR_file" (hidden)
+[558] link "上海光梭未来"
+[560] link "孙海亮"
+[563] link "在线客服"
+[565] link "帮助"
+[567] link "消息"
+[534] textbox
+[535] textbox
+[536] textbox
+[573] tab
+[574] tab
+[5726] tab "员工任岗 - 新增" selected
+[7433] tab "员工任岗信息列表"
+[5974] menuitem
+[5767] menuitem "新增 "
+[5779] menuitem "保存"
+[5791] menuitem "提交 "
+[5803] menuitem "审核 "
+[5815] menuitem
+[5818] menuitem "业务操作 "
+[5839] menuitem
+[5842] menuitem "人员详细信息"
+[5876] menuitem "列表"
+[5880] menuitem "选项 "
+[5900] menuitem "退出"
+[6321] tab "关键信息" selected
+[6331] tab "员工信息"
+关键信息 业务员类型
+[6489] listbox
+[6545] generic "支持ctrl+v粘贴截图"
+创建组织
+[6575] textbox = "100" disabled
+上海光梭未来 *
+[6585] checkbox "✓ 是否主岗位" checked
+所属部门
+[6598] button "select"
+[6601] textbox = "BM000012"
+业务部 * 使用组织
+[6616] textbox = "100" disabled
+上海光梭未来 * 就任岗位
+[6629] button "select"
+[6632] textbox
+* 员工任岗编码
+[6640] textbox "保存时自动生成" disabled
+任岗开始日期
+[6643] combobox = "2026/11/16" collapsed
+[6648] button "select"
+* 员工
+[6661] button "select"
+[6664] textbox = "汪永福"
+汪永福 * 员工信息 性别
+[6882] textbox disabled
+移动电话
+[6907] textbox disabled
+固定电话
+[6910] textbox disabled
+电子邮箱
+[6913] textbox disabled
+联系地址
+[6920] textbox disabled
+描述
+[6929] button "CN"
+[6934] textbox
+[537] textbox
+[538] textbox
+[539] textbox
+岗位信息列表
+*[26592] button "Close"
+*[26883] menuitem
+*[26637] menuitem "返回数据"
+*[26641] menuitem "过滤"
+*[26645] menuitem "刷新"
+*[26649] menuitem
+*[26652] menuitem "新增 "
+*[26664] menuitem "打开"
+*[26672] menuitem "提交"
+*[26735] menuitem
+*[26738] menuitem "选项 "
+*[26809] menuitem "查看汇报关系"
+*[26813] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[27523] combobox "编码" = "编码" collapsed
+*[27524] button "select"
+*[27587] listbox
+包含
+*[27624] textbox "请输入关键字后回车查询" focused
+*[27678] combobox "名称" = "名称" collapsed
+*[27679] button "select"
+*[27744] listbox
+包含
+*[27781] textbox "请输入关键字后回车查询"
+*[27171] link
+保存 重置
+*[28698] link "设置"
+*[28435] link "编码"
+*[28703] link "设置"
+*[28439] link "助记码"
+*[28708] link "设置"
+*[28443] link "名称"
+*[28713] link "设置"
+*[28447] link "所属部门"
+*[28718] link "设置"
+*[28451] link "数据状态"
+*[28723] link "设置"
+*[28455] link "禁用状态"
+*[28728] link "设置"
+*[28459] link "部门全称"
+*[28485] textbox "过滤条件"
+*[28510] textbox "过滤条件"
+*[28535] textbox "过滤条件"
+*[28560] textbox "过滤条件"
+*[28572] button "clear"
+*[28585] textbox "过滤条件"
+*[28610] textbox "过滤条件"
+*[28635] textbox "过滤条件"
+*[28777] link "GW000093"
+销售员 业务部 已审核 否 业务部
+第
+*[27251] textbox = "1"
+1 页 / 1 页
+每页显示
+*[27265] combobox = "30" collapsed
+*[27266] button "select"
+行/
+共1行
+[/state]
+[6934] textbox
+[537] textbox
+[538] textbox
+[539] textbox
+岗位信息列表
+*[26592] button "Close"
+*[26883] menuitem
+*[26637] menuitem "返回数据"
+*[26641] menuitem "过滤"
+*[26645] menuitem "刷新"
+*[26649] menuitem
+*[26652] menuitem "新增 "
+*[26664] menuitem "打开"
+*[26672] menuitem "提交"
+*[26735] menuitem
+*[26738] menuitem "选项 "
+*[26809] menuitem "查看汇报关系"
+*[26813] menuitem "退出"
+我的方案 默认方案 快捷过滤
+*[27523] combobox "编码" = "编码" collapsed
+*[27524] button "select"
+*[27587] listbox
+包含
+*[27624] textbox "请输入关键字后回车查询" focused
+*[27678] combobox "名称" = "名称" collapsed
+*[27679] button "select"
+*[27744] listbox
+包含
+*[27781] textbox "请输入关键字后回车查询"
+*[27171] link
+保存 重置
+*[28698] link "设置"
+*[28435] link "编码"
+*[28703] link "设置"
+*[28439] link "助记码"
+*[28708] link "设置"
+*[28443] link "名称"
+*[28713] link "设置"
+*[28447] link "所属部门"
+*[28718] link "设置"
+*[28451] link "数据状态"
+*[28723] link "设置"
+*[28455] link "禁用状态"
+*[28728] link "设置"
+*[284

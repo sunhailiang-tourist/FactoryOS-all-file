@@ -1,0 +1,1 @@
+{'rect': [0, 0, 0, 0], 'vis': False, 'parentCls': 'k-dropdown-wrap k-state-default'}

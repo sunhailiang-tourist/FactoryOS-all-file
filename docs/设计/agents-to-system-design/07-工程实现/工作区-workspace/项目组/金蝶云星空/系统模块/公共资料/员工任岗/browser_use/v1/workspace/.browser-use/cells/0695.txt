@@ -1,0 +1,66 @@
+TOP:
+{"id": "#...-BILLMENU_TOOLBAR", "text": "新增 保存 提交 审核 业务操作 人员详细信息 列表 选项 退出", "disabled": false, "cls": "kd-mouseover-el kd-menubar"}
+{"id": "#...-BILLMENU_TOOLBAR-tbSplitNew", "text": "新增", "disabled": false, "cls": "kdmenuitem-content  "}
+{"id": "#...-BILLMENU_TOOLBAR-tbNew", "text": "新增", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbCopy", "text": "复制", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbSplitSave", "text": "保存", "disabled": false, "cls": "kdmenuitem-content  "}
+{"id": "#...-BILLMENU_TOOLBAR-tbSave", "text": "保存", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbSaveTemp", "text": "暂存", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbSplitSubmit", "text": "提交", "disabled": false, "cls": "kdmenuitem-content  "}
+{"id": "#...-BILLMENU_TOOLBAR-tbSubmit", "text": "提交", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbCancelAssign", "text": "撤销", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbSplitAudit", "text": "审核", "disabled": false, "cls": "kdmenuitem-content  "}
+{"id": "#...-BILLMENU_TOOLBAR-tbAudit", "text": "审核", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbUnAudit", "text": "反审核", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbSplitBussinessOpt", "text": "业务操作", "disabled": false, "cls": "kdmenuitem-content  "}
+{"id": "#...-BILLMENU_TOOLBAR-tbForbid", "text": "禁用", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbEnable", "text": "反禁用", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbAllocate", "text": "分配", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbCancelAllocate", "text": "取消分配", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbLangTrans", "text": "文本翻译", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbDetails", "text": "人员详细信息", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbSplitBussinessQuery", "text": "业务查询", "disabled": false, "cls": "kdmenuitem-content  "}
+{"id": "#...-BILLMENU_TOOLBAR-tbSplitPrevious", "text": "前一", "disabled": false, "cls": "kdmenuitem-content  "}
+{"id": "#...-BILLMENU_TOOLBAR-tbPrevious", "text": "前一", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbFirst", "text": "首张", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbSplitNext", "text": "后一", "disabled": false, "cls": "kdmenuitem-content  "}
+{"id": "#...-BILLMENU_TOOLBAR-tbNext", "text": "后一", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbLast", "text": "末张", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbCallList", "text": "列表", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbSplitPara", "text": "选项", "disabled": false, "cls": "kdmenuitem-content  "}
+{"id": "#...-BILLMENU_TOOLBAR-tbSplitPrint", "text": "打印", "disabled": false, "cls": "kdmenuitem-content  "}
+{"id": "#...-BILLMENU_TOOLBAR-tbPara", "text": "选项", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbAccessory", "text": "附件", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbFluidSettings", "text": "流式配置", "disabled": false, "cls": "kdmenuitem-content "}
+{"id": "#...-BILLMENU_TOOLBAR-tbClose", "text": "退出", "disabled": false, "cls": "kdmenuitem-content "}
+SUBS: 66
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbSplitNew", "text": "新增", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbSplitNew", "text": "新增", "disabled": false, "cls": "k-checkbox-label"}
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbNew", "text": "新增", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbNew", "text": "新增", "disabled": false, "cls": "k-checkbox-label"}
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbCopy", "text": "复制", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbCopy", "text": "复制", "disabled": false, "cls": "k-checkbox-label"}
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbSplitSave", "text": "保存", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbSplitSave", "text": "保存", "disabled": false, "cls": "k-checkbox-label"}
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbSave", "text": "保存", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbSave", "text": "保存", "disabled": false, "cls": "k-checkbox-label"}
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbSaveTemp", "text": "暂存", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbSaveTemp", "text": "暂存", "disabled": false, "cls": "k-checkbox-label"}
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbSplitSubmit", "text": "提交", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbSplitSubmit", "text": "提交", "disabled": false, "cls": "k-checkbox-label"}
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbSubmit", "text": "提交", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbSubmit", "text": "提交", "disabled": false, "cls": "k-checkbox-label"}
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbCancelAssign", "text": "撤销", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbCancelAssign", "text": "撤销", "disabled": false, "cls": "k-checkbox-label"}
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbSplitAudit", "text": "审核", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbSplitAudit", "text": "审核", "disabled": false, "cls": "k-checkbox-label"}
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbAudit", "text": "审核", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbAudit", "text": "审核", "disabled": false, "cls": "k-checkbox-label"}
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbUnAudit", "text": "反审核", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbUnAudit", "text": "反审核", "disabled": false, "cls": "k-checkbox-label"}
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbSplitBussinessOpt", "text": "业务操作", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbSplitBussinessOpt", "text": "业务操作", "disabled": false, "cls": "k-checkbox-label"}
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbForbid", "text": "禁用", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbForbid", "text": "禁用", "disabled": false, "cls": "k-checkbox-label"}
+{"id": "#...-BILLMENU_TOOLBAR-__definesub__tbEnable", "text": "反禁用", "disabled": false, "cls": "kdmenuitem-content kdmenuitem-checkbox"}
+{"id": "L_#...-BILLMENU_TOOLBAR-__definesub__tbEnable", "text": "反禁用", "disabled": false, "cls": "k-checkbox-label"}

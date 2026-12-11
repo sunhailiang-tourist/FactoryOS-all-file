@@ -1,0 +1,19 @@
+{
+  "project_id": "87d0bac8-498c-4719-a04a-56c89a53591b",
+  "node_id": "c1c7962e-d332-4254-a465-53cfc0dd04e3",
+  "name": "生产用料清单列表",
+  "path": "金蝶云星空/生产管理/生产订单/生产用料清单列表",
+  "verb": "lookup_prd_ppbom",
+  "form_id": "PRD_PPBOM",
+  "confuse_with": "机器标为可独立候选（有 FormId+查询类语义）；开拆前请人确认",
+  "provenance": {
+    "source": "sql:T_META_CONSOLEDETAIL:PRD_PPBOM",
+    "confidence": "catalog_metadata",
+    "candidate_closed_loop": true,
+    "note": "candidates≠truth；须人工升待命"
+  },
+  "probe": {},
+  "reconcile": {},
+  "lifecycle": "standby",
+  "promoted_by": "actor_it"
+}

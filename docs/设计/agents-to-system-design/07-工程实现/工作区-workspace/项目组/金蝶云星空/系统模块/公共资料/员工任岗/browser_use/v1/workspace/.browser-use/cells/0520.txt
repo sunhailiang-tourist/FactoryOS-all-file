@@ -1,0 +1,4 @@
+keys present in .env (names only): ['web_password']
+JINDIE_PASSWORD set: True
+ARW_WEB_PASSWORD set: False
+len(JINDIE_PASSWORD): 9

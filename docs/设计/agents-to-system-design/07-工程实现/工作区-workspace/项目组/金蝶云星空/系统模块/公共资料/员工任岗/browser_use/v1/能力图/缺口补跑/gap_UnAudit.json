@@ -1,0 +1,13 @@
+{
+  "schema_version": "arw.cfm.gap_run.v1",
+  "gap_id": "gap:UnAudit",
+  "capability_id": "UnAudit",
+  "display": "反审核",
+  "job_id": "smoke-job-2",
+  "batch_id": "batch-4961932dbb3a",
+  "schedule_state": "running",
+  "round": 1,
+  "started_at": "2026-11-17T05:33:40.808848+00:00",
+  "finished_at": null,
+  "result": null
+}
